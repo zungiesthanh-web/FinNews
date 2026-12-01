@@ -8,7 +8,7 @@ import feedparser
 import requests
 
 VN_TZ = timezone(timedelta(hours=7))
-DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "news.json")
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "news.json")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = "gemini-2.5-flash"
 
@@ -231,7 +231,7 @@ def main():
     os.makedirs(os.path.dirname(DATA_PATH), exist_ok=True)
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Đã lưu {len(final_articles)} bài báo (trong vòng {RETENTION_DAYS} ngày gần nhất) vào data/news.json.")
+    print(f"Đã lưu {len(final_articles)} bài báo (trong vòng {RETENTION_DAYS} ngày gần nhất) vào news.json.")
 
 
 if __name__ == "__main__":

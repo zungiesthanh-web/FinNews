@@ -1,10 +1,10 @@
-const CACHE_NAME = 'finmacro-pwa-v1';
+const CACHE_NAME = 'finmacro-pwa-v2';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {

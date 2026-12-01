@@ -10,8 +10,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="FinMacro" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
-  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
   <style>
     :root {
       --bg: #FAF6F0;
@@ -1335,7 +1335,7 @@
 
     async function loadNewsData() {
       try {
-        const resp = await fetch('./data/news.json?t=' + Date.now());
+        const resp = await fetch('./news.json?t=' + Date.now());
         if (!resp.ok) throw new Error('Không tải được news.json');
         const data = await resp.json();
         state.updatedAt = data.updatedAt || '';
