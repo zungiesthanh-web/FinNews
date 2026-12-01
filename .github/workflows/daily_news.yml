@@ -2,7 +2,9 @@ name: Daily Financial News Fetch
 
 on:
   schedule:
-    - cron: '30 23 * * *'
+    # Tự động chạy 3 khung giờ mỗi ngày theo giờ Việt Nam (UTC+7):
+    # 00:00 UTC = 07:00 sáng | 05:00 UTC = 12:00 trưa | 09:00 UTC = 16:00 chiều
+    - cron: '0 0,5,9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,16 +25,16 @@ jobs:
       - name: Fetch RSS & Summarize with Gemini API
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/fetch_news.py
+        run: python fetch_news.py
       - name: Commit and Push updated news.json
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "FinMacro Bot"
-          git add data/news.json
+          git add news.json
           if git diff --staged --quiet; then
-            echo "No new articles."
+            echo "Không có tin biến động mới trong khung giờ này."
           else
-            git commit -m "chore: update daily financial news $(date +'%Y-%m-%d')"
+            git commit -m "chore: update volatile financial news $(date +'%Y-%m-%d %H:%M')"
             git push
           fi
           
