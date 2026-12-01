@@ -1,0 +1,38 @@
+name: Daily Financial News Fetch
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Fetch RSS & Summarize with Gemini API
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_news.py
+      - name: Commit and Push updated news.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "FinMacro Bot"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No new articles."
+          else
+            git commit -m "chore: update daily financial news $(date +'%Y-%m-%d')"
+            git push
+          fi
+          
