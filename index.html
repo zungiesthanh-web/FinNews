@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>FinMacro Daily — Tin Tài Chính & Sổ Tay Thuật Ngữ</title>
-  <meta name="description" content="Tin tức tài chính, chứng khoán, ngân hàng, bất động sản, vĩ mô cập nhật tự động mỗi sáng kèm sổ tay học thuật ngữ." />
+  <meta name="description" content="Briefing tin tức tài chính, chứng khoán, ngân hàng, bất động sản, vĩ mô cập nhật tự động 3 khung giờ/ngày kèm sổ tay học thuật ngữ." />
   <meta name="theme-color" content="#C97A63" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -123,6 +123,7 @@
       gap: 6px;
       transition: all 0.2s;
       white-space: nowrap;
+      text-decoration: none;
     }
     .btn:hover { border-color: var(--accent); color: var(--accent); }
     .btn-primary {
@@ -132,6 +133,18 @@
     }
     .btn-primary:hover { background: var(--accent-hover); color: #fff; }
     .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 10px; }
+    .btn-icon {
+      padding: 5px 8px;
+      font-size: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .btn-icon:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-icon.danger:hover { border-color: var(--neg-text); color: var(--neg-text); background: var(--neg-bg); }
 
     /* Topic Menu */
     .menu-bar {
@@ -293,8 +306,16 @@
       font-size: 11.5px;
       font-weight: 700;
     }
+    .brief-chip {
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
 
-    /* Article Reader View (Left Article + Collapsible Right Glossary) */
+    /* Article Reader View */
     .reader-toolbar {
       display: flex;
       align-items: center;
@@ -327,12 +348,35 @@
       line-height: 1.35;
       margin: 10px 0 12px;
     }
+    .source-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin: 12px 0 16px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .article-cover {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin: 8px 0 16px;
+      border: 1px solid var(--border);
+      display: block;
+    }
     .highlights-box {
       background: var(--surface-soft);
       border-left: 4px solid var(--accent);
       border-radius: 12px;
       padding: 14px 16px;
-      margin: 16px 0 20px;
+      margin: 14px 0 18px;
     }
     .highlights-box h4 {
       font-size: 13px;
@@ -345,7 +389,7 @@
     .highlights-box li { margin-bottom: 6px; }
     .article-content h3 {
       font-size: 17px;
-      margin: 22px 0 8px;
+      margin: 20px 0 8px;
       color: var(--accent);
     }
     .article-content p {
@@ -361,7 +405,7 @@
       border-radius: 6px;
       font-weight: 700;
       cursor: pointer;
-      transition: transform 0.15s;
+      transition: filter 0.15s;
     }
     .term-mark:hover { filter: brightness(0.95); }
 
@@ -403,6 +447,7 @@
       justify-content: space-between;
       gap: 8px;
       margin-bottom: 6px;
+      flex-wrap: wrap;
     }
     .glossary-term-title {
       font-size: 15px;
@@ -411,6 +456,11 @@
       background: var(--honey-bg);
       padding: 2px 8px;
       border-radius: 8px;
+    }
+    .glossary-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
     .glossary-item p { font-size: 13px; margin-bottom: 6px; }
     .glossary-context {
@@ -424,27 +474,37 @@
     .check-label {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       font-size: 12px;
       font-weight: 700;
       color: var(--pos-text);
       cursor: pointer;
       user-select: none;
     }
-    .check-label input { width: 16px; height: 16px; accent-color: var(--pos-text); cursor: pointer; }
+    .check-label input { width: 15px; height: 15px; accent-color: var(--pos-text); cursor: pointer; }
 
     /* Notebook Page */
     .notebook-header {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
       gap: 12px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 18px;
       margin-bottom: 16px;
+    }
+    .notebook-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .notebook-utility {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
     }
     .notebook-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
     .notebook-grid {
@@ -509,6 +569,85 @@
       flex-wrap: wrap;
     }
 
+    /* Term Match Game */
+    .match-wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .match-status {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+    .match-board {
+      display: grid;
+      grid-template-columns: 0.9fr 1.3fr;
+      gap: 12px;
+    }
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .match-tile {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13.5px;
+      line-height: 1.45;
+      cursor: pointer;
+      transition: all 0.18s;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+    }
+    .match-tile.term-tile {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--accent);
+      justify-content: center;
+      text-align: center;
+    }
+    .match-tile:hover:not(:disabled) { border-color: var(--accent); }
+    .match-tile.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: scale(1.01);
+    }
+    .match-tile.matched {
+      border-color: var(--pos-text);
+      background: var(--pos-bg);
+      color: var(--pos-text);
+      opacity: 0.72;
+      cursor: default;
+    }
+    .match-tile.wrong {
+      border-color: var(--neg-text);
+      background: var(--neg-bg);
+      color: var(--neg-text);
+    }
+    .match-win-box {
+      margin-top: 16px;
+      background: var(--pos-bg);
+      color: var(--pos-text);
+      border: 1px solid var(--pos-text);
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+    }
+
     /* Modals */
     .modal-backdrop {
       position: fixed;
@@ -564,16 +703,24 @@
 
     .empty-state {
       text-align: center;
-      padding: 48px 20px;
+      padding: 44px 20px;
       background: var(--surface);
       border: 1px dashed var(--border);
       border-radius: var(--radius);
       color: var(--text-muted);
     }
 
-    .glossary-backdrop {
-      display: none;
+    .section-divider {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin: 22px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
+
+    .glossary-backdrop { display: none; }
 
     /* Mobile Responsive */
     @media (max-width: 860px) {
@@ -584,9 +731,7 @@
         background: rgba(20, 14, 10, 0.45);
         z-index: 75;
       }
-      .reader-layout.glossary-collapsed .glossary-backdrop {
-        display: none;
-      }
+      .reader-layout.glossary-collapsed .glossary-backdrop { display: none; }
       .reader-layout { grid-template-columns: 1fr; }
       .glossary-panel {
         position: fixed;
@@ -602,6 +747,9 @@
       .article-body-card { padding: 18px; }
       .article-body-card h1 { font-size: 19px; }
       .brand small { display: none; }
+      .match-board { grid-template-columns: 0.85fr 1.35fr; gap: 8px; }
+      .match-tile { padding: 10px; font-size: 12.5px; min-height: 58px; }
+      .match-tile.term-tile { font-size: 13.5px; }
     }
   </style>
 </head>
@@ -612,7 +760,7 @@
         <div class="brand-logo">FM</div>
         <div>
           <h1>FinMacro Daily</h1>
-          <small>Tin tài chính & Sổ tay thuật ngữ</small>
+          <small>Briefing tài chính & Sổ tay thuật ngữ</small>
         </div>
       </div>
       <div class="header-actions">
@@ -662,12 +810,53 @@
         </div>
       </div>
       <div class="form-group">
-        <label>Nội dung bài viết (có thể dùng ## cho tiêu mục; hệ thống sẽ tự quét các thuật ngữ tài chính quen thuộc)</label>
+        <label>Link bài gốc (không bắt buộc)</label>
+        <input id="addUrl" placeholder="https://..." />
+      </div>
+      <div class="form-group">
+        <label>Nội dung bài viết (dùng ## cho tiêu mục; hệ thống tự quét thuật ngữ trong Sổ tay)</label>
         <textarea id="addContent" rows="6" placeholder="Dán nội dung bài báo tại đây..."></textarea>
       </div>
       <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="saveCustomArticle()">Lưu & Quét thuật ngữ</button>
     </div>
   </div>
+
+  <!-- Add / Edit Term Modal -->
+  <div class="modal-backdrop" id="termModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 id="termModalTitle">+ Thêm thuật ngữ mới</h3>
+        <button class="btn btn-sm" onclick="closeTermModal()">Đóng</button>
+      </div>
+      <input type="hidden" id="editTermKey" value="" />
+      <div class="form-group">
+        <label>Tên thuật ngữ</label>
+        <input id="termInputName" placeholder="Ví dụ: OMO, EBITDA, Tỷ lệ bao phủ nợ xấu..." />
+      </div>
+      <div class="form-group">
+        <label>Chuyên mục</label>
+        <select id="termInputCat">
+          <option value="finance">Tài chính</option>
+          <option value="banking">Ngân hàng</option>
+          <option value="stocks">Chứng khoán</option>
+          <option value="realestate">Bất động sản</option>
+          <option value="macro">Vĩ mô Thế giới</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Ý nghĩa cốt lõi</label>
+        <textarea id="termInputMeaning" rows="3" placeholder="Giải thích ngắn gọn bản chất của thuật ngữ..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>Ghi chú cá nhân / Ngữ cảnh ứng dụng (không bắt buộc)</label>
+        <textarea id="termInputContext" rows="2" placeholder="Ví dụ thực tế hoặc điểm cần lưu ý khi phân tích..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="saveTermModal()">Lưu vào Sổ tay</button>
+    </div>
+  </div>
+
+  <!-- Hidden file input for Backup Restore -->
+  <input type="file" id="restoreFileInput" accept=".json,application/json" style="display:none" onchange="handleRestoreFile(event)" />
 
   <script>
     const CATEGORIES = [
@@ -680,7 +869,6 @@
       { id: 'notebook', label: 'Sổ tay Thuật ngữ', icon: '📒', isNotebook: true }
     ];
 
-    // Từ điển dự phòng để quét tự động cho bài người dùng tự dán thêm
     const FALLBACK_GLOSSARY = [
       {
         term: 'NIM',
@@ -753,6 +941,7 @@
     const STORAGE_KEYS = {
       theme: 'finmacro_theme_v2',
       mastered: 'finmacro_mastered_v2',
+      dismissed: 'finmacro_dismissed_v1',
       customArticles: 'finmacro_custom_articles_v2',
       savedTerms: 'finmacro_saved_terms_v2'
     };
@@ -762,15 +951,27 @@
       articles: [],
       customArticles: JSON.parse(localStorage.getItem(STORAGE_KEYS.customArticles) || '[]'),
       masteredTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.mastered) || '{}'),
+      dismissedTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.dismissed) || '{}'),
       savedTermsBank: JSON.parse(localStorage.getItem(STORAGE_KEYS.savedTerms) || '{}'),
       activeView: 'all',
       selectedArticleId: null,
       glossaryOpen: window.innerWidth > 860,
       searchQuery: '',
-      notebookMode: 'list', // 'list' | 'flip' | 'mastered'
+      notebookMode: 'list', // 'list' | 'flip' | 'match' | 'done'
       flipIndex: 0,
       flipFlipped: false,
-      flipOrder: []
+      flipOrder: [],
+      matchGame: {
+        pairs: [],
+        leftItems: [],
+        rightItems: [],
+        selectedLeft: null,
+        selectedRight: null,
+        matchedKeys: [],
+        wrongPair: null,
+        mistakes: 0,
+        sourceLabel: ''
+      }
     };
 
     function initTheme() {
@@ -808,8 +1009,8 @@
     }
 
     function estimateReadMinutes(paragraphs) {
-      const words = (paragraphs || []).join(' ').trim().split(/\s+/).length;
-      return Math.max(2, Math.round(words / 180));
+      const words = (paragraphs || []).join(' ').trim().split(/\s+/).filter(Boolean).length;
+      return Math.max(1, Math.round(words / 200));
     }
 
     function getAllArticlesRaw() {
@@ -823,6 +1024,7 @@
     function syncTermsToBank() {
       getAllArticlesRaw().forEach((art) => {
         (art.terms || []).forEach((t) => {
+          if (!t || !t.term) return;
           const key = t.term.trim().toLowerCase();
           if (!state.savedTermsBank[key]) {
             state.savedTermsBank[key] = {
@@ -837,12 +1039,20 @@
       localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
     }
 
+    function isTermHidden(termKey) {
+      return !!state.masteredTerms[termKey] || !!state.dismissedTerms[termKey];
+    }
+
     function getActiveNotebookTerms() {
-      return Object.values(state.savedTermsBank).filter((t) => !state.masteredTerms[t.key]);
+      return Object.values(state.savedTermsBank).filter((t) => !isTermHidden(t.key));
     }
 
     function getMasteredTermsList() {
       return Object.values(state.savedTermsBank).filter((t) => !!state.masteredTerms[t.key]);
+    }
+
+    function getDismissedTermsList() {
+      return Object.values(state.savedTermsBank).filter((t) => !!state.dismissedTerms[t.key] && !state.masteredTerms[t.key]);
     }
 
     function escapeHtml(str) {
@@ -853,16 +1063,26 @@
         .replace(/"/g, '&quot;');
     }
 
-    function highlightTermsInText(text, terms) {
+    function jsStr(str) {
+      return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    // Chỉ highlight LẦN XUẤT HIỆN ĐẦU TIÊN trong toàn bài và TỰ ẨN với từ đã thuộc / đã bỏ qua
+    function highlightTermsInText(text, terms, highlightedKeys) {
       let safe = escapeHtml(text);
       if (!terms || !terms.length) return safe;
-      const validTerms = terms
-        .map((t) => (t && t.term ? t.term.trim() : ''))
-        .filter(Boolean);
-      if (!validTerms.length) return safe;
 
-      // Sắp xếp dài trước ngắn sau và quét 1 lượt duy nhất để không làm vỡ thẻ HTML khi có từ lồng nhau
-      const uniqueSorted = [...new Set(validTerms)].sort((a, b) => b.length - a.length);
+      const activeTerms = terms
+        .map((t) => (t && t.term ? t.term.trim() : ''))
+        .filter((term) => {
+          if (!term) return false;
+          const k = term.toLowerCase();
+          return !isTermHidden(k) && !highlightedKeys.has(k);
+        });
+
+      if (!activeTerms.length) return safe;
+
+      const uniqueSorted = [...new Set(activeTerms)].sort((a, b) => b.length - a.length);
       const pattern = uniqueSorted
         .map((t) => escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
         .join('|');
@@ -870,7 +1090,11 @@
 
       return safe.replace(regex, (match) => {
         const key = match.trim().toLowerCase();
-        return `<span class="term-mark" onclick="focusGlossaryTerm('${key.replace(/'/g, "\\'")}')">*${match}</span>`;
+        if (highlightedKeys.has(key) || isTermHidden(key)) {
+          return match;
+        }
+        highlightedKeys.add(key);
+        return `<span class="term-mark" onclick="focusGlossaryTerm('${jsStr(key)}')">*${match}</span>`;
       });
     }
 
@@ -909,6 +1133,7 @@
         state.flipOrder = getActiveNotebookTerms().map((t) => t.key);
         state.flipIndex = 0;
         state.flipFlipped = false;
+        if (state.notebookMode === 'match') initMatchGame();
       }
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -916,7 +1141,9 @@
 
     function openArticle(articleId) {
       state.selectedArticleId = articleId;
-      state.glossaryOpen = window.innerWidth > 860;
+      const art = getAllArticlesRaw().find((a) => a.id === articleId);
+      const visibleTermsCount = ((art && art.terms) || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase())).length;
+      state.glossaryOpen = window.innerWidth > 860 && visibleTermsCount > 0;
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -941,6 +1168,31 @@
       }, 60);
     }
 
+    function renderArticleCard(a) {
+      const activeArtTerms = (a.terms || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
+      const rightChip = activeArtTerms.length > 0
+        ? `<span class="term-count-chip">* ${activeArtTerms.length} thuật ngữ</span>`
+        : `<span class="brief-chip">Briefing nhanh</span>`;
+
+      return `
+        <article class="article-card" onclick="openArticle('${jsStr(a.id)}')">
+          <div class="card-meta">
+            <div>
+              <span class="tag tag-cat">${getCatLabel(a.category)}</span>
+              ${getImpactBadge(a.impact)}
+            </div>
+            <span>${formatRelativeDate(a.publishedAt)}</span>
+          </div>
+          <h2>${escapeHtml(a.title)}</h2>
+          <p>${escapeHtml(a.summary)}</p>
+          <div class="card-footer">
+            <span>${escapeHtml(a.source)} · ${estimateReadMinutes(a.paragraphs)} phút đọc</span>
+            ${rightChip}
+          </div>
+        </article>
+      `;
+    }
+
     function renderFeed() {
       const recent = getRecentArticles();
       const hiddenCount = getAllArticlesRaw().length - recent.length;
@@ -955,8 +1207,8 @@
         <div class="status-strip">
           <div>
             🕒 Cập nhật: <strong>${escapeHtml(state.updatedAt || 'Mới nhất')}</strong> ·
-            Hiển thị <strong>${filtered.length}</strong> bài trong 7 ngày gần nhất
-            ${hiddenCount > 0 ? `(đã ẩn ${hiddenCount} bài quá 7 ngày)` : ''}
+            Hiển thị <strong>${filtered.length}</strong> tin trong 7 ngày gần nhất
+            ${hiddenCount > 0 ? `(đã ẩn ${hiddenCount} tin cũ)` : ''}
           </div>
           <div class="search-box">
             <input type="search" placeholder="Tìm tiêu đề, từ khóa..." value="${escapeHtml(state.searchQuery)}"
@@ -966,23 +1218,7 @@
       `;
 
       const cardsHtml = filtered.length
-        ? `<div class="article-grid">${filtered.map((a) => `
-            <article class="article-card" onclick="openArticle('${a.id}')">
-              <div class="card-meta">
-                <div>
-                  <span class="tag tag-cat">${getCatLabel(a.category)}</span>
-                  ${getImpactBadge(a.impact)}
-                </div>
-                <span>${formatRelativeDate(a.publishedAt)}</span>
-              </div>
-              <h2>${escapeHtml(a.title)}</h2>
-              <p>${escapeHtml(a.summary)}</p>
-              <div class="card-footer">
-                <span>${escapeHtml(a.source)} · ${estimateReadMinutes(a.paragraphs)} phút đọc</span>
-                <span class="term-count-chip">* ${(a.terms || []).length} thuật ngữ</span>
-              </div>
-            </article>
-          `).join('')}</div>`
+        ? `<div class="article-grid">${filtered.map(renderArticleCard).join('')}</div>`
         : `<div class="empty-state"><h3>Chưa có bài báo nào trong mục này</h3><p>Hãy chuyển sang chuyên mục khác hoặc bấm "+ Thêm bài" để tự thêm bài mới.</p></div>`;
 
       document.getElementById('appMain').innerHTML = statusHtml + `<div id="feedCardsWrap">${cardsHtml}</div>`;
@@ -999,23 +1235,7 @@
       const wrap = document.getElementById('feedCardsWrap');
       if (!wrap) return;
       wrap.innerHTML = filtered.length
-        ? `<div class="article-grid">${filtered.map((a) => `
-            <article class="article-card" onclick="openArticle('${a.id}')">
-              <div class="card-meta">
-                <div>
-                  <span class="tag tag-cat">${getCatLabel(a.category)}</span>
-                  ${getImpactBadge(a.impact)}
-                </div>
-                <span>${formatRelativeDate(a.publishedAt)}</span>
-              </div>
-              <h2>${escapeHtml(a.title)}</h2>
-              <p>${escapeHtml(a.summary)}</p>
-              <div class="card-footer">
-                <span>${escapeHtml(a.source)} · ${estimateReadMinutes(a.paragraphs)} phút đọc</span>
-                <span class="term-count-chip">* ${(a.terms || []).length} thuật ngữ</span>
-              </div>
-            </article>
-          `).join('')}</div>`
+        ? `<div class="article-grid">${filtered.map(renderArticleCard).join('')}</div>`
         : `<div class="empty-state">Không tìm thấy bài viết phù hợp.</div>`;
     }
 
@@ -1024,16 +1244,30 @@
       if (!art) return setView('all');
 
       const terms = art.terms || [];
+      const activeTermsInArt = terms.filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
+      const highlightedKeys = new Set();
+
       const bodyParagraphs = (art.paragraphs || []).map((p) => {
         if (p.startsWith('## ')) {
           return `<h3>${escapeHtml(p.slice(3))}</h3>`;
         }
-        return `<p>${highlightTermsInText(p, terms)}</p>`;
+        return `<p>${highlightTermsInText(p, terms, highlightedKeys)}</p>`;
       }).join('');
+
+      const coverHtml = art.image
+        ? `<img class="article-cover" src="${escapeHtml(art.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : '';
+
+      const sourceBannerHtml = art.url
+        ? `<div class="source-banner">
+             <span>Bản tóm lược nhanh (Briefing) từ <strong>${escapeHtml(art.source)}</strong></span>
+             <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener" class="btn btn-sm btn-primary">🔗 Đọc bài gốc</a>
+           </div>`
+        : '';
 
       const highlightsHtml = (art.highlights && art.highlights.length)
         ? `<div class="highlights-box">
-             <h4>📌 Điểm nhấn cốt lõi</h4>
+             <h4>📌 Điểm nhấn & Số liệu gốc</h4>
              <ul>${art.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}</ul>
            </div>`
         : '';
@@ -1041,33 +1275,49 @@
       const glossaryCards = terms.length
         ? terms.map((t) => {
             const key = t.term.trim().toLowerCase();
+            const bankTerm = state.savedTermsBank[key] || t;
             const isMastered = !!state.masteredTerms[key];
+            const isDismissed = !!state.dismissedTerms[key];
             const safeId = 'gloss-' + key.replace(/[^a-z0-9]/gi, '_');
+
+            let actionHtml = '';
+            if (isMastered) {
+              actionHtml = `<span class="tag tag-pos">✓ Đã thuộc</span>`;
+            } else if (isDismissed) {
+              actionHtml = `<button class="btn-icon" onclick="restoreTerm('${jsStr(key)}')">↺ Hiện lại</button>`;
+            } else {
+              actionHtml = `
+                <div class="glossary-actions">
+                  <label class="check-label">
+                    <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(key)}', this)" />
+                    Đã hiểu
+                  </label>
+                  <button class="btn-icon danger" title="Bỏ qua từ này (ẩn highlight)" onclick="dismissTerm('${jsStr(key)}')">✕</button>
+                </div>
+              `;
+            }
+
             return `
               <div class="glossary-item" id="${safeId}">
                 <div class="glossary-item-head">
-                  <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
-                  ${isMastered
-                    ? `<span class="tag tag-pos">✓ Đã chinh phục</span>`
-                    : `<label class="check-label">
-                         <input type="checkbox" onchange="triggerQuizForTerm('${key.replace(/'/g, "\\'")}', this)" />
-                         Đã hiểu
-                       </label>`
-                  }
+                  <span class="glossary-term-title">*${escapeHtml(bankTerm.term)}</span>
+                  ${actionHtml}
                 </div>
-                <p><strong>Ý nghĩa:</strong> ${escapeHtml(t.meaning)}</p>
-                <div class="glossary-context"><strong>Trong bài này:</strong> ${escapeHtml(t.context)}</div>
+                <p><strong>Ý nghĩa:</strong> ${escapeHtml(bankTerm.meaning)}</p>
+                ${bankTerm.context ? `<div class="glossary-context"><strong>Trong bài này:</strong> ${escapeHtml(bankTerm.context)}</div>` : ''}
               </div>
             `;
           }).join('')
-        : `<p style="font-size:13px;color:var(--text-muted);">Chưa phát hiện thuật ngữ chuyên ngành trong bài này.</p>`;
+        : `<p style="font-size:13px;color:var(--text-muted);">Bài này thuần tin tức nhanh, không có thuật ngữ chuyên sâu cần giải thích.</p>`;
 
       document.getElementById('appMain').innerHTML = `
         <div class="reader-toolbar">
-          <button class="btn" onclick="setView('${state.activeView === 'notebook' ? 'all' : state.activeView}')">← Quay lại danh sách</button>
-          <button class="btn btn-primary" onclick="toggleGlossaryPanel()">
-            ${state.glossaryOpen ? 'Thu gọn chú thích →' : `📖 Mở chú thích (${terms.length} từ)`}
-          </button>
+          <button class="btn" onclick="setView('${state.activeView === 'notebook' ? 'all' : state.activeView}')">← Quay lại</button>
+          ${terms.length ? `
+            <button class="btn btn-primary" onclick="toggleGlossaryPanel()">
+              ${state.glossaryOpen ? 'Thu gọn chú thích →' : `📖 Chú thích (${activeTermsInArt.length}/${terms.length})`}
+            </button>
+          ` : ''}
         </div>
 
         <div class="reader-layout ${state.glossaryOpen ? '' : 'glossary-collapsed'}">
@@ -1080,17 +1330,20 @@
               <span>${escapeHtml(art.source)} · ${formatRelativeDate(art.publishedAt)} · ${estimateReadMinutes(art.paragraphs)} phút đọc</span>
             </div>
             <h1>${escapeHtml(art.title)}</h1>
+            ${sourceBannerHtml}
+            ${coverHtml}
             ${highlightsHtml}
             <div class="article-content">${bodyParagraphs}</div>
-            ${art.url ? `<div style="margin-top:20px;padding-top:14px;border-top:1px dashed var(--border);">
-              <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener" class="btn btn-sm">🔗 Đọc bài gốc tại ${escapeHtml(art.source)}</a>
+            ${art.url ? `<div style="margin-top:20px;padding-top:14px;border-top:1px dashed var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+              <span style="font-size:12.5px;color:var(--text-muted);">Xem bảng biểu & chi tiết đầy đủ tại nguồn gốc:</span>
+              <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener" class="btn btn-sm">🔗 Mở bài gốc tại ${escapeHtml(art.source)}</a>
             </div>` : ''}
           </article>
 
           <div class="glossary-backdrop" onclick="toggleGlossaryPanel()"></div>
           <aside class="glossary-panel">
             <div class="glossary-panel-header">
-              <strong>📘 Chú thích thuật ngữ (${terms.length})</strong>
+              <strong>📘 Thuật ngữ bài này (${terms.length})</strong>
               <button class="btn btn-sm" onclick="toggleGlossaryPanel()">Đóng ✕</button>
             </div>
             ${glossaryCards}
@@ -1099,9 +1352,141 @@
       `;
     }
 
+    // --- TERM MATCH MINI-GAME ---
+    function initMatchGame() {
+      const active = getActiveNotebookTerms();
+      let pool = active;
+      let label = 'Đang lấy từ danh sách Đang học';
+
+      if (pool.length < 2) {
+        const all = Object.values(state.savedTermsBank).filter((t) => !state.dismissedTerms[t.key]);
+        pool = all;
+        label = 'Đang ôn tổng hợp cả từ Đã thuộc';
+      }
+
+      const shuffledPool = [...pool].sort(() => Math.random() - 0.5);
+      const selected = shuffledPool.slice(0, Math.min(5, shuffledPool.length));
+
+      const leftItems = selected.map((t) => ({ key: t.key, label: t.term })).sort(() => Math.random() - 0.5);
+      const rightItems = selected.map((t) => {
+        const shortM = t.meaning.length > 105 ? t.meaning.slice(0, 102).trim() + '...' : t.meaning;
+        return { key: t.key, label: shortM };
+      }).sort(() => Math.random() - 0.5);
+
+      state.matchGame = {
+        pairs: selected,
+        leftItems,
+        rightItems,
+        selectedLeft: null,
+        selectedRight: null,
+        matchedKeys: [],
+        wrongPair: null,
+        mistakes: 0,
+        sourceLabel: label
+      };
+    }
+
+    function selectMatchTile(side, key) {
+      const g = state.matchGame;
+      if (g.matchedKeys.includes(key) || g.wrongPair) return;
+
+      if (side === 'left') {
+        g.selectedLeft = g.selectedLeft === key ? null : key;
+      } else {
+        g.selectedRight = g.selectedRight === key ? null : key;
+      }
+
+      if (g.selectedLeft && g.selectedRight) {
+        if (g.selectedLeft === g.selectedRight) {
+          g.matchedKeys.push(g.selectedLeft);
+          g.selectedLeft = null;
+          g.selectedRight = null;
+          renderNotebook();
+        } else {
+          g.mistakes += 1;
+          g.wrongPair = { left: g.selectedLeft, right: g.selectedRight };
+          renderNotebook();
+          setTimeout(() => {
+            g.wrongPair = null;
+            g.selectedLeft = null;
+            g.selectedRight = null;
+            if (state.activeView === 'notebook' && state.notebookMode === 'match') {
+              renderNotebook();
+            }
+          }, 480);
+        }
+      } else {
+        renderNotebook();
+      }
+    }
+
+    function renderMatchGameHtml() {
+      const g = state.matchGame;
+      if (!g.pairs || g.pairs.length < 2) {
+        return `<div class="empty-state"><h3>Cần tối thiểu 2 thuật ngữ để chơi Ghép cặp</h3><p>Hãy đọc thêm tin mới hoặc bấm "+ Thêm từ" để bổ sung vào Sổ tay nhé.</p></div>`;
+      }
+
+      const isWon = g.matchedKeys.length === g.pairs.length;
+      return `
+        <div class="match-wrap">
+          <div class="match-status">
+            <div>
+              <strong>🎮 Ghép cặp tốc độ</strong> · ${escapeHtml(g.sourceLabel)}
+            </div>
+            <div>
+              Đúng: <strong>${g.matchedKeys.length}/${g.pairs.length}</strong> · Sai: <strong>${g.mistakes}</strong>
+              <button class="btn btn-sm" style="margin-left:8px;" onclick="initMatchGame();renderNotebook();">🔄 Ván mới</button>
+            </div>
+          </div>
+
+          <div class="match-board">
+            <div class="match-col">
+              ${g.leftItems.map((item) => {
+                const isMatched = g.matchedKeys.includes(item.key);
+                const isSelected = g.selectedLeft === item.key;
+                const isWrong = g.wrongPair && g.wrongPair.left === item.key;
+                return `
+                  <button class="match-tile term-tile ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''} ${isWrong ? 'wrong' : ''}"
+                          ${isMatched ? 'disabled' : ''}
+                          onclick="selectMatchTile('left', '${jsStr(item.key)}')">
+                    ${isMatched ? '✓ ' : ''}*${escapeHtml(item.label)}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="match-col">
+              ${g.rightItems.map((item) => {
+                const isMatched = g.matchedKeys.includes(item.key);
+                const isSelected = g.selectedRight === item.key;
+                const isWrong = g.wrongPair && g.wrongPair.right === item.key;
+                return `
+                  <button class="match-tile ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''} ${isWrong ? 'wrong' : ''}"
+                          ${isMatched ? 'disabled' : ''}
+                          onclick="selectMatchTile('right', '${jsStr(item.key)}')">
+                    ${escapeHtml(item.label)}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          ${isWon ? `
+            <div class="match-win-box">
+              <h3 style="margin-bottom:6px;">🎉 Hoàn thành ván ghép cặp!</h3>
+              <p style="font-size:13.5px;margin-bottom:12px;">Bạn đã nối đúng ${g.pairs.length}/${g.pairs.length} thuật ngữ với ${g.mistakes} lần nhầm.</p>
+              <button class="btn btn-primary" onclick="initMatchGame();renderNotebook();">Chơi ván tiếp theo →</button>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
     function renderNotebook() {
       const activeTerms = getActiveNotebookTerms();
       const masteredList = getMasteredTermsList();
+      const dismissedList = getDismissedTermsList();
+      const doneTotal = masteredList.length + dismissedList.length;
 
       let contentHtml = '';
       if (state.notebookMode === 'list') {
@@ -1110,23 +1495,28 @@
               <div class="nb-card">
                 <div class="glossary-item-head">
                   <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
-                  <label class="check-label">
-                    <input type="checkbox" onchange="triggerQuizForTerm('${t.key.replace(/'/g, "\\'")}', this)" />
-                    Đã hiểu
-                  </label>
+                  <div class="glossary-actions">
+                    <label class="check-label">
+                      <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(t.key)}', this)" />
+                      Đã hiểu
+                    </label>
+                    <button class="btn-icon" title="Sửa ghi chú" onclick="openTermModal('${jsStr(t.key)}')">✏️</button>
+                    <button class="btn-icon danger" title="Bỏ qua (ẩn khỏi sổ tay & highlight)" onclick="dismissTerm('${jsStr(t.key)}')">✕</button>
+                  </div>
                 </div>
                 <p style="font-size:13.5px;"><strong>Ý nghĩa:</strong> ${escapeHtml(t.meaning)}</p>
-                <div class="glossary-context"><strong>Liên hệ bài báo:</strong> ${escapeHtml(t.context)}</div>
-                <div style="font-size:11.5px;color:var(--text-muted);margin-top:4px;">Nguồn: ${escapeHtml(t.fromArticle || 'Tổng hợp')}</div>
+                ${t.context ? `<div class="glossary-context"><strong>Ghi chú / Ngữ cảnh:</strong> ${escapeHtml(t.context)}</div>` : ''}
+                <div style="font-size:11.5px;color:var(--text-muted);margin-top:4px;">${getCatLabel(t.category)} · ${escapeHtml(t.fromArticle || 'Tự thêm')}</div>
               </div>
             `).join('')}</div>`
-          : `<div class="empty-state"><h3>🎉 Xuất sắc! Bạn đã chinh phục toàn bộ thuật ngữ hiện có!</h3><p>Đón đọc tin mới mỗi sáng để bổ sung thêm kiến thức nhé.</p></div>`;
+          : `<div class="empty-state"><h3>🎉 Sổ tay đang trống gọn!</h3><p>Bạn đã xử lý hết các thuật ngữ hiện tại. Bấm "+ Thêm từ" để tự ghi chú thêm bất kỳ lúc nào.</p></div>`;
       } else if (state.notebookMode === 'flip') {
         if (!activeTerms.length) {
           contentHtml = `<div class="empty-state"><h3>Không còn thẻ nào cần ôn tập!</h3></div>`;
         } else {
           if (!state.flipOrder.length) state.flipOrder = activeTerms.map((t) => t.key);
-          state.flipOrder = state.flipOrder.filter((k) => !state.masteredTerms[k]);
+          state.flipOrder = state.flipOrder.filter((k) => !isTermHidden(k) && state.savedTermsBank[k]);
+          if (!state.flipOrder.length) state.flipOrder = activeTerms.map((t) => t.key);
           if (state.flipIndex >= state.flipOrder.length) state.flipIndex = 0;
           const curTerm = state.savedTermsBank[state.flipOrder[state.flipIndex]];
           contentHtml = `
@@ -1144,12 +1534,13 @@
                   <div>
                     <h3 style="color:var(--accent);margin-bottom:8px;">*${escapeHtml(curTerm.term)}</h3>
                     <p style="font-size:14px;margin-bottom:10px;"><strong>Ý nghĩa:</strong> ${escapeHtml(curTerm.meaning)}</p>
-                    <div class="glossary-context"><strong>Trong bài báo:</strong> ${escapeHtml(curTerm.context)}</div>
+                    ${curTerm.context ? `<div class="glossary-context"><strong>Ngữ cảnh:</strong> ${escapeHtml(curTerm.context)}</div>` : ''}
                   </div>
-                  <div style="width:100%;display:flex;justify-content:flex-end;margin-top:12px;" onclick="event.stopPropagation()">
+                  <div style="width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:12px;" onclick="event.stopPropagation()">
+                    <button class="btn-icon danger" onclick="dismissTerm('${jsStr(curTerm.key)}')">✕ Bỏ qua</button>
                     <label class="check-label">
-                      <input type="checkbox" onchange="triggerQuizForTerm('${curTerm.key.replace(/'/g, "\\'")}', this)" />
-                      Đã hiểu (Làm quiz để hoàn tất)
+                      <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(curTerm.key)}', this)" />
+                      Đã hiểu (Làm quiz)
                     </label>
                   </div>
                 </div>
@@ -1162,30 +1553,63 @@
             </div>
           `;
         }
+      } else if (state.notebookMode === 'match') {
+        if (!state.matchGame.pairs.length) initMatchGame();
+        contentHtml = renderMatchGameHtml();
       } else {
-        contentHtml = masteredList.length
+        const masteredHtml = masteredList.length
           ? `<div class="notebook-grid">${masteredList.map((t) => `
               <div class="nb-card">
                 <div class="glossary-item-head">
                   <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
-                  <button class="btn btn-sm" onclick="restoreTerm('${t.key.replace(/'/g, "\\'")}')">↺ Học lại</button>
+                  <div class="glossary-actions">
+                    <button class="btn-icon" title="Sửa" onclick="openTermModal('${jsStr(t.key)}')">✏️</button>
+                    <button class="btn btn-sm" onclick="restoreTerm('${jsStr(t.key)}')">↺ Học lại</button>
+                  </div>
                 </div>
                 <p style="font-size:13.5px;">${escapeHtml(t.meaning)}</p>
               </div>
             `).join('')}</div>`
-          : `<div class="empty-state">Bạn chưa chinh phục thuật ngữ nào. Hãy tick "Đã hiểu" và vượt qua câu test nhanh nhé!</div>`;
+          : `<div class="empty-state">Chưa có thuật ngữ nào hoàn tất bài kiểm tra nhanh.</div>`;
+
+        const dismissedHtml = dismissedList.length
+          ? `<div class="section-divider">🙈 Đã bỏ qua / Ẩn highlight (${dismissedList.length})</div>
+             <div class="notebook-grid">${dismissedList.map((t) => `
+               <div class="nb-card" style="opacity:0.85;">
+                 <div class="glossary-item-head">
+                   <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
+                   <button class="btn btn-sm" onclick="restoreTerm('${jsStr(t.key)}')">↺ Khôi phục</button>
+                 </div>
+                 <p style="font-size:13px;color:var(--text-muted);">${escapeHtml(t.meaning)}</p>
+               </div>
+             `).join('')}</div>`
+          : '';
+
+        contentHtml = `<div class="section-divider" style="margin-top:4px;">🏆 Đã chinh phục (${masteredList.length})</div>` + masteredHtml + dismissedHtml;
       }
 
       document.getElementById('appMain').innerHTML = `
         <div class="notebook-header">
-          <div>
-            <h2 style="font-size:19px;">📒 Sổ tay Thuật ngữ Tài chính</h2>
-            <p style="font-size:13px;color:var(--text-muted);">Đang học: <strong>${activeTerms.length}</strong> từ · Đã chinh phục: <strong>${masteredList.length}</strong> từ</p>
+          <div class="notebook-top-row">
+            <div>
+              <h2 style="font-size:19px;">📒 Sổ tay Thuật ngữ Tài chính</h2>
+              <p style="font-size:13px;color:var(--text-muted);">
+                Đang học: <strong>${activeTerms.length}</strong> · Đã thuộc: <strong>${masteredList.length}</strong>
+                ${dismissedList.length ? `· Bỏ qua: <strong>${dismissedList.length}</strong>` : ''}
+              </p>
+            </div>
+            <div class="notebook-utility">
+              <button class="btn btn-sm btn-primary" onclick="openTermModal('')">+ Thêm từ</button>
+              <button class="btn btn-sm" onclick="exportBackup()" title="Tải file sao lưu Sổ tay về máy">💾 Sao lưu</button>
+              <button class="btn btn-sm" onclick="document.getElementById('restoreFileInput').click()" title="Nhập lại file sao lưu">📂 Khôi phục</button>
+            </div>
           </div>
+
           <div class="notebook-tabs">
-            <button class="btn ${state.notebookMode === 'list' ? 'btn-primary' : ''}" onclick="state.notebookMode='list';renderNotebook();">📝 Danh sách</button>
-            <button class="btn ${state.notebookMode === 'flip' ? 'btn-primary' : ''}" onclick="state.notebookMode='flip';state.flipFlipped=false;renderNotebook();">🃏 Thẻ lật 3D</button>
-            <button class="btn ${state.notebookMode === 'mastered' ? 'btn-primary' : ''}" onclick="state.notebookMode='mastered';renderNotebook();">🏆 Đã chinh phục (${masteredList.length})</button>
+            <button class="btn btn-sm ${state.notebookMode === 'list' ? 'btn-primary' : ''}" onclick="state.notebookMode='list';renderNotebook();">📝 Danh sách</button>
+            <button class="btn btn-sm ${state.notebookMode === 'flip' ? 'btn-primary' : ''}" onclick="state.notebookMode='flip';state.flipFlipped=false;renderNotebook();">🃏 Thẻ lật 3D</button>
+            <button class="btn btn-sm ${state.notebookMode === 'match' ? 'btn-primary' : ''}" onclick="state.notebookMode='match';initMatchGame();renderNotebook();">🎮 Ghép cặp</button>
+            <button class="btn btn-sm ${state.notebookMode === 'done' ? 'btn-primary' : ''}" onclick="state.notebookMode='done';renderNotebook();">🏆 Đã xử lý (${doneTotal})</button>
           </div>
         </div>
         ${contentHtml}
@@ -1209,7 +1633,158 @@
       renderNotebook();
     }
 
-    // Quiz Flow
+    // --- DISMISS / RESTORE TERMS ---
+    function dismissTerm(termKey) {
+      state.dismissedTerms[termKey] = new Date().toISOString();
+      delete state.masteredTerms[termKey];
+      localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+      localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      render();
+    }
+
+    function restoreTerm(termKey) {
+      delete state.masteredTerms[termKey];
+      delete state.dismissedTerms[termKey];
+      localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+      render();
+    }
+
+    // --- ADD / EDIT CUSTOM TERM ---
+    function openTermModal(existingKey) {
+      const titleEl = document.getElementById('termModalTitle');
+      const keyEl = document.getElementById('editTermKey');
+      const nameEl = document.getElementById('termInputName');
+      const catEl = document.getElementById('termInputCat');
+      const meaningEl = document.getElementById('termInputMeaning');
+      const contextEl = document.getElementById('termInputContext');
+
+      if (existingKey && state.savedTermsBank[existingKey]) {
+        const t = state.savedTermsBank[existingKey];
+        titleEl.textContent = `✏️ Sửa thuật ngữ: ${t.term}`;
+        keyEl.value = existingKey;
+        nameEl.value = t.term;
+        nameEl.disabled = true;
+        catEl.value = t.category || 'finance';
+        meaningEl.value = t.meaning || '';
+        contextEl.value = t.context || '';
+      } else {
+        titleEl.textContent = '+ Thêm thuật ngữ mới';
+        keyEl.value = '';
+        nameEl.value = '';
+        nameEl.disabled = false;
+        catEl.value = 'finance';
+        meaningEl.value = '';
+        contextEl.value = '';
+      }
+      document.getElementById('termModal').classList.add('open');
+    }
+
+    function closeTermModal() {
+      document.getElementById('termModal').classList.remove('open');
+    }
+
+    function saveTermModal() {
+      const existingKey = document.getElementById('editTermKey').value.trim();
+      const termName = document.getElementById('termInputName').value.trim();
+      const cat = document.getElementById('termInputCat').value;
+      const meaning = document.getElementById('termInputMeaning').value.trim();
+      const context = document.getElementById('termInputContext').value.trim();
+
+      if (!termName || !meaning) {
+        alert('Vui lòng nhập ít nhất Tên thuật ngữ và Ý nghĩa cốt lõi.');
+        return;
+      }
+
+      const key = existingKey || termName.toLowerCase();
+      const prev = state.savedTermsBank[key] || {};
+      state.savedTermsBank[key] = {
+        ...prev,
+        key,
+        term: prev.term || termName,
+        category: cat,
+        meaning,
+        context,
+        fromArticle: prev.fromArticle || 'Tự thêm bởi bạn'
+      };
+
+      // Nếu là từ mới thêm mà trước đó lỡ bị ẩn thì khôi phục lại
+      if (!existingKey) {
+        delete state.dismissedTerms[key];
+        delete state.masteredTerms[key];
+        localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+        localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      }
+
+      localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+      closeTermModal();
+      render();
+    }
+
+    // --- BACKUP & RESTORE JSON ---
+    function exportBackup() {
+      const payload = {
+        app: 'FinMacro Daily',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        data: {
+          masteredTerms: state.masteredTerms,
+          dismissedTerms: state.dismissedTerms,
+          savedTermsBank: state.savedTermsBank,
+          customArticles: state.customArticles
+        }
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const now = new Date();
+      const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      a.href = url;
+      a.download = `finmacro-backup-${stamp}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function handleRestoreFile(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          const d = parsed && parsed.data;
+          if (!d || typeof d !== 'object') throw new Error('File sao lưu không đúng định dạng FinMacro.');
+
+          state.savedTermsBank = { ...state.savedTermsBank, ...(d.savedTermsBank || {}) };
+          state.masteredTerms = { ...state.masteredTerms, ...(d.masteredTerms || {}) };
+          state.dismissedTerms = { ...state.dismissedTerms, ...(d.dismissedTerms || {}) };
+          if (Array.isArray(d.customArticles)) {
+            const existingIds = new Set(state.customArticles.map((x) => x.id));
+            const mergedCustom = [...state.customArticles];
+            d.customArticles.forEach((art) => {
+              if (art && art.id && !existingIds.has(art.id)) mergedCustom.push(art);
+            });
+            state.customArticles = mergedCustom;
+          }
+
+          localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+          localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+          localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+          localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+          render();
+          alert('Đã khôi phục Sổ tay và dữ liệu sao lưu thành công!');
+        } catch (err) {
+          alert('Không thể khôi phục: ' + err.message);
+        } finally {
+          event.target.value = '';
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // --- QUICK QUIZ FLOW ---
     let pendingQuizCheckbox = null;
     function triggerQuizForTerm(termKey, checkboxEl) {
       if (!checkboxEl.checked) return;
@@ -1238,7 +1813,7 @@
         <h3 style="font-size:16.5px;margin-bottom:14px;">${escapeHtml(quiz.question)}</h3>
         <div id="quizOptionsWrap">
           ${quiz.options.map((opt, idx) => `
-            <button class="quiz-option" onclick="submitQuizAnswer('${termKey.replace(/'/g, "\\'")}', ${idx}, ${quiz.correctIndex})">
+            <button class="quiz-option" onclick="submitQuizAnswer('${jsStr(termKey)}', ${idx}, ${quiz.correctIndex})">
               <strong>${String.fromCharCode(65 + idx)}.</strong> ${escapeHtml(opt)}
             </button>
           `).join('')}
@@ -1264,8 +1839,8 @@
           <div style="background:var(--pos-bg);color:var(--pos-text);padding:12px;border-radius:12px;font-size:13.5px;margin-bottom:12px;">
             <strong>🎉 Chính xác!</strong> ${escapeHtml(explanation)}
           </div>
-          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="confirmMasterTerm('${termKey.replace(/'/g, "\\'")}')">
-            ✓ Hoàn tất & Loại khỏi Sổ tay
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="confirmMasterTerm('${jsStr(termKey)}')">
+            ✓ Hoàn tất & Tắt highlight từ này
           </button>
         `;
       } else {
@@ -1282,7 +1857,9 @@
 
     function confirmMasterTerm(termKey) {
       state.masteredTerms[termKey] = new Date().toISOString();
+      delete state.dismissedTerms[termKey];
       localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
       closeQuizModal(true);
       render();
     }
@@ -1295,13 +1872,7 @@
       pendingQuizCheckbox = null;
     }
 
-    function restoreTerm(termKey) {
-      delete state.masteredTerms[termKey];
-      localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
-      render();
-    }
-
-    // Add Custom Article Modal
+    // --- ADD CUSTOM ARTICLE MODAL ---
     function openAddModal() { document.getElementById('addModal').classList.add('open'); }
     function closeAddModal() { document.getElementById('addModal').classList.remove('open'); }
 
@@ -1309,6 +1880,7 @@
       const title = document.getElementById('addTitle').value.trim();
       const cat = document.getElementById('addCat').value;
       const source = document.getElementById('addSource').value.trim() || 'Tự thêm';
+      const url = document.getElementById('addUrl').value.trim();
       const rawContent = document.getElementById('addContent').value.trim();
       if (!title || !rawContent) {
         alert('Vui lòng nhập đầy đủ tiêu đề và nội dung bài báo.');
@@ -1316,9 +1888,19 @@
       }
 
       const paragraphs = rawContent.split(/\n+/).map((s) => s.trim()).filter(Boolean);
-      const foundTerms = FALLBACK_GLOSSARY.filter((g) =>
-        new RegExp(g.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(rawContent)
-      );
+      const allKnownTerms = [...Object.values(state.savedTermsBank), ...FALLBACK_GLOSSARY];
+      const seenKeys = new Set();
+      const foundTerms = [];
+      allKnownTerms.forEach((g) => {
+        if (!g || !g.term) return;
+        const k = g.term.trim().toLowerCase();
+        if (seenKeys.has(k) || isTermHidden(k)) return;
+        const escaped = g.term.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        if (new RegExp(`(?<![A-Za-zÀ-ỹ0-9_])${escaped}(?![A-Za-zÀ-ỹ0-9_])`, 'i').test(rawContent)) {
+          seenKeys.add(k);
+          foundTerms.push(g);
+        }
+      });
 
       const nowLocal = new Date();
       const today = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, '0')}-${String(nowLocal.getDate()).padStart(2, '0')}`;
@@ -1326,7 +1908,8 @@
         id: 'custom_' + Date.now(),
         title,
         source,
-        url: '',
+        url,
+        image: '',
         category: cat,
         impact: 'neutral',
         publishedAt: today,
@@ -1341,6 +1924,7 @@
       syncTermsToBank();
       closeAddModal();
       document.getElementById('addTitle').value = '';
+      document.getElementById('addUrl').value = '';
       document.getElementById('addContent').value = '';
       openArticle(newArt.id);
     }
@@ -1384,7 +1968,6 @@
       render();
     }
 
-    // Register Service Worker for PWA
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('./sw.js').catch(() => {});

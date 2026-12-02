@@ -28,16 +28,28 @@ RSS_FEEDS = [
 ]
 
 MAX_ENTRIES_PER_FEED = 10
-BATCH_SIZE = 3           # 3 bài/lô để tránh bị cắt ngang giới hạn output token (8.192 tokens)
-BATCH_SLEEP_SEC = 8      # Nghỉ 8 giây giữa các lô để tránh chạm giới hạn RPM của gói miễn phí
+MAX_ARTICLES_PER_RUN = 6  # Chốt trần 5-6 tin quan trọng nhất mỗi khung giờ (~12-15 tin/ngày)
+BATCH_SIZE = 3            # 3 bài/lô để tránh bị cắt ngang output token
+BATCH_SLEEP_SEC = 8       # Nghỉ 8 giây giữa các lô để tránh chạm giới hạn 429 gói miễn phí
 RETENTION_DAYS = 7
+
+# Danh sách từ phổ thông bị loại trừ khỏi Sổ tay Thuật ngữ
+BANNED_BASIC_TERMS = {
+    "cổ phiếu", "trái phiếu", "lợi nhuận", "doanh thu", "lãi suất", "lạm phát",
+    "ngân hàng", "bất động sản", "tỷ giá", "chứng khoán", "đầu tư", "thị trường",
+    "kinh tế", "tín dụng", "thanh khoản", "xuất khẩu", "nhập khẩu", "vốn hóa",
+    "cổ tức", "nhà đầu tư", "doanh nghiệp", "tiền gửi", "cho vay", "nợ",
+    "giá vàng", "giá dầu", "chính phủ", "thuế", "gdp", "cpi", "fed", "nhnn",
+    "tăng trưởng", "suy thoái", "khối ngoại", "sàn chứng khoán", "chỉ số",
+    "vốn điều lệ", "tài sản", "nguồn cung", "nhu cầu", "dòng tiền", "chi phí",
+    "rủi ro", "lãi vay", "huy động vốn", "tài chính", "kinh doanh"
+}
 
 
 def normalize_url(url: str) -> str:
     if not url:
         return ""
     parts = urlsplit(url.strip())
-    # Bỏ query string tracking (utm_...) và fragment
     return urlunsplit((parts.scheme, parts.netloc, parts.path.rstrip("/"), "", ""))
 
 
@@ -53,6 +65,35 @@ def strip_html(text: str) -> str:
     return clean
 
 
+def extract_rss_image(entry) -> str:
+    """Chỉ lấy ảnh đính kèm sẵn trong thẻ RSS (an toàn, không cào trang gốc)."""
+    # 1. media:content hoặc media:thumbnail
+    for key in ("media_content", "media_thumbnail"):
+        media = entry.get(key)
+        if isinstance(media, list) and media:
+            url = media[0].get("url", "").strip()
+            if url.startswith("http"):
+                return url
+
+    # 2. enclosures
+    enclosures = entry.get("enclosures") or []
+    for enc in enclosures:
+        href = (enc.get("href") or enc.get("url") or "").strip()
+        enc_type = (enc.get("type") or "").lower()
+        if href.startswith("http") and (enc_type.startswith("image/") or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", href, re.I)):
+            return href
+
+    # 3. <img src="..."> bên trong summary/description
+    raw_html = (entry.get("summary", "") or "") + " " + (entry.get("description", "") or "")
+    m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', raw_html, re.I)
+    if m:
+        img_url = m.group(1).strip()
+        if not any(bad in img_url.lower() for bad in ("pixel", "tracker", "1x1", "spacer", "icon")):
+            return img_url
+
+    return ""
+
+
 def extract_json_payload(raw_text: str):
     text = raw_text.strip()
     if text.startswith("```"):
@@ -61,7 +102,6 @@ def extract_json_payload(raw_text: str):
     try:
         return json.loads(text)
     except json.JSONDecodeError:
-        # Cố gắng tách khối JSON đầu tiên nếu model kèm thêm chữ thừa
         m = re.search(r"(\{[\s\S]*\}|\[[\s\S]*\])", text)
         if m:
             return json.loads(m.group(1))
@@ -114,7 +154,7 @@ def fetch_rss_candidates(existing_urls: set, existing_titles: set) -> list:
     candidates = []
     seen_urls = set()
     seen_titles = set()
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; FinMacroBot/3.0)"}
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; FinMacroBot/4.0)"}
 
     for feed_info in RSS_FEEDS:
         try:
@@ -137,8 +177,9 @@ def fetch_rss_candidates(existing_urls: set, existing_titles: set) -> list:
                 seen_titles.add(norm_t)
                 candidates.append({
                     "title": title,
-                    "summary": summary[:600],
+                    "summary": summary[:700],
                     "url": link,
+                    "image": extract_rss_image(entry),
                     "source": feed_info["name"],
                     "default_cat": feed_info["default_cat"],
                 })
@@ -154,7 +195,6 @@ def _post_gemini(api_ver: str, model_name: str, prompt: str, temperature: float)
         "temperature": temperature,
         "maxOutputTokens": 8192,
     }
-    # Chỉ truyền responseMimeType trên v1beta để tránh lỗi 400 trên v1
     if api_ver == "v1beta":
         gen_config["responseMimeType"] = "application/json"
 
@@ -163,7 +203,6 @@ def _post_gemini(api_ver: str, model_name: str, prompt: str, temperature: float)
         "generationConfig": gen_config,
     }
 
-    # Tự động thử lại tối đa 2 lần nếu chạm giới hạn tốc độ 429 (Free Tier RPM)
     for attempt in range(3):
         resp = requests.post(endpoint, json=payload, timeout=120)
         if resp.status_code == 429 and attempt < 2:
@@ -182,7 +221,6 @@ def _post_gemini(api_ver: str, model_name: str, prompt: str, temperature: float)
 
 
 def call_gemini_json(prompt: str, temperature: float = 0.2):
-    """Tự động dò model hoạt động ổn định và giữ lại dùng cho toàn bộ phiên chạy."""
     global WORKING_ENDPOINT
 
     if WORKING_ENDPOINT is not None:
@@ -210,10 +248,10 @@ def call_gemini_json(prompt: str, temperature: float = 0.2):
     raise RuntimeError(f"Tất cả các model Gemini đều thất bại. Lỗi cuối: {last_error}")
 
 
-def filter_volatile_candidates(candidates: list) -> tuple:
-    """Bước 1: Lọc toàn bộ tin có yếu tố biến động thị trường (không giới hạn số lượng)."""
+def filter_top_volatile_candidates(candidates: list) -> list:
+    """Bước 1: Xếp hạng mức độ tác động và chọn tối đa MAX_ARTICLES_PER_RUN (6) tin biến động nhất."""
     compact_list = [
-        {"idx": i, "source": c["source"], "title": c["title"], "summary": c["summary"][:250]}
+        {"idx": i, "source": c["source"], "title": c["title"], "summary": c["summary"][:260]}
         for i, c in enumerate(candidates)
     ]
 
@@ -221,82 +259,112 @@ def filter_volatile_candidates(candidates: list) -> tuple:
 {json.dumps(compact_list, ensure_ascii=False, indent=2)}
 
 NHIỆM VỤ:
-Hãy lọc và trả về danh sách các chỉ số "idx" của những bài báo thực sự chứa THÔNG TIN BIẾN ĐỘNG hoặc TÁC ĐỘNG ĐÁNG KỂ đến thị trường (không giới hạn số lượng bài được chọn).
-Tiêu chí chọn:
-- Biến động chỉ số chứng khoán, thanh khoản đột biến, khối ngoại mua/bán ròng mạnh, Call Margin, kết quả kinh doanh đột biến, M&A, phát hành/mua lại trái phiếu.
-- Biến động lãi suất, tỷ giá, tín dụng, nợ xấu, chính sách điều hành của NHNN hoặc Fed/NHTW lớn.
-- Biến động giá, nguồn cung, tỷ lệ hấp thụ, pháp lý hoặc hạ tầng lớn của thị trường bất động sản.
-- Dữ liệu kinh tế vĩ mô quan trọng (lạm phát CPI/PCE, GDP, PMI, giá vàng, giá dầu, địa chính trị ảnh hưởng chuỗi cung ứng).
+Hãy xếp hạng theo mức độ tác động thị trường và chọn ra TỐI ĐA {MAX_ARTICLES_PER_RUN} bài báo có yếu tố BIẾN ĐỘNG MẠNH hoặc TÁC ĐỘNG ĐÁNG KỂ nhất (nếu khung giờ này ít tin biến động, có thể chọn ít hơn {MAX_ARTICLES_PER_RUN} bài, không chọn cố cho đủ).
 
-LOẠI BỎ: tin PR doanh nghiệp, tin đời sống/tiêu dùng nhỏ lẻ, tin trùng lặp nội dung giữa các báo (nếu trùng chỉ giữ 1 bài đầy đủ nhất).
+Tiêu chí ưu tiên cao:
+- Biến động chỉ số chứng khoán, thanh khoản đột biến, khối ngoại mua/bán ròng mạnh, Call Margin, KQKD đột biến, M&A, phát hành/mua lại trái phiếu.
+- Biến động lãi suất, tỷ giá, tín dụng, nợ xấu, điều hành của NHNN hoặc Fed/NHTW lớn.
+- Biến động giá, nguồn cung, tỷ lệ hấp thụ, pháp lý hoặc hạ tầng lớn của bất động sản.
+- Số liệu vĩ mô trọng yếu (lạm phát lõi PCE, PMI, giá vàng, giá dầu, chuỗi cung ứng).
 
-Trả về DUY NHẤT một đối tượng JSON theo định dạng:
+LOẠI BỎ: tin PR doanh nghiệp, tin đời sống/tiêu dùng nhỏ lẻ, tin trùng nội dung giữa nhiều báo (chỉ giữ 1 bài đầy đủ nhất).
+
+Trả về DUY NHẤT một đối tượng JSON:
 {{"selected_indices": [0, 3, 5]}}
 """
     result = call_gemini_json(prompt, temperature=0.1)
     indices = result.get("selected_indices", []) if isinstance(result, dict) else []
-    selected = [candidates[i] for i in indices if isinstance(i, int) and 0 <= i < len(candidates)]
-    return selected, True
+    selected = []
+    seen = set()
+    for i in indices:
+        if isinstance(i, int) and 0 <= i < len(candidates) and i not in seen:
+            seen.add(i)
+            selected.append(candidates[i])
+        if len(selected) >= MAX_ARTICLES_PER_RUN:
+            break
+    return selected
+
+
+def filter_terms_postprocess(terms: list) -> list:
+    """Lọc hậu kỳ để loại bỏ chắc chắn các từ quá phổ thông hoặc rỗng."""
+    cleaned = []
+    seen = set()
+    for t in (terms or []):
+        if not isinstance(t, dict):
+            continue
+        term_name = (t.get("term") or "").strip()
+        if not term_name or len(term_name) < 2:
+            continue
+        key = term_name.lower()
+        if key in BANNED_BASIC_TERMS or key in seen:
+            continue
+        seen.add(key)
+        cleaned.append(t)
+    return cleaned[:3]
 
 
 def process_batch_with_gemini(batch: list) -> list:
-    """Bước 2: Viết phân tích chuyên sâu + trích thuật ngữ + tạo quiz cho từng lô 3 bài."""
+    """Bước 2: Viết Briefing thực chiến 30 giây + lọc 0-3 thuật ngữ chuyên sâu (cấm từ phổ thông)."""
     today_str = datetime.now(VN_TZ).strftime("%Y-%m-%d")
-    prompt = f"""Bạn là biên tập viên tài chính cao cấp của ứng dụng FinMacro Daily dành cho người mới học đọc báo tài chính tại Việt Nam.
-Hôm nay là ngày {today_str}.
+    url_to_image = {normalize_url(item["url"]): item.get("image", "") for item in batch}
 
-Dưới đây là lô {len(batch)} tin tức biến động đã được chọn lọc (gồm cả tiếng Việt và tiếng Anh):
-{json.dumps(batch, ensure_ascii=False, indent=2)}
+    prompt = f"""Bạn là biên tập viên phân tích tài chính của FinMacro Daily. Hôm nay là ngày {today_str}.
+Dưới đây là lô {len(batch)} tin biến động đã chọn lọc từ RSS (gồm cả tiếng Việt và tiếng Anh):
+{json.dumps([{k: v for k, v in item.items() if k != "image"} for item in batch], ensure_ascii=False, indent=2)}
 
-NHIỆM VỤ:
-1. Xử lý TẤT CẢ {len(batch)} bài báo trên (không bỏ sót bài nào).
-2. Với mỗi bài, viết thành một bài phân tích tiếng Việt đầy đủ, sâu sắc (4 đến 5 đoạn văn chi tiết, giữ nguyên các số liệu quan trọng, bổ sung bối cảnh, nguyên nhân và tác động thị trường). Dùng định dạng "## Tiêu đề mục" để chia đoạn rõ ràng.
-3. Trong nội dung bài viết, trích xuất từ 3 đến 4 thuật ngữ tài chính/kinh tế chuyên ngành thực sự xuất hiện chính xác (đúng chính tả) trong bài viết đó. Tránh chọn các thuật ngữ lồng nhau (ví dụ đã chọn "tỷ lệ nợ xấu" thì không chọn thêm "nợ xấu").
-4. Với mỗi thuật ngữ, viết:
-   - "term": cụm từ chính xác xuất hiện trong bài (ví dụ: "NIM", "CASA", "P/E", "Core PCE", "Call Margin", "tỷ lệ hấp thụ"...)
-   - "meaning": giải thích dễ hiểu cho người mới (2-3 câu).
-   - "context": giải thích ý nghĩa cụ thể của thuật ngữ đó trong bối cảnh bài báo này (1-2 câu).
-   - "quiz": một câu hỏi trắc nghiệm 4 đáp án (A, B, C, D), kèm "correctIndex" (0-3) và "explanation".
+NHIỆM VỤ — VIẾT BRIEFING THỰC CHIẾN (đọc nhanh 30-45 giây, trung thực số liệu):
+1. Xử lý TẤT CẢ {len(batch)} bài báo trên (không bỏ sót).
+2. TUYỆT ĐỐI KHÔNG bịa đặt hoặc suy diễn thêm con số không có trong dữ liệu đầu vào. Giữ nguyên số liệu, tên tổ chức/doanh nghiệp từ tin gốc.
+3. Cấu trúc mảng "paragraphs" cho mỗi bài gồm đúng 3 phần sắc nét, đi thẳng vào vấn đề (không viết lan man, sáo rỗng):
+   - "## Diễn biến & Số liệu chính": 1 đoạn tóm lược rõ chuyện gì vừa xảy ra kèm các số liệu gốc quan trọng.
+   - "## Tác động thực tế": 1 đoạn phân tích trực diện tin này ảnh hưởng thế nào đến dòng tiền, lãi suất, tỷ giá, định giá hoặc nhóm ngành/doanh nghiệp liên quan.
+   - "## Điểm cần theo dõi tiếp": 1 đoạn ngắn (2-3 câu) chỉ ra biến số hoặc mốc sự kiện tiếp theo nhà đầu tư cần canh.
+4. TRÍCH XUẤT THUẬT NGỮ CHUYÊN SÂU (từ 0 đến tối đa 3 từ/bài):
+   - CHỈ chọn thuật ngữ kỹ thuật/chuyên ngành thực sự đáng học (ví dụ: NIM, CASA, WACC, Core PCE, DXY, OMO, Call Margin, Force Sell, EBITDA, P/E, P/B, tỷ lệ bao phủ nợ xấu, ân hạn nợ gốc, tỷ lệ hấp thụ, biên lợi nhuận gộp, đường cong lợi suất, lãi suất liên ngân hàng, trái phiếu chuyển đổi...).
+   - CẤM TUYỆT ĐỐI các từ phổ thông ai cũng biết: cổ phiếu, trái phiếu, lợi nhuận, doanh thu, lãi suất, lạm phát, ngân hàng, bất động sản, tỷ giá, chứng khoán, đầu tư, thị trường, kinh tế, tín dụng, thanh khoản, xuất khẩu, nhập khẩu, vốn hóa, cổ tức, nhà đầu tư, doanh nghiệp, GDP, CPI, Fed, NHNN.
+   - Nếu bài báo thuần tin tức và KHÔNG có thuật ngữ chuyên sâu nào, hãy trả về mảng "terms": [] (KHÔNG cố nhặt từ dễ cho đủ số lượng).
+   - Mỗi thuật ngữ được chọn PHẢI xuất hiện chính xác trong "paragraphs", không chọn 2 từ lồng nhau.
 
-TRẢ VỀ DUY NHẤT MỘT MẢNG JSON HỢP LỆ (không thêm bất kỳ chữ giải thích nào bên ngoài JSON) theo cấu trúc sau:
+TRẢ VỀ DUY NHẤT MỘT MẢNG JSON HỢP LỆ theo cấu trúc:
 [
   {{
-    "title": "Tiêu đề tiếng Việt sắc sảo",
+    "title": "Tiêu đề tiếng Việt ngắn gọn, sắc nét",
     "source": "Tên nguồn tin",
     "url": "Link gốc từ dữ liệu đầu vào",
     "category": "finance | banking | stocks | realestate | macro",
     "impact": "positive | negative | neutral",
     "publishedAt": "{today_str}",
-    "summary": "Tóm tắt 2 câu súc tích hiển thị ngoài thẻ tin",
+    "summary": "Tóm tắt 1-2 câu sắc gọn nêu thẳng biến động cốt lõi",
     "highlights": [
-      "Điểm nhấn số liệu/thông tin cốt lõi 1",
-      "Điểm nhấn số liệu/thông tin cốt lõi 2",
-      "Điểm nhấn số liệu/thông tin cốt lõi 3"
+      "Con số / sự kiện gốc quan trọng 1",
+      "Con số / sự kiện gốc quan trọng 2",
+      "Con số / sự kiện gốc quan trọng 3"
     ],
     "paragraphs": [
-      "Đoạn mở đầu đầy đủ bối cảnh và số liệu...",
-      "## Tiêu mục 1",
-      "Nội dung phân tích sâu đoạn 2...",
-      "## Tiêu mục 2",
-      "Nội dung phân tích rủi ro, cơ hội và triển vọng..."
+      "## Diễn biến & Số liệu chính",
+      "Đoạn 1...",
+      "## Tác động thực tế",
+      "Đoạn 2...",
+      "## Điểm cần theo dõi tiếp",
+      "Đoạn 3..."
     ],
     "terms": [
       {{
-        "term": "Tên thuật ngữ xuất hiện trong paragraphs",
-        "meaning": "Giải thích dễ hiểu",
-        "context": "Liên hệ trực tiếp với bài báo",
+        "term": "Thuật ngữ chuyên sâu xuất hiện chính xác trong paragraphs",
+        "meaning": "Giải thích bản chất súc tích, dễ hiểu (1-2 câu)",
+        "context": "Ý nghĩa thực tế trong bối cảnh bài báo này (1 câu)",
         "quiz": {{
-          "question": "Câu hỏi trắc nghiệm kiểm tra hiểu biết?",
+          "question": "Câu hỏi trắc nghiệm thực chiến kiểm tra hiểu bản chất?",
           "options": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"],
           "correctIndex": 0,
-          "explanation": "Giải thích ngắn gọn tại sao đáp án đó đúng."
+          "explanation": "Giải thích ngắn gọn tại sao đúng."
         }}
       }}
     ]
   }}
 ]
 """
-    articles = call_gemini_json(prompt, temperature=0.3)
+    articles = call_gemini_json(prompt, temperature=0.25)
     if not isinstance(articles, list):
         raise ValueError("Gemini không trả về mảng JSON bài viết.")
 
@@ -308,7 +376,8 @@ TRẢ VỀ DUY NHẤT MỘT MẢNG JSON HỢP LỆ (không thêm bất kỳ ch�
         if not isinstance(art, dict):
             continue
         url = art.get("url", "")
-        art_id = "art_" + hashlib.md5((normalize_url(url) + normalize_title(art.get("title", ""))).encode("utf-8")).hexdigest()[:10]
+        norm_u = normalize_url(url)
+        art_id = "art_" + hashlib.md5((norm_u + normalize_title(art.get("title", ""))).encode("utf-8")).hexdigest()[:10]
         cat = art.get("category", "finance")
         if cat not in valid_cats:
             cat = "finance"
@@ -321,13 +390,14 @@ TRẢ VỀ DUY NHẤT MỘT MẢNG JSON HỢP LỆ (không thêm bất kỳ ch�
             "title": art.get("title", "Bản tin tài chính"),
             "source": art.get("source", "Tổng hợp"),
             "url": url,
+            "image": url_to_image.get(norm_u, ""),
             "category": cat,
             "impact": imp,
             "publishedAt": art.get("publishedAt", today_str),
             "summary": art.get("summary", ""),
-            "highlights": art.get("highlights", [])[:3],
-            "paragraphs": art.get("paragraphs", []),
-            "terms": art.get("terms", [])
+            "highlights": (art.get("highlights") or [])[:3],
+            "paragraphs": art.get("paragraphs") or [],
+            "terms": filter_terms_postprocess(art.get("terms") or [])
         })
     return processed
 
@@ -361,10 +431,10 @@ def main():
     batch_errors = 0
 
     if candidates:
-        print("2. Đang lọc các tin tức biến động đáng chú ý (không giới hạn số lượng)...")
+        print(f"2. Đang xếp hạng & lọc tối đa {MAX_ARTICLES_PER_RUN} tin biến động đáng chú ý nhất...")
         try:
-            volatile_list, _ = filter_volatile_candidates(candidates)
-            print(f"   Đã chọn được {len(volatile_list)} tin biến động cần phân tích.")
+            volatile_list = filter_top_volatile_candidates(candidates)
+            print(f"   Đã chọn được {len(volatile_list)} tin biến động trọng yếu.")
         except Exception as e:
             print(f"[ERROR] Không thể gọi Gemini API ở bước lọc tin: {e}")
             had_fatal_error = True
@@ -387,7 +457,6 @@ def main():
     else:
         print("Không có tin mới nào từ RSS trong khung giờ này.")
 
-    # Bảo vệ dữ liệu: nếu toàn bộ bước gọi Gemini đều thất bại thì KHÔNG ghi đè news.json và báo lỗi ❌ rõ ràng
     if had_fatal_error or (candidates and batch_errors > 0 and len(new_articles) == 0):
         print("[FAIL] Không lấy được bài viết mới do lỗi Gemini API. Giữ nguyên news.json cũ để không mất dữ liệu.")
         sys.exit(1)
@@ -408,7 +477,7 @@ def main():
 
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Hoàn tất! Đã thêm {len(new_articles)} bài mới. Tổng cộng {len(final_articles)} bài trong 7 ngày gần nhất tại news.json.")
+    print(f"Hoàn tất! Đã thêm {len(new_articles)} bài Briefing mới. Tổng cộng {len(final_articles)} bài trong 7 ngày gần nhất tại news.json.")
 
 
 if __name__ == "__main__":
