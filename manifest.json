@@ -1,0 +1,26 @@
+{
+  "name": "FinMacro Daily - Tin Tài Chính & Sổ Tay Thuật Ngữ",
+  "short_name": "FinMacro",
+  "description": "Tổng hợp tin tức tài chính, chứng khoán, ngân hàng, bất động sản, vĩ mô tự động mỗi sáng kèm sổ tay học thuật ngữ.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF6F0",
+  "theme_color": "#C97A63",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
