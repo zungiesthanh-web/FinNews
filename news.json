@@ -1,6 +1,148 @@
 {
-  "updatedAt": "2026-12-02 15:10 ICT",
+  "updatedAt": "2026-12-02 18:08 ICT",
   "articles": [
+    {
+      "id": "art_89b7c0e48e",
+      "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html",
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/02/dsc-1796198579-5476-1796198667.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_kjp3LmdFZOuJhq-iV6W9w",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-02",
+      "summary": "Tỷ giá USD tự do và ngân hàng ghi nhận đà tăng tốc mạnh mẽ, đẩy giá bán lên mức cao nhất kể từ cuối tháng 8.",
+      "highlights": [
+        "Mỗi USD ngân hàng tăng 300 đồng trong hai ngày qua",
+        "Mức tăng tương đương hơn 1%",
+        "Đạt mức cao nhất kể từ cuối tháng 8"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong hai ngày qua, mỗi USD tại các ngân hàng đã bật tăng mạnh 300 đồng, tương đương mức tăng hơn 1% để chạm mốc cao nhất tính từ cuối tháng 8.",
+        "## Tác động thực tế",
+        "Đà tăng tốc nhanh của đồng bạc xanh trực tiếp gây áp lực lên chi phí nhập khẩu nguyên vật liệu, làm gia tăng nghĩa vụ trả nợ các khoản vay ngoại tệ của doanh nghiệp và tạo sức ép buộc nhà điều hành phải linh hoạt công cụ can thiệp tỷ giá.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục theo dõi sát sao động thái điều hành tỷ giá trung tâm của Ngân hàng Nhà nước cùng diễn biến chỉ số sức mạnh đồng USD trên thị trường quốc tế để đánh giá mức độ rủi ro tỷ giá trong giai đoạn tới."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_a006921869",
+      "title": "PNJ đối mặt áp lực thanh khoản mua lại hàng hóa",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/ceo-phan-quoc-cong-pnj-khong-con-du-tien-de-dap-ung-dong-loat-cac-yeu-cau-mua-lai-kha-nang-mat-thanh-toan-la-hiem-huu-188261202170245671.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-02",
+      "summary": "Tổng Giám đốc PNJ Phan Quốc Công công khai thừa nhận doanh nghiệp thiếu hụt nguồn tiền mặt để đáp ứng đồng loạt yêu cầu thu đổi.",
+      "highlights": [
+        "Doanh nghiệp không đủ nguồn tiền đáp ứng đồng loạt yêu cầu mua lại đúng hạn",
+        "Áp lực xử lý lượng hàng hóa trị giá hàng chục nghìn tỷ đồng tiếp tục tiếp diễn",
+        "Khả năng mất thanh toán được Tổng Giám đốc thừa nhận là hiện hữu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tổng Giám đốc Phan Quốc Công chính thức thừa nhận PNJ không còn đủ nguồn tiền để đáp ứng đồng loạt các yêu cầu mua lại đúng hạn, đặt doanh nghiệp trước rủi ro mất thanh toán hiện hữu trong bối cảnh vẫn phải chịu áp lực xử lý lượng hàng hóa trị giá hàng chục nghìn tỷ đồng.",
+        "## Tác động thực tế",
+        "Thông tin này tạo cú sốc lớn đối với tâm lý cổ đông, làm suy giảm nghiêm trọng niềm tin của thị trường vào năng lực quản trị dòng tiền ngắn hạn của PNJ và có thể dẫn đến hiệu ứng bán tháo cổ phiếu trên sàn giao dịch.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các giải pháp cấp bách của ban lãnh đạo PNJ trong việc cơ cấu tài sản, tìm kiếm nguồn vốn bổ sung hoặc đàm phán giãn tiến độ với các chủ thể liên quan để giải quyết áp lực dòng tiền."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c7080f72e1",
+      "title": "SHB lần đầu phát hành trái phiếu bằng đô la Singapore",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/lan-dau-tien-mot-to-chuc-phat-hanh-viet-nam-huy-dong-trai-phieu-bang-dong-do-la-singapore-188261202170428776.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796205863009-17962058634902009648791.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-02",
+      "summary": "SHB đánh dấu mốc lịch sử khi trở thành tổ chức phát hành Việt Nam đầu tiên huy động thành công vốn quốc tế bằng đồng SGD.",
+      "highlights": [
+        "Tổng giá trị phát hành đạt 229 triệu SGD",
+        "Chia thành hai lô với kỳ hạn 3 năm và 5 năm",
+        "Lần đầu tiên tổ chức Việt Nam huy động vốn bằng đô la Singapore"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "SHB đã hoàn tất đợt phát hành quốc tế với tổng giá trị 229 triệu SGD, chia thành hai lô kỳ hạn 3 năm và 5 năm, chính thức ghi nhận mốc lần đầu tiên một tổ chức phát hành Việt Nam huy động vốn thành công bằng đồng đô la Singapore.",
+        "## Tác động thực tế",
+        "Sự kiện này giúp SHB đa dạng hóa thành công các nguồn lực huy động vốn ngoại tệ từ thị trường quốc tế, khẳng định uy tín tín nhiệm của ngân hàng trước các định chế tài chính nước ngoài và tối ưu hóa chi phí vốn trong dài hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi chiến lược giải ngân nguồn vốn ngoại tệ mới này của SHB vào các lĩnh vực trọng điểm cũng như hiệu quả quản trị rủi ro tỷ giá gắn liền với các kỳ hạn 3 năm và 5 năm."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_a08d7ce286",
+      "title": "Techcombank huy động thành công khoản vay hợp vốn quốc tế 1,45 tỷ USD",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/techcombank-huy-dong-thanh-cong-khoan-vay-hop-von-quoc-te-145-ty-usd-lon-nhat-thi-truong-viet-nam-nam-2026-188261202173927501.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796207643404-17962076440651133381363.png",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-02",
+      "summary": "Techcombank thiết lập kỷ lục huy động vốn quốc tế năm 2026 với khoản vay hợp vốn 1,45 tỷ USD, vượt 45% mục tiêu ban đầu.",
+      "highlights": [
+        "Quy mô khoản vay: 1,45 tỷ USD",
+        "Vượt 45% mục tiêu ban đầu",
+        "28 định chế tài chính quốc tế tham gia"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Techcombank vừa chính thức huy động thành công khoản vay hợp vốn quốc tế trị giá 1,45 tỷ USD, ghi nhận là thương vụ lớn nhất thị trường Việt Nam trong năm 2026. Giao dịch này vượt tới 45% so với mục tiêu ban đầu đề ra, thu hút sự tham gia của 28 định chế tài chính quốc tế lớn.",
+        "## Tác động thực tế",
+        "Thương vụ quy mô lớn này giúp củng cố mạnh mẽ nguồn lực ngoại tệ và thanh khoản ngoại tệ cho Techcombank, đồng thời tối ưu hóa chi phí vốn trung và dài hạn khi tiếp cận trực tiếp các thị trường tài chính toàn cầu. Điều này tạo dư địa lớn để ngân hàng đẩy mạnh các gói tín dụng quy mô lớn với chi phí cạnh tranh cho các lĩnh vực ưu tiên.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát chiến lược giải ngân nguồn vốn ngoại tệ này vào các lĩnh vực trọng điểm cũng như tác động trực tiếp đến biên độ lãi ròng và chi phí vốn của ngân hàng trong các báo cáo tài chính quý tới."
+      ],
+      "terms": [
+        {
+          "term": "khoản vay hợp vốn",
+          "meaning": "Hình thức cấp tín dụng do một nhóm các tổ chức tài chính cùng hợp sức cung cấp cho một người vay duy nhất dưới sự điều phối của một hoặc vài ngân hàng đầu mối.",
+          "context": "Giúp Techcombank huy động thành công lượng vốn ngoại tệ khổng lồ 1,45 tỷ USD mà một định chế độc lập khó có thể thu xếp một mình.",
+          "quiz": {
+            "question": "Bản chất chính xác của hình thức khoản vay hợp vốn là gì?",
+            "options": [
+              "Nhiều tổ chức tài chính cùng góp vốn cho một bên đi vay duy nhất",
+              "Một ngân hàng phát hành trái phiếu cho nhiều nhà đầu tư cá nhân",
+              "Chính phủ bảo lãnh khoản vay ngoại tệ cho doanh nghiệp",
+              "Hoán đổi nợ nước ngoài thành cổ phần tại ngân hàng"
+            ],
+            "correctIndex": 0,
+            "explanation": "Khoản vay hợp vốn là hình thức nhiều tổ chức tín dụng cùng tham gia tài trợ cho một dự án hoặc một khách hàng lớn nhằm phân tán rủi ro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_7ed96e9c65",
+      "title": "Warren Buffett qua đời ở tuổi 96",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-02",
+      "summary": "Nhà đầu tư huyền thoại Warren Buffett, một trong những tỷ phú giàu có và được kính trọng nhất thế giới, đã qua đời ở tuổi 96.",
+      "highlights": [
+        "Họ tên nhân vật: Warren Buffett",
+        "Độ tuổi qua đời: 96 tuổi",
+        "Di sản: Biểu tượng đầu tư toàn cầu và nhà từ thiện"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tài chính toàn cầu ghi nhận sự mất mát lớn khi Warren Buffett, nhà hiền triết xứ Omaha, tỷ phú kiêm nhà từ thiện nổi tiếng, đã qua đời ở tuổi 96. Ông được công nhận rộng rãi là một trong những nhà đầu tư thành công và đáng kính trọng nhất mọi thời đại.",
+        "## Tác động thực tế",
+        "Thông tin này mang tính biểu tượng lịch sử đối với cộng đồng tài chính toàn cầu nhưng dự kiến không tạo ra cú sốc trực tiếp ngắn hạn lên dòng tiền vĩ mô hay định giá các lớp tài sản. Tuy nhiên, giới đầu tư đang dõi theo cấu trúc vận hành và chiến lược tiếp nối tại tập đoàn dưới sự lãnh đạo của đội ngũ kế cận.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường sẽ quan tâm đến các động thái phân bổ lượng tiền mặt khổng lồ mà tập đoàn đang nắm giữ và các thông cáo chính thức từ ban lãnh đạo kế nhiệm về định hướng tương lai."
+      ],
+      "terms": []
+    },
     {
       "id": "art_e724e2061c",
       "title": "Dragon Capital nâng sở hữu IDC lên mức 5,0156%",
