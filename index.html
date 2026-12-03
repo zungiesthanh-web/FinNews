@@ -908,7 +908,7 @@
     }
     .glossary-backdrop { display: none; }
 
-    /* Weekly Intelligence View */
+    /* Weekly Intelligence View (Vietnam Focus v2) */
     .topic-pill.weekly-pill {
       border-color: var(--accent);
       background: var(--accent-soft);
@@ -927,7 +927,7 @@
       margin-bottom: 16px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
       box-shadow: var(--shadow);
     }
     .weekly-header-top {
@@ -949,33 +949,229 @@
       max-width: 100%;
     }
     .week-select:focus { border-color: var(--accent); }
-    .macro-strip {
+
+    /* Post-mortem Loop Card */
+    .postmortem-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    .postmortem-box summary {
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .pm-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .pm-col {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 12.5px;
+    }
+    .pm-col ul { padding-left: 16px; margin-top: 4px; }
+    .pm-col li { margin-bottom: 4px; }
+
+    /* 4 Fixed VN Pulse Cards */
+    .pulse-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
       gap: 10px;
     }
-    .macro-pill-card {
+    .pulse-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--neu-text);
+      border-radius: 12px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .pulse-card.st-positive { border-left-color: var(--pos-text); }
+    .pulse-card.st-negative { border-left-color: var(--neg-text); }
+    .pulse-card.st-neutral  { border-left-color: var(--honey-border); }
+    .pulse-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .st-positive .pulse-dot { background: var(--pos-text); }
+    .st-negative .pulse-dot { background: var(--neg-text); }
+    .st-neutral  .pulse-dot { background: var(--honey-border); }
+    .pulse-val {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.25;
+    }
+    .pulse-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 1px;
+    }
+    .pulse-delta {
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .st-positive .pulse-delta { color: var(--pos-text); }
+    .st-negative .pulse-delta { color: var(--neg-text); }
+    .st-neutral  .pulse-delta { color: var(--honey-text); }
+    .pulse-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 99px;
+    }
+    .st-positive .pulse-badge { background: var(--pos-bg); color: var(--pos-text); }
+    .st-negative .pulse-badge { background: var(--neg-bg); color: var(--neg-text); }
+    .st-neutral  .pulse-badge { background: var(--honey-bg); color: var(--honey-text); }
+    .pulse-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* Interactive Line Chart Card (VN-Index / USD-VND) */
+    .visual-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .visual-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .visual-card-head h3 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .pill-switch {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--surface-soft);
+      padding: 3px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .pill-switch button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill-switch button.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .line-readout {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+    }
+    .line-svg-wrap {
+      width: 100%;
+      overflow: hidden;
+    }
+    .line-svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 7-Day VN Sentiment Map */
+    .sentiment-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sentiment-row {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 10px 12px;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .sentiment-row:hover, .sentiment-row.open { border-color: var(--accent); }
+    .sentiment-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+    .sentiment-bar {
+      height: 10px;
+      border-radius: 99px;
+      overflow: hidden;
+      display: flex;
+      background: var(--surface-soft);
+    }
+    .s-seg-pos { background: var(--pos-text); }
+    .s-seg-neu { background: #B8ABA0; }
+    .s-seg-neg { background: var(--neg-text); }
+    .sentiment-headlines {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
       display: flex;
       flex-direction: column;
-      gap: 3px;
+      gap: 5px;
+      font-size: 12.5px;
     }
-    .macro-pill-card small {
-      font-size: 11px;
-      color: var(--text-muted);
-    }
-    .macro-pill-card strong {
-      font-size: 14.5px;
-      color: var(--text);
-    }
-    .macro-pill-delta {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--accent);
-    }
+
+    /* Weekly 3-Pillar Cards */
     .weekly-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
@@ -1006,20 +1202,50 @@
       font-weight: 700;
       display: inline-block;
     }
-    .tag-conf {
+    .tag-focus {
       background: var(--surface-soft);
-      color: var(--text-muted);
+      color: var(--text);
       border: 1px solid var(--border);
       padding: 2px 8px;
       border-radius: 99px;
       font-size: 11px;
       font-weight: 600;
     }
+    .tag-radar {
+      background: var(--honey-bg);
+      color: var(--honey-text);
+      border: 1px solid var(--honey-border);
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* Report Reader Visual Modules (60s First -> Deep Dive Below) */
+    .exec-callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin: 12px 0 16px;
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+    .external-pressure-strip {
+      background: var(--surface-soft);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 10px 13px;
+      margin: 10px 0 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .external-pressure-strip strong { color: var(--text); }
     .metrics-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
       gap: 10px;
-      margin: 14px 0 18px;
+      margin: 12px 0 18px;
     }
     .metric-card {
       background: var(--bg);
@@ -1028,12 +1254,260 @@
       padding: 11px 13px;
     }
     .metric-card .m-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 3px; }
-    .metric-card .m-val { font-size: 16px; font-weight: 800; color: var(--text); }
+    .metric-card .m-val { font-size: 15.5px; font-weight: 800; color: var(--text); }
     .metric-card .m-chg { font-size: 12px; font-weight: 700; color: var(--accent); margin-top: 2px; }
     .metric-card .m-note { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+    /* Fixed Sector Volatility Radar */
+    .radar-section {
+      background: var(--bg);
+      border: 1.5px solid var(--accent);
+      border-radius: 16px;
+      padding: 16px;
+      margin: 16px 0 20px;
+    }
+    .radar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .radar-top h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+    .radar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .radar-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+    .radar-bar-row {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: border-color 0.18s, transform 0.15s;
+    }
+    .radar-bar-row:hover { border-color: var(--accent); }
+    .radar-bar-row.expanded { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+    .radar-bar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .radar-bar-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .tf-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: var(--honey-bg);
+      color: var(--honey-text);
+      border: 1px solid var(--honey-border);
+    }
+    .radar-bar-val {
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .dir-up { color: var(--pos-text); }
+    .dir-down { color: var(--neg-text); }
+    .dir-mixed { color: var(--honey-text); }
+    .radar-track {
+      height: 10px;
+      background: var(--surface-soft);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .radar-fill {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.35s ease;
+    }
+    .fill-up { background: var(--pos-text); }
+    .fill-down { background: var(--neg-text); }
+    .fill-mixed { background: var(--honey-border); }
+    .radar-detail {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+    }
+    .radar-detail-row strong { color: var(--text); }
+    .radar-detail-row { color: var(--text-muted); line-height: 1.5; }
+    .radar-perf-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 3px;
+    }
+    .radar-perf-chip {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    /* Causal Flow Diagram */
+    .visual-block {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin: 14px 0 18px;
+    }
+    .visual-block-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .causal-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .causal-node {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 11px;
+      padding: 10px 12px;
+    }
+    .causal-node .c-stage {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+    .causal-node .c-detail {
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .causal-arrow {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    /* Bull vs Bear Interactive Card */
+    .bb-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .bb-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+    .bb-item.bull { border-left: 4px solid var(--pos-text); }
+    .bb-item.bear { border-left: 4px solid var(--neg-text); }
+
+    /* Interactive 3-Scenario Tabs */
+    .scenario-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      margin-top: 10px;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+    .scenario-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .events-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 12.8px;
+    }
+    .events-table th, .events-table td {
+      text-align: left;
+      padding: 8px 9px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .events-table th {
+      color: var(--text-muted);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    /* Collapsible Deep Dive Section */
+    .deep-dive-details {
+      margin-top: 18px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .deep-dive-details summary {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--accent);
+      cursor: pointer;
+      user-select: none;
+    }
+    .deep-dive-details[open] summary {
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+
     .sources-details {
-      margin-top: 20px;
-      padding-top: 14px;
+      margin-top: 16px;
+      padding-top: 12px;
       border-top: 1px dashed var(--border);
     }
     .sources-details summary {
@@ -1096,6 +1570,9 @@
       .match-board { grid-template-columns: 0.82fr 1.38fr; gap: 8px; }
       .match-tile { padding: 10px 11px; font-size: 12.8px; line-height: 1.48; min-height: 58px; }
       .match-tile.term-tile { font-size: 13.5px; }
+      .pulse-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .pm-grid { grid-template-columns: 1fr; }
+      .pulse-val { font-size: 14.5px; }
     }
   </style>
 </head>
@@ -1387,6 +1864,14 @@
       weeklyData: [],
       selectedWeekId: null,
       selectedWeeklyReportId: null,
+      weeklyChartTab: 'vnindex',
+      weeklyChartPointIdx: null,
+      expandedSentimentId: null,
+      radarTimeframe: '1W',
+      radarFilter: 'all',
+      expandedRadarSectorId: null,
+      activeBullBearTab: 'bull',
+      activeScenarioTab: 'base',
       customArticles: JSON.parse(localStorage.getItem(STORAGE_KEYS.customArticles) || '[]'),
       masteredTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.mastered) || '{}'),
       dismissedTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.dismissed) || '{}'),
@@ -1767,6 +2252,23 @@
         const found = getSelectedWeeklyContext();
         if (found) {
           const rep = found.report;
+          const extraParas = [];
+          if (rep.externalPressure) extraParas.push(`Áp lực ngoại biên: ${rep.externalPressure}`);
+          if (rep.sectorRadar && Array.isArray(rep.sectorRadar.sectors)) {
+            extraParas.push('Radar Biến động Nhóm ngành: ' + rep.sectorRadar.sectors.map((s) =>
+              `${s.name} (khung ${s.chosenTimeframe || s.timeframeKey}): ${s.verifiedMove || s.catalyst}`
+            ).join(' | '));
+          }
+          if (rep.bullBear) {
+            if (rep.bullBear.bull && rep.bullBear.bull.length) extraParas.push('Phe tích cực (Bull): ' + rep.bullBear.bull.join('; '));
+            if (rep.bullBear.bear && rep.bullBear.bear.length) extraParas.push('Phe thận trọng (Bear): ' + rep.bullBear.bear.join('; '));
+          }
+          if (rep.scenarios) {
+            ['base', 'bull', 'bear'].forEach((k) => {
+              const sc = rep.scenarios[k];
+              if (sc) extraParas.push(`Kịch bản ${k} (${sc.prob || ''}): ${sc.title} — ${sc.outcome}`);
+            });
+          }
           return {
             key: 'wk_' + rep.id,
             mode: 'article',
@@ -1774,11 +2276,11 @@
             article: {
               id: rep.id,
               title: rep.title,
-              source: `FinMacro Weekly · ${rep.pillarLabel || 'Phân tích tuần'}`,
+              source: `FinMacro Weekly VN · ${rep.pillarLabel || 'Phân tích tuần'}`,
               summary: rep.executiveSummary || '',
               highlights: rep.verifiedFacts || [],
-              paragraphs: rep.paragraphs || [],
-              category: rep.category || 'macro',
+              paragraphs: [...extraParas, ...(rep.paragraphs || [])],
+              category: rep.category || 'finance',
               terms: rep.terms
             },
             rawReport: rep
@@ -2984,11 +3486,13 @@
     }
 
     // ==========================================
-    // WEEKLY INTELLIGENCE VIEW & READER
+    // WEEKLY INTELLIGENCE VIEW & READER (VN v2)
     // ==========================================
     function selectWeeklyArchive(weekId) {
       state.selectedWeekId = weekId;
       state.selectedWeeklyReportId = null;
+      state.weeklyChartPointIdx = null;
+      state.expandedSentimentId = null;
       render();
     }
 
@@ -2996,6 +3500,11 @@
       state.selectedWeekId = weekId;
       state.selectedWeeklyReportId = reportId;
       state.selectedArticleId = null;
+      state.radarTimeframe = '1W';
+      state.radarFilter = 'all';
+      state.expandedRadarSectorId = null;
+      state.activeBullBearTab = 'bull';
+      state.activeScenarioTab = 'base';
       if (state.aiDrawerOpen) closeAiDrawer();
       const found = getSelectedWeeklyContext();
       const visibleTermsCount = ((found && found.report && found.report.terms) || [])
@@ -3005,13 +3514,206 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function switchWeeklyChartTab(tabId) {
+      state.weeklyChartTab = tabId;
+      state.weeklyChartPointIdx = null;
+      renderWeekly();
+    }
+
+    function selectWeeklyChartPoint(idx) {
+      state.weeklyChartPointIdx = idx;
+      renderWeekly();
+    }
+
+    function toggleSentimentRow(secId) {
+      state.expandedSentimentId = state.expandedSentimentId === secId ? null : secId;
+      renderWeekly();
+    }
+
+    function setRadarTimeframe(tf) {
+      state.radarTimeframe = tf;
+      renderWeeklyReader();
+    }
+
+    function setRadarFilter(dir) {
+      state.radarFilter = dir;
+      renderWeeklyReader();
+    }
+
+    function toggleRadarSector(secId) {
+      state.expandedRadarSectorId = state.expandedRadarSectorId === secId ? null : secId;
+      renderWeeklyReader();
+    }
+
+    function setBullBearTab(tab) {
+      state.activeBullBearTab = tab;
+      renderWeeklyReader();
+    }
+
+    function setScenarioTab(tab) {
+      state.activeScenarioTab = tab;
+      renderWeeklyReader();
+    }
+
+    function renderInteractiveLineChart(marketCharts) {
+      if (!marketCharts || (!marketCharts.vnindex && !marketCharts.usdvnd)) return '';
+      const hasVni = !!(marketCharts.vnindex && Array.isArray(marketCharts.vnindex.chart) && marketCharts.vnindex.chart.length >= 2);
+      const hasFx = !!(marketCharts.usdvnd && Array.isArray(marketCharts.usdvnd.chart) && marketCharts.usdvnd.chart.length >= 2);
+      if (!hasVni && !hasFx) return '';
+
+      if (state.weeklyChartTab === 'vnindex' && !hasVni) state.weeklyChartTab = 'usdvnd';
+      if (state.weeklyChartTab === 'usdvnd' && !hasFx) state.weeklyChartTab = 'vnindex';
+
+      const seriesObj = state.weeklyChartTab === 'vnindex' ? marketCharts.vnindex : marketCharts.usdvnd;
+      const pts = seriesObj.chart;
+      const unit = state.weeklyChartTab === 'vnindex' ? 'điểm' : 'VND';
+      const titleLabel = state.weeklyChartTab === 'vnindex' ? 'VN-Index' : 'USD/VND';
+
+      const vals = pts.map((p) => Number(p.value));
+      const minV = Math.min(...vals);
+      const maxV = Math.max(...vals);
+      const span = (maxV - minV) || 1;
+      const padMin = minV - span * 0.12;
+      const padMax = maxV + span * 0.12;
+      const padSpan = padMax - padMin;
+
+      const W = 620, H = 175, PL = 16, PR = 16, PT = 18, PB = 26;
+      const chartW = W - PL - PR;
+      const chartH = H - PT - PB;
+
+      const coords = pts.map((p, idx) => {
+        const x = PL + (idx / Math.max(1, pts.length - 1)) * chartW;
+        const y = PT + (1 - (Number(p.value) - padMin) / padSpan) * chartH;
+        return { x: Number(x.toFixed(1)), y: Number(y.toFixed(1)), date: p.date, value: Number(p.value) };
+      });
+
+      const linePath = coords.map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x},${c.y}`).join(' ');
+      const areaPath = `${linePath} L${coords[coords.length - 1].x},${PT + chartH} L${coords[0].x},${PT + chartH} Z`;
+
+      const selIdx = (state.weeklyChartPointIdx !== null && state.weeklyChartPointIdx >= 0 && state.weeklyChartPointIdx < coords.length)
+        ? state.weeklyChartPointIdx
+        : coords.length - 1;
+      const selPt = coords[selIdx];
+      const firstVal = coords[0].value;
+      const diffPct = firstVal ? ((selPt.value - firstVal) / firstVal * 100) : 0;
+      const pctStr = `${diffPct >= 0 ? '+' : ''}${diffPct.toFixed(2)}%`;
+
+      const isUpOverall = coords[coords.length - 1].value >= coords[0].value;
+      const strokeColor = state.weeklyChartTab === 'usdvnd'
+        ? (isUpOverall ? 'var(--neg-text)' : 'var(--pos-text)')
+        : (isUpOverall ? 'var(--pos-text)' : 'var(--neg-text)');
+
+      const fmtNum = (n) => state.weeklyChartTab === 'usdvnd'
+        ? Math.round(n).toLocaleString('vi-VN')
+        : n.toLocaleString('vi-VN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+      return `
+        <div class="visual-card">
+          <div class="visual-card-head">
+            <h3>📈 Diễn biến ${escapeHtml(titleLabel)} (${pts.length} phiên gần nhất)</h3>
+            <div class="pill-switch">
+              ${hasVni ? `<button class="${state.weeklyChartTab === 'vnindex' ? 'active' : ''}" onclick="switchWeeklyChartTab('vnindex')">VN-Index</button>` : ''}
+              ${hasFx ? `<button class="${state.weeklyChartTab === 'usdvnd' ? 'active' : ''}" onclick="switchWeeklyChartTab('usdvnd')">USD/VND</button>` : ''}
+            </div>
+          </div>
+
+          <div class="line-readout">
+            <div>
+              <span style="color:var(--text-muted);">Ngày <strong>${escapeHtml(selPt.date)}</strong>:</span>
+              <strong style="font-size:15px;margin-left:4px;">${fmtNum(selPt.value)} ${unit}</strong>
+            </div>
+            <div style="font-weight:700;color:${strokeColor};">
+              ${pctStr} so với đầu chuỗi (${escapeHtml(coords[0].date)})
+            </div>
+          </div>
+
+          <div class="line-svg-wrap">
+            <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ ${escapeHtml(titleLabel)}">
+              <defs>
+                <linearGradient id="wkAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="${strokeColor}" stop-opacity="0.24" />
+                  <stop offset="100%" stop-color="${strokeColor}" stop-opacity="0.01" />
+                </linearGradient>
+              </defs>
+              <line x1="${PL}" y1="${PT}" x2="${W - PR}" y2="${PT}" stroke="var(--border)" stroke-dasharray="3,4" />
+              <line x1="${PL}" y1="${PT + chartH / 2}" x2="${W - PR}" y2="${PT + chartH / 2}" stroke="var(--border)" stroke-dasharray="3,4" />
+              <line x1="${PL}" y1="${PT + chartH}" x2="${W - PR}" y2="${PT + chartH}" stroke="var(--border)" />
+              <path d="${areaPath}" fill="url(#wkAreaGrad)" />
+              <path d="${linePath}" fill="none" stroke="${strokeColor}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+              <line x1="${selPt.x}" y1="${PT}" x2="${selPt.x}" y2="${PT + chartH}" stroke="${strokeColor}" stroke-width="1" stroke-dasharray="3,3" opacity="0.6" />
+              ${coords.map((c, idx) => `
+                <circle cx="${c.x}" cy="${c.y}" r="${idx === selIdx ? 5.5 : 3.2}"
+                        fill="${idx === selIdx ? strokeColor : 'var(--surface)'}"
+                        stroke="${strokeColor}" stroke-width="2"
+                        style="cursor:pointer"
+                        onclick="selectWeeklyChartPoint(${idx})" />
+                <circle cx="${c.x}" cy="${c.y}" r="12" fill="transparent"
+                        style="cursor:pointer"
+                        onclick="selectWeeklyChartPoint(${idx})" />
+              `).join('')}
+              <text x="${PL}" y="${H - 6}" font-size="11" fill="var(--text-muted)">${escapeHtml(coords[0].date.slice(5))}</text>
+              <text x="${W / 2}" y="${H - 6}" text-anchor="middle" font-size="11" fill="var(--text-muted)">Chạm vào từng điểm để xem chi tiết</text>
+              <text x="${W - PR}" y="${H - 6}" text-anchor="end" font-size="11" fill="var(--text-muted)">${escapeHtml(coords[coords.length - 1].date.slice(5))}</text>
+            </svg>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSentimentMapHtml(sentimentMap) {
+      if (!Array.isArray(sentimentMap) || !sentimentMap.some((s) => s.total > 0)) return '';
+      return `
+        <div class="visual-card">
+          <div class="visual-card-head">
+            <h3>🌡️ Bản đồ Tâm lý Tin tức VN 7 ngày</h3>
+            <small style="font-size:11.5px;color:var(--text-muted);">🟢 Tích cực · ⚪ Trung lập · 🔴 Thận trọng (chạm ngành để xem tin)</small>
+          </div>
+          <div class="sentiment-list">
+            ${sentimentMap.map((s) => {
+              const tot = s.total || 0;
+              const pPos = tot ? (s.positive / tot * 100) : 0;
+              const pNeu = tot ? (s.neutral / tot * 100) : 0;
+              const pNeg = tot ? (s.negative / tot * 100) : 0;
+              const isOpen = state.expandedSentimentId === s.id;
+              return `
+                <div class="sentiment-row ${isOpen ? 'open' : ''}" onclick="toggleSentimentRow('${jsStr(s.id)}')">
+                  <div class="sentiment-row-head">
+                    <span>${escapeHtml(s.label)}</span>
+                    <span style="font-size:12px;color:var(--text-muted);font-weight:600;">
+                      ${tot} tin (🟢${s.positive} · ⚪${s.neutral} · 🔴${s.negative}) ${isOpen ? '▴' : '▾'}
+                    </span>
+                  </div>
+                  <div class="sentiment-bar">
+                    ${pPos > 0 ? `<div class="s-seg-pos" style="width:${pPos.toFixed(1)}%"></div>` : ''}
+                    ${pNeu > 0 ? `<div class="s-seg-neu" style="width:${pNeu.toFixed(1)}%"></div>` : ''}
+                    ${pNeg > 0 ? `<div class="s-seg-neg" style="width:${pNeg.toFixed(1)}%"></div>` : ''}
+                  </div>
+                  ${isOpen ? `
+                    <div class="sentiment-headlines">
+                      ${(s.headlines && s.headlines.length) ? s.headlines.map((h) => `
+                        <div>
+                          ${h.impact === 'positive' ? '🟢' : (h.impact === 'negative' ? '🔴' : '⚪')}
+                          <strong>${escapeHtml(h.title)}</strong>
+                          <span style="color:var(--text-muted);"> (${escapeHtml(h.source)})</span>
+                        </div>
+                      `).join('') : '<span style="color:var(--text-muted);">Chưa có tiêu đề trong nhóm này tuần qua.</span>'}
+                    </div>
+                  ` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
     function renderWeekly() {
       if (!state.weeklyData || !state.weeklyData.length) {
         document.getElementById('appMain').innerHTML = `
           <div class="empty-state">
-            <h3 style="margin-bottom:8px;">📊 Chưa có kỳ Báo cáo Tuần nào được xuất bản</h3>
+            <h3 style="margin-bottom:8px;">📊 Chưa có kỳ Báo cáo Tuần VN nào được xuất bản</h3>
             <p style="max-width:520px;margin:0 auto 10px;font-size:13.5px;">
-              Weekly Intelligence Agent tự động chạy mỗi <strong>tối Chủ nhật (21:37 giờ VN)</strong> để kịp xuất bản 3–4 báo cáo phân tích chuyên sâu trước 06:00 sáng Thứ Hai.
+              Weekly Intelligence Agent tự động chạy mỗi <strong>tối Chủ nhật (21:37 giờ VN)</strong> để xuất bản 3 báo cáo chuyên sâu thị trường Việt Nam kèm Radar Biến động Nhóm ngành trước 06:00 sáng Thứ Hai.
             </p>
             <p style="font-size:12.5px;">
               Bạn có thể vào GitHub → tab <strong>Actions → Weekly Financial Intelligence Report → Run workflow</strong> để chạy thử kỳ đầu tiên ngay lập tức.
@@ -3026,7 +3728,6 @@
       }
       const curWeek = state.weeklyData.find((w) => w.weekId === state.selectedWeekId) || state.weeklyData[0];
       const reports = curWeek.reports || [];
-      const macroSnapshot = curWeek.macroSnapshot || [];
 
       const weekOptions = state.weeklyData.map((w) => `
         <option value="${escapeHtml(w.weekId)}" ${w.weekId === curWeek.weekId ? 'selected' : ''}>
@@ -3034,40 +3735,94 @@
         </option>
       `).join('');
 
-      const macroHtml = macroSnapshot.length ? `
-        <div class="macro-strip">
-          ${macroSnapshot.map((m) => `
-            <div class="macro-pill-card">
-              <small>${escapeHtml(m.label)}</small>
-              <strong>${escapeHtml(m.value)}</strong>
-              <span class="macro-pill-delta">${escapeHtml(m.changeWeek || '')}</span>
-              <small>FRED · ${escapeHtml(m.asOf || '')}</small>
+      // 1. Post-mortem Loop (Kiểm chứng tuần trước)
+      const pm = curWeek.postMortem;
+      const postMortemHtml = pm && pm.summary ? `
+        <details class="postmortem-box" open>
+          <summary>
+            <span>🔍 Kiểm chứng nhận định tuần trước (${escapeHtml(pm.previousWeekLabel || 'Kỳ trước')})</span>
+            <span style="font-size:11.5px;color:var(--text-muted);">Thu gọn / Mở</span>
+          </summary>
+          <p style="margin-top:8px;color:var(--text);">${escapeHtml(pm.summary)}</p>
+          ${((pm.hits && pm.hits.length) || (pm.misses && pm.misses.length)) ? `
+            <div class="pm-grid">
+              <div class="pm-col">
+                <strong style="color:var(--pos-text);">✓ Đi đúng hướng</strong>
+                <ul>${(pm.hits || []).map((x) => `<li>${escapeHtml(x)}</li>`).join('') || '<li>Chưa ghi nhận</li>'}</ul>
+              </div>
+              <div class="pm-col">
+                <strong style="color:var(--neg-text);">⚠ Đảo chiều / Lệch dự báo</strong>
+                <ul>${(pm.misses || []).map((x) => `<li>${escapeHtml(x)}</li>`).join('') || '<li>Không có độ lệch lớn</li>'}</ul>
+              </div>
             </div>
-          `).join('')}
-        </div>
+          ` : ''}
+        </details>
       ` : '';
 
+      // 2. Fixed 4 VN Pulse Cards (USD/VND, Giá Vàng, VN-Index, Thanh khoản) — with backward compat for old macroSnapshot
+      let pulseHtml = '';
+      if (Array.isArray(curWeek.marketPulse) && curWeek.marketPulse.length) {
+        pulseHtml = `
+          <div class="pulse-grid">
+            ${curWeek.marketPulse.map((c) => {
+              const st = c.status === 'positive' || c.status === 'negative' ? c.status : 'neutral';
+              return `
+                <div class="pulse-card st-${st}">
+                  <div class="pulse-head">
+                    <span>${escapeHtml(c.label)}</span>
+                    <span class="pulse-dot"></span>
+                  </div>
+                  <div class="pulse-val">${escapeHtml(c.value)}</div>
+                  <div class="pulse-meta">
+                    ${c.delta ? `<span class="pulse-delta">${escapeHtml(c.delta)}</span>` : ''}
+                    ${c.statusLabel ? `<span class="pulse-badge">${escapeHtml(c.statusLabel)}</span>` : ''}
+                  </div>
+                  ${c.note ? `<div class="pulse-note">${escapeHtml(c.note)}</div>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      } else if (Array.isArray(curWeek.macroSnapshot) && curWeek.macroSnapshot.length) {
+        pulseHtml = `
+          <div class="pulse-grid">
+            ${curWeek.macroSnapshot.slice(0, 4).map((m) => `
+              <div class="pulse-card st-neutral">
+                <div class="pulse-head"><span>${escapeHtml(m.label)}</span><span class="pulse-dot"></span></div>
+                <div class="pulse-val">${escapeHtml(m.value)}</div>
+                <div class="pulse-meta"><span class="pulse-delta">${escapeHtml(m.changeWeek || '')}</span></div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      // 3. Interactive Line Chart (VN-Index / USD-VND) & 7-Day VN Sentiment Map
+      const lineChartHtml = renderInteractiveLineChart(curWeek.marketCharts);
+      const sentimentHtml = renderSentimentMapHtml(curWeek.sentimentMap);
+
+      // 4. 3 Vietnam Pillar Report Cards
       const cardsHtml = reports.length ? `
         <div class="weekly-grid">
           ${reports.map((rep) => {
             const activeRepTerms = (rep.terms || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
             const rightChip = activeRepTerms.length > 0
               ? `<span class="term-count-chip">* ${activeRepTerms.length} thuật ngữ</span>`
-              : `<span class="brief-chip">Phân tích tuần</span>`;
+              : `<span class="brief-chip">Đọc nhanh 60s</span>`;
             return `
               <article class="weekly-card" onclick="openWeeklyReport('${jsStr(curWeek.weekId)}', '${jsStr(rep.id)}')">
-                <div class="card-meta">
+                <div class="card-meta" style="flex-wrap:wrap;">
                   <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
                     <span class="tag-pillar">${escapeHtml(rep.pillarLabel || 'Phân tích tuần')}</span>
                     ${getImpactBadge(rep.impact)}
                   </div>
-                  <span class="tag-conf">Độ tin cậy: ${escapeHtml(rep.confidence || 'Trung bình')}</span>
+                  ${rep.sectorRadar ? `<span class="tag-radar">⚡ Có Radar Ngành</span>` : (rep.focusTag ? `<span class="tag-focus">${escapeHtml(rep.focusTag)}</span>` : '')}
                 </div>
                 <h2>${escapeHtml(rep.title)}</h2>
                 ${rep.subtitle ? `<div class="weekly-subtitle">${escapeHtml(rep.subtitle)}</div>` : ''}
                 <p class="weekly-exec">${escapeHtml(rep.executiveSummary || '')}</p>
                 <div class="card-footer">
-                  <span>${estimateReadMinutes(rep.paragraphs)} phút đọc · ${(rep.verifiedFacts || []).length} dữ kiện kiểm chứng</span>
+                  <span>${estimateReadMinutes(rep.paragraphs)} phút đọc sâu · ${(rep.verifiedFacts || []).length} dữ kiện gốc</span>
                   ${rightChip}
                 </div>
               </article>
@@ -3080,10 +3835,10 @@
         <div class="weekly-header">
           <div class="weekly-header-top">
             <div>
-              <h2 style="font-size:19px;">📊 Weekly Intelligence Reports</h2>
+              <h2 style="font-size:19px;">📊 Báo cáo Tuần — Thị trường Việt Nam</h2>
               <p style="font-size:12.8px;color:var(--text-muted);">
                 Xuất bản: <strong>${escapeHtml(curWeek.generatedAt || curWeek.publishedAt || '')}</strong> ·
-                Lưu trữ <strong>${state.weeklyData.length}</strong> kỳ báo cáo để tra cứu & đối chiếu
+                Lưu trữ <strong>${state.weeklyData.length}</strong> kỳ để tra cứu & đối chiếu
               </p>
             </div>
             <div>
@@ -3092,9 +3847,126 @@
               </select>
             </div>
           </div>
-          ${macroHtml}
+          ${postMortemHtml}
+          ${pulseHtml}
         </div>
+        ${lineChartHtml}
+        ${sentimentHtml}
         ${cardsHtml}
+      `;
+    }
+
+    function renderSectorRadarHtml(radar) {
+      if (!radar || !Array.isArray(radar.sectors) || !radar.sectors.length) return '';
+      const isPriceMode = radar.mode === 'price';
+      const tf = state.radarTimeframe || '1W';
+      const dirFilter = state.radarFilter || 'all';
+
+      const tfLabels = { '1D': '1 Phiên', '1W': '1 Tuần', '1M': '1 Tháng', '1Q': '1 Quý' };
+      const tfIcons = { '1D': '⚡', '1W': '📅', '1M': '🗓️', '1Q': '📊' };
+
+      const filtered = radar.sectors.filter((s) => dirFilter === 'all' || s.direction === dirFilter);
+
+      // Compute scale max for bar width
+      let maxAbs = 1;
+      if (isPriceMode) {
+        const vals = filtered
+          .map((s) => (s.perf && typeof s.perf[tf] === 'number' ? Math.abs(s.perf[tf]) : null))
+          .filter((v) => v !== null);
+        maxAbs = vals.length ? Math.max(...vals, 1) : 100;
+      } else {
+        maxAbs = 100;
+      }
+
+      const barsHtml = filtered.length ? filtered.map((s) => {
+        const isExpanded = state.expandedRadarSectorId === s.id;
+        const liveVal = isPriceMode && s.perf && typeof s.perf[tf] === 'number' ? s.perf[tf] : null;
+        const barPct = liveVal !== null
+          ? Math.max(12, Math.min(100, (Math.abs(liveVal) / maxAbs) * 100))
+          : Math.max(15, Math.min(100, Number(s.intensity) || 60));
+
+        let barDir = s.direction || 'mixed';
+        if (liveVal !== null) {
+          barDir = liveVal > 0.35 ? 'up' : (liveVal < -0.35 ? 'down' : 'mixed');
+        }
+        const fillClass = barDir === 'up' ? 'fill-up' : (barDir === 'down' ? 'fill-down' : 'fill-mixed');
+        const valClass = barDir === 'up' ? 'dir-up' : (barDir === 'down' ? 'dir-down' : 'dir-mixed');
+        const rightText = liveVal !== null
+          ? `${liveVal >= 0 ? '+' : ''}${liveVal.toFixed(2)}%`
+          : `Cường độ ${s.intensity || 65}/100`;
+
+        const aiTfIcon = tfIcons[s.timeframeKey] || '📅';
+        const aiTfText = s.chosenTimeframe || tfLabels[s.timeframeKey] || 'Tuần';
+
+        const perfChips = isPriceMode && s.perf
+          ? ['1D', '1W', '1M', '1Q']
+              .filter((k) => typeof s.perf[k] === 'number')
+              .map((k) => {
+                const v = s.perf[k];
+                const cls = v > 0 ? 'dir-up' : (v < 0 ? 'dir-down' : '');
+                return `<span class="radar-perf-chip ${cls}">${tfLabels[k]}: ${v >= 0 ? '+' : ''}${v.toFixed(2)}%</span>`;
+              }).join('')
+          : '';
+
+        return `
+          <div class="radar-bar-row ${isExpanded ? 'expanded' : ''}" onclick="toggleRadarSector('${jsStr(s.id)}')">
+            <div class="radar-bar-head">
+              <span class="radar-bar-title">
+                <span>${escapeHtml(s.name)}</span>
+                <span class="tf-badge" title="Khung thời gian AI tự chọn cho biến động này">${aiTfIcon} Khung ${escapeHtml(aiTfText)}</span>
+              </span>
+              <span class="radar-bar-val ${valClass}">${rightText} ${isExpanded ? '▴' : '▾'}</span>
+            </div>
+            <div class="radar-track">
+              <div class="radar-fill ${fillClass}" style="width:${barPct.toFixed(1)}%"></div>
+            </div>
+            ${isExpanded ? `
+              <div class="radar-detail">
+                <div class="radar-detail-row">
+                  <strong>🎯 Vì sao AI chọn khung ${escapeHtml(aiTfText)}:</strong> ${escapeHtml(s.timeframeReason || 'Phản ánh đúng nhịp biến động chủ đạo.')}
+                </div>
+                ${s.verifiedMove ? `<div class="radar-detail-row"><strong>📌 Diễn biến kiểm chứng:</strong> ${escapeHtml(s.verifiedMove)}</div>` : ''}
+                ${s.catalyst ? `<div class="radar-detail-row"><strong>⚙️ Động lực kích hoạt:</strong> ${escapeHtml(s.catalyst)}</div>` : ''}
+                ${s.watchNext ? `<div class="radar-detail-row"><strong>👀 Tín hiệu theo dõi tiếp:</strong> ${escapeHtml(s.watchNext)}</div>` : ''}
+                ${(s.tickers && s.tickers.length) ? `<div class="radar-detail-row"><strong>Rổ đại diện:</strong> ${escapeHtml(s.tickers.join(', '))}</div>` : ''}
+                ${perfChips ? `<div class="radar-perf-strip">${perfChips}</div>` : ''}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('') : `<p style="font-size:13px;color:var(--text-muted);text-align:center;padding:12px;">Không có nhóm ngành nào thuộc bộ lọc này.</p>`;
+
+      return `
+        <section class="radar-section">
+          <div class="radar-top">
+            <div>
+              <h3>⚡ Radar Biến động Nhóm ngành VN</h3>
+              <p style="font-size:12.8px;color:var(--text-muted);">${escapeHtml(radar.summary || 'Tự động nhận diện các nhóm ngành biến động mạnh và chọn khung thời gian phù hợp nhất.')}</p>
+            </div>
+            <span class="tag-focus">${isPriceMode ? '📊 Dữ liệu % thực tế 4 khung' : '📰 Cường độ từ tin tức VN'}</span>
+          </div>
+
+          <div class="radar-controls">
+            ${isPriceMode ? `
+              <div class="pill-switch" aria-label="Chọn khung thời gian">
+                ${['1D', '1W', '1M', '1Q'].map((k) => `
+                  <button class="${tf === k ? 'active' : ''}" onclick="setRadarTimeframe('${k}')">${tfLabels[k]}</button>
+                `).join('')}
+              </div>
+            ` : ''}
+            <div class="pill-switch" aria-label="Lọc hướng biến động">
+              <button class="${dirFilter === 'all' ? 'active' : ''}" onclick="setRadarFilter('all')">Tất cả</button>
+              <button class="${dirFilter === 'up' ? 'active' : ''}" onclick="setRadarFilter('up')">🟢 Tăng</button>
+              <button class="${dirFilter === 'down' ? 'active' : ''}" onclick="setRadarFilter('down')">🔴 Giảm</button>
+              <button class="${dirFilter === 'mixed' ? 'active' : ''}" onclick="setRadarFilter('mixed')">🟡 Phân hóa</button>
+            </div>
+          </div>
+
+          <div class="radar-bars">${barsHtml}</div>
+          <div style="font-size:11.5px;color:var(--text-muted);">
+            💡 Chạm vào từng nhóm ngành để xem lý do AI chọn khung thời gian, động lực và mốc cần canh.
+          </div>
+        </section>
       `;
     }
 
@@ -3106,12 +3978,14 @@
       const activeTermsInRep = terms.filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
       const highlightedKeys = new Set();
 
-      const bodyParagraphs = (rep.paragraphs || []).map((p) => {
-        if (p.startsWith('## ')) {
-          return `<h3>${escapeHtml(p.slice(3))}</h3>`;
-        }
-        return `<p>${highlightTermsInText(p, terms, highlightedKeys)}</p>`;
-      }).join('');
+      // Highlight terms in executiveSummary and deepDive
+      const execHtml = rep.executiveSummary
+        ? `<div class="exec-callout"><strong>⚡ Tóm tắt 60 giây:</strong> ${highlightTermsInText(rep.executiveSummary, terms, highlightedKeys)}</div>`
+        : '';
+
+      const externalHtml = rep.externalPressure
+        ? `<div class="external-pressure-strip"><strong>🌐 Áp lực ngoại biên (Fed / DXY → VN):</strong> ${escapeHtml(rep.externalPressure)}</div>`
+        : '';
 
       const metricsHtml = (rep.keyMetrics && rep.keyMetrics.length) ? `
         <div class="metrics-grid">
@@ -3126,11 +4000,123 @@
         </div>
       ` : '';
 
-      const factsHtml = (rep.verifiedFacts && rep.verifiedFacts.length) ? `
-        <div class="highlights-box">
-          <h4>🔎 Hồ sơ Dữ kiện đã kiểm chứng</h4>
-          <ul>${rep.verifiedFacts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}</ul>
+      const radarHtml = rep.sectorRadar ? renderSectorRadarHtml(rep.sectorRadar) : '';
+
+      // Causal Flow Diagram
+      const causalHtml = (rep.causalFlow && rep.causalFlow.length) ? `
+        <div class="visual-block">
+          <div class="visual-block-title"><span>🔗 Sơ đồ Chuỗi Truyền dẫn</span></div>
+          <div class="causal-flow">
+            ${rep.causalFlow.map((step, idx) => `
+              <div class="causal-node">
+                <div class="c-stage">${escapeHtml(step.stage)}</div>
+                <div class="c-detail">${highlightTermsInText(step.detail, terms, highlightedKeys)}</div>
+              </div>
+              ${idx < rep.causalFlow.length - 1 ? '<div class="causal-arrow">↓</div>' : ''}
+            `).join('')}
+          </div>
         </div>
+      ` : '';
+
+      // Bull vs Bear Interactive Card
+      let bullBearHtml = '';
+      if (rep.bullBear && ((rep.bullBear.bull && rep.bullBear.bull.length) || (rep.bullBear.bear && rep.bullBear.bear.length))) {
+        const bbTab = state.activeBullBearTab === 'bear' ? 'bear' : 'bull';
+        const items = bbTab === 'bull' ? (rep.bullBear.bull || []) : (rep.bullBear.bear || []);
+        bullBearHtml = `
+          <div class="visual-block">
+            <div class="visual-block-title">
+              <span>⚖️ Góc nhìn 2 chiều (Bull vs. Bear)</span>
+              <div class="pill-switch">
+                <button class="${bbTab === 'bull' ? 'active' : ''}" onclick="setBullBearTab('bull')">🟢 Phe Tích cực (${(rep.bullBear.bull || []).length})</button>
+                <button class="${bbTab === 'bear' ? 'active' : ''}" onclick="setBullBearTab('bear')">🔴 Phe Thận trọng (${(rep.bullBear.bear || []).length})</button>
+              </div>
+            </div>
+            <ul class="bb-list">
+              ${items.map((pt) => `<li class="bb-item ${bbTab}">${escapeHtml(pt)}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+
+      // Interactive 3-Scenario Tabs + Upcoming Events Table
+      let scenarioHtml = '';
+      if (rep.scenarios && (rep.scenarios.base || rep.scenarios.bull || rep.scenarios.bear)) {
+        const availableTabs = ['base', 'bull', 'bear'].filter((k) => rep.scenarios[k]);
+        const curTab = availableTabs.includes(state.activeScenarioTab) ? state.activeScenarioTab : availableTabs[0];
+        const sc = rep.scenarios[curTab];
+        const tabMeta = { base: '⚖️ Cơ sở', bull: '🚀 Tích cực', bear: '🛡️ Rủi ro' };
+
+        const eventsHtml = (rep.upcomingEvents && rep.upcomingEvents.length) ? `
+          <div style="margin-top:14px;">
+            <strong style="font-size:13px;color:var(--text);">📅 Lịch biến số & Chỉ báo cần canh tuần tới</strong>
+            <table class="events-table">
+              <thead>
+                <tr><th>Thời điểm</th><th>Sự kiện / Chỉ báo</th><th>Ngưỡng theo dõi</th></tr>
+              </thead>
+              <tbody>
+                ${rep.upcomingEvents.map((ev) => `
+                  <tr>
+                    <td><strong>${escapeHtml(ev.timing)}</strong></td>
+                    <td>${escapeHtml(ev.indicator)}</td>
+                    <td style="color:var(--accent);font-weight:600;">${escapeHtml(ev.watchLevel)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        ` : '';
+
+        scenarioHtml = `
+          <div class="visual-block">
+            <div class="visual-block-title">
+              <span>🧭 Kịch bản hành động & Chỉ báo tuần tới</span>
+              <div class="pill-switch">
+                ${availableTabs.map((k) => `
+                  <button class="${curTab === k ? 'active' : ''}" onclick="setScenarioTab('${k}')">
+                    ${tabMeta[k]}${rep.scenarios[k].prob ? ` (${escapeHtml(rep.scenarios[k].prob)})` : ''}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="scenario-panel">
+              <div class="scenario-title-row">
+                <strong style="font-size:14.5px;color:var(--accent);">${escapeHtml(sc.title || tabMeta[curTab])}</strong>
+                ${sc.prob ? `<span class="tag-focus">Xác suất: ${escapeHtml(sc.prob)}</span>` : ''}
+              </div>
+              ${sc.trigger ? `<p style="margin-bottom:6px;"><strong>Điều kiện kích hoạt:</strong> ${escapeHtml(sc.trigger)}</p>` : ''}
+              ${sc.outcome ? `<p><strong>Diễn biến & Hàm ý:</strong> ${escapeHtml(sc.outcome)}</p>` : ''}
+            </div>
+            ${eventsHtml}
+          </div>
+        `;
+      }
+
+      // Deep Dive Narrative (Below 60s visual dashboard — collapsible for v2, open by default for legacy v1 reports without visuals)
+      const hasVisualModules = !!(radarHtml || causalHtml || bullBearHtml || scenarioHtml);
+      const bodyParagraphs = (rep.paragraphs || []).map((p) => {
+        if (p.startsWith('## ')) {
+          return `<h3>${escapeHtml(p.slice(3))}</h3>`;
+        }
+        return `<p>${highlightTermsInText(p, terms, highlightedKeys)}</p>`;
+      }).join('');
+
+      const deepDiveHtml = bodyParagraphs ? (
+        hasVisualModules
+          ? `<details class="deep-dive-details" id="weeklyDeepDiveDetails">
+               <summary>📖 Luận giải chiều sâu & Quản trị rủi ro (~${estimateReadMinutes(rep.paragraphs)} phút đọc) — Bấm để mở rộng</summary>
+               <div class="article-content">${bodyParagraphs}</div>
+             </details>`
+          : `<div class="article-content">${bodyParagraphs}</div>`
+      ) : '';
+
+      const factsHtml = (rep.verifiedFacts && rep.verifiedFacts.length) ? `
+        <details class="sources-details">
+          <summary>🔎 Hồ sơ Dữ kiện đã kiểm chứng (${rep.verifiedFacts.length} dữ kiện)</summary>
+          <ul class="sources-list" style="padding-left:16px;list-style:disc;">
+            ${rep.verifiedFacts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+          </ul>
+        </details>
       ` : '';
 
       const sourcesHtml = (rep.sources && rep.sources.length) ? `
@@ -3205,15 +4191,21 @@
               <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
                 <span class="tag-pillar">${escapeHtml(rep.pillarLabel || 'Phân tích tuần')}</span>
                 ${getImpactBadge(rep.impact)}
-                <span class="tag-conf">Độ tin cậy: ${escapeHtml(rep.confidence || 'Trung bình')}</span>
+                ${rep.focusTag ? `<span class="tag-focus">${escapeHtml(rep.focusTag)}</span>` : ''}
               </div>
-              <span>${escapeHtml(week.label)} · ${estimateReadMinutes(rep.paragraphs)} phút đọc</span>
+              <span>${escapeHtml(week.label)}</span>
             </div>
             <h1>${escapeHtml(rep.title)}</h1>
-            ${rep.subtitle ? `<p style="font-size:14.5px;font-weight:600;color:var(--accent);margin-bottom:14px;">${escapeHtml(rep.subtitle)}</p>` : ''}
+            ${rep.subtitle ? `<p style="font-size:14.5px;font-weight:600;color:var(--accent);margin-bottom:10px;">${escapeHtml(rep.subtitle)}</p>` : ''}
+            ${execHtml}
             ${metricsHtml}
+            ${externalHtml}
+            ${radarHtml}
+            ${causalHtml}
+            ${bullBearHtml}
+            ${scenarioHtml}
+            ${deepDiveHtml}
             ${factsHtml}
-            <div class="article-content">${bodyParagraphs}</div>
             ${sourcesHtml}
           </article>
 
