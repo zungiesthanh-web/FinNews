@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-04 00:00 ICT",
+  "updatedAt": "2026-12-04 00:14 ICT",
   "articles": [
+    {
+      "id": "art_a2a3201a2a",
+      "title": "Giá xăng dầu đồng loạt giảm từ chiều",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-3-12-5151895.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/wm1-wm1-c91r3389jpg-1796278594-2082-1796278706.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OBR_b5yfmyjQGNtX83JKDQ",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Giá các loại xăng dầu (trừ mazut) đồng loạt giảm từ 180 đến 540 đồng một lít từ 15h hôm nay theo diễn biến năng lượng thế giới.",
+      "highlights": [
+        "Thời điểm áp dụng: Từ 15h hôm nay",
+        "Mức giảm: 180-540 đồng một lít",
+        "Ngoại lệ: Dầu mazut không giảm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo diễn biến của thị trường năng lượng thế giới, giá các mặt hàng xăng dầu trong nước (trừ dầu mazut) được điều chỉnh giảm đồng loạt từ 180 đến 540 đồng một lít bắt đầu từ 15h hôm nay.",
+        "## Tác động thực tế",
+        "Việc chi phí nhiên liệu đầu vào hạ nhiệt trực tiếp giúp giảm áp lực chi phí vận hành cho các lĩnh vực logistics, vận tải và sản xuất. Qua đó, biên lợi nhuận gộp của các doanh nghiệp thuộc các ngành thâm dụng nhiên liệu có cơ hội được cải thiện trong ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục quan sát xu hướng biến động của thị trường năng lượng thế giới trong các kỳ điều hành tới. Đồng thời, cần theo dõi mức độ lan tỏa của việc giảm giá nhiên liệu này vào giá cước vận tải nội địa."
+      ],
+      "terms": [
+        {
+          "term": "biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và tổng doanh thu, phản ánh khả năng sinh lời từ hoạt động sản xuất cốt lõi trước khi trừ chi phí vận hành.",
+          "context": "Chi phí năng lượng giảm giúp hạ giá vốn hàng bán, từ đó cải thiện trực tiếp chỉ số này cho các hãng vận tải.",
+          "quiz": {
+            "question": "Chỉ số biên lợi nhuận gộp phản ánh điều gì?",
+            "options": [
+              "Khả năng sinh lời từ hoạt động cốt lõi trước chi phí bán hàng và quản lý",
+              "Tỷ lệ nợ vay trên tổng tài sản của doanh nghiệp",
+              "Khả năng thanh toán các khoản nợ ngắn hạn",
+              "Tốc độ tăng trưởng doanh thu so với cùng kỳ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp đo lường phần trăm doanh thu còn lại sau khi trừ đi giá vốn hàng bán, chưa tính chi phí quản lý hay bán hàng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_c3d93fec09",
+      "title": "Doanh nghiệp bất động sản đối diện phép thử chi phí vốn năm 2027",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/doanh-nghiep-bat-dong-san-sap-doi-dien-phep-thu-lon-trong-nam-2027-188261203165447585.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/vinhomes-central-park-17962916526861768363279-0-33-450-753-crop-17962916599531160727312.jpg",
+      "category": "realestate",
+      "impact": "negative",
+      "publishedAt": "2026-12-04",
+      "summary": "Maybank Securities nhận định chi phí vốn sẽ là yếu tố then chốt đối với cả người mua nhà lẫn chủ đầu tư trong năm 2027.",
+      "highlights": [
+        "Thời điểm: Năm 2027",
+        "Đơn vị nhận định: Maybank Securities",
+        "Yếu tố then chốt: Chi phí vốn đối với người mua nhà và chủ đầu tư"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo báo cáo từ Maybank Securities, các doanh nghiệp hoạt động trong lĩnh vực địa ốc sẽ phải đối mặt với một \"phép thử\" lớn vào năm 2027. Trong đó, chi phí vốn được xác định là yếu tố then chốt chi phối hoạt động của cả chủ đầu tư lẫn người có nhu cầu mua nhà.",
+        "## Tác động thực tế",
+        "Áp lực từ chi phí huy động và vay mượn tăng cao có thể làm chậm tốc độ hấp thụ sản phẩm trên thị trường. Các chủ đầu tư có đòn bẩy tài chính cao và thiếu hụt dòng tiền mặt sẽ gặp nhiều khó khăn lớn trong việc duy trì triển khai dự án cũng như thực hiện nghĩa vụ trả nợ.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần theo dõi sát sao xu hướng lãi suất cho vay mua nhà và các giải pháp tái cơ cấu nợ của từng chủ đầu tư. Khả năng tiếp cận nguồn vốn tín dụng trong thời gian tới sẽ quyết định sự phân hóa mạnh mẽ giữa các nhà phát triển dự án."
+      ],
+      "terms": [
+        {
+          "term": "tỷ lệ hấp thụ",
+          "meaning": "Tốc độ tiêu thụ các sản phẩm bất động sản mới mở bán so với tổng nguồn cung trên thị trường trong một khoảng thời gian nhất định.",
+          "context": "Khi chi phí vốn đắt đỏ, chỉ số này thường suy giảm do người mua nhà thận trọng hơn trong việc sử dụng đòn bẩy tài chính.",
+          "quiz": {
+            "question": "Tỷ lệ hấp thụ trong ngành địa ốc đo lường điều gì?",
+            "options": [
+              "Tốc độ bán hàng và lượng sản phẩm được tiêu thụ so với nguồn cung",
+              "Tỷ lệ diện tích đất chưa giải phóng mặt bằng của dự án",
+              "Mức độ sử dụng vốn vay ngân hàng của chủ đầu tư",
+              "Tỷ suất sinh lời từ việc cho thuê căn hộ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tỷ lệ hấp thụ thể hiện sức mua thực tế thông qua số lượng sản phẩm giao dịch thành công trên tổng số sản phẩm tung ra thị trường."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_808b8deb68",
+      "title": "Maybank chọn cổ phiếu thép ưa thích cho năm 2027",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/don-dau-chu-ky-tang-truong-moi-nganh-thep-maybank-goi-ten-co-phieu-ua-thich-nhat-nam-2027-188261203145423961.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Maybank kỳ vọng nhu cầu nội địa và đầu tư hạ tầng dẫn dắt ngành thép năm 2027, đồng thời gọi tên doanh nghiệp có vị thế thuận lợi nhất.",
+      "highlights": [
+        "Động lực chính: Nhu cầu thép nội địa và đầu tư hạ tầng năm 2027",
+        "Xuất khẩu: Hoạt động xuất khẩu dần phục hồi",
+        "Đơn vị đánh giá: Maybank"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Maybank đưa ra kỳ vọng nhu cầu thép trong nước tiếp tục đóng vai trò là động lực tăng trưởng chính trong năm 2027, song song với quá trình phục hồi của hoạt động xuất khẩu. Một doanh nghiệp cụ thể đã được gọi tên là sở hữu vị thế thuận lợi nhất để đón đầu làn sóng đầu tư hạ tầng mới.",
+        "## Tác động thực tế",
+        "Thông tin này tạo hiệu ứng tâm lý tích cực đối với nhóm ngành vật liệu xây dựng, đặc biệt là các nhà sản xuất có quy mô lớn và năng lực cung ứng tốt cho các công trình trọng điểm quốc gia. Dòng tiền có xu hướng phân bổ kỳ vọng vào triển vọng kinh doanh trung hạn của những doanh nghiệp đầu ngành.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ giải ngân vốn đầu tư công thực tế cùng với biến động giá nguyên vật liệu đầu vào như quặng sắt và than cốc trên thị trường quốc tế. Các chỉ số về sản lượng tiêu thụ hàng tháng của các nhà sản xuất lớn cũng là thước đo quan trọng để kiểm chứng kỳ vọng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_1431a2c94b",
+      "title": "Ngân hàng lớn nhất Việt Nam chốt quyền trả cổ tức bằng cổ phiếu gần 18%",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/ngan-hang-lon-nhat-viet-nam-sap-tra-co-tuc-chot-quyen-vao-tuan-toi-188261203145735716.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/17745163782161488772508-1774516556746-17745165570061960880936-1776310635281-17763106356871518217030-1796284600591157405157-0-0-788-1260-crop-1796284604950459456765.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Ngân hàng lớn nhất Việt Nam chốt danh sách cổ đông ngày 9/12 để trả cổ tức bằng cổ phiếu tỷ lệ gần 18%, nâng vốn điều lệ lên hơn 91.700 tỷ đồng.",
+      "highlights": [
+        "Chốt quyền ngày 9/12 tới",
+        "Tỷ lệ trả cổ tức bằng cổ phiếu gần 18%",
+        "Vốn điều lệ dự kiến tăng lên hơn 91.700 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng lớn nhất Việt Nam sẽ tiến hành chốt danh sách cổ đông vào ngày 9/12 tới đây nhằm thực hiện việc trả cổ tức bằng cổ phiếu với tỷ lệ xấp xỉ 18%. Hoạt động phát hành này sẽ nâng quy mô vốn điều lệ của nhà băng lên mức hơn 91.700 tỷ đồng.",
+        "## Tác động thực tế",
+        "Việc gia tăng vốn điều lệ thông qua hình thức phát hành cổ phiếu thưởng giúp nhà băng củng cố bộ đệm vốn và nâng cao hệ số CAR, đồng thời tạo dư địa mở rộng quy mô tín dụng. Tuy nhiên, lượng cổ phiếu lưu hành lớn hơn có thể tạo áp lực pha loãng thị giá ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ hoàn tất thủ tục phân phối cổ phiếu tại các cơ quan quản lý và thời điểm lượng cổ phiếu mới chính thức về tài khoản giao dịch. Phản ứng giá của mã này trên bảng điện tử quanh mốc ngày chốt quyền cũng là một chỉ báo quan trọng về dòng tiền."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_18448af9e0",
+      "title": "M&A Việt Nam 10 tháng đầu năm đạt 2,16 tỷ USD: Dòng vốn nội dẫn dắt",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/thi-truong-ma-viet-nam-dong-von-noi-chiem-uu-the-188261203140504887.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796281380417-17962813816212114219294.jpg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Thị trường M&A Việt Nam ghi nhận 2,16 tỷ USD giá trị giao dịch công bố trong 10 tháng đầu năm 2026, với nhà đầu tư trong nước quay lại vị trí dẫn đầu.",
+      "highlights": [
+        "Giá trị giao dịch M&A công bố đạt 2,16 tỷ USD trong 10 tháng đầu năm 2026",
+        "Nhà đầu tư trong nước vươn lên chiếm vị trí dẫn đầu",
+        "Thay đổi cấu trúc dòng vốn và chiến lược doanh nghiệp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường mua bán và sáp nhập (M&A) tại Việt Nam trong 10 tháng đầu năm 2026 đã ghi nhận tổng giá trị giao dịch công bố đạt mức 2,16 tỷ USD. Điểm nhấn đáng chú ý là sự dịch chuyển khi nhà đầu tư trong nước chính thức quay trở lại vị trí dẫn đầu toàn thị trường.",
+        "## Tác động thực tế",
+        "Sự thống trị của dòng vốn nội phản ánh năng lực tài chính và tầm nhìn chiến lược ngày càng chủ động của các tập đoàn trong nước trong việc thâu tóm và tái cấu trúc tài sản. Điều này làm thay đổi cấu trúc dòng vốn tổng thể, giảm sự phụ thuộc vào nguồn lực ngoại biên và định hình lại các thương vụ lớn trong nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát các thương vụ tiếp theo trong giai đoạn cuối năm xem xu hướng dòng vốn nội có duy trì được đà áp đảo hay không. Những thay đổi trong chiến lược cấu trúc doanh nghiệp của các bên tham gia cũng sẽ tác động đáng kể đến bức tranh toàn cảnh."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_36b5c1f27f",
+      "title": "Trump Media nhận khoản vay 450 triệu USD từ các nhà tài trợ tiền mã hóa",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-04",
+      "summary": "Coinbase và Blockchain.com thông qua các công ty liên kết đã cho Trump Media vay tổng cộng 450 triệu USD để trả khoản nợ liên quan đến chiến lược Bitcoin.",
+      "highlights": [
+        "Tổng giá trị khoản vay đạt 450 triệu USD",
+        "Coinbase và Blockchain.com tham gia thông qua các công ty liên kết",
+        "Mục đích sử dụng để trả khoản nợ gắn liền với giao dịch bitcoin"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Các nhà tài trợ lớn trong lĩnh vực chính trị và tiền mã hóa gồm Coinbase và Blockchain.com đã quyết định cho Trump Media vay tổng số tiền 450 triệu USD thông qua các công ty liên kết. Khoản tài trợ này được huy động nhằm hỗ trợ công ty thanh toán nghĩa vụ nợ gắn liền với các khoản đặt cược vào bitcoin của họ.",
+        "## Tác động thực tế",
+        "Động thái giải ngân này trực tiếp giải tỏa áp lực thanh khoản ngắn hạn đối với bảng cân đối kế toán của Trump Media liên quan đến các khoản nợ crypto. Sự hậu thuẫn từ các cái tên lớn trong ngành tài sản số cũng cho thấy sự gắn kết chặt chẽ giữa các bên tài trợ chính trị và các doanh nghiệp công nghệ tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới quan sát cần theo dõi tiến độ hoàn trả các khoản nợ cũ của Trump Media bằng nguồn vốn mới này. Biến động giá của bitcoin cùng các điều kiện đi kèm của gói cho vay sẽ là yếu tố quyết định sức khỏe tài chính tương lai của doanh nghiệp."
+      ],
+      "terms": []
+    },
     {
       "id": "art_33374358cc",
       "title": "Cổ phiếu Vietnam Airlines giảm sàn, vốn hoá bốc hơi 5.000 tỷ đồng",
