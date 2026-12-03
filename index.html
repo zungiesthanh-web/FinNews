@@ -593,12 +593,19 @@
     }
     .match-board {
       display: grid;
-      grid-template-columns: 0.9fr 1.3fr;
-      gap: 12px;
+      grid-template-columns: 0.88fr 1.32fr;
+      gap: 10px;
+      align-items: stretch;
     }
-    .match-col { display: flex; flex-direction: column; gap: 10px; }
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      height: 100%;
+    }
     .match-tile {
       width: 100%;
+      flex: 1;
       text-align: left;
       padding: 12px 14px;
       border-radius: 14px;
@@ -606,12 +613,13 @@
       background: var(--surface);
       color: var(--text);
       font-size: 13.5px;
-      line-height: 1.45;
+      line-height: 1.5;
       cursor: pointer;
       transition: all 0.18s;
       min-height: 64px;
       display: flex;
       align-items: center;
+      word-break: break-word;
     }
     .match-tile.term-tile {
       font-weight: 800;
@@ -932,8 +940,8 @@
       .article-body-card { padding: 18px; }
       .article-body-card h1 { font-size: 19px; }
       .brand small { display: none; }
-      .match-board { grid-template-columns: 0.85fr 1.35fr; gap: 8px; }
-      .match-tile { padding: 10px; font-size: 12.5px; min-height: 58px; }
+      .match-board { grid-template-columns: 0.82fr 1.38fr; gap: 8px; }
+      .match-tile { padding: 10px 11px; font-size: 12.8px; line-height: 1.48; min-height: 58px; }
       .match-tile.term-tile { font-size: 13.5px; }
     }
   </style>
@@ -2074,6 +2082,22 @@
       `;
     }
 
+    function formatMatchMeaning(meaning, term) {
+      let text = String(meaning || '').trim().replace(/\s+/g, ' ');
+      const cleanTerm = String(term || '').trim();
+      if (cleanTerm.length >= 2) {
+        const escaped = cleanTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp(`(?<![A-Za-zÀ-ỹ0-9_])${escaped}(?![A-Za-zÀ-ỹ0-9_])`, 'gi');
+        text = text.replace(re, '[___]');
+      }
+      const maxLen = 175;
+      if (text.length <= maxLen) return text;
+      const cut = text.slice(0, maxLen);
+      const lastSpace = cut.lastIndexOf(' ');
+      const safeCut = (lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[,;:\-–—(]+$/, '').trim();
+      return safeCut + '…';
+    }
+
     // --- TERM MATCH MINI-GAME ---
     function initMatchGame() {
       const active = getActiveNotebookTerms();
@@ -2090,10 +2114,10 @@
       const selected = shuffledPool.slice(0, Math.min(5, shuffledPool.length));
 
       const leftItems = selected.map((t) => ({ key: t.key, label: t.term })).sort(() => Math.random() - 0.5);
-      const rightItems = selected.map((t) => {
-        const shortM = t.meaning.length > 105 ? t.meaning.slice(0, 102).trim() + '...' : t.meaning;
-        return { key: t.key, label: shortM };
-      }).sort(() => Math.random() - 0.5);
+      const rightItems = selected.map((t) => ({
+        key: t.key,
+        label: formatMatchMeaning(t.meaning, t.term)
+      })).sort(() => Math.random() - 0.5);
 
       state.matchGame = {
         pairs: selected,
@@ -2171,7 +2195,7 @@
                   <button class="match-tile term-tile ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''} ${isWrong ? 'wrong' : ''}"
                           ${isMatched ? 'disabled' : ''}
                           onclick="selectMatchTile('left', '${jsStr(item.key)}')">
-                    ${isMatched ? '✓ ' : ''}*${escapeHtml(item.label)}
+                    ${isMatched ? '✓ ' : ''}${escapeHtml(item.label)}
                   </button>
                 `;
               }).join('')}

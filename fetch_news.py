@@ -35,6 +35,7 @@ RETENTION_DAYS = 7
 
 # Danh sách từ phổ thông bị loại trừ khỏi Sổ tay Thuật ngữ
 BANNED_BASIC_TERMS = {
+    # Tiếng Việt phổ thông
     "cổ phiếu", "trái phiếu", "lợi nhuận", "doanh thu", "lãi suất", "lạm phát",
     "ngân hàng", "bất động sản", "tỷ giá", "chứng khoán", "đầu tư", "thị trường",
     "kinh tế", "tín dụng", "thanh khoản", "xuất khẩu", "nhập khẩu", "vốn hóa",
@@ -42,7 +43,20 @@ BANNED_BASIC_TERMS = {
     "giá vàng", "giá dầu", "chính phủ", "thuế", "gdp", "cpi", "fed", "nhnn",
     "tăng trưởng", "suy thoái", "khối ngoại", "sàn chứng khoán", "chỉ số",
     "vốn điều lệ", "tài sản", "nguồn cung", "nhu cầu", "dòng tiền", "chi phí",
-    "rủi ro", "lãi vay", "huy động vốn", "tài chính", "kinh doanh"
+    "rủi ro", "lãi vay", "huy động vốn", "tài chính", "kinh doanh",
+    # Tiếng Anh phổ thông (lọc nguồn CNBC / quốc tế)
+    "growth", "exports", "export", "imports", "import", "inflation",
+    "stocks", "stock", "bonds", "bond", "revenue", "profit", "profits",
+    "interest rate", "interest rates", "bank", "banks", "banking",
+    "real estate", "exchange rate", "investment", "investor", "investors",
+    "market", "markets", "economy", "economic", "credit", "liquidity",
+    "dividend", "dividends", "debt", "gold", "oil", "tax", "taxes",
+    "recession", "tariff", "tariffs", "trade", "shares", "share",
+    "earnings", "price", "prices", "supply", "demand", "cash flow",
+    "risk", "loan", "loans", "finance", "financial", "business",
+    "company", "companies", "central bank", "federal reserve",
+    "treasury", "currency", "dollar", "usd", "vnd", "gdp growth",
+    "rate cut", "rate hike"
 }
 
 
@@ -286,14 +300,18 @@ Trả về DUY NHẤT một đối tượng JSON:
 
 
 def filter_terms_postprocess(terms: list) -> list:
-    """Lọc hậu kỳ để loại bỏ chắc chắn các từ quá phổ thông hoặc rỗng."""
+    """Lọc hậu kỳ để loại bỏ từ quá phổ thông, cụm diễn giải quá dài hoặc rỗng."""
     cleaned = []
     seen = set()
     for t in (terms or []):
         if not isinstance(t, dict):
             continue
         term_name = (t.get("term") or "").strip()
-        if not term_name or len(term_name) < 2:
+        meaning = (t.get("meaning") or "").strip()
+        if not term_name or len(term_name) < 2 or not meaning:
+            continue
+        # Loại bỏ các cụm diễn giải quá dài (> 6 từ hoặc > 45 ký tự) không phải tên thuật ngữ chuẩn
+        if len(term_name.split()) > 6 or len(term_name) > 45:
             continue
         key = term_name.lower()
         if key in BANNED_BASIC_TERMS or key in seen:
@@ -321,7 +339,9 @@ NHIỆM VỤ — VIẾT BRIEFING THỰC CHIẾN (đọc nhanh 30-45 giây, trung
    - "## Điểm cần theo dõi tiếp": 1 đoạn ngắn (2-3 câu) chỉ ra biến số hoặc mốc sự kiện tiếp theo nhà đầu tư cần canh.
 4. TRÍCH XUẤT THUẬT NGỮ CHUYÊN SÂU (từ 0 đến tối đa 3 từ/bài):
    - CHỈ chọn thuật ngữ kỹ thuật/chuyên ngành thực sự đáng học (ví dụ: NIM, CASA, WACC, Core PCE, DXY, OMO, Call Margin, Force Sell, EBITDA, P/E, P/B, tỷ lệ bao phủ nợ xấu, ân hạn nợ gốc, tỷ lệ hấp thụ, biên lợi nhuận gộp, đường cong lợi suất, lãi suất liên ngân hàng, trái phiếu chuyển đổi...).
-   - CẤM TUYỆT ĐỐI các từ phổ thông ai cũng biết: cổ phiếu, trái phiếu, lợi nhuận, doanh thu, lãi suất, lạm phát, ngân hàng, bất động sản, tỷ giá, chứng khoán, đầu tư, thị trường, kinh tế, tín dụng, thanh khoản, xuất khẩu, nhập khẩu, vốn hóa, cổ tức, nhà đầu tư, doanh nghiệp, GDP, CPI, Fed, NHNN.
+   - CẤM TUYỆT ĐỐI các từ phổ thông cả tiếng Việt lẫn tiếng Anh: cổ phiếu, trái phiếu, lợi nhuận, doanh thu, lãi suất, lạm phát, ngân hàng, bất động sản, tỷ giá, chứng khoán, đầu tư, thị trường, kinh tế, tín dụng, thanh khoản, xuất khẩu, nhập khẩu, vốn hóa, cổ tức, nhà đầu tư, doanh nghiệp, GDP, CPI, Fed, NHNN, growth, exports, imports, inflation, stocks, bonds, revenue, profit, market, economy, tariff, trade, earnings, debt.
+   - Tên thuật ngữ ("term") PHẢI ngắn gọn (tối đa 5 từ, dùng đúng thuật ngữ chuẩn như "Bid-Ask Spread", "NIM", "OMO"; KHÔNG viết cụm diễn giải dài kiểu "chênh lệch giữa giá mua và bán").
+   - Phần "meaning" giải thích rõ bản chất và hạn chế lặp lại nguyên văn tên thuật ngữ để dùng tốt cho trò chơi Ghép cặp.
    - Nếu bài báo thuần tin tức và KHÔNG có thuật ngữ chuyên sâu nào, hãy trả về mảng "terms": [] (KHÔNG cố nhặt từ dễ cho đủ số lượng).
    - Mỗi thuật ngữ được chọn PHẢI xuất hiện chính xác trong "paragraphs", không chọn 2 từ lồng nhau.
 
