@@ -908,6 +908,159 @@
     }
     .glossary-backdrop { display: none; }
 
+    /* Weekly Intelligence View */
+    .topic-pill.weekly-pill {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .topic-pill.weekly-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .weekly-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+    .weekly-header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .week-select {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      outline: none;
+      max-width: 100%;
+    }
+    .week-select:focus { border-color: var(--accent); }
+    .macro-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 10px;
+    }
+    .macro-pill-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .macro-pill-card small {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .macro-pill-card strong {
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .macro-pill-delta {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .weekly-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+    }
+    .weekly-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .weekly-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .weekly-card h2 { font-size: 17.5px; line-height: 1.4; color: var(--text); }
+    .weekly-subtitle { font-size: 13px; font-weight: 600; color: var(--accent); line-height: 1.45; }
+    .weekly-exec { font-size: 13.5px; color: var(--text-muted); flex: 1; }
+    .tag-pillar {
+      background: var(--accent);
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-block;
+    }
+    .tag-conf {
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    .metric-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+    }
+    .metric-card .m-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 3px; }
+    .metric-card .m-val { font-size: 16px; font-weight: 800; color: var(--text); }
+    .metric-card .m-chg { font-size: 12px; font-weight: 700; color: var(--accent); margin-top: 2px; }
+    .metric-card .m-note { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+    .sources-details {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+    .sources-details summary {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .sources-list {
+      list-style: none;
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .sources-list li {
+      font-size: 12.8px;
+      color: var(--text-muted);
+    }
+    .sources-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .sources-list a:hover { text-decoration: underline; }
+
     /* Mobile Responsive */
     @media (max-width: 860px) {
       .glossary-backdrop {
@@ -1145,6 +1298,7 @@
       { id: 'stocks', label: 'Chứng khoán', icon: '📈' },
       { id: 'realestate', label: 'Bất động sản', icon: '🏡' },
       { id: 'macro', label: 'Vĩ mô Thế giới', icon: '🌍' },
+      { id: 'weekly', label: 'Báo cáo tuần', icon: '📊', isWeekly: true },
       { id: 'notebook', label: 'Sổ tay Thuật ngữ', icon: '📒', isNotebook: true }
     ];
 
@@ -1229,6 +1383,10 @@
     const state = {
       updatedAt: '',
       articles: [],
+      weeklyUpdatedAt: '',
+      weeklyData: [],
+      selectedWeekId: null,
+      selectedWeeklyReportId: null,
       customArticles: JSON.parse(localStorage.getItem(STORAGE_KEYS.customArticles) || '[]'),
       masteredTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.mastered) || '{}'),
       dismissedTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.dismissed) || '{}'),
@@ -1339,6 +1497,22 @@
               category: art.category
             };
           }
+        });
+      });
+      (state.weeklyData || []).forEach((wk) => {
+        (wk.reports || []).forEach((rep) => {
+          (rep.terms || []).forEach((t) => {
+            if (!t || !t.term) return;
+            const key = t.term.trim().toLowerCase();
+            if (!state.savedTermsBank[key]) {
+              state.savedTermsBank[key] = {
+                ...t,
+                key,
+                fromArticle: `[Báo cáo tuần] ${rep.title}`,
+                category: rep.category || 'macro'
+              };
+            }
+          });
         });
       });
       localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
@@ -1563,6 +1737,20 @@
     // ==========================================
     // AI CHAT DRAWER (IN READER & NOTEBOOK)
     // ==========================================
+    function getSelectedWeeklyContext() {
+      if (!state.selectedWeeklyReportId) return null;
+      for (const wk of (state.weeklyData || [])) {
+        if (state.selectedWeekId && wk.weekId !== state.selectedWeekId) continue;
+        const rep = (wk.reports || []).find((r) => r.id === state.selectedWeeklyReportId);
+        if (rep) return { week: wk, report: rep };
+      }
+      for (const wk of (state.weeklyData || [])) {
+        const rep = (wk.reports || []).find((r) => r.id === state.selectedWeeklyReportId);
+        if (rep) return { week: wk, report: rep };
+      }
+      return null;
+    }
+
     function getAiContextInfo() {
       if (state.selectedArticleId) {
         const art = getAllArticlesRaw().find((a) => a.id === state.selectedArticleId);
@@ -1572,6 +1760,28 @@
             mode: 'article',
             label: `Theo bài: ${art.title}`,
             article: art
+          };
+        }
+      }
+      if (state.selectedWeeklyReportId) {
+        const found = getSelectedWeeklyContext();
+        if (found) {
+          const rep = found.report;
+          return {
+            key: 'wk_' + rep.id,
+            mode: 'article',
+            label: `Báo cáo tuần: ${rep.title}`,
+            article: {
+              id: rep.id,
+              title: rep.title,
+              source: `FinMacro Weekly · ${rep.pillarLabel || 'Phân tích tuần'}`,
+              summary: rep.executiveSummary || '',
+              highlights: rep.verifiedFacts || [],
+              paragraphs: rep.paragraphs || [],
+              category: rep.category || 'macro',
+              terms: rep.terms
+            },
+            rawReport: rep
           };
         }
       }
@@ -1587,10 +1797,12 @@
       const fab = document.getElementById('aiFab');
       const fabLabel = document.getElementById('aiFabLabel');
       if (!fab) return;
-      const shouldShow = !!state.selectedArticleId || state.activeView === 'notebook';
+      const shouldShow = !!state.selectedArticleId || !!state.selectedWeeklyReportId || state.activeView === 'notebook';
       fab.classList.toggle('visible', shouldShow);
       if (fabLabel) {
-        fabLabel.textContent = state.selectedArticleId ? 'Hỏi AI về bài này' : 'Hỏi AI thuật ngữ';
+        if (state.selectedWeeklyReportId) fabLabel.textContent = 'Hỏi AI về báo cáo này';
+        else if (state.selectedArticleId) fabLabel.textContent = 'Hỏi AI về bài này';
+        else fabLabel.textContent = 'Hỏi AI thuật ngữ';
       }
     }
 
@@ -1743,7 +1955,7 @@
 
       state.pendingSaveContext = {
         contextText: botMsg.text,
-        article: ctx.article
+        article: ctx.rawReport || ctx.article
       };
 
       const nameInput = document.getElementById('aiSaveTermName');
@@ -1826,12 +2038,16 @@
     // ==========================================
     function renderMenu() {
       const activeTermsCount = getActiveNotebookTerms().length;
+      const latestWeeklyCount = (state.weeklyData[0] && state.weeklyData[0].reports) ? state.weeklyData[0].reports.length : 0;
       const container = document.getElementById('topicMenu');
       container.innerHTML = CATEGORIES.map((c) => {
-        const isActive = !state.selectedArticleId && state.activeView === c.id;
-        const badge = c.isNotebook ? `<span class="badge-count">${activeTermsCount}</span>` : '';
+        const isActive = !state.selectedArticleId && !state.selectedWeeklyReportId && state.activeView === c.id;
+        let badge = '';
+        if (c.isNotebook) badge = `<span class="badge-count">${activeTermsCount}</span>`;
+        else if (c.isWeekly && latestWeeklyCount > 0) badge = `<span class="badge-count">${latestWeeklyCount}</span>`;
+        const extraClass = c.isNotebook ? 'notebook-pill' : (c.isWeekly ? 'weekly-pill' : '');
         return `
-          <button class="topic-pill ${c.isNotebook ? 'notebook-pill' : ''} ${isActive ? 'active' : ''}"
+          <button class="topic-pill ${extraClass} ${isActive ? 'active' : ''}"
                   onclick="setView('${c.id}')">
             <span>${c.icon}</span>
             <span>${c.label}</span>
@@ -1844,7 +2060,11 @@
     function setView(viewId) {
       state.activeView = viewId;
       state.selectedArticleId = null;
+      state.selectedWeeklyReportId = null;
       if (state.aiDrawerOpen) closeAiDrawer();
+      if (viewId === 'weekly' && !state.selectedWeekId && state.weeklyData.length) {
+        state.selectedWeekId = state.weeklyData[0].weekId;
+      }
       if (viewId === 'notebook') {
         state.flipOrder = getActiveNotebookTerms().map((t) => t.key);
         state.flipIndex = 0;
@@ -1857,6 +2077,7 @@
 
     function openArticle(articleId) {
       state.selectedArticleId = articleId;
+      state.selectedWeeklyReportId = null;
       if (state.aiDrawerOpen) closeAiDrawer();
       const art = getAllArticlesRaw().find((a) => a.id === articleId);
       const visibleTermsCount = ((art && art.terms) || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase())).length;
@@ -2762,11 +2983,261 @@
       openArticle(newArt.id);
     }
 
+    // ==========================================
+    // WEEKLY INTELLIGENCE VIEW & READER
+    // ==========================================
+    function selectWeeklyArchive(weekId) {
+      state.selectedWeekId = weekId;
+      state.selectedWeeklyReportId = null;
+      render();
+    }
+
+    function openWeeklyReport(weekId, reportId) {
+      state.selectedWeekId = weekId;
+      state.selectedWeeklyReportId = reportId;
+      state.selectedArticleId = null;
+      if (state.aiDrawerOpen) closeAiDrawer();
+      const found = getSelectedWeeklyContext();
+      const visibleTermsCount = ((found && found.report && found.report.terms) || [])
+        .filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase())).length;
+      state.glossaryOpen = window.innerWidth > 860 && visibleTermsCount > 0;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderWeekly() {
+      if (!state.weeklyData || !state.weeklyData.length) {
+        document.getElementById('appMain').innerHTML = `
+          <div class="empty-state">
+            <h3 style="margin-bottom:8px;">📊 Chưa có kỳ Báo cáo Tuần nào được xuất bản</h3>
+            <p style="max-width:520px;margin:0 auto 10px;font-size:13.5px;">
+              Weekly Intelligence Agent tự động chạy mỗi <strong>tối Chủ nhật (21:37 giờ VN)</strong> để kịp xuất bản 3–4 báo cáo phân tích chuyên sâu trước 06:00 sáng Thứ Hai.
+            </p>
+            <p style="font-size:12.5px;">
+              Bạn có thể vào GitHub → tab <strong>Actions → Weekly Financial Intelligence Report → Run workflow</strong> để chạy thử kỳ đầu tiên ngay lập tức.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      if (!state.selectedWeekId || !state.weeklyData.some((w) => w.weekId === state.selectedWeekId)) {
+        state.selectedWeekId = state.weeklyData[0].weekId;
+      }
+      const curWeek = state.weeklyData.find((w) => w.weekId === state.selectedWeekId) || state.weeklyData[0];
+      const reports = curWeek.reports || [];
+      const macroSnapshot = curWeek.macroSnapshot || [];
+
+      const weekOptions = state.weeklyData.map((w) => `
+        <option value="${escapeHtml(w.weekId)}" ${w.weekId === curWeek.weekId ? 'selected' : ''}>
+          ${escapeHtml(w.label)} (${(w.reports || []).length} báo cáo)
+        </option>
+      `).join('');
+
+      const macroHtml = macroSnapshot.length ? `
+        <div class="macro-strip">
+          ${macroSnapshot.map((m) => `
+            <div class="macro-pill-card">
+              <small>${escapeHtml(m.label)}</small>
+              <strong>${escapeHtml(m.value)}</strong>
+              <span class="macro-pill-delta">${escapeHtml(m.changeWeek || '')}</span>
+              <small>FRED · ${escapeHtml(m.asOf || '')}</small>
+            </div>
+          `).join('')}
+        </div>
+      ` : '';
+
+      const cardsHtml = reports.length ? `
+        <div class="weekly-grid">
+          ${reports.map((rep) => {
+            const activeRepTerms = (rep.terms || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
+            const rightChip = activeRepTerms.length > 0
+              ? `<span class="term-count-chip">* ${activeRepTerms.length} thuật ngữ</span>`
+              : `<span class="brief-chip">Phân tích tuần</span>`;
+            return `
+              <article class="weekly-card" onclick="openWeeklyReport('${jsStr(curWeek.weekId)}', '${jsStr(rep.id)}')">
+                <div class="card-meta">
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+                    <span class="tag-pillar">${escapeHtml(rep.pillarLabel || 'Phân tích tuần')}</span>
+                    ${getImpactBadge(rep.impact)}
+                  </div>
+                  <span class="tag-conf">Độ tin cậy: ${escapeHtml(rep.confidence || 'Trung bình')}</span>
+                </div>
+                <h2>${escapeHtml(rep.title)}</h2>
+                ${rep.subtitle ? `<div class="weekly-subtitle">${escapeHtml(rep.subtitle)}</div>` : ''}
+                <p class="weekly-exec">${escapeHtml(rep.executiveSummary || '')}</p>
+                <div class="card-footer">
+                  <span>${estimateReadMinutes(rep.paragraphs)} phút đọc · ${(rep.verifiedFacts || []).length} dữ kiện kiểm chứng</span>
+                  ${rightChip}
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      ` : `<div class="empty-state">Kỳ này chưa có báo cáo nào.</div>`;
+
+      document.getElementById('appMain').innerHTML = `
+        <div class="weekly-header">
+          <div class="weekly-header-top">
+            <div>
+              <h2 style="font-size:19px;">📊 Weekly Intelligence Reports</h2>
+              <p style="font-size:12.8px;color:var(--text-muted);">
+                Xuất bản: <strong>${escapeHtml(curWeek.generatedAt || curWeek.publishedAt || '')}</strong> ·
+                Lưu trữ <strong>${state.weeklyData.length}</strong> kỳ báo cáo để tra cứu & đối chiếu
+              </p>
+            </div>
+            <div>
+              <select class="week-select" onchange="selectWeeklyArchive(this.value)">
+                ${weekOptions}
+              </select>
+            </div>
+          </div>
+          ${macroHtml}
+        </div>
+        ${cardsHtml}
+      `;
+    }
+
+    function renderWeeklyReader() {
+      const found = getSelectedWeeklyContext();
+      if (!found) return setView('weekly');
+      const { week, report: rep } = found;
+      const terms = rep.terms || [];
+      const activeTermsInRep = terms.filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
+      const highlightedKeys = new Set();
+
+      const bodyParagraphs = (rep.paragraphs || []).map((p) => {
+        if (p.startsWith('## ')) {
+          return `<h3>${escapeHtml(p.slice(3))}</h3>`;
+        }
+        return `<p>${highlightTermsInText(p, terms, highlightedKeys)}</p>`;
+      }).join('');
+
+      const metricsHtml = (rep.keyMetrics && rep.keyMetrics.length) ? `
+        <div class="metrics-grid">
+          ${rep.keyMetrics.map((m) => `
+            <div class="metric-card">
+              <div class="m-label">${escapeHtml(m.label)}</div>
+              <div class="m-val">${escapeHtml(m.value)}</div>
+              ${m.change ? `<div class="m-chg">${escapeHtml(m.change)}</div>` : ''}
+              ${m.note ? `<div class="m-note">${escapeHtml(m.note)}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      ` : '';
+
+      const factsHtml = (rep.verifiedFacts && rep.verifiedFacts.length) ? `
+        <div class="highlights-box">
+          <h4>🔎 Hồ sơ Dữ kiện đã kiểm chứng</h4>
+          <ul>${rep.verifiedFacts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}</ul>
+        </div>
+      ` : '';
+
+      const sourcesHtml = (rep.sources && rep.sources.length) ? `
+        <details class="sources-details">
+          <summary>📚 Nguồn tham chiếu đã đối chiếu (${rep.sources.length} nguồn)</summary>
+          <ul class="sources-list">
+            ${rep.sources.map((s) => `
+              <li>
+                <strong>${escapeHtml(s.name || 'Nguồn')}:</strong>
+                ${s.url
+                  ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.title || s.url)}</a>`
+                  : escapeHtml(s.title || '')}
+              </li>
+            `).join('')}
+          </ul>
+        </details>
+      ` : '';
+
+      const glossaryCards = terms.length
+        ? terms.map((t) => {
+            const key = t.term.trim().toLowerCase();
+            const bankTerm = state.savedTermsBank[key] || t;
+            const isMastered = !!state.masteredTerms[key];
+            const isDismissed = !!state.dismissedTerms[key];
+            const safeId = 'gloss-' + key.replace(/[^a-z0-9]/gi, '_');
+
+            let actionHtml = '';
+            if (isMastered) {
+              actionHtml = `<span class="tag tag-pos">✓ Đã thuộc</span>`;
+            } else if (isDismissed) {
+              actionHtml = `<button class="btn-icon" onclick="restoreTerm('${jsStr(key)}')">↺ Hiện lại</button>`;
+            } else {
+              actionHtml = `
+                <div class="glossary-actions">
+                  <label class="check-label">
+                    <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(key)}', this)" />
+                    Đã hiểu
+                  </label>
+                  <button class="btn-icon danger" title="Bỏ qua từ này (ẩn highlight)" onclick="dismissTerm('${jsStr(key)}')">✕</button>
+                </div>
+              `;
+            }
+
+            return `
+              <div class="glossary-item" id="${safeId}">
+                <div class="glossary-item-head">
+                  <span class="glossary-term-title">*${escapeHtml(bankTerm.term)}</span>
+                  ${actionHtml}
+                </div>
+                <p><strong>Ý nghĩa:</strong> ${escapeHtml(bankTerm.meaning)}</p>
+                ${bankTerm.context ? `<div class="glossary-context"><strong>Trong báo cáo này:</strong> ${escapeHtml(bankTerm.context)}</div>` : ''}
+              </div>
+            `;
+          }).join('')
+        : `<p style="font-size:13px;color:var(--text-muted);">Báo cáo này chưa có thuật ngữ gắn sẵn. Bạn có thể bấm nút <strong>🤖 Hỏi AI</strong> góc dưới để hỏi và lưu bất kỳ khái niệm nào vào Sổ tay.</p>`;
+
+      document.getElementById('appMain').innerHTML = `
+        <div class="reader-toolbar">
+          <button class="btn" onclick="setView('weekly')">← Quay lại Báo cáo tuần</button>
+          <div class="reader-toolbar-right">
+            ${terms.length ? `
+              <button class="btn btn-primary" onclick="toggleGlossaryPanel()">
+                ${state.glossaryOpen ? 'Thu gọn chú thích →' : `📖 Chú thích (${activeTermsInRep.length}/${terms.length})`}
+              </button>
+            ` : ''}
+          </div>
+        </div>
+
+        <div class="reader-layout ${state.glossaryOpen ? '' : 'glossary-collapsed'}">
+          <article class="article-body-card">
+            <div class="card-meta" style="margin-bottom:8px;flex-wrap:wrap;">
+              <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+                <span class="tag-pillar">${escapeHtml(rep.pillarLabel || 'Phân tích tuần')}</span>
+                ${getImpactBadge(rep.impact)}
+                <span class="tag-conf">Độ tin cậy: ${escapeHtml(rep.confidence || 'Trung bình')}</span>
+              </div>
+              <span>${escapeHtml(week.label)} · ${estimateReadMinutes(rep.paragraphs)} phút đọc</span>
+            </div>
+            <h1>${escapeHtml(rep.title)}</h1>
+            ${rep.subtitle ? `<p style="font-size:14.5px;font-weight:600;color:var(--accent);margin-bottom:14px;">${escapeHtml(rep.subtitle)}</p>` : ''}
+            ${metricsHtml}
+            ${factsHtml}
+            <div class="article-content">${bodyParagraphs}</div>
+            ${sourcesHtml}
+          </article>
+
+          <div class="glossary-backdrop" onclick="toggleGlossaryPanel()"></div>
+          <aside class="glossary-panel">
+            <div class="glossary-panel-header">
+              <strong>📘 Thuật ngữ báo cáo (${terms.length})</strong>
+              <button class="btn btn-sm" onclick="toggleGlossaryPanel()">Đóng ✕</button>
+            </div>
+            ${glossaryCards}
+          </aside>
+        </div>
+      `;
+    }
+
     function render() {
       renderMenu();
       updateAiFabVisibility();
       if (state.selectedArticleId) {
         renderReader();
+      } else if (state.selectedWeeklyReportId) {
+        renderWeeklyReader();
+      } else if (state.activeView === 'weekly') {
+        renderWeekly();
       } else if (state.activeView === 'notebook') {
         renderNotebook();
       } else {
@@ -2780,10 +3251,25 @@
         btn.disabled = true;
         btn.textContent = '⏳';
       }
-      await Promise.all([loadAiConfig(), loadNewsData()]);
+      await Promise.all([loadAiConfig(), loadWeeklyData(), loadNewsData()]);
       if (btn) {
         btn.disabled = false;
         btn.textContent = '🔄';
+      }
+    }
+
+    async function loadWeeklyData() {
+      try {
+        const resp = await fetch('./weekly.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!resp.ok) return;
+        const data = await resp.json();
+        state.weeklyUpdatedAt = data.updatedAt || '';
+        state.weeklyData = Array.isArray(data.weeks) ? data.weeks : [];
+        if (!state.selectedWeekId && state.weeklyData.length) {
+          state.selectedWeekId = state.weeklyData[0].weekId;
+        }
+      } catch (_) {
+        state.weeklyData = [];
       }
     }
 
@@ -2809,8 +3295,7 @@
     }
 
     initTheme();
-    loadAiConfig();
-    loadNewsData();
+    Promise.all([loadAiConfig(), loadWeeklyData()]).then(() => loadNewsData());
   </script>
 </body>
 </html>

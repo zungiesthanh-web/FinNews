@@ -1,4 +1,4 @@
-const CACHE_NAME = 'finmacro-pwa-v8';
+const CACHE_NAME = 'finmacro-pwa-v9';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -31,7 +31,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== location.origin) return;
 
   // Network-first cho news.json, ai-config.json và giao diện HTML để luôn nhận bản mới nhất
-  const isDynamic = url.pathname.endsWith('news.json') || url.pathname.endsWith('ai-config.json');
+  const isDynamic = url.pathname.endsWith('news.json') || url.pathname.endsWith('weekly.json') || url.pathname.endsWith('ai-config.json');
   const isHtml = event.request.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html');
 
   if (isDynamic || isHtml) {
