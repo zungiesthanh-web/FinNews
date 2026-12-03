@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-03 14:17 ICT",
+  "updatedAt": "2026-12-03 18:17 ICT",
   "articles": [
+    {
+      "id": "art_7fff01a185",
+      "title": "Cổ phiếu bất động sản rung lắc mạnh",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/co-phieu-bat-dong-san-rung-lac-man-5151979.html",
+      "image": "",
+      "category": "realestate",
+      "impact": "negative",
+      "publishedAt": "2026-12-03",
+      "summary": "Nhóm cổ phiếu bất động sản chứng kiến biến động mạnh khi mã của Vinhomes có thời điểm nằm sàn, kéo theo nhiều mã khác giảm giá và làm chỉ số chung sụt giảm sâu.",
+      "highlights": [
+        "Mã chứng khoán của Vinhomes có lúc nằm sàn",
+        "Hàng loạt cổ phiếu bất động sản khác giảm giá",
+        "Kéo chỉ số VN-Index giảm 20 điểm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường ghi nhận áp lực bán tháo mạnh tại nhóm cổ phiếu ngành bất động sản. Cụ thể, mã chứng khoán của Vinhomes có lúc đã rơi xuống giá sàn, kết hợp cùng đà giảm của hàng loạt cổ phiếu cùng ngành khác đã trực tiếp kéo chỉ số VN-Index sụt giảm mạnh 20 điểm.",
+        "## Tác động thực tế",
+        "Nhịp rung lắc và tình trạng nằm sàn của các cổ phiếu trụ cột như Vinhomes tạo hiệu ứng lan truyền tiêu cực sang tâm lý chung của toàn bộ nhóm ngành bất động sản. Điều này làm suy yếu lực cầu ngắn hạn và trực tiếp đè nặng lên định giá của các doanh nghiệp phát triển quỹ đất.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát diễn biến giao dịch khối ngoại và lực cầu bắt đáy tại các vùng hỗ trợ kỹ thuật của nhóm bất động sản. Liệu áp lực giải chấp có xuất hiện thêm ở các phiên tới hay không là yếu tố quyết định đà hồi phục."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty chứng khoán tự động bán giải chấp tài sản ký quỹ của nhà đầu tư khi tỷ lệ đòn bẩy vượt ngưỡng an toàn.",
+          "context": "Áp lực bán tháo và hiện tượng nằm sàn ở nhóm bất động sản có thể kích hoạt làn sóng bán giải chấp tài khoản.",
+          "quiz": {
+            "question": "Bản chất của Force Sell trong giao dịch chứng khoán là gì?",
+            "options": [
+              "Công ty chứng khoán chủ động bán tài sản ký quỹ của khách hàng khi vi phạm tỷ lệ an toàn",
+              "Nhà đầu tư chủ động bán toàn bộ danh mục để chốt lời",
+              "Ngân hàng nhà nước thu hồi lượng tiền bơm ra",
+              "Khối ngoại rút vốn mạnh khỏi các quỹ ETF"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell xảy ra khi tài khoản margin vi phạm tỷ lệ ký quỹ duy trì, buộc công ty chứng khoán phải bán bớt cổ phiếu để thu hồi vốn vay."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_96618acb1d",
+      "title": "Thị trường ảm đạm, một cổ phiếu ngân hàng tăng 7 phiên liên tiếp",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/thi-trem-am-dam-mot-co-phieu-ngan-hang-tang-7-phien-lien-tiep-1882612031623088.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-03",
+      "summary": "Thị trường chung chìm trong sắc đỏ khi VN-Index mất 20 điểm và lùi về dưới 1.650 điểm do áp lực bán diện rộng, nhưng mã KLB của KienlongBank vẫn ngược dòng tăng 7 phiên liên tiếp.",
+      "highlights": [
+        "VN-Index mất 20 điểm, lùi xuống dưới mốc 1.650 điểm",
+        "Áp lực bán lan rộng ở nhóm cổ phiếu vốn hóa lớn",
+        "Cổ phiếu KLB của KienlongBank tăng phiên thứ 7 liên tiếp đi ngược thị trường"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong bối cảnh thị trường chứng khoán ngày 3/12 giao dịch ảm đạm do áp lực bán lan rộng ở nhóm vốn hóa lớn, chỉ số VN-Index đã mất 20 điểm và lùi xuống dưới mốc 1.650 điểm. Trái ngược hoàn toàn với xu thế chung, cổ phiếu KLB của KienlongBank vẫn duy trì đà tăng ấn tượng, ghi nhận phiên đi ngược thị trường thứ 7 liên tiếp.",
+        "## Tác động thực tế",
+        "Sự phân hóa mạnh mẽ cho thấy dòng tiền nội đang tỏ ra cực kỳ thận trọng và có xu hướng rút khỏi các nhóm ngành chịu áp lực chung. Việc một vài mã riêng lẻ như KLB đi ngược dòng chủ yếu đến từ cung cầu đặc thù của cổ phiếu đó chứ chưa đủ lực để tạo động lực lan tỏa cho toàn bộ nhóm ngân hàng vốn đang chịu ảnh hưởng từ VN-Index.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát xem mốc 1.650 điểm của VN-Index có được giữ vững trong các phiên tới hay không. Đồng thời, cần theo dõi khối lượng giao dịch tại các cổ phiếu đi ngược dòng để đánh giá đây là dòng tiền đầu cơ ngắn hạn hay xu hướng tích lũy bền vững."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c0eaf98176",
+      "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/nhnn-bat-ngo-bom-hon-152000-ty-dong-chung-khoan-viet-nam-sap-don-song-tien-188261203151046793.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796285425608-1796285426068775619238.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-03",
+      "summary": "Ngân hàng Nhà nước bất ngờ bơm ròng hơn 152.000 tỷ đồng vào hệ thống qua sáu phiên, đảo chiều sau nhiều tháng hút ròng nhằm hỗ trợ thanh khoản và hạ áp lực lãi suất.",
+      "highlights": [
+        "NHNN bơm ròng hơn 152.000 tỷ đồng vào hệ thống ngân hàng",
+        "Thời gian thực hiện chỉ trong sáu phiên giao dịch",
+        "Tác động kỳ vọng hỗ trợ thanh khoản, giảm áp lực lãi suất và rõ nét hơn trong quý I/2027"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau khoảng thời gian dài chủ yếu hút ròng thanh khoản, Ngân hàng Nhà nước (NHNN) đã tạo bước chuyển lớn khi bơm ròng hơn 152.000 tỷ đồng vào hệ thống ngân hàng chỉ trong sáu phiên gần nhất. Động thái này đánh dấu sự đảo chiều chính sách điều tiết ngắn hạn trên thị trường tiền tệ.",
+        "## Tác động thực tế",
+        "Động thái bơm lượng tiền lớn giúp xoa dịu ngay lập tức áp lực thanh khoản của hệ thống, qua đó kiềm chế đà tăng của lãi suất liên ngân hàng. Về trung hạn, lượng thanh khoản dồi dào này được kỳ vọng sẽ lan tỏa sang các kênh tài sản khác, tạo nền tảng hỗ trợ cho thị trường chứng khoán với hiệu ứng có thể biểu hiện rõ nét hơn trong quý I/2027.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát sao động thái tiếp theo của cơ quan điều hành trên kênh thị trường mở trong các tuần tới để xác định đây là nghiệp vụ hỗ trợ thanh khoản vụ mùa hay xu hướng đảo chiều dài hạn. Bên cạnh đó, diễn biến lãi suất trên thị trường hai cũng là lăng kính nhạy bén để kiểm chứng dòng tiền."
+      ],
+      "terms": [
+        {
+          "term": "OMO",
+          "meaning": "Nghiệp vụ thị trường mở, nơi Ngân hàng Nhà nước mua hoặc bán giấy tờ có giá để điều tiết lượng tiền cung ứng và thanh khoản của hệ thống.",
+          "context": "Việc NHNN bơm hơn 152.000 tỷ đồng được thực hiện thông qua các công cụ điều tiết trên kênh nghiệp vụ thị trường mở.",
+          "quiz": {
+            "question": "Mục đích chính của nghiệp vụ thị trường mở (OMO) khi NHNN bơm tiền là gì?",
+            "options": [
+              "Điều tiết thanh khoản hệ thống và hỗ trợ chi phí vốn cho các nhà băng",
+              "Thuế thu nhập doanh nghiệp từ các ngân hàng thương mại",
+              "Quyết định trực tiếp giá cổ phiếu trên sàn giao dịch",
+              "Can thiệp trực tiếp vào biên lợi nhuận ròng của doanh nghiệp phi tài chính"
+            ],
+            "correctIndex": 0,
+            "explanation": "OMO là công cụ chính sách tiền tệ để Ngân hàng Nhà nước cung ứng hoặc hút bớt tiền mặt, qua đó điều tiết thanh khoản và tác động đến lãi suất."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2fb1be195d",
+      "title": "Khối ngoại xả hàng gần 1.000 tỷ đồng khi VN-Index giảm sâu",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1789664582614-17896645829581213569547-26-0-409-612-crop-178966459035955340396-17962864122741901143153-0-0-399-638-crop-1796286418634867095912.webp",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-03",
+      "summary": "Khối ngoại bán ròng gần 1.000 tỷ đồng trong phiên VN-Index giảm sâu, trong khi lực mua tập trung rải rác ở một số mã.",
+      "highlights": [
+        "Khối ngoại bán ròng gần 1.000 tỷ đồng",
+        "FPT dẫn đầu chiều mua ròng với 60,3 tỷ đồng",
+        "VNM được mua ròng 60 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch VN-Index sụt giảm mạnh, khối ngoại đã thực hiện động thái xả hàng quyết liệt với giá trị bán ròng lên tới gần 1.000 tỷ đồng. Ngược lại với xu hướng rút ròng áp đảo, chiều mua ghi nhận sự quan tâm nhẹ vào một số ít mã như FPT với giá trị 60,3 tỷ đồng và VNM đạt 60 tỷ đồng.",
+        "## Tác động thực tế",
+        "Áp lực rút vốn mạnh từ nhóm nhà đầu tư nước ngoài tạo thêm lực đè nặng lên tâm lý chung, khiến đà giảm điểm của chỉ số chính thêm phần khắc nghiệt. Việc dòng tiền ngoại tập trung gom nhẹ vào các mã vốn hóa lớn như FPT và VNM cho thấy chiến lược chọn lọc phòng thủ thay vì giải ngân lan man trong bối cảnh rủi ro.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao liệu động thái bán ròng quy mô lớn này chỉ diễn ra trong phiên hay sẽ kéo dài thành chuỗi. Trạng thái giao dịch của khối ngoại tại các vùng hỗ trợ kỹ thuật mạnh của chỉ số sẽ là chỉ báo quan trọng cho hướng đi tiếp theo."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_13c268de49",
+      "title": "Chờ kết quả đánh giá danh mục tháng 12 từ MarketVector",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/ngay-trong-thang-12-ca-map-quy-mo-11000-ty-dong-co-the-ban-sach-3-co-phieu-viet-nam-188261203141011509.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/ca-map-megalodon-1796281692251518290527-0-0-408-653-crop-17962816959721428895217.jpg",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-03",
+      "summary": "Quỹ quy mô 11.000 tỷ đồng đứng trước rủi ro thoái vốn hoàn toàn khỏi 3 mã nội địa trong kỳ cơ cấu tháng 12.",
+      "highlights": [
+        "Quy mô quỹ khoảng 11.000 tỷ đồng",
+        "MarketVector Indexes đánh giá kỳ quý IV/2026 chỉ số MVVNML",
+        "Hạn chót công bố kết quả vào ngày 11/12 dựa trên dữ liệu chốt ngày 30/11"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo kế hoạch đã định, MarketVector Indexes sẽ công bố kết quả kỳ đánh giá quý IV/2026 của chỉ số MVVNML vào ngày 11/12, sử dụng bộ dữ liệu chốt phiên ngày 30/11. Sự kiện này thu hút sự chú ý lớn do rủi ro một \"cá mập\" quản lý quy mô 11.000 tỷ đồng có thể tiến hành bán sạch 3 mã trong danh mục.",
+        "## Tác động thực tế",
+        "Việc các quỹ quy mô lớn thực hiện tái cơ cấu danh mục định kỳ thường tạo ra biến động mạnh về thanh khoản và giá tại các mã nằm trong diện thêm mới hoặc loại bỏ. Đối với 3 cổ phiếu đối diện nguy cơ bị thoái sạch, áp lực bán kỹ thuật có thể dâng cao vào những phiên giao dịch cận ngày hoàn thành đợt cơ cấu quỹ.",
+        "## Điểm cần theo dõi tiếp",
+        "Mốc thời gian quan trọng cần ghi nhớ là ngày 11/12 khi danh mục chính thức lộ diện. Nhà đầu tư sở hữu các mã liên quan cần theo dõi kỹ tỷ trọng thay đổi để tránh những cú sốc biến động giá ngắn hạn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_6a3cef83ac",
+      "title": "NHNN ban hành Thông tư sửa đổi về phòng, chống rửa tiền",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/nhnn-sua-doi-quy-dinh-ve-quan-ly-rui-ro-rua-tien-1882612031526191.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796286341964-1796286343873392737967.jpg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-03",
+      "summary": "Ngân hàng Nhà nước ký Thông tư số 58/2026/TT-NHNN sửa đổi các quy định liên quan đến Luật Phòng, chống rửa tiền.",
+      "highlights": [
+        "Thông tư số 58/2026/TT-NHNN ký ngày 30/11/2026",
+        "Sửa đổi, bổ sung Thông tư số 27/2025/TT-NHNN ngày 15/9/2025",
+        "Nội dung hướng dẫn thực hiện Luật Phòng, chống rửa tiền"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Vào ngày 30/11/2026, Thống đốc Ngân hàng Nhà nước Việt Nam đã ký ban hành Thông tư số 58/2026/TT-NHNN. Văn bản này thực hiện việc sửa đổi, bổ sung một số điều của Thông tư số 27/2025/TT-NHNN ban hành ngày 15/9/2025 nhằm hướng dẫn thực hiện Luật Phòng, chống rửa tiền.",
+        "## Tác động thực tế",
+        "Việc cập nhật và hoàn thiện hành lang pháp lý giúp nâng cao các tiêu chuẩn tuân thủ đối với các tổ chức chịu sự điều chỉnh, đặc biệt trong việc rà soát và kiểm soát dòng tiền giao dịch. Điều này củng cố sự minh bạch của hệ thống tài chính nhưng đồng thời yêu cầu các đơn vị liên quan phải liên tục cập nhật quy trình kiểm soát nội bộ.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần chú ý thời điểm hiệu lực cụ thể cũng như các hướng dẫn chi tiết đi kèm từ cơ quan quản lý để đảm bảo công tác tuân thủ diễn ra đồng bộ. Các tổ chức liên quan sẽ cần thời gian để điều chỉnh hệ thống nghiệp vụ cho phù hợp với nội dung sửa đổi."
+      ],
+      "terms": []
+    },
     {
       "id": "art_030f53eb27",
       "title": "Giá USD ngân hàng lập đỉnh kỷ lục mới",
