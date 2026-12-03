@@ -13,7 +13,7 @@ permissions:
 jobs:
   generate-weekly-intelligence:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,7 +26,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Weekly Intelligence Agent (Free Tier Guarded)
+      - name: Run Weekly Intelligence Agent (Vietnam Focus - 0 VND Guarded)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python generate_weekly.py
@@ -39,6 +39,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "Không có thay đổi mới trong weekly.json."
           else
-            git commit -m "chore: publish weekly intelligence report $(date +'%Y-%m-%d %H:%M')"
+            git commit -m "chore: publish weekly VN intelligence report $(date +'%Y-%m-%d %H:%M')"
             git push
           fi
