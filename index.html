@@ -2230,9 +2230,9 @@
 
     function renderNotebook() {
       const activeTerms = getActiveNotebookTerms();
-      const masteredList = getMasteredTermsList();
-      const dismissedList = getDismissedTermsList();
-      const doneTotal = masteredList.length + dismissedList.length;
+      if (!['list', 'flip', 'match'].includes(state.notebookMode)) {
+        state.notebookMode = 'list';
+      }
 
       let contentHtml = '';
       if (state.notebookMode === 'list') {
@@ -2302,36 +2302,6 @@
       } else if (state.notebookMode === 'match') {
         if (!state.matchGame.pairs.length) initMatchGame();
         contentHtml = renderMatchGameHtml();
-      } else {
-        const masteredHtml = masteredList.length
-          ? `<div class="notebook-grid">${masteredList.map((t) => `
-              <div class="nb-card">
-                <div class="glossary-item-head">
-                  <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
-                  <div class="glossary-actions">
-                    <button class="btn-icon" title="Sửa" onclick="openTermModal('${jsStr(t.key)}')">✏️</button>
-                    <button class="btn btn-sm" onclick="restoreTerm('${jsStr(t.key)}')">↺ Học lại</button>
-                  </div>
-                </div>
-                <p style="font-size:13.5px;">${escapeHtml(t.meaning)}</p>
-              </div>
-            `).join('')}</div>`
-          : `<div class="empty-state">Chưa có thuật ngữ nào hoàn tất bài kiểm tra nhanh.</div>`;
-
-        const dismissedHtml = dismissedList.length
-          ? `<div class="section-divider">🙈 Đã bỏ qua / Ẩn highlight (${dismissedList.length})</div>
-             <div class="notebook-grid">${dismissedList.map((t) => `
-               <div class="nb-card" style="opacity:0.85;">
-                 <div class="glossary-item-head">
-                   <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
-                   <button class="btn btn-sm" onclick="restoreTerm('${jsStr(t.key)}')">↺ Khôi phục</button>
-                 </div>
-                 <p style="font-size:13px;color:var(--text-muted);">${escapeHtml(t.meaning)}</p>
-               </div>
-             `).join('')}</div>`
-          : '';
-
-        contentHtml = `<div class="section-divider" style="margin-top:4px;">🏆 Đã chinh phục (${masteredList.length})</div>` + masteredHtml + dismissedHtml;
       }
 
       document.getElementById('appMain').innerHTML = `
@@ -2340,8 +2310,7 @@
             <div>
               <h2 style="font-size:19px;">📒 Sổ tay Thuật ngữ Tài chính</h2>
               <p style="font-size:13px;color:var(--text-muted);">
-                Đang học: <strong>${activeTerms.length}</strong> · Đã thuộc: <strong>${masteredList.length}</strong>
-                ${dismissedList.length ? `· Bỏ qua: <strong>${dismissedList.length}</strong>` : ''}
+                Đang học: <strong>${activeTerms.length}</strong>
               </p>
             </div>
             <div class="notebook-utility">
@@ -2355,7 +2324,6 @@
             <button class="btn btn-sm ${state.notebookMode === 'list' ? 'btn-primary' : ''}" onclick="state.notebookMode='list';renderNotebook();">📝 Danh sách</button>
             <button class="btn btn-sm ${state.notebookMode === 'flip' ? 'btn-primary' : ''}" onclick="state.notebookMode='flip';state.flipFlipped=false;renderNotebook();">🃏 Thẻ lật 3D</button>
             <button class="btn btn-sm ${state.notebookMode === 'match' ? 'btn-primary' : ''}" onclick="state.notebookMode='match';initMatchGame();renderNotebook();">🎮 Ghép cặp</button>
-            <button class="btn btn-sm ${state.notebookMode === 'done' ? 'btn-primary' : ''}" onclick="state.notebookMode='done';renderNotebook();">🏆 Đã xử lý (${doneTotal})</button>
           </div>
         </div>
         ${contentHtml}
