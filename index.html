@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>FinMacro Daily — Tin Tài Chính & Sổ Tay Thuật Ngữ</title>
-  <meta name="description" content="Briefing tin tức tài chính, chứng khoán, ngân hàng, bất động sản, vĩ mô cập nhật tự động 3 khung giờ/ngày kèm sổ tay học thuật ngữ." />
+  <meta name="description" content="Briefing tin tức tài chính, chứng khoán, ngân hàng, bất động sản, vĩ mô cập nhật tự động kèm trợ lý AI và sổ tay học thuật ngữ." />
   <meta name="theme-color" content="#C97A63" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -65,7 +65,7 @@
       color: var(--text);
       line-height: 1.65;
       transition: background 0.25s ease, color 0.25s ease;
-      padding-bottom: env(safe-area-inset-bottom, 24px);
+      padding-bottom: calc(84px + env(safe-area-inset-bottom, 16px));
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -125,13 +125,14 @@
       white-space: nowrap;
       text-decoration: none;
     }
-    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
     .btn-primary {
       background: var(--accent);
       color: #fff;
       border-color: var(--accent);
     }
-    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--accent-hover); color: #fff; }
     .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 10px; }
     .btn-icon {
       padding: 5px 8px;
@@ -323,6 +324,12 @@
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 14px;
+    }
+    .reader-toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
     }
     .reader-layout {
       display: grid;
@@ -570,10 +577,7 @@
     }
 
     /* Term Match Game */
-    .match-wrap {
-      max-width: 780px;
-      margin: 0 auto;
-    }
+    .match-wrap { max-width: 780px; margin: 0 auto; }
     .match-status {
       display: flex;
       align-items: center;
@@ -592,11 +596,7 @@
       grid-template-columns: 0.9fr 1.3fr;
       gap: 12px;
     }
-    .match-col {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .match-col { display: flex; flex-direction: column; gap: 10px; }
     .match-tile {
       width: 100%;
       text-align: left;
@@ -621,23 +621,9 @@
       text-align: center;
     }
     .match-tile:hover:not(:disabled) { border-color: var(--accent); }
-    .match-tile.selected {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      transform: scale(1.01);
-    }
-    .match-tile.matched {
-      border-color: var(--pos-text);
-      background: var(--pos-bg);
-      color: var(--pos-text);
-      opacity: 0.72;
-      cursor: default;
-    }
-    .match-tile.wrong {
-      border-color: var(--neg-text);
-      background: var(--neg-bg);
-      color: var(--neg-text);
-    }
+    .match-tile.selected { border-color: var(--accent); background: var(--accent-soft); transform: scale(1.01); }
+    .match-tile.matched { border-color: var(--pos-text); background: var(--pos-bg); color: var(--pos-text); opacity: 0.72; cursor: default; }
+    .match-tile.wrong { border-color: var(--neg-text); background: var(--neg-bg); color: var(--neg-text); }
     .match-win-box {
       margin-top: 16px;
       background: var(--pos-bg);
@@ -647,6 +633,148 @@
       padding: 16px;
       text-align: center;
     }
+
+    /* Floating AI Button & Chat Drawer */
+    .ai-fab {
+      position: fixed;
+      right: 18px;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      z-index: 65;
+      height: 52px;
+      padding: 0 16px;
+      border-radius: 99px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 8px 24px rgba(181, 101, 78, 0.38);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .ai-fab.visible { display: inline-flex; }
+    .ai-fab:hover { background: var(--accent-hover); transform: translateY(-2px); }
+
+    .ai-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 14, 10, 0.48);
+      z-index: 90;
+      display: none;
+      align-items: flex-end;
+      justify-content: flex-end;
+    }
+    .ai-drawer-backdrop.open { display: flex; }
+    .ai-drawer {
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      width: min(100vw, 430px);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -8px 0 30px rgba(0, 0, 0, 0.2);
+    }
+    .ai-drawer-header {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ai-drawer-title { display: flex; flex-direction: column; min-width: 0; }
+    .ai-drawer-title strong { font-size: 15px; }
+    .ai-drawer-title small {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .ai-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--bg);
+    }
+    .ai-msg {
+      max-width: 90%;
+      padding: 11px 13px;
+      border-radius: 14px;
+      font-size: 13.8px;
+      line-height: 1.6;
+      word-break: break-word;
+    }
+    .ai-msg-user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+    .ai-msg-bot {
+      align-self: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-bottom-left-radius: 4px;
+    }
+    .ai-msg-bot ul { padding-left: 18px; margin: 6px 0; }
+    .ai-msg-bot li { margin-bottom: 4px; }
+    .ai-msg-actions {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ai-chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 14px 4px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .ai-chips::-webkit-scrollbar { display: none; }
+    .ai-chip {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .ai-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .ai-input-bar {
+      display: flex;
+      gap: 8px;
+      padding: 10px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+      background: var(--surface);
+    }
+    .ai-input-bar input {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+    }
+    .ai-input-bar input:focus { border-color: var(--accent); }
 
     /* Modals */
     .modal-backdrop {
@@ -700,6 +828,58 @@
       font-family: inherit;
       font-size: 14px;
     }
+    .input-with-btn {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .input-with-btn input { flex: 1; }
+    .inline-status {
+      font-size: 12.5px;
+      margin: 8px 0 10px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      display: none;
+    }
+    .inline-status.info { display: block; background: var(--surface-soft); color: var(--text); }
+    .inline-status.error { display: block; background: var(--neg-bg); color: var(--neg-text); }
+    .inline-status.ok { display: block; background: var(--pos-bg); color: var(--pos-text); }
+
+    details.manual-fallback {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+    details.manual-fallback summary {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    details.manual-fallback[open] summary { margin-bottom: 12px; }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s, transform 0.22s;
+      max-width: 90vw;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     .empty-state {
       text-align: center;
@@ -709,7 +889,6 @@
       border-radius: var(--radius);
       color: var(--text-muted);
     }
-
     .section-divider {
       font-size: 14px;
       font-weight: 700;
@@ -719,7 +898,6 @@
       align-items: center;
       gap: 8px;
     }
-
     .glossary-backdrop { display: none; }
 
     /* Mobile Responsive */
@@ -743,6 +921,13 @@
         z-index: 80;
         border-radius: 20px 0 0 20px;
         padding-top: calc(16px + env(safe-area-inset-top, 0px));
+      }
+      .ai-drawer {
+        width: 100vw;
+        height: 82vh;
+        border-left: none;
+        border-top: 1px solid var(--border);
+        border-radius: 20px 20px 0 0;
       }
       .article-body-card { padding: 18px; }
       .article-body-card h1 { font-size: 19px; }
@@ -777,51 +962,130 @@
 
   <main id="appMain"></main>
 
+  <!-- Floating AI Button (only in Reader & Notebook) -->
+  <button class="ai-fab" id="aiFab" onclick="openAiDrawer()">
+    <span>🤖</span>
+    <span id="aiFabLabel">Hỏi AI</span>
+  </button>
+
+  <!-- AI Chat Drawer -->
+  <div class="ai-drawer-backdrop" id="aiDrawerBackdrop" onclick="if(event.target===this)closeAiDrawer()">
+    <div class="ai-drawer">
+      <div class="ai-drawer-header">
+        <div class="ai-drawer-title">
+          <strong>🤖 Trợ lý FinMacro AI</strong>
+          <small id="aiContextLabel">Đang hỏi theo bài báo</small>
+        </div>
+        <div style="display:flex;gap:6px;flex-shrink:0;">
+          <button class="btn-icon" title="Đổi mật khẩu AI" onclick="openAiAuthModal('')">🔑</button>
+          <button class="btn-icon" title="Làm mới hội thoại" onclick="clearCurrentAiChat()">🗑️</button>
+          <button class="btn btn-sm" onclick="closeAiDrawer()">Đóng ✕</button>
+        </div>
+      </div>
+      <div class="ai-messages" id="aiMessages"></div>
+      <div class="ai-chips" id="aiChips"></div>
+      <div class="ai-input-bar">
+        <input id="aiInput" maxlength="500" placeholder="Hỏi về thuật ngữ hoặc nội dung bài..." onkeydown="if(event.key==='Enter')sendAiQuestion()" />
+        <button class="btn btn-primary" id="aiSendBtn" onclick="sendAiQuestion()">Gửi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Password Auth Modal (1-time setup for friends) -->
+  <div class="modal-backdrop" id="aiAuthModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3>🔑 Kích hoạt Trợ lý AI</h3>
+        <button class="btn btn-sm" onclick="closeAiAuthModal()">Đóng</button>
+      </div>
+      <p style="font-size:13.5px;color:var(--text-muted);margin-bottom:12px;">
+        Nhập mật khẩu nhóm FinMacro <strong>1 lần duy nhất</strong> để dùng toàn bộ tính năng Hỏi AI, AI tự điền Sổ tay và AI xử lý bài báo.
+      </p>
+      <div id="aiAuthStatus" class="inline-status"></div>
+      <div class="form-group">
+        <label>Mật khẩu truy cập AI</label>
+        <input id="aiPasswordInput" type="password" placeholder="Nhập mật khẩu nhóm..." onkeydown="if(event.key==='Enter')verifyAndSaveAiPassword()" />
+      </div>
+      <button class="btn btn-primary" id="aiAuthSubmitBtn" style="width:100%;justify-content:center;" onclick="verifyAndSaveAiPassword()">Xác nhận & Lưu trên máy</button>
+    </div>
+  </div>
+
+  <!-- Save AI Answer to Notebook Modal -->
+  <div class="modal-backdrop" id="aiSaveTermModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3>📥 Lưu vào Sổ tay Thuật ngữ</h3>
+        <button class="btn btn-sm" onclick="closeAiSaveTermModal()">Đóng</button>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">
+        Nhập tên thuật ngữ/khái niệm bạn muốn lưu. AI sẽ tự đóng gói thành thẻ chuẩn kèm giải thích, ngữ cảnh và câu Quiz 4 đáp án.
+      </p>
+      <div id="aiSaveTermStatus" class="inline-status"></div>
+      <div class="form-group">
+        <label>Tên thuật ngữ cần lưu</label>
+        <input id="aiSaveTermName" placeholder="Ví dụ: Tỷ lệ bao phủ nợ xấu, OMO, Call Margin..." onkeydown="if(event.key==='Enter')confirmSaveAiTerm()" />
+      </div>
+      <button class="btn btn-primary" id="aiSaveTermBtn" style="width:100%;justify-content:center;" onclick="confirmSaveAiTerm()">✨ Đóng gói & Lưu vào Sổ tay</button>
+    </div>
+  </div>
+
   <!-- Quick Quiz Modal -->
   <div class="modal-backdrop" id="quizModal">
     <div class="modal-box" id="quizModalBody"></div>
   </div>
 
-  <!-- Add Custom Article Modal -->
+  <!-- Add Custom Article Modal (Streamlined for AI processing) -->
   <div class="modal-backdrop" id="addModal">
     <div class="modal-box">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-        <h3>+ Thêm bài báo & Quét thuật ngữ</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3>+ Thêm bài báo (AI xử lý trọn gói)</h3>
         <button class="btn btn-sm" onclick="closeAddModal()">Đóng</button>
       </div>
+      <p style="font-size:12.8px;color:var(--text-muted);margin-bottom:12px;">
+        Dán nguyên nội dung bài báo bạn vừa copy (không cần lọc chữ rác). AI sẽ tự đặt tiêu đề, phân loại, đánh giá tác động, viết Briefing và lọc thuật ngữ.
+      </p>
+      <div id="addArticleStatus" class="inline-status"></div>
       <div class="form-group">
-        <label>Tiêu đề bài báo</label>
-        <input id="addTitle" placeholder="Ví dụ: Lãi suất liên ngân hàng biến động mạnh..." />
+        <label>Link bài gốc (không bắt buộc — dùng để gắn nút đọc gốc & nhận diện nguồn)</label>
+        <input id="addUrl" placeholder="https://cafef.vn/..." />
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-        <div class="form-group">
-          <label>Chuyên mục</label>
-          <select id="addCat">
-            <option value="finance">Tài chính</option>
-            <option value="banking">Ngân hàng</option>
-            <option value="stocks">Chứng khoán</option>
-            <option value="realestate">Bất động sản</option>
-            <option value="macro">Vĩ mô Thế giới</option>
-          </select>
+      <div class="form-group">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+          <label style="margin:0;">Nội dung bài báo</label>
+          <small id="addCharCount" style="font-size:11.5px;color:var(--text-muted);">0 / 15.000 ký tự</small>
         </div>
+        <textarea id="addContent" rows="7" placeholder="Dán toàn bộ nội dung bài báo tại đây..." oninput="updateAddCharCount()"></textarea>
+      </div>
+      <button class="btn btn-primary" id="aiProcessArticleBtn" style="width:100%;justify-content:center;" onclick="analyzeAndSaveArticle()">✨ AI phân tích & Lưu</button>
+
+      <details class="manual-fallback">
+        <summary>⚙️ Hoặc lưu thủ công (khi offline / không dùng AI)</summary>
         <div class="form-group">
-          <label>Nguồn tin</label>
-          <input id="addSource" value="Tự thêm" />
+          <label>Tiêu đề bài báo</label>
+          <input id="addTitle" placeholder="Nhập tiêu đề bài viết..." />
         </div>
-      </div>
-      <div class="form-group">
-        <label>Link bài gốc (không bắt buộc)</label>
-        <input id="addUrl" placeholder="https://..." />
-      </div>
-      <div class="form-group">
-        <label>Nội dung bài viết (dùng ## cho tiêu mục; hệ thống tự quét thuật ngữ trong Sổ tay)</label>
-        <textarea id="addContent" rows="6" placeholder="Dán nội dung bài báo tại đây..."></textarea>
-      </div>
-      <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="saveCustomArticle()">Lưu & Quét thuật ngữ</button>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div class="form-group">
+            <label>Chuyên mục</label>
+            <select id="addCat">
+              <option value="finance">Tài chính</option>
+              <option value="banking">Ngân hàng</option>
+              <option value="stocks">Chứng khoán</option>
+              <option value="realestate">Bất động sản</option>
+              <option value="macro">Vĩ mô Thế giới</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Nguồn tin</label>
+            <input id="addSource" value="Tự thêm" />
+          </div>
+        </div>
+        <button class="btn" style="width:100%;justify-content:center;" onclick="saveManualArticle()">Lưu thủ công & Quét từ sẵn có</button>
+      </details>
     </div>
   </div>
 
-  <!-- Add / Edit Term Modal -->
+  <!-- Add / Edit Term Modal (with AI Auto-fill) -->
   <div class="modal-backdrop" id="termModal">
     <div class="modal-box">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
@@ -829,9 +1093,13 @@
         <button class="btn btn-sm" onclick="closeTermModal()">Đóng</button>
       </div>
       <input type="hidden" id="editTermKey" value="" />
+      <div id="termAiStatus" class="inline-status"></div>
       <div class="form-group">
         <label>Tên thuật ngữ</label>
-        <input id="termInputName" placeholder="Ví dụ: OMO, EBITDA, Tỷ lệ bao phủ nợ xấu..." />
+        <div class="input-with-btn">
+          <input id="termInputName" placeholder="Ví dụ: OMO, EBITDA, Duration..." />
+          <button class="btn btn-primary btn-sm" id="termAiFillBtn" onclick="aiAutoFillTerm()">✨ AI tự điền</button>
+        </div>
       </div>
       <div class="form-group">
         <label>Chuyên mục</label>
@@ -845,7 +1113,7 @@
       </div>
       <div class="form-group">
         <label>Ý nghĩa cốt lõi</label>
-        <textarea id="termInputMeaning" rows="3" placeholder="Giải thích ngắn gọn bản chất của thuật ngữ..."></textarea>
+        <textarea id="termInputMeaning" rows="3" placeholder="Bấm '✨ AI tự điền' ở trên hoặc tự nhập giải thích..."></textarea>
       </div>
       <div class="form-group">
         <label>Ghi chú cá nhân / Ngữ cảnh ứng dụng (không bắt buộc)</label>
@@ -854,6 +1122,9 @@
       <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="saveTermModal()">Lưu vào Sổ tay</button>
     </div>
   </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toastEl"></div>
 
   <!-- Hidden file input for Backup Restore -->
   <input type="file" id="restoreFileInput" accept=".json,application/json" style="display:none" onchange="handleRestoreFile(event)" />
@@ -943,7 +1214,8 @@
       mastered: 'finmacro_mastered_v2',
       dismissed: 'finmacro_dismissed_v1',
       customArticles: 'finmacro_custom_articles_v2',
-      savedTerms: 'finmacro_saved_terms_v2'
+      savedTerms: 'finmacro_saved_terms_v2',
+      aiPassword: 'finmacro_ai_pass_v1'
     };
 
     const state = {
@@ -953,11 +1225,19 @@
       masteredTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.mastered) || '{}'),
       dismissedTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.dismissed) || '{}'),
       savedTermsBank: JSON.parse(localStorage.getItem(STORAGE_KEYS.savedTerms) || '{}'),
+      aiWorkerUrl: '',
+      aiPassword: localStorage.getItem(STORAGE_KEYS.aiPassword) || '',
+      aiDrawerOpen: false,
+      aiSending: false,
+      aiChatByContext: {}, // { [contextKey]: [{ role: 'user'|'model', text: string }] }
+      pendingAiAction: null,
+      pendingSaveContext: null,
+      pendingTermQuiz: null,
       activeView: 'all',
       selectedArticleId: null,
       glossaryOpen: window.innerWidth > 860,
       searchQuery: '',
-      notebookMode: 'list', // 'list' | 'flip' | 'match' | 'done'
+      notebookMode: 'list',
       flipIndex: 0,
       flipFlipped: false,
       flipOrder: [],
@@ -973,6 +1253,23 @@
         sourceLabel: ''
       }
     };
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toastEl');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+    }
+
+    function setInlineStatus(id, type, msg) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.className = 'inline-status' + (type ? ' ' + type : '');
+      el.textContent = msg || '';
+    }
 
     function initTheme() {
       const saved = localStorage.getItem(STORAGE_KEYS.theme) || 'light';
@@ -1067,6 +1364,30 @@
       return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
     }
 
+    function formatAiText(raw) {
+      const escaped = escapeHtml(raw);
+      const lines = escaped.split('\n');
+      let html = '';
+      let inList = false;
+      for (const line of lines) {
+        const trimmed = line.trim();
+        const bulletMatch = trimmed.match(/^[-*•]\s+(.*)$/);
+        if (bulletMatch) {
+          if (!inList) { html += '<ul>'; inList = true; }
+          const item = bulletMatch[1].replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+          html += `<li>${item}</li>`;
+        } else {
+          if (inList) { html += '</ul>'; inList = false; }
+          if (trimmed) {
+            const formatted = trimmed.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+            html += `<p style="margin-bottom:6px;">${formatted}</p>`;
+          }
+        }
+      }
+      if (inList) html += '</ul>';
+      return html || escaped;
+    }
+
     // Chỉ highlight LẦN XUẤT HIỆN ĐẦU TIÊN trong toàn bài và TỰ ẨN với từ đã thuộc / đã bỏ qua
     function highlightTermsInText(text, terms, highlightedKeys) {
       let safe = escapeHtml(text);
@@ -1109,6 +1430,392 @@
       return c ? c.label : 'Tài chính';
     }
 
+    // ==========================================
+    // AI WORKER CLIENT & AUTH
+    // ==========================================
+    function isWorkerConfigured() {
+      return (
+        state.aiWorkerUrl &&
+        /^https?:\/\//i.test(state.aiWorkerUrl) &&
+        !state.aiWorkerUrl.includes('DAN_LINK_CLOUDFLARE_WORKER')
+      );
+    }
+
+    async function loadAiConfig() {
+      try {
+        const resp = await fetch('./ai-config.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!resp.ok) return;
+        const cfg = await resp.json();
+        if (cfg && typeof cfg.workerUrl === 'string') {
+          state.aiWorkerUrl = cfg.workerUrl.trim().replace(/\/+$/, '');
+        }
+      } catch (_) {}
+    }
+
+    function openAiAuthModal(errorMsg) {
+      document.getElementById('aiPasswordInput').value = state.aiPassword || '';
+      if (!isWorkerConfigured()) {
+        setInlineStatus('aiAuthStatus', 'error', 'Chưa gắn đường link Cloudflare Worker trong file ai-config.json trên kho GitHub.');
+      } else if (errorMsg) {
+        setInlineStatus('aiAuthStatus', 'error', errorMsg);
+      } else {
+        setInlineStatus('aiAuthStatus', '', '');
+      }
+      document.getElementById('aiAuthModal').classList.add('open');
+      setTimeout(() => document.getElementById('aiPasswordInput').focus(), 60);
+    }
+
+    function closeAiAuthModal() {
+      document.getElementById('aiAuthModal').classList.remove('open');
+      state.pendingAiAction = null;
+    }
+
+    function ensureAiReady(actionFn) {
+      if (!isWorkerConfigured()) {
+        openAiAuthModal('');
+        return;
+      }
+      if (!state.aiPassword) {
+        state.pendingAiAction = actionFn;
+        openAiAuthModal('');
+        return;
+      }
+      actionFn();
+    }
+
+    async function verifyAndSaveAiPassword() {
+      if (!isWorkerConfigured()) {
+        setInlineStatus('aiAuthStatus', 'error', 'Hãy cập nhật link Worker vào file ai-config.json trên GitHub trước khi kích hoạt.');
+        return;
+      }
+      const pass = document.getElementById('aiPasswordInput').value.trim();
+      if (!pass) {
+        setInlineStatus('aiAuthStatus', 'error', 'Vui lòng nhập mật khẩu nhóm.');
+        return;
+      }
+      const btn = document.getElementById('aiAuthSubmitBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Đang kiểm tra...';
+      setInlineStatus('aiAuthStatus', 'info', 'Đang xác thực mật khẩu với máy chủ AI...');
+
+      try {
+        const resp = await fetch(`${state.aiWorkerUrl}/ping`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-App-Password': pass
+          },
+          body: '{}'
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok) {
+          throw new Error(data.error || `Lỗi xác thực (HTTP ${resp.status}).`);
+        }
+        state.aiPassword = pass;
+        localStorage.setItem(STORAGE_KEYS.aiPassword, pass);
+        const nextAction = state.pendingAiAction;
+        state.pendingAiAction = null;
+        document.getElementById('aiAuthModal').classList.remove('open');
+        showToast('✅ Đã kích hoạt Trợ lý AI trên máy!');
+        if (typeof nextAction === 'function') nextAction();
+      } catch (err) {
+        setInlineStatus('aiAuthStatus', 'error', err.message || 'Không thể kết nối tới Cloudflare Worker.');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Xác nhận & Lưu trên máy';
+      }
+    }
+
+    async function callAiWorker(endpoint, payload) {
+      if (!isWorkerConfigured()) {
+        throw new Error('Chưa cấu hình link Cloudflare Worker trong file ai-config.json.');
+      }
+      const resp = await fetch(`${state.aiWorkerUrl}${endpoint}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-App-Password': state.aiPassword
+        },
+        body: JSON.stringify(payload)
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (resp.status === 401) {
+        state.aiPassword = '';
+        localStorage.removeItem(STORAGE_KEYS.aiPassword);
+        const e = new Error(data.error || 'Sai mật khẩu truy cập AI.');
+        e.code = 401;
+        throw e;
+      }
+      if (!resp.ok) {
+        throw new Error(data.error || `Lỗi máy chủ AI (HTTP ${resp.status}).`);
+      }
+      return data;
+    }
+
+    // ==========================================
+    // AI CHAT DRAWER (IN READER & NOTEBOOK)
+    // ==========================================
+    function getAiContextInfo() {
+      if (state.selectedArticleId) {
+        const art = getAllArticlesRaw().find((a) => a.id === state.selectedArticleId);
+        if (art) {
+          return {
+            key: 'art_' + art.id,
+            mode: 'article',
+            label: `Theo bài: ${art.title}`,
+            article: art
+          };
+        }
+      }
+      return {
+        key: 'notebook',
+        mode: 'notebook',
+        label: 'Hỏi tự do về thuật ngữ & tài chính',
+        article: null
+      };
+    }
+
+    function updateAiFabVisibility() {
+      const fab = document.getElementById('aiFab');
+      const fabLabel = document.getElementById('aiFabLabel');
+      if (!fab) return;
+      const shouldShow = !!state.selectedArticleId || state.activeView === 'notebook';
+      fab.classList.toggle('visible', shouldShow);
+      if (fabLabel) {
+        fabLabel.textContent = state.selectedArticleId ? 'Hỏi AI về bài này' : 'Hỏi AI thuật ngữ';
+      }
+    }
+
+    function openAiDrawer() {
+      ensureAiReady(() => {
+        state.aiDrawerOpen = true;
+        renderAiDrawerContent();
+        document.getElementById('aiDrawerBackdrop').classList.add('open');
+        setTimeout(() => {
+          const inp = document.getElementById('aiInput');
+          if (inp) inp.focus();
+        }, 80);
+      });
+    }
+
+    function closeAiDrawer() {
+      state.aiDrawerOpen = false;
+      document.getElementById('aiDrawerBackdrop').classList.remove('open');
+    }
+
+    function clearCurrentAiChat() {
+      const ctx = getAiContextInfo();
+      state.aiChatByContext[ctx.key] = [];
+      renderAiDrawerContent();
+    }
+
+    function renderAiDrawerContent() {
+      const ctx = getAiContextInfo();
+      document.getElementById('aiContextLabel').textContent = ctx.label;
+
+      const chips = ctx.mode === 'article'
+        ? [
+            'Giải thích dễ hiểu hơn',
+            'Tác động đến nhóm ngành nào?',
+            'Rủi ro chính cần lưu ý?'
+          ]
+        : [
+            'Giải thích OMO và tác động lên thanh khoản',
+            'Phân biệt P/E và P/B khi định giá',
+            'NIM tăng hay giảm thì ngân hàng có lợi?'
+          ];
+
+      document.getElementById('aiChips').innerHTML = chips
+        .map((c) => `<button class="ai-chip" onclick="sendAiQuestion('${jsStr(c)}')">${escapeHtml(c)}</button>`)
+        .join('');
+
+      const list = state.aiChatByContext[ctx.key] || [];
+      const wrap = document.getElementById('aiMessages');
+
+      if (!list.length) {
+        wrap.innerHTML = `
+          <div class="ai-msg ai-msg-bot">
+            <p>${ctx.mode === 'article'
+              ? 'Bạn có thể hỏi nhanh về bất kỳ số liệu, thuật ngữ hoặc tác động nào trong bài này. Câu trả lời hay có thể bấm <strong>📥 Lưu vào Sổ tay</strong> ngay bên dưới.'
+              : 'Gõ tên bất kỳ thuật ngữ hay khái niệm tài chính nào bạn muốn hiểu rõ bản chất. Sau khi AI giải thích, bạn có thể lưu thẳng vào Sổ tay.'}</p>
+          </div>
+        `;
+      } else {
+        wrap.innerHTML = list.map((msg, idx) => {
+          if (msg.role === 'user') {
+            return `<div class="ai-msg ai-msg-user">${escapeHtml(msg.text)}</div>`;
+          }
+          return `
+            <div class="ai-msg ai-msg-bot">
+              <div>${formatAiText(msg.text)}</div>
+              <div class="ai-msg-actions">
+                <button class="btn btn-sm" onclick="openAiSaveTermModal(${idx})">📥 Lưu vào Sổ tay</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      if (state.aiSending) {
+        wrap.innerHTML += `<div class="ai-msg ai-msg-bot" style="color:var(--text-muted);">⏳ AI đang suy nghĩ...</div>`;
+      }
+
+      wrap.scrollTop = wrap.scrollHeight;
+    }
+
+    async function sendAiQuestion(presetText) {
+      if (state.aiSending) return;
+      const inputEl = document.getElementById('aiInput');
+      const question = (typeof presetText === 'string' ? presetText : inputEl.value).trim();
+      if (!question) return;
+
+      ensureAiReady(async () => {
+        const ctx = getAiContextInfo();
+        if (!state.aiChatByContext[ctx.key]) state.aiChatByContext[ctx.key] = [];
+        const historyBefore = state.aiChatByContext[ctx.key].slice(-6);
+
+        state.aiChatByContext[ctx.key].push({ role: 'user', text: question });
+        if (typeof presetText !== 'string') inputEl.value = '';
+        state.aiSending = true;
+        document.getElementById('aiSendBtn').disabled = true;
+        renderAiDrawerContent();
+
+        try {
+          const payload = {
+            question,
+            history: historyBefore,
+            article: ctx.article ? {
+              title: ctx.article.title,
+              source: ctx.article.source,
+              summary: ctx.article.summary,
+              highlights: ctx.article.highlights,
+              paragraphs: ctx.article.paragraphs
+            } : null
+          };
+          const data = await callAiWorker('/ask', payload);
+          state.aiChatByContext[ctx.key].push({ role: 'model', text: data.answer });
+        } catch (err) {
+          if (err.code === 401) {
+            state.aiChatByContext[ctx.key].pop();
+            state.pendingAiAction = () => sendAiQuestion(question);
+            openAiAuthModal(err.message);
+          } else {
+            state.aiChatByContext[ctx.key].push({
+              role: 'model',
+              text: `⚠️ ${err.message || 'Không thể lấy câu trả lời lúc này.'}`
+            });
+          }
+        } finally {
+          state.aiSending = false;
+          document.getElementById('aiSendBtn').disabled = false;
+          renderAiDrawerContent();
+        }
+      });
+    }
+
+    // ==========================================
+    // SAVE AI ANSWER TO NOTEBOOK
+    // ==========================================
+    function guessTermFromQuestion(q) {
+      if (!q) return '';
+      let s = q.trim()
+        .replace(/[?!.]+$/g, '')
+        .replace(/^(giải thích|cho hỏi|hỏi về|thuật ngữ|khái niệm|từ)\s+/i, '')
+        .replace(/\s+(là gì|nghĩa là gì|có nghĩa là gì|hoạt động thế nào|là sao)$/i, '')
+        .trim();
+      return s.length >= 2 && s.length <= 45 ? s : '';
+    }
+
+    function openAiSaveTermModal(msgIndex) {
+      const ctx = getAiContextInfo();
+      const list = state.aiChatByContext[ctx.key] || [];
+      const botMsg = list[msgIndex];
+      const prevUserMsg = msgIndex > 0 && list[msgIndex - 1]?.role === 'user' ? list[msgIndex - 1].text : '';
+      if (!botMsg) return;
+
+      state.pendingSaveContext = {
+        contextText: botMsg.text,
+        article: ctx.article
+      };
+
+      const nameInput = document.getElementById('aiSaveTermName');
+      nameInput.value = guessTermFromQuestion(prevUserMsg);
+      setInlineStatus('aiSaveTermStatus', '', '');
+      document.getElementById('aiSaveTermModal').classList.add('open');
+      setTimeout(() => nameInput.focus(), 60);
+    }
+
+    function closeAiSaveTermModal() {
+      document.getElementById('aiSaveTermModal').classList.remove('open');
+      state.pendingSaveContext = null;
+    }
+
+    async function confirmSaveAiTerm() {
+      const termName = document.getElementById('aiSaveTermName').value.trim();
+      if (!termName) {
+        setInlineStatus('aiSaveTermStatus', 'error', 'Vui lòng nhập tên thuật ngữ cần lưu.');
+        return;
+      }
+
+      const btn = document.getElementById('aiSaveTermBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Đang đóng gói thẻ chuẩn...';
+      setInlineStatus('aiSaveTermStatus', 'info', 'AI đang chuẩn hóa ý nghĩa, ngữ cảnh và tạo câu Quiz...');
+
+      try {
+        const saveCtx = state.pendingSaveContext || {};
+        const art = saveCtx.article || null;
+        const data = await callAiWorker('/term', {
+          term: termName,
+          contextText: saveCtx.contextText || '',
+          articleTitle: art ? art.title : '',
+          category: art ? art.category : 'finance'
+        });
+
+        const termObj = data.term;
+        const key = termObj.term.trim().toLowerCase();
+        state.savedTermsBank[key] = {
+          ...termObj,
+          key,
+          fromArticle: art ? art.title : 'Hỏi AI trong Sổ tay'
+        };
+
+        delete state.dismissedTerms[key];
+        delete state.masteredTerms[key];
+        localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+        localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+        localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+
+        // Gắn ngay vào danh sách thuật ngữ của bài đang đọc (nếu chưa có)
+        if (art) {
+          if (!Array.isArray(art.terms)) art.terms = [];
+          const exists = art.terms.some((t) => t && t.term && t.term.trim().toLowerCase() === key);
+          if (!exists) {
+            art.terms.push(termObj);
+            if (art.id && art.id.startsWith('custom_')) {
+              localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+            }
+          }
+        }
+
+        closeAiSaveTermModal();
+        render();
+        showToast(`✅ Đã lưu "*${termObj.term}" vào Sổ tay (kèm Quiz)!`);
+      } catch (err) {
+        if (err.code === 401) {
+          openAiAuthModal(err.message);
+        } else {
+          setInlineStatus('aiSaveTermStatus', 'error', err.message || 'Không thể lưu thuật ngữ lúc này.');
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '✨ Đóng gói & Lưu vào Sổ tay';
+      }
+    }
+
+    // ==========================================
+    // RENDER MENU, FEED, READER
+    // ==========================================
     function renderMenu() {
       const activeTermsCount = getActiveNotebookTerms().length;
       const container = document.getElementById('topicMenu');
@@ -1129,6 +1836,7 @@
     function setView(viewId) {
       state.activeView = viewId;
       state.selectedArticleId = null;
+      if (state.aiDrawerOpen) closeAiDrawer();
       if (viewId === 'notebook') {
         state.flipOrder = getActiveNotebookTerms().map((t) => t.key);
         state.flipIndex = 0;
@@ -1141,11 +1849,20 @@
 
     function openArticle(articleId) {
       state.selectedArticleId = articleId;
+      if (state.aiDrawerOpen) closeAiDrawer();
       const art = getAllArticlesRaw().find((a) => a.id === articleId);
       const visibleTermsCount = ((art && art.terms) || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase())).length;
       state.glossaryOpen = window.innerWidth > 860 && visibleTermsCount > 0;
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function deleteCustomArticle(articleId) {
+      if (!confirm('Bạn có chắc muốn xóa bài báo tự thêm này khỏi máy không?')) return;
+      state.customArticles = state.customArticles.filter((a) => a.id !== articleId);
+      localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+      setView('all');
+      showToast('Đã xóa bài báo tự thêm.');
     }
 
     function toggleGlossaryPanel() {
@@ -1219,7 +1936,7 @@
 
       const cardsHtml = filtered.length
         ? `<div class="article-grid">${filtered.map(renderArticleCard).join('')}</div>`
-        : `<div class="empty-state"><h3>Chưa có bài báo nào trong mục này</h3><p>Hãy chuyển sang chuyên mục khác hoặc bấm "+ Thêm bài" để tự thêm bài mới.</p></div>`;
+        : `<div class="empty-state"><h3>Chưa có bài báo nào trong mục này</h3><p>Hãy chuyển sang chuyên mục khác hoặc bấm "+ Thêm bài" để AI tóm lược bài mới.</p></div>`;
 
       document.getElementById('appMain').innerHTML = statusHtml + `<div id="feedCardsWrap">${cardsHtml}</div>`;
     }
@@ -1308,16 +2025,21 @@
               </div>
             `;
           }).join('')
-        : `<p style="font-size:13px;color:var(--text-muted);">Bài này thuần tin tức nhanh, không có thuật ngữ chuyên sâu cần giải thích.</p>`;
+        : `<p style="font-size:13px;color:var(--text-muted);">Bài này chưa có thuật ngữ gắn sẵn. Bạn có thể bấm nút <strong>🤖 Hỏi AI</strong> góc dưới để hỏi và lưu bất kỳ từ nào vào Sổ tay.</p>`;
+
+      const isCustom = String(art.id || '').startsWith('custom_');
 
       document.getElementById('appMain').innerHTML = `
         <div class="reader-toolbar">
           <button class="btn" onclick="setView('${state.activeView === 'notebook' ? 'all' : state.activeView}')">← Quay lại</button>
-          ${terms.length ? `
-            <button class="btn btn-primary" onclick="toggleGlossaryPanel()">
-              ${state.glossaryOpen ? 'Thu gọn chú thích →' : `📖 Chú thích (${activeTermsInArt.length}/${terms.length})`}
-            </button>
-          ` : ''}
+          <div class="reader-toolbar-right">
+            ${isCustom ? `<button class="btn btn-sm" onclick="deleteCustomArticle('${jsStr(art.id)}')">🗑️ Xóa bài</button>` : ''}
+            ${terms.length ? `
+              <button class="btn btn-primary" onclick="toggleGlossaryPanel()">
+                ${state.glossaryOpen ? 'Thu gọn chú thích →' : `📖 Chú thích (${activeTermsInArt.length}/${terms.length})`}
+              </button>
+            ` : ''}
+          </div>
         </div>
 
         <div class="reader-layout ${state.glossaryOpen ? '' : 'glossary-collapsed'}">
@@ -1509,7 +2231,7 @@
                 <div style="font-size:11.5px;color:var(--text-muted);margin-top:4px;">${getCatLabel(t.category)} · ${escapeHtml(t.fromArticle || 'Tự thêm')}</div>
               </div>
             `).join('')}</div>`
-          : `<div class="empty-state"><h3>🎉 Sổ tay đang trống gọn!</h3><p>Bạn đã xử lý hết các thuật ngữ hiện tại. Bấm "+ Thêm từ" để tự ghi chú thêm bất kỳ lúc nào.</p></div>`;
+          : `<div class="empty-state"><h3>🎉 Sổ tay đang trống gọn!</h3><p>Bạn đã xử lý hết các thuật ngữ hiện tại. Bấm "+ Thêm từ" để AI tự điền thêm bất kỳ lúc nào.</p></div>`;
       } else if (state.notebookMode === 'flip') {
         if (!activeTerms.length) {
           contentHtml = `<div class="empty-state"><h3>Không còn thẻ nào cần ôn tập!</h3></div>`;
@@ -1650,7 +2372,7 @@
       render();
     }
 
-    // --- ADD / EDIT CUSTOM TERM ---
+    // --- ADD / EDIT TERM MODAL + AI AUTO-FILL ---
     function openTermModal(existingKey) {
       const titleEl = document.getElementById('termModalTitle');
       const keyEl = document.getElementById('editTermKey');
@@ -1658,6 +2380,8 @@
       const catEl = document.getElementById('termInputCat');
       const meaningEl = document.getElementById('termInputMeaning');
       const contextEl = document.getElementById('termInputContext');
+      state.pendingTermQuiz = null;
+      setInlineStatus('termAiStatus', '', '');
 
       if (existingKey && state.savedTermsBank[existingKey]) {
         const t = state.savedTermsBank[existingKey];
@@ -1682,6 +2406,48 @@
 
     function closeTermModal() {
       document.getElementById('termModal').classList.remove('open');
+      state.pendingTermQuiz = null;
+    }
+
+    function aiAutoFillTerm() {
+      const termName = document.getElementById('termInputName').value.trim();
+      if (!termName) {
+        setInlineStatus('termAiStatus', 'error', 'Hãy gõ tên thuật ngữ trước rồi bấm AI tự điền nhé.');
+        return;
+      }
+
+      ensureAiReady(async () => {
+        const btn = document.getElementById('termAiFillBtn');
+        btn.disabled = true;
+        btn.textContent = '⏳ Đang điền...';
+        setInlineStatus('termAiStatus', 'info', 'AI đang tra cứu bản chất, ngữ cảnh và tạo câu Quiz...');
+
+        try {
+          const data = await callAiWorker('/term', {
+            term: termName,
+            category: document.getElementById('termInputCat').value
+          });
+          const t = data.term;
+          if (!document.getElementById('editTermKey').value) {
+            document.getElementById('termInputName').value = t.term;
+          }
+          document.getElementById('termInputCat').value = t.category || 'finance';
+          document.getElementById('termInputMeaning').value = t.meaning || '';
+          document.getElementById('termInputContext').value = t.context || '';
+          state.pendingTermQuiz = t.quiz || null;
+          setInlineStatus('termAiStatus', 'ok', '✓ Đã tự điền đầy đủ (kèm câu Quiz 4 đáp án). Bạn có thể chỉnh lại hoặc bấm Lưu ngay.');
+        } catch (err) {
+          if (err.code === 401) {
+            state.pendingAiAction = () => aiAutoFillTerm();
+            openAiAuthModal(err.message);
+          } else {
+            setInlineStatus('termAiStatus', 'error', err.message || 'AI không thể tự điền lúc này.');
+          }
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '✨ AI tự điền';
+        }
+      });
     }
 
     function saveTermModal() {
@@ -1692,7 +2458,7 @@
       const context = document.getElementById('termInputContext').value.trim();
 
       if (!termName || !meaning) {
-        alert('Vui lòng nhập ít nhất Tên thuật ngữ và Ý nghĩa cốt lõi.');
+        setInlineStatus('termAiStatus', 'error', 'Vui lòng nhập Tên thuật ngữ và Ý nghĩa cốt lõi (hoặc bấm ✨ AI tự điền).');
         return;
       }
 
@@ -1705,10 +2471,10 @@
         category: cat,
         meaning,
         context,
+        quiz: state.pendingTermQuiz || prev.quiz,
         fromArticle: prev.fromArticle || 'Tự thêm bởi bạn'
       };
 
-      // Nếu là từ mới thêm mà trước đó lỡ bị ẩn thì khôi phục lại
       if (!existingKey) {
         delete state.dismissedTerms[key];
         delete state.masteredTerms[key];
@@ -1719,6 +2485,7 @@
       localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
       closeTermModal();
       render();
+      showToast(`✅ Đã lưu "*${state.savedTermsBank[key].term}" vào Sổ tay!`);
     }
 
     // --- BACKUP & RESTORE JSON ---
@@ -1774,7 +2541,7 @@
           localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
           localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
           render();
-          alert('Đã khôi phục Sổ tay và dữ liệu sao lưu thành công!');
+          showToast('✅ Đã khôi phục Sổ tay và dữ liệu sao lưu!');
         } catch (err) {
           alert('Không thể khôi phục: ' + err.message);
         } finally {
@@ -1872,18 +2639,94 @@
       pendingQuizCheckbox = null;
     }
 
-    // --- ADD CUSTOM ARTICLE MODAL ---
-    function openAddModal() { document.getElementById('addModal').classList.add('open'); }
-    function closeAddModal() { document.getElementById('addModal').classList.remove('open'); }
+    // --- ADD CUSTOM ARTICLE (AI FULL PROCESSING + MANUAL FALLBACK) ---
+    function openAddModal() {
+      setInlineStatus('addArticleStatus', '', '');
+      updateAddCharCount();
+      document.getElementById('addModal').classList.add('open');
+    }
+    function closeAddModal() {
+      document.getElementById('addModal').classList.remove('open');
+    }
+    function updateAddCharCount() {
+      const len = (document.getElementById('addContent').value || '').length;
+      const el = document.getElementById('addCharCount');
+      if (!el) return;
+      el.textContent = `${len.toLocaleString('vi-VN')} / 15.000 ký tự`;
+      el.style.color = len > 15000 ? 'var(--neg-text)' : 'var(--text-muted)';
+    }
 
-    function saveCustomArticle() {
+    function getLocalTodayStr() {
+      const nowLocal = new Date();
+      return `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, '0')}-${String(nowLocal.getDate()).padStart(2, '0')}`;
+    }
+
+    function analyzeAndSaveArticle() {
+      const rawContent = document.getElementById('addContent').value.trim();
+      const url = document.getElementById('addUrl').value.trim();
+      if (rawContent.length < 80) {
+        setInlineStatus('addArticleStatus', 'error', 'Hãy dán nội dung bài báo dài hơn (ít nhất 80 ký tự) để AI đủ dữ liệu phân tích.');
+        return;
+      }
+
+      ensureAiReady(async () => {
+        const btn = document.getElementById('aiProcessArticleBtn');
+        btn.disabled = true;
+        btn.textContent = '⏳ AI đang phân tích (5–8 giây)...';
+        setInlineStatus('addArticleStatus', 'info', 'Đang lọc chữ rác, đặt tiêu đề, viết Briefing 3 phần và trích thuật ngữ...');
+
+        try {
+          const data = await callAiWorker('/article', {
+            url,
+            content: rawContent.slice(0, 15000)
+          });
+          const processed = data.article;
+          const newArt = {
+            id: 'custom_' + Date.now(),
+            title: processed.title,
+            source: processed.source,
+            url: processed.url || url,
+            image: '',
+            category: processed.category,
+            impact: processed.impact,
+            publishedAt: getLocalTodayStr(),
+            summary: processed.summary,
+            highlights: processed.highlights || [],
+            paragraphs: processed.paragraphs || [],
+            terms: processed.terms || []
+          };
+
+          state.customArticles.unshift(newArt);
+          localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+          syncTermsToBank();
+          closeAddModal();
+          document.getElementById('addUrl').value = '';
+          document.getElementById('addContent').value = '';
+          document.getElementById('addTitle').value = '';
+          openArticle(newArt.id);
+          showToast('✅ AI đã xử lý xong Briefing & lưu bài!');
+        } catch (err) {
+          if (err.code === 401) {
+            state.pendingAiAction = () => analyzeAndSaveArticle();
+            openAiAuthModal(err.message);
+          } else {
+            setInlineStatus('addArticleStatus', 'error', err.message || 'Không thể xử lý bài báo lúc này.');
+          }
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '✨ AI phân tích & Lưu';
+        }
+      });
+    }
+
+    function saveManualArticle() {
       const title = document.getElementById('addTitle').value.trim();
       const cat = document.getElementById('addCat').value;
       const source = document.getElementById('addSource').value.trim() || 'Tự thêm';
       const url = document.getElementById('addUrl').value.trim();
       const rawContent = document.getElementById('addContent').value.trim();
       if (!title || !rawContent) {
-        alert('Vui lòng nhập đầy đủ tiêu đề và nội dung bài báo.');
+        setInlineStatus('addArticleStatus', 'error', 'Lưu thủ công cần nhập cả Tiêu đề và Nội dung bài báo.');
         return;
       }
 
@@ -1902,8 +2745,6 @@
         }
       });
 
-      const nowLocal = new Date();
-      const today = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, '0')}-${String(nowLocal.getDate()).padStart(2, '0')}`;
       const newArt = {
         id: 'custom_' + Date.now(),
         title,
@@ -1912,7 +2753,7 @@
         image: '',
         category: cat,
         impact: 'neutral',
-        publishedAt: today,
+        publishedAt: getLocalTodayStr(),
         summary: paragraphs[0].slice(0, 180) + (paragraphs[0].length > 180 ? '...' : ''),
         highlights: [],
         paragraphs,
@@ -1931,6 +2772,7 @@
 
     function render() {
       renderMenu();
+      updateAiFabVisibility();
       if (state.selectedArticleId) {
         renderReader();
       } else if (state.activeView === 'notebook') {
@@ -1946,7 +2788,7 @@
         btn.disabled = true;
         btn.textContent = '⏳';
       }
-      await loadNewsData();
+      await Promise.all([loadAiConfig(), loadNewsData()]);
       if (btn) {
         btn.disabled = false;
         btn.textContent = '🔄';
@@ -1975,6 +2817,7 @@
     }
 
     initTheme();
+    loadAiConfig();
     loadNewsData();
   </script>
 </body>
