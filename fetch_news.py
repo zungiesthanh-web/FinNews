@@ -136,8 +136,8 @@ def discover_candidate_models() -> list:
     models = resp.json().get("models", [])
 
     excluded = (
-        "tts", "audio", "image", "vision", "embedding",
-        "robotics", "computer-use", "live", "gemma", "learnlm"
+    "omni", "tts", "audio", "image", "vision", "embedding",
+    "robotics", "computer-use", "live", "gemma", "learnlm"
     )
     available = []
     for m in models:
