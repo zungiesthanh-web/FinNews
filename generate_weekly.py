@@ -111,6 +111,14 @@ YAHOO_HEADERS = {
     "Accept": "application/json,text/plain,*/*",
 }
 
+VN_API_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Referer": "https://dchart.vndirect.com.vn/",
+}
+
+WORKING_VN_MARKET_SOURCE = None
+
 
 class QuotaCircuitBreaker(RuntimeError):
     """Ngắt mạch khi chạm trần lượt gọi miễn phí hoặc lỗi 429 kéo dài."""
@@ -258,8 +266,124 @@ def call_gemini_json(prompt: str, temperature: float = 0.25, max_tokens: int = 8
 
 
 # ==========================================================
-# STAGE 1: VIETNAM MARKET DATA (WAY B HYBRID + FALLBACK)
+# STAGE 1: VIETNAM MARKET DATA (4-GATEWAY VN ROTATION + FALLBACK)
 # ==========================================================
+def _dedup_and_sort_series(series: list) -> list:
+    dedup = {}
+    for d, v in series:
+        if d and v is not None and v > 0:
+            dedup[d] = float(v)
+    return sorted(dedup.items(), key=lambda x: x[0])
+
+
+def fetch_dnse_series(symbol: str, is_index: bool = False, days: int = 125) -> list:
+    """Cổng 1: DNSE / Entrade OHLC công khai (cloud, ít chặn IP GitHub Actions)."""
+    now_ts = int(time.time())
+    from_ts = now_ts - days * 86400
+    kind = "index" if is_index else "stock"
+    url = (
+        f"https://services.entrade.com.vn/chart-api/v2/ohlcs/{kind}"
+        f"?from={from_ts}&to={now_ts}&symbol={symbol}&resolution=1D"
+    )
+    try:
+        resp = requests.get(url, headers=VN_API_HEADERS, timeout=12)
+        if resp.status_code != 200:
+            return []
+        data = resp.json()
+        ts_list = data.get("t") or []
+        close_list = data.get("c") or []
+        series = []
+        for ts, cl in zip(ts_list, close_list):
+            if cl is None:
+                continue
+            dt_str = datetime.fromtimestamp(int(ts), VN_TZ).strftime("%Y-%m-%d")
+            series.append((dt_str, float(cl)))
+        return _dedup_and_sort_series(series)
+    except Exception:
+        return []
+
+
+def fetch_tcbs_series(symbol: str, is_index: bool = False, days: int = 125) -> list:
+    """Cổng 2: TCBS Public AWS API."""
+    now_ts = int(time.time())
+    from_ts = now_ts - days * 86400
+    kind = "index" if is_index else "stock"
+    url = (
+        f"https://apipubaws.tcbs.com.vn/stock-insight/v1/stock/bars-long-term"
+        f"?ticker={symbol}&type={kind}&resolution=D&from={from_ts}&to={now_ts}"
+    )
+    try:
+        resp = requests.get(url, headers=VN_API_HEADERS, timeout=12)
+        if resp.status_code != 200:
+            return []
+        rows = (resp.json() or {}).get("data") or []
+        series = []
+        for row in rows:
+            dt_raw = str(row.get("tradingDate") or "")[:10]
+            cl = row.get("close")
+            if len(dt_raw) == 10 and cl is not None:
+                series.append((dt_raw, float(cl)))
+        return _dedup_and_sort_series(series)
+    except Exception:
+        return []
+
+
+def fetch_vndirect_series(symbol: str, is_index: bool = False, days: int = 125) -> list:
+    """Cổng 3: VNDirect dchart history API."""
+    now_ts = int(time.time())
+    from_ts = now_ts - days * 86400
+    url = (
+        f"https://dchart-api.vndirect.com.vn/dchart/history"
+        f"?resolution=D&symbol={symbol}&from={from_ts}&to={now_ts}"
+    )
+    try:
+        resp = requests.get(url, headers=VN_API_HEADERS, timeout=12)
+        if resp.status_code != 200:
+            return []
+        data = resp.json()
+        if data.get("s") != "ok":
+            return []
+        ts_list = data.get("t") or []
+        close_list = data.get("c") or []
+        series = []
+        for ts, cl in zip(ts_list, close_list):
+            if cl is None:
+                continue
+            dt_str = datetime.fromtimestamp(int(ts), VN_TZ).strftime("%Y-%m-%d")
+            series.append((dt_str, float(cl)))
+        return _dedup_and_sort_series(series)
+    except Exception:
+        return []
+
+
+def fetch_cafef_series(symbol: str, is_index: bool = False, days: int = 125) -> list:
+    """Cổng 4: CafeF PriceHistory công khai."""
+    url = (
+        f"https://s.cafef.vn/Ajax/PageNew/DataHistory/PriceHistory.ashx"
+        f"?Symbol={symbol}&StartDate=&EndDate=&PageIndex=1&PageSize=85"
+    )
+    try:
+        resp = requests.get(url, headers=VN_API_HEADERS, timeout=12)
+        if resp.status_code != 200:
+            return []
+        rows = (((resp.json() or {}).get("Data") or {}).get("Data")) or []
+        series = []
+        for row in rows:
+            ngay = str(row.get("Ngay") or "").strip()
+            cl = row.get("GiaDongCua")
+            if cl is None or not ngay:
+                continue
+            try:
+                dt_str = datetime.strptime(ngay, "%d/%m/%Y").strftime("%Y-%m-%d")
+                val = float(str(cl).replace(",", ""))
+                series.append((dt_str, val))
+            except ValueError:
+                continue
+        return _dedup_and_sort_series(series)
+    except Exception:
+        return []
+
+
 def fetch_yahoo_series(symbol: str, range_str: str = "4mo") -> list:
     """Kéo chuỗi giá đóng cửa công khai miễn phí từ Yahoo Finance chart API. Tự trả về [] nếu lỗi/bị chặn."""
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range={range_str}&interval=1d"
@@ -279,13 +403,44 @@ def fetch_yahoo_series(symbol: str, range_str: str = "4mo") -> list:
                 continue
             dt_str = datetime.fromtimestamp(ts, VN_TZ).strftime("%Y-%m-%d")
             series.append((dt_str, float(cl)))
-        # Deduplicate by date keeping latest
-        dedup = {}
-        for d, v in series:
-            dedup[d] = v
-        return sorted(dedup.items(), key=lambda x: x[0])
+        return _dedup_and_sort_series(series)
     except Exception:
         return []
+
+
+def fetch_vn_security_series(clean_symbol: str, is_index: bool = False):
+    """
+    Xoay vòng 4 cổng công khai Việt Nam (DNSE -> TCBS -> VNDirect -> CafeF),
+    ghi nhớ cổng đang hoạt động tốt để tải nhanh rổ 6 nhóm ngành; dự phòng cuối cùng là Yahoo.
+    Trả về tuple (series, source_name).
+    """
+    global WORKING_VN_MARKET_SOURCE
+
+    gateways = [
+        ("DNSE", fetch_dnse_series),
+        ("TCBS", fetch_tcbs_series),
+        ("VNDirect", fetch_vndirect_series),
+        ("CafeF", fetch_cafef_series),
+    ]
+
+    if WORKING_VN_MARKET_SOURCE:
+        gateways.sort(key=lambda g: 0 if g[0] == WORKING_VN_MARKET_SOURCE else 1)
+
+    for gw_name, fn in gateways:
+        series = fn(clean_symbol, is_index=is_index)
+        if len(series) >= 5:
+            if WORKING_VN_MARKET_SOURCE is None:
+                WORKING_VN_MARKET_SOURCE = gw_name
+            return series, gw_name
+
+    # Lớp dự phòng cuối từ Yahoo Finance
+    yahoo_syms = ("^VNINDEX", "^VNINDEX.VN") if is_index else (f"{clean_symbol}.VN",)
+    for y_sym in yahoo_syms:
+        series = fetch_yahoo_series(y_sym, "4mo")
+        if len(series) >= 5:
+            return series, "Yahoo"
+
+    return [], ""
 
 
 def compute_timeframe_returns(series: list) -> dict:
@@ -319,10 +474,10 @@ def compute_timeframe_returns(series: list) -> dict:
 def fetch_vietnam_market_data() -> dict:
     """
     Thu thập dữ liệu thị trường công khai miễn phí:
-    - VN-Index (chuỗi 25 phiên gần nhất + % 1D/1W/1M/1Q)
-    - USD/VND (chuỗi 25 phiên gần nhất + % 1D/1W/1M/1Q)
-    - Vàng thế giới GC=F (lớp dự phòng khi tin VN không nêu giá SJC)
-    - 6 nhóm ngành TTCK VN qua rổ mã đại diện (.VN) cho Radar Biến động Nhóm ngành (Cách B)
+    - VN-Index: chuỗi 70 phiên gần nhất (phục vụ đổi khung 1 Tuần / 1 Tháng / 1 Quý) qua 4 cổng công khai VN
+    - USD/VND: số liệu chốt & % tuần cho thẻ trạng thái đầu trang (không xuất biểu đồ đường)
+    - Vàng thế giới GC=F: lớp dự phòng khi tin VN không nêu giá SJC
+    - 6 nhóm ngành TTCK VN qua rổ mã đại diện (dùng chung 4 cổng VN) cho Radar Biến động Nhóm ngành (Cách B)
     """
     market = {
         "vnindex": None,
@@ -332,22 +487,21 @@ def fetch_vietnam_market_data() -> dict:
         "hasLiveSectorPrices": False,
     }
 
-    # 1. VN-Index
-    for sym in ("^VNINDEX", "^VNINDEX.VN"):
-        vni_series = fetch_yahoo_series(sym, "4mo")
-        if len(vni_series) >= 5:
-            perf = compute_timeframe_returns(vni_series)
-            market["vnindex"] = {
-                "symbol": sym,
-                "latest": round(vni_series[-1][1], 2),
-                "asOf": vni_series[-1][0],
-                "perf": perf,
-                "chart": [{"date": d, "value": round(v, 2)} for d, v in vni_series[-25:]],
-            }
-            break
+    # 1. VN-Index (xoay vòng 4 cổng VN, giữ 70 phiên cho 3 khung Tuần / Tháng / Quý)
+    vni_series, vni_src = fetch_vn_security_series("VNINDEX", is_index=True)
+    if len(vni_series) >= 5:
+        perf = compute_timeframe_returns(vni_series)
+        market["vnindex"] = {
+            "symbol": "VNINDEX",
+            "source": vni_src,
+            "latest": round(vni_series[-1][1], 2),
+            "asOf": vni_series[-1][0],
+            "perf": perf,
+            "chart": [{"date": d, "value": round(v, 2)} for d, v in vni_series[-70:]],
+        }
 
-    # 2. USD/VND
-    fx_series = fetch_yahoo_series("VND=X", "4mo")
+    # 2. USD/VND (chỉ giữ số liệu cho 4 thẻ cố định, không xuất biểu đồ đường)
+    fx_series = fetch_yahoo_series("VND=X", "2mo")
     if len(fx_series) >= 5:
         perf = compute_timeframe_returns(fx_series)
         market["usdvnd"] = {
@@ -355,11 +509,10 @@ def fetch_vietnam_market_data() -> dict:
             "latest": round(fx_series[-1][1], 0),
             "asOf": fx_series[-1][0],
             "perf": perf,
-            "chart": [{"date": d, "value": round(v, 0)} for d, v in fx_series[-25:]],
         }
 
     # 3. Gold reference (GC=F — USD/oz fallback)
-    gold_series = fetch_yahoo_series("GC=F", "4mo")
+    gold_series = fetch_yahoo_series("GC=F", "2mo")
     if len(gold_series) >= 5:
         perf = compute_timeframe_returns(gold_series)
         market["goldRef"] = {
@@ -369,22 +522,23 @@ def fetch_vietnam_market_data() -> dict:
             "perf": perf,
         }
 
-    # 4. 6 Representative VN Sector Baskets
+    # 4. 6 Representative VN Sector Baskets (tận dụng chính cổng VN đang chạy mượt)
     live_sectors_ok = 0
     for basket in VN_SECTOR_BASKETS:
         tf_buckets = {"1D": [], "1W": [], "1M": [], "1Q": []}
         used_tickers = []
         latest_date = ""
         for tk in basket["tickers"]:
-            s = fetch_yahoo_series(tk, "4mo")
+            clean_tk = tk.replace(".VN", "")
+            s, _ = fetch_vn_security_series(clean_tk, is_index=False)
             if len(s) >= 5:
                 perf = compute_timeframe_returns(s)
-                used_tickers.append(tk.replace(".VN", ""))
+                used_tickers.append(clean_tk)
                 latest_date = max(latest_date, s[-1][0])
                 for k in tf_buckets:
                     if perf[k] is not None:
                         tf_buckets[k].append(perf[k])
-            time.sleep(0.15)
+            time.sleep(0.12)
 
         if used_tickers:
             avg_perf = {
@@ -402,8 +556,9 @@ def fetch_vietnam_market_data() -> dict:
             }
 
     market["hasLiveSectorPrices"] = live_sectors_ok >= 3
+    vni_log = f"OK ({market['vnindex']['source']}, {len(market['vnindex']['chart'])} phiên)" if market["vnindex"] else "N/A"
     print(
-        f"   Dữ liệu giá trực tiếp: VN-Index={'OK' if market['vnindex'] else 'N/A'}, "
+        f"   Dữ liệu giá trực tiếp: VN-Index={vni_log}, "
         f"USD/VND={'OK' if market['usdvnd'] else 'N/A'}, "
         f"Gold(ref)={'OK' if market['goldRef'] else 'N/A'}, "
         f"Nhóm ngành VN={live_sectors_ok}/6 (Cách B={'BẬT' if market['hasLiveSectorPrices'] else 'Dự phòng Cách A'})"
@@ -1227,8 +1382,6 @@ def main():
     market_charts = {}
     if market_data.get("vnindex") and market_data["vnindex"].get("chart"):
         market_charts["vnindex"] = market_data["vnindex"]
-    if market_data.get("usdvnd") and market_data["usdvnd"].get("chart"):
-        market_charts["usdvnd"] = market_data["usdvnd"]
 
     new_week_entry = {
         "schemaVersion": 2,
