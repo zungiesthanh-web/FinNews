@@ -1,6 +1,244 @@
 {
-  "updatedAt": "2026-12-03 18:17 ICT",
+  "updatedAt": "2026-12-04 00:00 ICT",
   "articles": [
+    {
+      "id": "art_33374358cc",
+      "title": "Cổ phiếu Vietnam Airlines giảm sàn, vốn hoá bốc hơi 5.000 tỷ đồng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/co-phieu-vietnam-airlines-bat-ngo-nam-san-von-hoa-boc-hoi-5000-ty-sau-1-ngay-188261203205008108.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/images-36-1796305746411523460453-0-0-349-558-crop-1796305752059988563643.jpeg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-03",
+      "summary": "Áp lực bán mạnh khiến cổ phiếu HVN giảm hết biên độ, kéo vốn hóa Vietnam Airlines bốc hơi gần 5.000 tỷ đồng chỉ trong một phiên.",
+      "highlights": [
+        "Mã HVN giảm hết biên độ",
+        "Vốn hóa bốc hơi gần 5.000 tỷ đồng trong 1 phiên",
+        "Diễn biến xảy ra trong phiên giao dịch ngày 3/12"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 3/12, áp lực bán mạnh đã đẩy cổ phiếu HVN của Vietnam Airlines giảm hết biên độ, khiến vốn hóa của hãng hàng không này bốc hơi gần 5.000 tỷ đồng chỉ sau một ngày.",
+        "## Tác động thực tế",
+        "Hiện tượng giảm sàn với lực bán áp đảo phản ánh tâm lý tháo chạy của dòng tiền ngắn hạn tại các mã vốn hóa lớn, trực tiếp làm suy giảm giá trị tài sản ròng của doanh nghiệp và tạo sức ép lan rộng lên nhóm hàng không.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát lực cầu bắt đáy tại vùng giá sàn và động thái giao dịch tiếp theo của khối ngoại đối với mã này trong các phiên tới. Liệu áp lực xả hàng có tiếp diễn hay dòng tiền đỡ giá sẽ xuất hiện trở lại?",
+        "Câu hỏi đặt ra là liệu mức chiết khấu này đã đủ hấp dẫn dòng tiền lớn quay lại hay chưa."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty chứng khoán bán giải chấp tài sản ký quỹ của khách hàng khi tỷ lệ đòn bẩy vượt ngưỡng an toàn.",
+          "context": "Áp lực bán tháo đột ngột có thể bắt nguồn từ việc kích hoạt lệnh giải chấp tài sản tại một số tài khoản sử dụng đòn bẩy cao.",
+          "quiz": {
+            "question": "Hiện tượng Force Sell thường xảy ra khi nào?",
+            "options": [
+              "Khi giá tài sản giảm mạnh khiến tỷ lệ ký quỹ chạm ngưỡng rủi ro",
+              "Khi doanh nghiệp chia cổ tức bằng tiền mặt tỷ lệ cao",
+              "Khi thanh khoản toàn sàn tăng đột biến nhờ dòng tiền nội",
+              "Khi khối ngoại mua ròng liên tục nhiều phiên"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell diễn ra để bảo vệ khoản vay ký quỹ của công ty chứng khoán khi tài sản đảm bảo giảm giá trị."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_3e94676135",
+      "title": "VN-Index giảm 20 điểm trong phiên 3/12, nhóm vốn hóa lớn bị xả mạnh",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/vn-index-mat-20-diem-nhom-co-phieu-lon-bi-ban-manh-188261203201948356.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796303977181-1796303977395502986697.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-03",
+      "summary": "Sắc đỏ bao trùm toàn bộ thị trường trong phiên 3/12, chỉ số chung sụt giảm 20 điểm do áp lực xả hàng dồn dập vào nhóm vốn hóa lớn.",
+      "highlights": [
+        "VN-Index mất 20 điểm trong phiên 3/12",
+        "Sắc đỏ bao trùm toàn thị trường",
+        "Nhóm vốn hóa lớn chịu áp lực bán mạnh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 3/12, chỉ số VN-Index ghi nhận mức sụt giảm 20 điểm khi sắc đỏ bao trùm toàn thị trường, chịu ảnh hưởng nặng nề bởi lực bán tháo tập trung vào nhóm cổ phiếu vốn hóa lớn.",
+        "## Tác động thực tế",
+        "Việc các mã trụ đồng loạt bị xả mạnh làm suy yếu động lực của toàn bộ chỉ số chung, trực tiếp thu hẹp danh mục và làm gia tăng rủi ro ngắn hạn cho các tài khoản đang nắm giữ tỷ trọng tài sản lớn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát các ngưỡng hỗ trợ kỹ thuật quan trọng của chỉ số chung và diễn biến cung cầu tại rổ vốn hóa lớn trong các phiên giao dịch tiếp theo. Sự hồi phục của nhóm trụ sẽ là chìa khóa để xác định xu hướng ngắn hạn.",
+        "Thị trường sẽ cần thêm thời gian để cân bằng lại áp lực bán."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_7294652dbc",
+      "title": "Khối ngoại rút gần 800 tỷ đồng khỏi cổ phiếu trụ trong phiên 3/12",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0312-khoi-ngoai-rut-gan-800-ty-dong-khoi-co-phieu-tru-830-1520635.htm",
+      "image": "https://image.vietstock.vn/2026/12/03/20261203_camap_ava_1741593.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-03",
+      "summary": "Khối ngoại rút gần 800 tỷ đồng khỏi các mã trụ, trong đó hai mã bất động sản lớn chiếm gần 80% giá trị bán ròng toàn phiên, ngược lại CTG hút hơn 236 tỷ đồng.",
+      "highlights": [
+        "Khối ngoại rút gần 800 tỷ đồng khỏi cổ phiếu trụ",
+        "Hai mã bất động sản chiếm gần 80% giá trị bán ròng toàn phiên",
+        "Mã CTG hút hơn 236 tỷ đồng từ khối ngoại và tự doanh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên 3/12, dòng tiền lớn ghi nhận động thái rút ròng gần 800 tỷ đồng khỏi các cổ phiếu trụ, trong đó hai mã vốn hóa lớn ngành bất động sản chiếm tới gần 80% giá trị bán ròng toàn phiên. Ở chiều ngược lại, CTG thu hút dòng vốn ngoại và tự doanh với quy mô hơn 236 tỷ đồng.",
+        "## Tác động thực tế",
+        "Động thái rút vốn mạnh tại các mã trụ trọng yếu tạo áp lực tâm lý lớn cho phần còn lại của nhóm ngành, trong khi dòng tiền mua ròng khu biệt tại một vài điểm sáng riêng lẻ như CTG chưa đủ sức bù đắp cho đà thoái vốn chung.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi xu hướng rút ròng của khối ngoại trong các phiên tới xem có duy trì diện rộng hay không, đồng thời quan sát khả năng hấp thụ dòng tiền của nhóm bất động sản và các mã được mua ròng riêng lẻ.",
+        "Biến động của dòng vốn ngoại tiếp tục là yếu tố định hình xu hướng ngắn hạn của các nhóm ngành trọng điểm."
+      ],
+      "terms": [
+        {
+          "term": "Bán ròng",
+          "meaning": "Trạng thái giá trị bán tài sản lớn hơn giá trị mua trong một khoảng thời gian giao dịch nhất định.",
+          "context": "Việc khối ngoại đẩy mạnh bán ròng gần 800 tỷ đồng phản ánh xu hướng rút bớt nguồn vốn ra khỏi các nhóm tài sản trọng yếu.",
+          "quiz": {
+            "question": "Trạng thái bán ròng của khối ngoại phản ánh điều gì trên sàn giao dịch?",
+            "options": [
+              "Giá trị bán ra vượt quá giá trị mua vào",
+              "Tổng khối lượng khớp lệnh tăng đột biến",
+              "Tỷ lệ đòn bẩy ký quỹ đã được giải quyết hoàn toàn",
+              "Doanh nghiệp chuẩn bị phát hành thêm cổ phiếu"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bán ròng xảy ra khi tổng giá trị bán lớn hơn tổng giá trị mua của một khối giao dịch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_804b81f6d4",
+      "title": "Vàng tăng gần 3%, Bitcoin lao dốc do lo ngại rủi ro mã hóa",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-03",
+      "summary": "Giá vàng thế giới bứt phá tăng gần 3% trong khi Bitcoin suy yếu do nhà đầu tư lo ngại các rủi ro an ninh mới liên quan đến hệ thống mã hóa.",
+      "highlights": [
+        "Giá vàng tăng gần 3% trong phiên giao dịch thứ Năm.",
+        "Bitcoin sụt giảm do tâm lý hoảng loạn về an ninh hệ thống mã hóa.",
+        "Dòng vốn dịch chuyển mạnh từ tài sản rủi ro sang các kênh trú ẩn."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá vàng thế giới ghi nhận mức bứt phá tăng gần 3% trong phiên giao dịch ngày thứ Năm. Trái ngược với đà tăng của kim loại quý, giá Bitcoin chịu áp lực lao dốc khi giới đầu tư đồng loạt phản ứng trước các cảnh báo mới liên quan đến rủi ro bảo mật của hệ thống mã hóa.",
+        "## Tác động thực tế",
+        "Tâm lý lo ngại về tính an toàn công nghệ đã kích hoạt làn sóng thoái vốn khỏi thị trường tiền số, thúc đẩy nhà đầu tư tái cơ cấu danh mục và tìm kiếm sự an toàn ở các kênh tài sản trú ẩn truyền thống như vàng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát phản ứng từ cộng đồng công nghệ và các tổ chức bảo mật về rủi ro mã hóa. Sự ổn định của dòng tiền số sẽ phụ thuộc lớn vào khả năng khắc phục lỗ hổng an ninh trong thời gian tới."
+      ],
+      "terms": [
+        {
+          "term": "Tài sản trú ẩn",
+          "meaning": "Loại tài sản được dự kiến sẽ giữ nguyên hoặc tăng giá trị trong những thời điểm thị trường biến động mạnh hoặc khủng hoảng kinh tế.",
+          "context": "Giá vàng tăng mạnh đóng vai trò là tài sản trú ẩn an toàn khi dòng vốn tháo chạy khỏi thị trường tiền mã hóa.",
+          "quiz": {
+            "question": "Đặc điểm chính của tài sản trú ẩn trong thời kỳ khủng hoảng tài chính là gì?",
+            "options": [
+              "Giữ được giá trị hoặc tăng giá khi các tài sản rủi ro suy giảm",
+              "Luôn mang lại mức lợi nhuận cao nhất thị trường",
+              "Có biến động giá mạnh hơn các chỉ số chứng khoán",
+              "Chỉ bao gồm các loại tiền tệ số kỹ thuật cao"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tài sản trú ẩn (safe-haven asset) thu hút dòng tiền nhằm bảo toàn vốn khi thị trường rủi ro xảy ra biến động tiêu cực."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_dacdcfcf32",
+      "title": "Bitcoin rơi sát mốc 52.100 USD do áp lực từ máy tính lượng tử",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/qsu5zhry6bmlxhrivr6onsf2hm-179-2350-2012-1796295419.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y93go_okVi8d1uXq4PcpOg",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-03",
+      "summary": "Bitcoin rớt về gần 52.100 USD, mức thấp nhất 2 năm qua do lo ngại máy tính lượng tử phá vỡ mã hóa và dòng vốn tháo chạy.",
+      "highlights": [
+        "Bitcoin chạm sát ngưỡng 52.100 USD, xác lập đáy 2 năm.",
+        "Lo ngại máy tính lượng tử phá vỡ hệ thống mã hóa châm ngòi đợt bán tháo.",
+        "Dòng vốn liên tục rút khỏi thị trường tài sản số."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tiền mã hóa chứng kiến đợt lao dốc mạnh khi giá Bitcoin có thời điểm chạm sát mốc 52.100 USD, mức thấp nhất trong vòng hai năm qua. Áp lực giảm giá xuất phát từ mối lo ngại máy tính lượng tử có thể phá vỡ cơ chế mã hóa hiện tại, cùng với việc dòng vốn liên tục rút lui khỏi thị trường.",
+        "## Tác động thực tế",
+        "Đà giảm sâu không chỉ làm suy giảm vốn hóa toàn thị trường tiền số mà còn đe dọa các tài khoản sử dụng giao dịch ký quỹ, làm gia tăng nguy cơ thanh lý vị thế bắt buộc và gây áp lực lên thanh khoản chung.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới đầu tư cần quan sát ngưỡng hỗ trợ tâm lý quan trọng quanh mốc 52.000 USD. Đồng thời, phản ứng kỹ thuật từ các nhà phát triển blockchain để chống lại đe dọa lượng tử sẽ là yếu tố then chốt quyết định xu hướng."
+      ],
+      "terms": [
+        {
+          "term": "Giao dịch ký quỹ",
+          "meaning": "Hình thức nhà đầu tư vay thêm tiền từ nhà môi giới hoặc sàn giao dịch để tăng quy mô vị thế đầu tư so với vốn tự có.",
+          "context": "Khi giá Bitcoin giảm sâu, các vị thế giao dịch ký quỹ đứng trước rủi ro bị chạm ngưỡng giải chấp và thanh lý.",
+          "quiz": {
+            "question": "Rủi ro lớn nhất của nhà đầu tư khi sử dụng giao dịch ký quỹ (Margin Trading) lúc thị trường giảm mạnh là gì?",
+            "options": [
+              "Bị ép thanh lý vị thế (Call Margin/Force Sell) dẫn đến mất vốn nhanh chóng",
+              "Không thể chuyển đổi tiền tệ sang các đồng tiền pháp định",
+              "Lãi suất vay ký quỹ tự động giảm về 0%",
+              "Tài sản tự động chuyển đổi thành trái phiếu phủ phòng vệ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Giao dịch ký quỹ đòn bẩy làm tăng quy mô lỗ khi thị trường đi ngược dự đoán, dễ dẫn đến bị gọi ký quỹ hoặc thanh lý bắt buộc."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_0bf7513ade",
+      "title": "ADB cấp 500 triệu USD hỗ trợ kinh tế tư nhân Việt Nam",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/viet-nam-vay-adb-500-trieu-usd-de-phat-trien-kinh-te-tu-nhan-5152084.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/233a9675-1796298633-4632-1796298703.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vYVb0EkZjt4YcRI0TZGFQg",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-03",
+      "summary": "ADB cung cấp khoản vay 500 triệu USD nhằm thúc đẩy khu vực kinh tế tư nhân Việt Nam thành động lực tăng trưởng chính trong dài hạn.",
+      "highlights": [
+        "ADB cấp khoản vay trị giá 500 triệu USD cho Việt Nam.",
+        "Mục tiêu trọng tâm: phát triển khu vực kinh tế tư nhân.",
+        "Định hướng đưa khối tư nhân thành động lực tăng trưởng dài hạn."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng Phát triển Châu Á (ADB) vừa chính thức cấp khoản vay 500 triệu USD cho Việt Nam. Mục tiêu của gói tín dụng này nhằm hỗ trợ cải thiện môi trường kinh doanh và thúc đẩy phát triển khu vực kinh tế tư nhân, hướng tới đưa khu vực này trở thành động lực tăng trưởng chính trong dài hạn.",
+        "## Tác động thực tế",
+        "Nguồn lực từ ADB cung cấp nguồn vốn dài hạn với chi phí hợp lý, giúp giảm áp lực ngân sách quốc gia và nâng cao năng lực cạnh tranh cho khối doanh nghiệp trong nước. Việc này cũng góp phần tích cực vào cân đối tài khoản vốn của Việt Nam.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi tiến độ giải ngân cụ thể của khoản vay 500 triệu USD và các chính sách cải cách thể chế đi kèm để đảm bảo nguồn vốn phân bổ hiệu quả đến đúng các doanh nghiệp tư nhân mục tiêu."
+      ],
+      "terms": [
+        {
+          "term": "Tài khoản vốn",
+          "meaning": "Một bộ phận của cán cân thanh toán quốc tế, phản ánh các giao dịch chuyển giao tài sản và dịch chuyển vốn vào/ra một quốc gia.",
+          "context": "Khoản vay 500 triệu USD từ ADB góp phần bổ sung dòng vốn ngoại tệ chảy vào, hỗ trợ sự ổn định của tài khoản vốn.",
+          "quiz": {
+            "question": "Tài khoản vốn (Capital Account) trong cán cân thanh toán phản ánh điều gì?",
+            "options": [
+              "Các luồng di chuyển vốn đầu tư và tài chính vào/ra khỏi một quốc gia",
+              "Chỉ riêng doanh thu từ xuất khẩu hàng hóa và dịch vụ",
+              "Lợi nhuận giữ lại của các ngân hàng thương mại nội địa",
+              "Tổng thu nhập từ thuế doanh nghiệp thu được trong năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tài khoản vốn theo dõi dòng vốn vào và ra của một quốc gia thông qua đầu tư, vay nợ và chuyển giao tài sản."
+          }
+        }
+      ]
+    },
     {
       "id": "art_7fff01a185",
       "title": "Cổ phiếu bất động sản rung lắc mạnh",
