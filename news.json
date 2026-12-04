@@ -1,6 +1,249 @@
 {
-  "updatedAt": "2026-12-04 00:14 ICT",
+  "updatedAt": "2026-12-04 08:50 ICT",
   "articles": [
+    {
+      "id": "art_226a0aeec8",
+      "title": "Giá vàng thế giới lên cao nhất hai tuần, tiền số bị bán tháo",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/gold2-1796344273-5357-1796344288.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YYZUflC7tFUXLY_fRYjrgQ",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Giá vàng thế giới quay lại mốc 3.700 USD/ounce do dòng tiền dịch chuyển từ thị trường tiền số bị bán tháo.",
+      "highlights": [
+        "Giá vàng lên cao nhất hai tuần",
+        "Mốc 3.700 USD/ounce lần đầu tái lập từ giữa tháng 11",
+        "Tiền số toàn cầu ghi nhận áp lực bán tháo"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá vàng thế giới đã chính thức chạm mức cao nhất trong vòng hai tuần qua, lần đầu tiên quay trở lại mốc 3.700 USD/ounce kể từ thời điểm giữa tháng 11. Động lực chính đẩy kim loại quý này đi lên xuất phát từ việc thị trường tiền số toàn cầu trải qua làn sóng bán tháo mạnh mẽ.",
+        "## Tác động thực tế",
+        "Sự dịch chuyển dòng tiền từ các tài sản rủi ro cao như tiền số sang các kênh trú ẩn truyền thống giúp củng cố định giá vàng trong ngắn hạn. Việc thiết lập lại mốc 3.700 USD/ounce phản ánh tâm lý thận trọng của dòng tiền toàn cầu trước những biến động bất định của các lớp tài sản thay thế.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục theo dõi sát diễn biến khối lượng giao dịch tại các quỹ tín thác vàng lớn cũng như biến động của dòng vốn trên thị trường tiền số. Liệu lực bán tháo tiền số có tiếp tục lan rộng hay đây chỉ là nhịp điều chỉnh kỹ thuật ngắn hạn sẽ quyết định khả năng duy trì mốc giá cao này."
+      ],
+      "terms": [
+        {
+          "term": "Tài sản trú ẩn",
+          "meaning": "Các loại tài sản có xu hướng giữ hoặc tăng giá trị trong bối cảnh thị trường tài chính biến động mạnh hoặc rủi ro gia tăng.",
+          "context": "Vàng đóng vai trò tài sản trú ẩn khi dòng tiền rút khỏi thị trường tiền số bị bán tháo.",
+          "quiz": {
+            "question": "Đặc điểm cốt lõi của tài sản trú ẩn trong giai đoạn biến động là gì?",
+            "options": [
+              "Thường giữ hoặc tăng giá trị khi rủi ro tăng cao",
+              "Luôn mang lại tỷ suất sinh lời vượt trội so với mọi kênh khác",
+              "Chỉ chịu sự chi phối duy nhất từ chính sách tiền tệ",
+              "Không bao giờ chịu áp lực điều chỉnh giá"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tài sản trú ẩn được tìm đến để bảo vệ giá trị vốn trong bối cảnh thị trường chung bất ổn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_ac985985f2",
+      "title": "Lợi ích khi Việt Nam được nâng hạng tín nhiệm quốc gia",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/afp20120418pau60513902v2highre-1567-4533-1796291767.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lLFPF4fgFd3KwqISLDQveg",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Việt Nam đạt hạng tín nhiệm Đầu tư giúp doanh nghiệp tiếp cận nguồn vốn ngoại rẻ hơn và dễ thu hút các quỹ lớn.",
+      "highlights": [
+        "Vay vốn ngoại rẻ hơn 1-2 điểm phần trăm",
+        "Dễ tiếp cận quỹ hưu trí và bảo hiểm toàn cầu",
+        "Đạt mức xếp hạng tín nhiệm Đầu tư"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo nhận định của các chuyên gia, khi Việt Nam đạt mức xếp hạng tín nhiệm Đầu tư, cộng đồng doanh nghiệp trong nước sẽ mở ra cơ hội lớn về huy động nguồn lực tài chính quốc tế. Cụ thể, chi phí vay vốn ngoại có thể giảm từ 1 đến 2 điểm phần trăm.",
+        "## Tác động thực tế",
+        "Việc hạ chi phí vay trực tiếp cải thiện cấu trúc tài chính và giảm áp lực chi phí cho các tổ chức kinh tế. Đồng thời, việc nâng hạng tạo điều kiện thuận lợi để tiếp cận các dòng vốn dài hạn từ hệ thống quỹ hưu trí và bảo hiểm toàn cầu vốn có tiêu chuẩn phân bổ tài sản rất khắt khe.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các mốc đánh giá tiếp theo từ các tổ chức xếp hạng tín nhiệm quốc tế lớn cùng với tiến độ hoàn thiện khung pháp lý trong nước. Các bước chuẩn bị về minh bạch thông tin sẽ quyết định mức độ hấp thụ dòng vốn ngoại thực tế."
+      ],
+      "terms": [
+        {
+          "term": "Xếp hạng tín nhiệm",
+          "meaning": "Đánh giá độc lập về năng lực tài chính và khả năng thực hiện nghĩa vụ trả nợ của một quốc gia hoặc tổ chức.",
+          "context": "Việt Nam đạt hạng tín nhiệm Đầu tư giúp giảm chi phí huy động vốn ngoại từ 1-2 điểm phần trăm.",
+          "quiz": {
+            "question": "Xếp hạng tín nhiệm quốc gia cải thiện sẽ mang lại tác động trực tiếp nào?",
+            "options": [
+              "Giúp giảm chi phí huy động vốn vay ngoại",
+              "Loại bỏ hoàn toàn rủi ro tỷ giá",
+              "Bảo đảm biên lợi nhuận ròng của mọi tổ chức luôn tăng",
+              "Làm mất đi nhu cầu sử dụng vốn quốc tế"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hạng tín nhiệm cao hơn phản ánh rủi ro thấp hơn, từ đó hạ chi phí vay vốn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_bbb1577061",
+      "title": "Khoản đầu tư mua vốn LPBank của ông Phạm Nhật Vượng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/khoan-dau-tu-cua-ong-pham-nhat-vuong-lot-nhom-nhung-thuong-vu-lon-nhat-nam-5152019.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/huy-1796289048-8818-1796289070.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XxQq0HSwj1CB_guoCG_xgA",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Ông Phạm Nhật Vượng chi 259 triệu USD mua gần 5% vốn LPBank, lọt top thương vụ M&A lớn nhất năm.",
+      "highlights": [
+        "Chi 259 triệu USD tiền nhàn rỗi",
+        "Sở hữu gần 5% vốn LPBank",
+        "Đứng thứ ba về giá trị các thương vụ M&A trong năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giao dịch chi 259 triệu USD tiền nhàn rỗi để mua gần 5% vốn LPBank của ông Phạm Nhật Vượng đã chính thức lọt vào nhóm những thương vụ mua bán sáp nhập lớn nhất năm. Khoản đầu tư này xếp vị trí thứ ba về giá trị trong tổng số các thương vụ M&A diễn ra trong năm nay.",
+        "## Tác động thực tế",
+        "Quy mô giao dịch lớn khẳng định tiềm lực tài chính cá nhân và xu hướng dịch chuyển dòng tiền quy mô lớn vào các tài sản chiến lược. Việc sở hữu gần 5% một tổ chức tài chính quy mô lớn tạo ra những liên kết chiến lược quan trọng trong hệ sinh thái của nhà đầu tư.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các bước hợp tác chiến lược tiếp theo giữa các bên liên quan sau thương vụ sở hữu cổ phần này. Phản ứng của giá trị tài sản và hiệu quả phân bổ nguồn vốn nhàn rỗi cũng là tiêu điểm được quan tâm."
+      ],
+      "terms": [
+        {
+          "term": "Mua bán sáp nhập",
+          "meaning": "Hoạt động kết hợp hoặc thâu tóm quyền sở hữu giữa các tổ chức hoặc doanh nghiệp với nhau.",
+          "context": "Khoản đầu tư mua gần 5% vốn LPBank trị giá 259 triệu USD xếp thứ ba về giá trị thương vụ mua bán sáp nhập trong năm.",
+          "quiz": {
+            "question": "Bản chất của hoạt động mua bán sáp nhập (M&A) là gì?",
+            "options": [
+              "Giao dịch thâu tóm, hợp nhất quyền sở hữu hoặc cổ phần giữa các bên",
+              "Phát hành thêm giấy tờ có giá để trả cổ tức bằng tiền mặt",
+              "Hoạt động vay mượn ngắn hạn giữa các tổ chức tín dụng",
+              "Việc can thiệp điều tiết thanh khoản của cơ quan quản lý"
+            ],
+            "correctIndex": 0,
+            "explanation": "Mua bán sáp nhập (M&A) là hoạt động liên quan đến việc chuyển dịch quyền sở hữu và hợp nhất quy mô."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2c8f0b5505",
+      "title": "Tỷ giá USD tăng vọt dưới sức ép chênh lệch lãi suất và thị trường quốc tế",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/ty-gia-usd-bat-ngo-tang-vot-chuyen-gi-dang-xay-ra-188261204003330219.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/sbv-1740386844547710867672-17963187767651394933782-0-0-500-800-crop-17963191187222086193531.jpeg",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-04",
+      "summary": "Tỷ giá USD trong nước bất ngờ tăng mạnh do thu hẹp chênh lệch lãi suất VND - USD và đồng bạc xanh quốc tế hồi phục, buộc Ngân hàng Nhà nước phải linh hoạt cân đối qua nghiệp vụ FX Swap.",
+      "highlights": [
+        "Giá USD tại thị trường ngân hàng bất ngờ tăng vọt",
+        "Chênh lệch lãi suất VND - USD thu hẹp nhanh chóng",
+        "Tiếp tục triển khai nghiệp vụ FX Swap"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nGiá USD tại hệ thống ngân hàng ghi nhận đợt tăng vọt bất ngờ trong bối cảnh đồng bạc xanh phục hồi trên thị trường quốc tế và chênh lệch lãi suất giữa đồng nội tệ và USD bị thu hẹp nhanh chóng. Để ứng phó, Ngân hàng Nhà nước tiếp tục triển khai nghiệp vụ FX Swap nhằm cân đối giữa mục tiêu giữ vững giá trị ngoại tệ và hạ nhiệt mặt bằng chi phí vay vốn.",
+        "## Tác động thực tế\nĐộng thái tăng giá của đồng ngoại tệ trực tiếp tạo áp lực lên chi phí nhập khẩu nguyên vật liệu và nghĩa vụ trả nợ nước ngoài của các doanh nghiệp. Đồng thời, việc Ngân hàng Nhà nước sử dụng nghiệp vụ FX Swap phản ánh nỗ lực linh hoạt điều tiết trạng thái ngoại tệ ngắn hạn mà không gây sốc thanh khoản VND trên thị trường liên ngân hàng.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát các động thái can thiệp tiếp theo từ cơ quan quản lý tiền tệ cũng như diễn biến giá mua - bán ngoại tệ tại các ngân hàng thương mại. Biến động của chỉ số sức mạnh đồng bạc xanh quốc tế trong thời gian tới sẽ tiếp tục chi phối biên độ dao động trong nước."
+      ],
+      "terms": [
+        {
+          "term": "FX Swap",
+          "meaning": "Nghiệp vụ tài chính kết hợp đồng thời một giao dịch mua bán ngoại tệ giao ngay và một giao dịch kỳ hạn ngược lại nhằm quản lý thanh khoản.",
+          "context": "Được Ngân hàng Nhà nước tiếp tục triển khai để cân đối giữa mục tiêu ổn định tỷ giá và hỗ trợ giảm mặt bằng lãi suất.",
+          "quiz": {
+            "question": "Bản chất của nghiệp vụ FX Swap là gì?",
+            "options": [
+              "Mua bán ngoại tệ giao ngay kết hợp giao dịch kỳ hạn ngược lại",
+              "Phát hành thêm nội tệ để mua ngoại tệ trực tiếp",
+              "Cho vay ngoại tệ dài hạn giữa các ngân hàng thương mại",
+              "Ấn định cố định biên độ tỷ giá hối đoái trong 12 tháng"
+            ],
+            "correctIndex": 0,
+            "explanation": "FX Swap kết hợp giao dịch giao ngay và kỳ hạn để quản lý rủi ro ngoại hối và thanh khoản ngắn hạn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_c1600d614d",
+      "title": "VN-Index tiếp tục điều chỉnh với thanh khoản ảm đạm dưới trung bình 20 ngày",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/vietstock-daily-04122026-ap-luc-chua-voi-1636-1520532.htm",
+      "image": "https://image.vietstock.vn/2026/12/03/song-gio_1629226.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-04",
+      "summary": "Thị trường duy trì trạng thái giằng co và rung lắc khi VN-Index tiếp tục điều chỉnh cùng khối lượng giao dịch nằm dưới mức trung bình 20 ngày, phản ánh sự thận trọng của dòng tiền.",
+      "highlights": [
+        "VN-Index tiếp tục điều chỉnh",
+        "Khối lượng giao dịch duy trì dưới mức trung bình 20 ngày",
+        "Stochastic Oscillator hướng lên từ vùng oversold trong khi MACD suy yếu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nThị trường ghi nhận phiên điều chỉnh tiếp theo của chỉ số VN-Index trong bối cảnh khối lượng giao dịch duy trì dưới mức trung bình 20 ngày, cho thấy sự ảm đạm bao trùm. Các chỉ báo kỹ thuật phát đi tín hiệu trái chiều khi bộ dao động Stochastic Oscillator hướng lên sau khi thoát khỏi vùng oversold, song chỉ báo MACD lại suy yếu trở lại và nới rộng khoảng cách với đường signal.",
+        "## Tác động thực tế\nSự thiếu hụt dòng tiền thanh khoản khiến trạng thái giằng co và rung lắc có nguy cơ kéo dài, làm giảm cơ hội tìm kiếm sinh lời ngắn hạn của dòng vốn trên sàn. Sự phân kỳ giữa các chỉ báo kỹ thuật cũng làm gia tăng rủi ro bẫy tăng giá đối với các vị thế mua mới trong giai đoạn này.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần quan sát kỹ phản ứng của giá tại các vùng hỗ trợ quan trọng và chờ đợi sự xác nhận từ khối lượng giao dịch vượt trung bình 20 ngày. Việc các chỉ báo động lượng đồng thuận quay lại xu hướng rõ ràng hơn sẽ là cơ sở an toàn để giải ngân."
+      ],
+      "terms": [
+        {
+          "term": "Stochastic Oscillator",
+          "meaning": "Chỉ báo kỹ thuật đo lường động lượng dựa trên vị trí giá đóng cửa so với biên độ dao động cao nhất và thấp nhất trong một khoảng thời gian.",
+          "context": "Phát tín hiệu hướng lên sau khi thoát khỏi vùng oversold, phản ánh lực mua ngắn hạn đang có sự nỗ lực phục hồi.",
+          "quiz": {
+            "question": "Chỉ báo Stochastic Oscillator dùng để đo lường yếu tố nào?",
+            "options": [
+              "Động lượng và trạng thái quá mua hoặc quá bán của giá",
+              "Tỷ lệ đòn bẩy tài chính tối đa của tài khoản giao dịch",
+              "Khối lượng giao dịch ròng của khối ngoại",
+              "Biên độ chênh lệch giá mua và giá bán trên sổ lệnh"
+            ],
+            "correctIndex": 0,
+            "explanation": "Stochastic Oscillator là chỉ báo đo lường động lượng xác định vùng quá mua hoặc quá bán."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_f9399289c3",
+      "title": "Báo cáo việc làm tháng 11 tại Mỹ chuẩn bị công bố với kỳ vọng tăng 86.000 việc làm phi nông nghiệp",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-04",
+      "summary": "Số liệu việc làm phi nông nghiệp tháng 11 dự kiến mở rộng 86.000 việc làm, chậm lại so với mức tăng 165.000 trong tháng 10 trước thời điểm công bố ngày thứ Sáu.",
+      "highlights": [
+        "Nonfarm payrolls dự kiến mở rộng 86.000 trong tháng",
+        "Tháng 10 ghi nhận mức surge trước đó là 165.000 việc làm",
+        "Báo cáo chính thức sẽ được phát hành vào ngày thứ Sáu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nBáo cáo việc làm quan trọng của tháng 11 dự kiến được công bố vào ngày thứ Sáu tới đây, với ước tính khu vực phi nông nghiệp mở rộng khoảng 86.000 việc làm trong tháng. Con số kỳ vọng này thấp hơn đáng kể so với mức tăng trưởng mạnh mẽ đạt 165.000 việc làm trong giai đoạn tháng 10.",
+        "## Tác động thực tế\nSự hạ nhiệt trong quy mô tạo mới việc làm phản ánh tốc độ tăng trưởng của thị lao động đang đi vào vùng ổn định hơn sau giai đoạn bứt phá. Điều này sẽ trực tiếp định hình góc nhìn của thị trường về hướng đi chính sách tiền tệ tiếp theo tại nền kinh tế lớn nhất thế giới.",
+        "## Điểm cần theo dõi tiếp\nGiới phân tích toàn cầu sẽ chờ đợi con số thực tế trong báo cáo ngày thứ Sáu để đối chiếu với kỳ vọng 86.000 việc làm. Bất kỳ độ lệch lớn nào so với dự báo cũng có thể tạo ra biến động mạnh đối với các tài sản rủi ro và đồng đô la."
+      ],
+      "terms": [
+        {
+          "term": "Nonfarm payrolls",
+          "meaning": "Thống kê tổng số lượng việc làm mới được tạo ra trong kỳ báo cáo, loại trừ lĩnh vực nông nghiệp, hộ gia đình và nhân sự phi lợi nhuận.",
+          "context": "Được dự báo tăng 86.000 trong tháng 11, đóng vai trò thước đo quan trọng về sức khỏe thị trường lao động Mỹ.",
+          "quiz": {
+            "question": "Nonfarm payrolls đo lường tiêu chí nào của nền kinh tế?",
+            "options": [
+              "Số lượng việc làm mới loại trừ khu vực nông nghiệp",
+              "Tổng thu nhập quốc dân tính trên đầu người lao động",
+              "Tỷ lệ thất nghiệp dài hạn của người trong độ tuổi lao động",
+              "Mức lương trung bình giờ của khối sản xuất công nghiệp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Nonfarm payrolls là chỉ số việc làm phi nông nghiệp phản ánh sức mạnh tuyển dụng của nền kinh tế."
+          }
+        }
+      ]
+    },
     {
       "id": "art_a2a3201a2a",
       "title": "Giá xăng dầu đồng loạt giảm từ chiều",
