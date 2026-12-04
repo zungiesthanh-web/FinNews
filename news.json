@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-04 12:49 ICT",
+  "updatedAt": "2026-12-04 16:57 ICT",
   "articles": [
+    {
+      "id": "art_8dd489cfc0",
+      "title": "Giá USD ngân hàng đảo chiều giảm mạnh",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm1-wm1-dsc-1796362665-7932-1796362710.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TJO9bnd0-9H-YiJfxAitkg",
+      "category": "finance",
+      "impact": "neutral",
+      "publishedAt": "2026-12-04",
+      "summary": "Mỗi đồng bạc xanh giao dịch tại các ngân hàng đảo chiều giảm mạnh tới 200 đồng sau khi lập đỉnh vào phiên trước.",
+      "highlights": [
+        "Giảm mạnh tới 200 đồng mỗi USD",
+        "Đảo chiều từ kênh ngân hàng",
+        "Biến động ngay sau ngày lập đỉnh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Mỗi USD giao dịch trên kênh ngân hàng đảo chiều giảm mạnh tới 200 đồng, sau khi tăng vọt và lập đỉnh vào hôm qua.",
+        "## Tác động thực tế",
+        "Biến động đảo chiều đột ngột này trực tiếp làm suy yếu áp lực tỷ giá ngắn hạn, giảm bớt chi phí nhập khẩu và xoa dịu tâm lý găm giữ ngoại tệ của các tổ chức.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao động thái điều hành tỷ giá trung tâm của Ngân hàng Nhà nước và diễn biến chỉ số sức mạnh đồng bạc xanh trên thị trường quốc tế. Việc đảo chiều này có duy trì hay chỉ là nhịp điều chỉnh kỹ thuật ngắn hạn sẽ quyết định xu hướng tiếp theo."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_3c8996c88e",
+      "title": "Giá vàng miếng và nhẫn trơn cùng tăng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/moi-luong-vang-tang-1-5-trieu-dong-5152256.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm1-wm1-233a0880-1796354609-7403-1796354819.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rCliKViBRKEyV2gTz3p4Qg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Giá vàng miếng vọt lên 137,5 triệu đồng theo đà thế giới, trong khi nhẫn trơn ghi nhận chênh lệch giá giữa các thương hiệu.",
+      "highlights": [
+        "Mỗi lượng vàng tăng 1,5 triệu đồng",
+        "Giá vàng miếng lên 137,5 triệu đồng",
+        "Nhẫn trơn chênh lệch vài triệu giữa các thương hiệu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá bán vàng miếng lên 137,5 triệu đồng theo đà đi lên của thế giới, còn nhẫn trơn chênh lệch vài triệu mỗi lượng giữa các thương hiệu, tương ứng mức tăng 1,5 triệu đồng mỗi lượng.",
+        "## Tác động thực tế",
+        "Đà tăng tốc của kim loại quý phản ánh dòng tiền trú ẩn đang dịch chuyển mạnh mẽ khi các kênh tài sản khác biến động, đồng thời làm nới rộng khoảng cách giá mua - bán và độ rủi ro nắm giữ.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát diễn biến giá kim loại quý trên thị trường quốc tế cùng mức độ chênh lệch giá giữa các thương hiệu trong nước. Khoảng cách này có thể tạo ra rủi ro lớn cho người mua ngắn hạn nếu lực cầu đột ngột suy yếu."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_a8c8ce67ad",
+      "title": "Tài khoản chứng khoán tăng nhưng thanh khoản suy giảm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/sau-mot-nam-viet-nam-co-them-3-trieu-tai-khoan-chung-khoan-nhung-thanh-khoan-chia-3-tien-da-di-dau-18826120415493573.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796374122643-17963741231741793790076.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-04",
+      "summary": "Số lượng tài khoản chứng khoán tăng thêm 3 triệu sau một năm nhưng giá trị khớp lệnh trên HoSE chỉ còn khoảng 1/3.",
+      "highlights": [
+        "Thêm 3 triệu tài khoản sau một năm",
+        "Thanh khoản chia 3 so với hơn một năm trước",
+        "Giá trị khớp lệnh trên HoSE còn khoảng 1/3"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Số lượng tài khoản chứng khoán liên tục tăng mạnh qua từng tháng nhưng thanh khoản thị trường vẫn mất hút, giá trị khớp lệnh trên HoSE giờ chỉ còn khoảng 1/3 so với hơn một năm trước, dù Việt Nam có thêm 3 triệu tài khoản sau một năm.",
+        "## Tác động thực tế",
+        "Nghịch lý này cho thấy dòng tiền thực tế tham gia giao dịch đang teo tóp nghiêm trọng, làm giảm hiệu quả quay vòng vốn của các công ty môi giới và phản ánh sự thận trọng cực độ của dòng tiền lớn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các chính sách hỗ trợ vĩ mô và dòng tiền lớn từ khối ngoại hoặc các tổ chức trong nước để xác định thời điểm thanh khoản quay trở lại. Việc số lượng tài khoản mở mới tăng nhưng không đi kèm giá trị giao dịch thực tế cho thấy sự dịch chuyển của dòng vốn sang các kênh trú ẩn khác."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4b7a757c9f",
+      "title": "Ngân hàng Nhà nước hoán đổi 2 tỷ USD, bơm gần 50.000 tỷ đồng hỗ trợ thanh khoản",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/nong-ngan-hang-nha-nuoc-hoan-doi-thanh-cong-2-ty-usd-bom-gan-50000-ty-dong-ra-thi-truong-trong-ngay-4-12-188261204124857997.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/nhnn-179636327625459118533-0-53-769-1283-crop-17963632832371708980141.png",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-04",
+      "summary": "Ngân hàng Nhà nước hoàn tất giao dịch hoán đổi ngoại tệ trị giá 2 tỷ USD trong ngày 4/12, bơm gần 50.000 tỷ đồng vào hệ thống khi nhu cầu đăng ký đạt hơn 5,3 tỷ USD.",
+      "highlights": [
+        "Khối lượng hoán đổi thành công đạt 2 tỷ USD, tương đương bơm gần 50.000 tỷ đồng.",
+        "Nhu cầu hoán đổi ngoại tệ của các ngân hàng vượt 5,3 tỷ USD, gấp hơn 2,6 lần lượng chào thầu.",
+        "Giao dịch thực hiện trực tiếp trong ngày 4/12."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 4/12, Ngân hàng Nhà nước đã thực hiện nghiệp vụ hoán đổi ngoại tệ thành công với quy mô 2 tỷ USD, qua đó cung ứng gần 50.000 tỷ đồng tiền đồng vào hệ thống tổ chức tín dụng. Đáng chú ý, tổng khối lượng ngoại tệ các ngân hàng thương mại đăng ký hoán đổi trong đợt này ước tính lên tới hơn 5,3 tỷ USD, gấp hơn 2,6 lần lượng chào giao dịch của nhà điều hành.",
+        "## Tác động thực tế",
+        "Động thái bơm lượng tiền đồng lớn hỗ trợ giải tỏa áp lực thanh khoản cho các ngân hàng thương mại vào cao điểm cuối năm mà không làm hao hụt dự trữ ngoại hối quốc gia. Hoạt động này trực tiếp giúp kìm đà tăng của lãi suất liên ngân hàng, tạo điều kiện giữ chi phí vốn ổn định và giảm bớt căng thẳng lên nguồn vốn khả dụng của hệ thống ngân hàng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi diễn biến lãi suất liên ngân hàng qua các kỳ hạn ngắn sau khi dòng tiền mới được giải ngân. Bên cạnh đó, kỳ hạn hoàn trả của hợp đồng hoán đổi ngoại tệ và diễn biến tỷ giá giao ngay trong các tuần tới là yếu tố then chốt quyết định áp lực dòng tiền đảo chiều."
+      ],
+      "terms": [
+        {
+          "term": "lãi suất liên ngân hàng",
+          "meaning": "Mức chi phí mà các tổ chức tín dụng áp dụng khi vay mượn vốn lẫn nhau trên thị trường thứ cấp để bù đắp thiếu hụt nguồn tiền ngắn hạn.",
+          "context": "Việc bơm gần 50.000 tỷ đồng qua hoán đổi ngoại tệ giúp hạ nhiệt lãi suất liên ngân hàng.",
+          "quiz": {
+            "question": "Lãi suất liên ngân hàng phản ánh trực tiếp điều gì trong hệ thống tài chính?",
+            "options": [
+              "Mức độ dồi dào hoặc căng thẳng về nguồn vốn ngắn hạn giữa các tổ chức tín dụng",
+              "Mức lợi nhuận tối đa của các khoản tiền gửi dân cư",
+              "Tỷ lệ lạm phát mục tiêu do cơ quan quản lý ban hành",
+              "Lợi tức trái phiếu doanh nghiệp dài hạn trên sàn giao dịch"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lãi suất liên ngân hàng biến động phụ thuộc vào mức độ thanh khoản dồi dào hay khan hiếm của các ngân hàng thương mại khi vay mượn lẫn nhau."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_6935caf816",
+      "title": "Bộ Tài chính đề xuất trao quyền địa phương đánh thuế đất bỏ hoang 0,2%",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/bo-tai-chinh-de-xuat-giao-dia-phuong-xac-dinh-dat-bo-hoang-chiu-thue-188261204152609088.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372762774-17963727635491198248488.png",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-04",
+      "summary": "Dự thảo mới đề xuất giao cơ quan quản lý đất đai địa phương thẩm quyền xác định đất bỏ hoang để áp thuế sử dụng đất phi nông nghiệp 0,2% không hạn mức từ 1/7/2027.",
+      "highlights": [
+        "Bộ Tài chính đề xuất địa phương trực tiếp xác định thời điểm và diện tích đất bỏ hoang.",
+        "Mức thuế suất dự kiến áp dụng là 0,2% trên toàn bộ diện tích, không áp dụng hạn mức.",
+        "Thời điểm đề xuất có hiệu lực dự kiến từ ngày 1/7/2027."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Bộ Tài chính đang lấy ý kiến về dự thảo quy định giao cơ quan quản lý đất đai tại từng địa phương chịu trách nhiệm xác định thời điểm cùng diện tích đất bỏ hoang nhằm làm căn cứ tính thuế sử dụng đất phi nông nghiệp. Theo nội dung dự thảo, diện tích đất bị xác định bỏ hoang có thể phải chịu mức thuế suất 0,2%, áp dụng đồng loạt không phân biệt hạn mức diện tích, với mốc thời gian dự kiến thực thi bắt đầu từ ngày 1/7/2027.",
+        "## Tác động thực tế",
+        "Quy định này tác động trực diện đến chi phí cơ hội và chi phí nắm giữ của các doanh nghiệp bất động sản sở hữu quỹ đất lớn nhưng chậm triển khai dự án. Việc tăng áp lực chi phí định kỳ có thể buộc các chủ đầu tư phải đẩy nhanh tiến độ đầu tư xây dựng, hợp tác kinh doanh hoặc chuyển nhượng tài sản, qua đó hạn chế tình trạng đầu cơ găm giữ đất đai.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các tiêu chí chi tiết để định nghĩa chính xác hành vi đất bỏ hoang trong văn bản hướng dẫn luật cuối cùng. Ngoài ra, tiến độ thảo luận và phê duyệt dự thảo từ nay đến mốc hiệu lực dự kiến 1/7/2027 sẽ ảnh hưởng trực tiếp đến kế hoạch cơ cấu quỹ đất của các doanh nghiệp địa ốc niêm yết."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_2c2744b8d9",
+      "title": "Khu vực tư nhân Mỹ tạo thêm 76.000 việc làm trong tháng 11 theo báo cáo ADP",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-04",
+      "summary": "Doanh nghiệp tư nhân Mỹ bổ sung 76.000 lao động trong tháng 11, bám sát kỳ vọng và mở đường cho báo cáo bảng lương phi nông nghiệp từ Bộ Lao động Mỹ.",
+      "highlights": [
+        "Số việc làm khu vực tư nhân Mỹ tăng thêm 76.000 trong tháng 11/2026.",
+        "Kết quả thực tế nằm sát với kỳ vọng dự báo của thị trường.",
+        "Dữ liệu là chỉ báo trước cho báo cáo Nonfarm Payrolls công bố vào thứ Sáu."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Báo cáo việc làm của ADP ghi nhận các công ty tư nhân tại Mỹ đã tạo thêm 76.000 việc làm trong tháng 11/2026, khớp sát với mức dự báo chung của các chuyên gia kinh tế. Số liệu này là nguồn tham chiếu quan trọng trước khi Cục Thống kê Lao động Mỹ chính thức công bố dữ liệu bảng lương Nonfarm Payrolls vào ngày thứ Sáu.",
+        "## Tác động thực tế",
+        "Mức tăng trưởng việc làm 76.000 cho thấy thị trường lao động Mỹ đang duy trì trạng thái hạ nhiệt có kiểm soát, không rơi vào suy thoái đột ngột nhưng cũng không quá nóng. Tín hiệu này củng cố kịch bản điều hành tiền tệ thận trọng, giữ kỳ vọng ổn định về lộ trình lãi suất quỹ liên bang và hạn chế những biến động giật cục trên thị trường tiền tệ quốc tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Mọi sự chú ý dồn vào báo cáo Nonfarm Payrolls cùng dữ liệu tăng trưởng tiền lương bình quân theo giờ do chính phủ Mỹ công bố vào thứ Sáu. Chênh lệch lớn giữa số liệu chính thức và con số tiền trạm 76.000 của ADP có thể gây biến động mạnh lên chỉ số đồng USD và lợi suất trái phiếu kho bạc Mỹ."
+      ],
+      "terms": [
+        {
+          "term": "Nonfarm Payrolls",
+          "meaning": "Chỉ số đo lường số lượng việc làm mới được tạo ra trong nền kinh tế Mỹ ngoại trừ lĩnh vực nông nghiệp, hộ gia đình tư nhân và tổ chức phi lợi nhuận.",
+          "context": "Dữ liệu việc làm ADP 76.000 là căn cứ định hướng trước khi báo cáo Nonfarm Payrolls chính thức được công bố.",
+          "quiz": {
+            "question": "Dữ liệu Nonfarm Payrolls loại trừ nhóm lao động nào sau đây?",
+            "options": [
+              "Lao động trong ngành nông nghiệp, hộ gia đình và tổ chức phi lợi nhuận",
+              "Toàn bộ nhân sự làm việc trong lĩnh vực sản xuất công nghiệp nặng",
+              "Cán bộ và công chức làm việc tại các cơ quan chính quyền liên bang",
+              "Nhân sự có hợp đồng bán thời gian tại khối dịch vụ bán lẻ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Báo cáo bảng lương phi nông nghiệp (Nonfarm Payrolls) loại bỏ lao động ngành nông nghiệp, người làm việc trong hộ gia đình tư nhân và các tổ chức phi lợi nhuận."
+          }
+        }
+      ]
+    },
     {
       "id": "art_ff87874cbf",
       "title": "Loạt quỹ lớn đổ tiền mua vàng khi giá đảo chiều",
