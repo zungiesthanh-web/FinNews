@@ -1,6 +1,257 @@
 {
-  "updatedAt": "2026-12-05 07:51 ICT",
+  "updatedAt": "2026-12-05 12:50 ICT",
   "articles": [
+    {
+      "id": "art_4a256d3552",
+      "title": "Jensen Huang mất 10 tỷ USD sau phiên điều trần của Nvidia",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/ap26337552927634-1796432390-9255-1796432429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hihmvtuP32Dt9r8NoG1Zdg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-05",
+      "summary": "Tài sản của CEO Jensen Huang sụt giảm 10 tỷ USD chỉ trong một phiên do cổ phiếu Nvidia lao dốc sau phiên điều trần.",
+      "highlights": [
+        "Tài sản CEO Nvidia bốc hơi 10 tỷ USD chỉ trong một phiên giao dịch",
+        "Cổ phiếu Nvidia lao dốc mạnh ngay sau phiên điều trần của Jensen Huang",
+        "Áp lực điều chỉnh định giá lan rộng sang nhóm cổ phiếu bán dẫn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá cổ phiếu Nvidia ghi nhận đà lao dốc mạnh ngay sau phiên điều trần của CEO Jensen Huang. Nhịp giảm sâu này đã khiến khối tài sản ròng cá nhân của ông bốc hơi 10 tỷ USD chỉ trong một phiên giao dịch duy nhất.",
+        "## Tác động thực tế",
+        "Cú sụt giảm mạnh này phản ánh sự thận trọng gia tăng từ các tổ chức tài chính trước các rủi ro pháp lý và quy định quản lý công nghệ, đồng thời gây sức ép điều chỉnh lên bội số P/E của toàn bộ nhóm ngành bán dẫn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các văn bản kết luận hoặc động thái pháp lý tiếp theo sau phiên điều trần. Đồng thời, lực cầu đỡ giá tại các mốc hỗ trợ kỹ thuật của cổ phiếu hãng chip này sẽ là chỉ báo quan trọng cho tâm lý ngành công nghệ."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Tỷ số đo lường mức giá thị trường sẵn sàng trả cho một đơn vị lợi nhuận sau thuế của doanh nghiệp.",
+          "context": "Thước đo định giá được thị trường dùng để đánh giá lại nhóm cổ phiếu bán dẫn sau biến cố điều trần.",
+          "quiz": {
+            "question": "Chỉ số P/E (Price to Earnings) phản ánh điều gì trong phân tích đầu tư?",
+            "options": [
+              "Mức giá nhà đầu tư sẵn sàng trả cho mỗi đồng lợi nhuận tạo ra",
+              "Tỷ lệ nợ vay trên tổng nguồn vốn của công ty",
+              "Mức chi trả cổ tức bằng tiền mặt hàng năm",
+              "Tỷ suất sinh lời trên tổng tài sản bình quân"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E đo lường mức giá thị trường của cổ phiếu so với thu nhập trên mỗi cổ phần (EPS), cho biết nhà đầu tư chấp nhận trả bao nhiêu đồng cho mỗi đồng lợi nhuận."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_080d7488fd",
+      "title": "Giá vàng thế giới tăng phiên thứ ba liên tiếp, áp sát mốc 3.800 USD",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/goldbarsreuters-1796429976-3378-1796429986.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mInnOtoe59mwG2IvQZS6vg",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-05",
+      "summary": "Giá vàng thế giới tiến sát mốc 3.800 USD sau chuỗi tăng 3 phiên liên tiếp nhờ dữ liệu việc làm Mỹ suy yếu và làn sóng tháo chạy khỏi tiền mã hóa.",
+      "highlights": [
+        "Giá vàng thế giới tăng 3 phiên liên tiếp, áp sát ngưỡng 3.800 USD",
+        "Báo cáo thị trường việc làm Mỹ phát tín hiệu suy yếu",
+        "Dòng vốn bán tháo từ kênh tiền mã hóa tìm nơi trú ẩn an toàn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá vàng thế giới tiếp tục duy trì đà tăng phiên thứ 3 liên tiếp và leo lên sát mốc 3.800 USD. Động lực thúc đẩy kim loại quý tăng vọt đến từ số liệu báo cáo việc làm Mỹ phát tín hiệu yếu đi, cùng với làn sóng bán tháo dữ dội đang diễn ra trên thị trường tiền số toàn cầu.",
+        "## Tác động thực tế",
+        "Tín hiệu thị trường lao động Mỹ hạ nhiệt làm gia tăng kỳ vọng về lộ trình nới lỏng tiền tệ, trực tiếp hỗ trợ giá vàng. Song song đó, tâm lý tháo chạy khỏi thị trường tiền mã hóa đã tạo ra sự luân chuyển dòng tiền lớn sang vàng như một kênh trú ẩn truyền thống.",
+        "## Điểm cần theo dõi tiếp",
+        "Mốc tâm lý 3.800 USD sẽ là ngưỡng cản kỹ thuật quan trọng quyết định xu hướng tiếp theo. Nhà đầu tư cần chú ý diễn biến dòng vốn tại các quỹ ETF vàng và các cập nhật vĩ mô bổ sung từ Mỹ."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_537c72f4f5",
+      "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ do áp lực công nghệ lượng tử",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796447248858-1796447249671737783386.webp",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-05",
+      "summary": "Thị trường tiền mã hóa bốc hơi 200 tỷ USD trong 24 giờ khi Bitcoin giảm gần 14% xuống đáy kể từ tháng 8/2024 trước nỗi lo máy tính lượng tử.",
+      "highlights": [
+        "Toàn bộ thị trường tiền mã hóa mất 200 tỷ USD giá trị trong vòng 24 giờ",
+        "Bitcoin giảm gần 14%, thiết lập mức thấp nhất tính từ tháng 8/2024",
+        "Cảnh báo về rủi ro máy tính lượng tử phá vỡ hệ thống bảo mật mật mã học"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tiền mã hóa đã bốc hơi 200 tỷ USD chỉ trong vòng 24 giờ qua. Bitcoin lao dốc gần 14%, chạm mức thấp nhất kể từ tháng 8/2024 sau khi xuất hiện hàng loạt cảnh báo về nguy cơ máy tính lượng tử có thể đe dọa trực tiếp đến cấu trúc bảo mật mật mã học của toàn hệ thống.",
+        "## Tác động thực tế",
+        "Đà rơi nhanh đột ngột đã kích hoạt làn sóng Force Sell trên các sàn giao dịch phái sinh do vị thế đòn bẩy vi phạm ngưỡng an toàn. Mối lo ngại về công nghệ lượng tử tạo ra cú sốc tâm lý sâu sắc, thúc đẩy dòng vốn tháo chạy khỏi các tài sản mã hóa để tìm đến tài sản an toàn hơn.",
+        "## Điểm cần theo dõi tiếp",
+        "Vùng giá thấp nhất xác lập từ tháng 8/2024 của Bitcoin sẽ là điểm tựa kiểm định lực cầu bắt đáy. Bên cạnh đó, phản ứng kỹ thuật từ các tổ chức phát triển blockchain về giải pháp mã hóa kháng lượng tử sẽ là biến số then chốt để ổn định niềm tin thị trường."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Lệnh cưỡng bức thanh lý tài sản cầm cố từ đơn vị cung cấp đòn bẩy khi tài khoản rơi xuống dưới tỷ lệ an toàn quy định.",
+          "context": "Làn sóng bán tháo bắt buộc trên thị trường phái sinh khi giá Bitcoin bất ngờ lao dốc gần 14%.",
+          "quiz": {
+            "question": "Lệnh Force Sell thường được kích hoạt trong trường hợp nào?",
+            "options": [
+              "Khi tài khoản dùng đòn bẩy bị sụt giảm chạm ngưỡng thanh lý cưỡng bức",
+              "Khi doanh nghiệp tiến hành mua lại cổ phiếu quỹ trên thị trường mở",
+              "Khi nhà đầu tư chủ động chốt lời tài sản sau chu kỳ tăng dài hạn",
+              "Khi cơ quan quản lý đình chỉ giao dịch tạm thời toàn sàn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell là hành động bán cưỡng bức được hệ thống sàn hoặc công ty môi giới thực hiện khi tài khoản vi phạm tỷ lệ ký quỹ mà người dùng không nộp thêm tiền ký quỹ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_cc0cd4a2ef",
+      "title": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi suất 12,5%/năm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/them-3000-ty-dong-trai-phieu-do-ve-vinhomes-18826120508540272.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796435635712-1796435636027200127846.jpg",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-05",
+      "summary": "Vinhomes vừa hoàn tất phát hành lô nợ mới trị giá 3.000 tỷ đồng với kỳ hạn 24 tháng và mức lãi suất cố định 12,5%/năm.",
+      "highlights": [
+        "Quy mô phát hành: 3.000 tỷ đồng",
+        "Kỳ hạn: 24 tháng",
+        "Lãi suất: Cố định 12,5%/năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Vinhomes vừa phát hành thành công lô nợ trị giá 3.000 tỷ đồng. Lô này có kỳ hạn 24 tháng với mức lãi suất cố định 12,5%/năm, bổ sung nguồn tiền mặt đáng kể cho doanh nghiệp trong giai đoạn cuối năm 2026.",
+        "## Tác động thực tế",
+        "Thương vụ giúp củng cố bộ đệm thanh khoản ngắn và trung hạn để Vinhomes triển khai các dự án đại đô thị cũng như tái cơ cấu dòng tiền trả nợ. Tuy nhiên, mức lãi suất cố định 12,5%/năm ở vùng tương đối cao so với mặt bằng nợ vay ngân hàng, điều này sẽ trực tiếp đẩy WACC của doanh nghiệp lên và tạo thêm áp lực chi phí tài chính định kỳ.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi mục đích giải ngân cụ thể của 3.000 tỷ đồng này vào từng dự án thành phần, đồng thời canh lịch đáo hạn các lô nợ đến hạn trong 12-24 tháng tới để đánh giá khả năng cân đối dòng tiền của Vinhomes."
+      ],
+      "terms": [
+        {
+          "term": "WACC",
+          "meaning": "Chi phí sử dụng vốn bình quân gia quyền từ cả nguồn nợ vay lẫn vốn chủ sở hữu mà doanh nghiệp phải chi trả để tài trợ cho hoạt động.",
+          "context": "Lô nợ mới với mức lãi suất cố định 12,5%/năm đẩy mặt bằng chi phí vốn của Vinhomes lên cao hơn.",
+          "quiz": {
+            "question": "Khi một doanh nghiệp huy động nợ mới với lãi suất cao hơn mặt bằng chung, chỉ số WACC sẽ biến động thế nào?",
+            "options": [
+              "Tăng lên, phản ánh chi phí tài trợ vốn của doanh nghiệp đắt đỏ hơn",
+              "Giảm xuống, vì doanh nghiệp có thêm tiền mặt dự trữ",
+              "Không đổi, vì lãi suất nợ vay không ảnh hưởng tới vốn chủ sở hữu",
+              "Luôn luôn bằng 0 nếu nợ có kỳ hạn dưới 24 tháng"
+            ],
+            "correctIndex": 0,
+            "explanation": "WACC tính trung bình trọng số giữa chi phí nợ và chi phí vốn chủ; lãi suất vay nợ tăng làm chi phí nợ sau thuế tăng, kéo WACC tăng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_ed0cb2cda3",
+      "title": "Khối ngoại rút ròng kỷ lục hơn 133 ngàn tỷ đồng sau 11 tháng năm 2026",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/khoi-ngoai-ban-rong-ky-luc-hon-133-ngan-ty-dong-sau-11-thang-830-1520788.htm",
+      "image": "https://image.vietstock.vn/2026/12/04/khoi-ngoai-hinhnen-04-12-2026-1_1415878.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-05",
+      "summary": "Khối ngoại bán ròng thêm hơn 11,3 ngàn tỷ đồng trên HOSE trong tháng 11, nâng lũy kế 11 tháng đầu năm 2026 vượt mốc kỷ lục 133 ngàn tỷ đồng.",
+      "highlights": [
+        "Bán ròng tháng 11/2026: hơn 11,3 ngàn tỷ đồng trên HOSE",
+        "Lũy kế 11 tháng: rút ròng vượt 133 ngàn tỷ đồng",
+        "Xác lập quy mô rút vốn kỷ lục từ nhóm nhà đầu tư ngoại"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường chứng khoán Việt Nam tiếp tục chịu áp lực rút vốn mạnh từ dòng tiền ngoại trong tháng 11/2026 với giá trị bán ròng hơn 11,3 ngàn tỷ đồng riêng trên sàn HOSE. Lũy kế 11 tháng đầu năm 2026, quy mô bán ròng của khối ngoại đã chính thức vượt ngưỡng 133 ngàn tỷ đồng, mức cao kỷ lục trong lịch sử thị trường.",
+        "## Tác động thực tế",
+        "Lượng cung hàng khổng lồ liên tục được xả ra làm triệt tiêu lực đỡ giá ở nhóm cổ phiếu vốn hóa lớn, buộc dòng tiền cá nhân trong nước phải hấp thụ toàn bộ áp lực bán. Dòng vốn ngoại dịch chuyển rút về các tài sản định danh bằng đồng bạc xanh trong bối cảnh DXY duy trì sức mạnh, đồng thời ép định giá P/E toàn thị trường rơi về vùng chiết khấu sâu hơn dự kiến.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi động thái chốt NAV cuối năm vào tháng 12/2026 của các quỹ ngoại để xem áp lực bán ròng có hạ nhiệt hay không, cùng với các động thái tỷ giá và biến động DXY trên thị trường quốc tế."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số định giá đo lường mức giá thị trường mà nhà đầu tư chấp nhận chi trả cho mỗi một đồng lợi nhuận sau thuế của doanh nghiệp.",
+          "context": "Lực bán ròng kéo dài đè nặng lên thị giá cổ phiếu lớn, làm co hẹp hệ số định giá chung của sàn chứng khoán.",
+          "quiz": {
+            "question": "Hệ số P/E của một chỉ số thị trường giảm xuống trong điều kiện lợi nhuận doanh nghiệp đi ngang phản ánh điều gì?",
+            "options": [
+              "Mặt bằng thị giá cổ phiếu đang bị điều chỉnh giảm xuống mức rẻ hơn",
+              "Thị trường đang được định giá quá cao so với lịch sử",
+              "Doanh nghiệp ngừng chi trả cổ tức cho cổ đông",
+              "Dòng tiền ngoại đang mua ròng ồ ạt trở lại"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E = Giá / Lợi nhuận (P/E giảm khi Price giảm trong khi Earnings không đổi, nghĩa là giá đã rẻ đi tương đối so với lợi nhuận tạo ra)."
+          }
+        },
+        {
+          "term": "DXY",
+          "meaning": "Chỉ số đo lường giá trị đồng đô la Mỹ so với rổ gồm 6 ngoại tệ mạnh trên toàn cầu.",
+          "context": "Chỉ số này neo cao kích hoạt tâm lý rút vốn khỏi các thị trường cận biên và mới nổi về các tài sản định danh bằng USD.",
+          "quiz": {
+            "question": "Khi chỉ số DXY tăng vọt, dòng vốn ngoại gián tiếp tại các thị trường mới nổi thường có xu hướng nào?",
+            "options": [
+              "Có xu hướng rút ròng để hồi hương vốn hoặc trú ẩn vào tài sản định danh USD",
+              "Tăng cường giải ngân bắt đáy vì chi phí vốn rẻ hơn",
+              "Không chịu bất kỳ tác động nào từ tỷ giá tiền tệ",
+              "Chuyển toàn bộ danh mục sang tiền mặt nội tệ"
+            ],
+            "correctIndex": 0,
+            "explanation": "DXY tăng biểu thị đồng USD mạnh lên, gây áp lực mất giá lên nội tệ các thị trường mới nổi và thúc đẩy nhà đầu tư nước ngoài bán ròng rút vốn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_b7f836fead",
+      "title": "Phân hóa nhóm ngân hàng: MSB sang tay gần 1.926 tỷ, KLB tăng hơn 51% sau 8 phiên",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/mot-co-phieu-ngan-hang-thoa-thuan-gan-1926-ty-phien-0412-ma-khac-tang-hon-51-sau-8-phien-830-1520939.htm",
+      "image": "https://image.vietstock.vn/2026/12/04/cp-bank-2_1626461.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-05",
+      "summary": "Phiên 04/12 ghi nhận hơn 118,4 triệu cổ phiếu MSB sang tay qua kênh thỏa thuận đạt gần 1.926 tỷ đồng, trong khi KLB tăng trần phiên thứ 2, leo dốc hơn 51% sau 8 phiên.",
+      "highlights": [
+        "MSB thỏa thuận hơn 118,4 triệu cổ phiếu, giá trị gần 1.926 tỷ đồng với giá cao hơn thị giá",
+        "KLB tăng kịch trần phiên thứ 2 liên tiếp",
+        "Chuỗi tăng 8 phiên của KLB đạt biên độ trên 51%"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Nhóm cổ phiếu nhà băng ghi nhận sự phân hóa dòng tiền mạnh mẽ trong phiên 04/12. Đáng chú ý, hơn 118,4 triệu cổ phiếu MSB đã được chuyển nhượng thông qua giao dịch thỏa thuận với tổng giá trị gần 1.926 tỷ đồng tại mức giá cao hơn thị giá trên sàn; cùng thời điểm, cổ phiếu KLB tiếp tục tăng trần phiên thứ 2 liên tiếp, nâng tổng mức tăng sau 8 phiên leo dốc vượt 51%.",
+        "## Tác động thực tế",
+        "Giao dịch quy mô lớn ở MSB phản ánh việc tái cấu trúc lượng cổ phần của các nhóm cổ đông lớn hoặc chuyển nhượng cổ phần chiến lược mà không gây chấn động giá khớp lệnh trên bảng điện tử. Trong khi đó, đà tăng sốc của KLB cho thấy dòng tiền đầu cơ cục bộ đang tập trung vào các mã ngân hàng quy mô vừa và nhỏ có cơ cấu cổ đông cô đặc, tạo tâm lý hưng phấn ngắn hạn nhưng tiềm ẩn rủi ro rung lắc mạnh.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các công bố thay đổi sở hữu của cổ đông lớn tại MSB để xác định danh tính bên mua/bán, cũng như cảnh giác với áp lực chốt lời đột ngột tại KLB khi lượng hàng đua giá cao về tài khoản sau nhịp tăng hơn 51%."
+      ],
+      "terms": [
+        {
+          "term": "giao dịch thỏa thuận",
+          "meaning": "Phương thức giao dịch trong đó bên mua và bên bán tự thống nhất giá và khối lượng, sau đó chuyển giao dịch vào hệ thống sở để hoàn tất mà không qua khớp lệnh mở trên bảng điện tử.",
+          "context": "Lượng cổ phần lớn trị giá gần 1.926 tỷ đồng của MSB được thực hiện ngoài khớp lệnh để tránh làm biến động lệch lạc thị giá khớp lệnh mở.",
+          "quiz": {
+            "question": "Mục đích chính của việc sử dụng giao dịch thỏa thuận cho các lệnh có khối lượng lớn là gì?",
+            "options": [
+              "Hạn chế tác động làm trượt giá quá mạnh trên bảng điện tử khớp lệnh liên tục",
+              "Tránh phải chịu thuế và phí giao dịch chứng khoán theo quy định",
+              "Bắt buộc mức giá giao dịch phải luôn bằng giá sàn của ngày hôm đó",
+              "Không cần công bố thông tin nếu quy mô trên 5% vốn điều lệ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Giao dịch thỏa thuận giúp bên mua và bên bán chuyển nhượng các lô lớn ở mức giá cố định được thỏa thuận trước mà không làm bóp méo cung cầu trên sổ lệnh khớp lệnh thông thường."
+          }
+        }
+      ]
+    },
     {
       "id": "art_2651d90f99",
       "title": "Khối ngoại mua ròng kéo chứng khoán tăng gần 10 điểm",
