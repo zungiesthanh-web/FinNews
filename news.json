@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-12-05 16:45 ICT",
+  "updatedAt": "2026-12-06 07:35 ICT",
   "articles": [
+    {
+      "id": "art_3fec5c54f7",
+      "title": "Bitcoin mất gần 70% giá trị từ đỉnh lịch sử",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/3xw5eml6i5m2pp5ozutv66yx64-179-1752-8793-1796437241.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N8NqFNUJoEbI4fazZEjg2A",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-06",
+      "summary": "Bitcoin sụt giảm mạnh, có thời điểm lùi sâu dưới mốc 42.000 USD, tương đương mức sụt giảm khoảng 67% so với đỉnh lịch sử đạt được vào tháng 10/2025.",
+      "highlights": [
+        "Bitcoin xuống dưới 42.000 USD",
+        "Mất khoảng 67% so với đỉnh tháng 10/2025",
+        "Chưa sâu bằng chu kỳ downtrend 2021-2022"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tiền mã hóa ghi nhận nhịp điều chỉnh sâu khi Bitcoin có thời điểm rơi xuống dưới 42.000 USD, đánh dấu mức sụt giảm khoảng 67% so với mức giá kỷ lục ghi nhận vào tháng 10/2025. Tuy nhiên, mức độ lao dốc này hiện vẫn chưa trầm trọng bằng chu kỳ downtrend giai đoạn 2021-2022.",
+        "## Tác động thực tế",
+        "Đợt sụt giảm mạnh này trực tiếp làm xói mòn giá trị tài sản ròng của các danh mục nắm giữ tài sản số, gia tăng áp lực giải chấp và làm suy yếu khẩu vị rủi ro của dòng tiền trên các kênh tài sản thay thế.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát phản ứng của giá tại các vùng hỗ trợ kỹ thuật quan trọng và biên độ biến động chung của toàn bộ thị trường tài sản số để đánh giá khả năng tạo đáy. Liệu áp lực bán tháo có tiếp tục gia tăng trong các phiên tới hay không là yếu tố quyết định xu hướng tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "downtrend",
+          "meaning": "Xu hướng giảm giá kéo dài trên diện rộng khi lực bán áp đảo hoàn toàn lực mua.",
+          "context": "Nhịp sụt giảm sâu của Bitcoin phản ánh một chu kỳ downtrend đang diễn ra sau khi rời xa đỉnh lịch sử.",
+          "quiz": {
+            "question": "Downtrend thể hiện trạng thái nào của tài sản?",
+            "options": [
+              "Xu hướng giảm giá kéo dài",
+              "Xu hướng tăng trưởng liên tục",
+              "Trạng thái đi ngang tích lũy",
+              "Biên độ dao động thu hẹp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Downtrend là thuật ngữ chỉ xu hướng giảm giá liên tục trong một khoảng thời gian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_b876689c44",
+      "title": "Quỹ PYN Elite thua lỗ tháng thứ 3 liên tiếp",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/ca-map-quy-mo-22000-ty-dong-thua-lo-thang-thu-3-lien-tiep-188261204225226931.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/images-39-17964350032341073056849-0-0-435-696-crop-1796435016354231459658.jpeg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-06",
+      "summary": "Quỹ ngoại PYN Elite ghi nhận tháng thua lỗ thứ 3 liên tiếp với giá trị tài sản ròng trên mỗi chứng chỉ quỹ đạt 480 EUR tính đến ngày 30/11/2026.",
+      "highlights": [
+        "NAV trên mỗi chứng chỉ quỹ đạt 480 EUR tại 30/11/2026",
+        "Tổng tài sản quản lý AUM đạt 766 triệu EUR tương đương khoảng 22.000 tỷ đồng",
+        "Thua lỗ kéo dài trong 3 tháng liên tiếp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tính đến thời điểm 30/11/2026, giá trị tài sản ròng trên mỗi chứng chỉ quỹ của PYN Elite dừng lại ở mức 480 EUR, trong khi tổng tài sản quản lý AUM ghi nhận 766 triệu EUR, quy đổi khoảng 22.000 tỷ đồng. Kết quả này đánh dấu tháng thua lỗ thứ 3 liên tiếp của quỹ quy mô lớn này.",
+        "## Tác động thực tế",
+        "Việc quỹ quy mô lớn liên tục sụt giảm hiệu suất cho thấy áp lực định giá chung đang đè nặng lên các danh mục trọng điểm, phản ánh sự suy yếu của dòng vốn ngoại và tâm lý thận trọng bao trùm lên toàn bộ phân khúc tài sản.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi biến động danh mục nắm giữ của quỹ cũng như các báo cáo hiệu suất định kỳ tiếp theo để nhận diện xu hướng phân bổ vốn. Các dấu hiệu đảo chiều từ khối ngoại sẽ là mốc quan trọng để đánh giá lại sức khỏe dòng tiền lớn."
+      ],
+      "terms": [
+        {
+          "term": "AUM",
+          "meaning": "Tổng giá trị tài sản mà một quỹ đầu tư hoặc tổ chức tài chính đang quản lý tính toán dựa trên giá thị trường.",
+          "context": "Quy mô tổng tài sản quản lý AUM của quỹ đạt 766 triệu EUR tương đương khoảng 22.000 tỷ đồng.",
+          "quiz": {
+            "question": "AUM là viết tắt của thuật ngữ nào trong quản lý quỹ?",
+            "options": [
+              "Assets Under Management",
+              "Average Under Market",
+              "Assets Utility Margin",
+              "Annual Union Measure"
+            ],
+            "correctIndex": 0,
+            "explanation": "AUM (Assets Under Management) đo lường tổng quy mô tài sản mà tổ chức tài chính đang quản lý."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_8d3c921d3e",
+      "title": "Biến động giá vàng miếng và vàng nhẫn trơn ngày 6/12",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-phu-quy-188261205235429401.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796489634597-1796489636512283922676.png",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-06",
+      "summary": "Giá vàng thế giới tăng gần 4% trong tuần nhờ số liệu việc làm Mỹ yếu, đẩy giá bán vàng miếng lên 138 triệu đồng/lượng và vàng nhẫn dao động 135–138 triệu đồng/lượng chốt phiên 5/12.",
+      "highlights": [
+        "Giá vàng thế giới tăng gần 4% trong tuần",
+        "Số liệu việc làm Mỹ yếu hơn dự báo",
+        "Giá bán vàng miếng phổ biến ở mức 138 triệu đồng/lượng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường kim loại quý ghi nhận đà bứt phá khi giá vàng thế giới tăng gần 4% trong tuần qua, được hỗ trợ bởi số liệu việc làm của Mỹ công bố thấp hơn dự báo. Trước đó, trong phiên kết thúc ngày 5/12, giá bán vàng miếng tại các hệ thống phổ biến ở mức 138 triệu đồng/lượng, trong khi giá bán vàng nhẫn trơn giao dịch trong khoảng 135–138 triệu đồng/lượng tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Phú Quý.",
+        "## Tác động thực tế",
+        "Đà tăng của kim loại quý phản ánh dòng tiền trú ẩn đang nhanh chóng dịch chuyển khi các dữ liệu vĩ mô từ Mỹ phát tín hiệu suy yếu, qua đó làm thay đổi kỳ vọng về lộ trình chính sách tiền tệ quốc tế và tác động trực tiếp đến mặt bằng giá trong nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các dữ liệu việc làm và lạm phát tiếp theo của Mỹ để dự báo hướng đi tiếp theo của giá vàng toàn cầu. Đồng thời, biên độ chênh lệch giá mua - bán trong nước tại các đơn vị kinh doanh lớn cũng cần được quan sát kỹ để quản trị rủi ro."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4c8ac212e7",
+      "title": "Cổ phiếu ngân hàng nhỏ bứt phá mạnh mẽ",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-hon-30-trong-tuan-qua-188261206002933063.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/17964917218331388184061-0-0-341-546-crop-17964917284131837323123.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-06",
+      "summary": "Hàng loạt cổ phiếu ngân hàng quy mô nhỏ ghi nhận mức tăng giá sốc trong tuần qua với nhiều mã vượt mốc 20-30%.",
+      "highlights": [
+        "Hàng loạt cổ phiếu ngân hàng nhỏ tăng mạnh trong tuần qua",
+        "Có 2 mã tăng hơn 20%",
+        "Có 1 mã tăng hơn 30%"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường ghi nhận đà tăng phi mã của nhóm cổ phiếu ngân hàng nhỏ trong tuần qua. Cụ thể, có 2 mã tăng trưởng vượt 20% và đặc biệt có 1 mã bứt phá tăng hơn 30%.",
+        "## Tác động thực tế",
+        "Sự bùng nổ của các mã vốn hóa nhỏ thu hút lượng lớn dòng tiền đầu cơ ngắn hạn tìm kiếm sinh lợi nhanh. Tuy nhiên, đà tăng tập trung cục bộ vào nhóm quy mô thấp cho thấy sự phân hóa rõ nét trong phân khúc này.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát kỹ thanh khoản khớp lệnh thực tế và áp lực chốt lời T+ khi giá đã tăng nóng. Việc theo dõi sát dòng tiền có duy trì lan tỏa hay không sẽ quyết định độ bền của nhịp tăng này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_d7251581f9",
+      "title": "Nhóm ngân hàng kéo VN-Index hồi phục",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/nhom-ngan-hang-tiep-suc-giup-vn-index-ngung-roi-830-1521125.htm",
+      "image": "https://image.vietstock.vn/2026/12/05/cp-anh-huong-05-12-2026-1_1049651.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-06",
+      "summary": "VN-Index chặn đà giảm và tăng nhẹ trở lại trong tuần qua nhờ lực đỡ chủ lực từ nhóm cổ phiếu ngành tài chính ngân hàng.",
+      "highlights": [
+        "VN-Index tăng nhẹ trong tuần qua sau chuỗi phiên giảm điểm",
+        "Nhóm ngân hàng đóng góp 7/10 vị trí mang về nhiều điểm số nhất"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau chuỗi phiên chịu áp lực giảm điểm liên tiếp, chỉ số VN-Index đã chặn được đà rơi và phục hồi nhẹ trong tuần qua. Động lực chính đến từ nhóm cổ phiếu ngân hàng khi áp đảo hoàn toàn trong top các mã nâng đỡ điểm số, chiếm tới 7 trên 10 vị trí dẫn đầu.",
+        "## Tác động thực tế",
+        "Vai trò trụ cột của các nhà băng lớn giúp ổn định tâm lý chung của toàn sàn giao dịch, ngăn chặn đà bán tháo diện rộng. Điều này giữ chân dòng tiền lớn ở lại và cải thiện định giá chung của toàn bộ phân khúc niêm yết.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi xem liệu lực mua từ nhóm tài chính này có đủ sức lan tỏa sang các nhóm ngành khác như vật liệu hay dịch vụ hay không. Khả năng giữ vững các mốc hỗ trợ kỹ thuật của VN-Index phụ thuộc lớn vào động thái giao dịch của khối ngoại."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_11629f5195",
+      "title": "OECD nâng dự báo tăng trưởng toàn cầu nhưng cảnh báo rủi ro",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-06",
+      "summary": "OECD nâng dự báo phát triển toàn cầu nhưng cảnh báo các bộ đệm tài chính đang suy yếu do áp lực từ nợ cao và biến động thị trường.",
+      "highlights": [
+        "OECD nâng dự báo toàn cầu vào thứ Sáu",
+        "Cảnh báo lạm phát, nợ cao và rủi ro tài chính thử thách đệm kinh tế mỏng dần",
+        "Cảnh báo đợt bán tháo AI có thể cản trở sự bứt phá"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tổ chức Hợp tác và Phát triển Kinh tế (OECD) vừa công bố nâng dự báo phát triển toàn cầu vào ngày thứ Sáu. Dù vậy, cơ quan này đồng thời đưa ra cảnh báo nghiêm túc rằng các bộ đệm đang mỏng đi, khi áp lực vật giá leo thang, khối lượng nợ cao cùng rủi ro bán tháo liên quan đến công nghệ trí tuệ nhân tạo (AI) có thể đe dọa sự ổn định chung.",
+        "## Tác động thực tế",
+        "Những rủi ro vĩ mô này tạo tâm lý thận trọng cho các dòng vốn ngoại quốc trên các hàn biểu đồ toàn cầu. Biến động từ các tài sản rủi ro cao có thể lan truyền áp lực tỷ giá và chi phí huy động vốn trên bình diện quốc tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các chỉ số vật giá tiêu dùng cập nhật từ các nền kinh tế lớn và diễn biến giao dịch của các tài sản công nghệ. Phản ứng của các cơ quan quản lý tiền tệ quốc tế trước các cú sốc tiềm tàng sẽ là định hướng then chốt."
+      ],
+      "terms": []
+    },
     {
       "id": "art_046c4998c1",
       "title": "Giá vàng miếng tăng 2,5 triệu đồng, chạm ngưỡng 138 triệu đồng/lượng",
