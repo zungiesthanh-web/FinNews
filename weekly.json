@@ -1,68 +1,64 @@
 {
-  "updatedAt": "2026-12-03 18:05 ICT",
+  "updatedAt": "2026-12-06 22:19 ICT",
   "weeks": [
     {
       "schemaVersion": 2,
       "weekId": "2026-W49",
       "label": "Tuần 49/2026 (30/11 – 06/12)",
-      "publishedAt": "2026-12-03",
-      "generatedAt": "2026-12-03 18:05 ICT",
+      "publishedAt": "2026-12-06",
+      "generatedAt": "2026-12-06 22:19 ICT",
       "postMortem": null,
       "marketPulse": [
         {
           "id": "usd_vnd",
           "label": "Tỷ giá USD/VND",
-          "value": "25.985 đ",
-          "delta": "+0.62% tuần",
+          "value": "26.073 đ",
+          "delta": "+0.96% tuần",
           "status": "negative",
           "statusLabel": "Áp lực tăng",
-          "note": "Tỷ giá ngân hàng lập đỉnh kỷ lục mới, giao dịch vùng cao."
+          "note": "Tỷ giá USD tự do và ngân hàng tăng áp lực, NHNN linh hoạt can thiệp FX Swap."
         },
         {
           "id": "gold",
           "label": "Giá Vàng",
-          "value": "134,5 tr/lượng",
-          "delta": "+6.4% tuần",
+          "value": "134–138 triệu đồng/lượng",
+          "delta": "+3.95% tuần (Thế giới)",
           "status": "positive",
           "statusLabel": "Tăng nóng",
-          "note": "Vàng miếng và vàng nhẫn đồng loạt tăng vọt, biên độ mua bán nới rộng."
+          "note": "Giá vàng miếng chốt tuần ở mức 134–138 triệu đồng/lượng theo đà tăng thế giới."
         },
         {
           "id": "vnindex",
           "label": "Chỉ số VN-Index",
-          "value": "1.649,74 điểm",
-          "delta": "+1.23% tuần",
-          "status": "negative",
-          "statusLabel": "Điều chỉnh sâu",
-          "note": "Áp lực bán mạnh phiên cuối tuần kéo VN-Index mất mốc quan trọng."
+          "value": "1.659,55 điểm",
+          "delta": "+0.34% tuần",
+          "status": "neutral",
+          "statusLabel": "Rung lắc",
+          "note": "VN-Index hồi phục nhẹ cuối tuần nhờ nhóm ngân hàng nhưng thanh khoản còn thấp."
         },
         {
           "id": "liquidity",
           "label": "Thanh khoản",
-          "value": "~13.700 tỷ/phiên",
-          "delta": "Phân hóa",
-          "status": "neutral",
-          "statusLabel": "Thận trọng",
-          "note": "Khối ngoại duy trì bán ròng mạnh trong khi dòng tiền nội thận trọng."
+          "value": "Thận trọng / Dưới TB 20 ngày",
+          "delta": "Giảm sụt so với trước",
+          "status": "negative",
+          "statusLabel": "Sụt giảm",
+          "note": "Thanh khoản khớp lệnh duy trì ở mức thấp, khối ngoại tiếp tục bán ròng lớn."
         }
       ],
       "marketCharts": {
         "vnindex": {
           "symbol": "VNINDEX",
           "source": "DNSE",
-          "latest": 1649.74,
-          "asOf": "2026-12-03",
+          "latest": 1659.55,
+          "asOf": "2026-12-04",
           "perf": {
-            "1D": -1.2,
-            "1W": 1.23,
-            "1M": -2.93,
-            "1Q": -10.97
+            "1D": 0.59,
+            "1W": 0.34,
+            "1M": -4.24,
+            "1Q": -8.9
           },
           "chart": [
-            {
-              "date": "2026-08-24",
-              "value": 1788.78
-            },
             {
               "date": "2026-08-25",
               "value": 1791.41
@@ -338,6 +334,10 @@
             {
               "date": "2026-12-03",
               "value": 1649.74
+            },
+            {
+              "date": "2026-12-04",
+              "value": 1659.55
             }
           ]
         }
@@ -346,138 +346,138 @@
         {
           "id": "banking",
           "label": "Ngân hàng",
-          "positive": 7,
-          "neutral": 8,
-          "negative": 1,
+          "positive": 14,
+          "neutral": 11,
+          "negative": 3,
           "headlines": [
             {
-              "title": "Vàng miếng và vàng nhẫn đồng loạt tăng vọt 1,6 triệu đồng/lượng",
+              "title": "Lãi suất tiết kiệm 9 tháng phân hóa từ 4,1% đến 6,6%/năm ngày 6/12",
               "impact": "neutral",
               "source": "CafeF Tài chính - Ngân hàng",
-              "date": "2026-12-03"
+              "date": "2026-12-06"
             },
             {
-              "title": "Nhóm ngân hàng tư nhân huy động thành công hàng tỷ USD vốn quốc tế",
+              "title": "BIDV và VietinBank xử lý tài sản bảo đảm của doanh nghiệp nợ xấu lớn",
+              "impact": "negative",
+              "source": "CafeF Tài chính - Ngân hàng",
+              "date": "2026-12-06"
+            },
+            {
+              "title": "Biến động giá vàng miếng và vàng nhẫn trơn ngày 6/12",
               "impact": "positive",
               "source": "CafeF Tài chính - Ngân hàng",
-              "date": "2026-12-03"
+              "date": "2026-12-06"
             },
             {
-              "title": "Loạt ngân hàng Việt huy động vốn ngoại tỷ USD",
-              "impact": "neutral",
-              "source": "VnExpress Kinh doanh",
-              "date": "2026-12-03"
-            },
-            {
-              "title": "Ngân hàng Nhà nước sẵn sàng can thiệp thị trường ngoại tệ khi cần thiết",
-              "impact": "neutral",
+              "title": "Cổ phiếu ngân hàng nhỏ bứt phá mạnh mẽ",
+              "impact": "positive",
               "source": "CafeF Tài chính - Ngân hàng",
-              "date": "2026-12-03"
+              "date": "2026-12-06"
             }
           ],
-          "total": 16
+          "total": 28
         },
         {
           "id": "stocks",
           "label": "Chứng khoán",
-          "positive": 7,
-          "neutral": 8,
-          "negative": 5,
+          "positive": 15,
+          "neutral": 15,
+          "negative": 15,
           "headlines": [
             {
-              "title": "Hàng trăm cổ phiếu tạm ngừng giao dịch dịp cuối tháng 12",
-              "impact": "neutral",
+              "title": "Dragon Capital đề xuất khơi thông hai nguồn vốn nội gần 100 tỷ USD",
+              "impact": "positive",
               "source": "CafeF Chứng khoán",
-              "date": "2026-12-03"
+              "date": "2026-12-06"
             },
             {
-              "title": "Nguyên nhân thị trường chứng khoán giảm điểm sau khi nâng hạng",
-              "impact": "negative",
-              "source": "VnExpress Kinh doanh",
-              "date": "2026-12-03"
-            },
-            {
-              "title": "Theo dấu dòng tiền cá mập 02/12: Khối ngoại và tự doanh ngược chiều, cổ phiếu ngân hàng là tâm điểm",
+              "title": "Chứng khoán tuần 30/11-04/12/2026: VN-Index hồi nhẹ cuối tuần, áp lực dòng tiền chưa dứt",
               "impact": "neutral",
               "source": "Vietstock Cổ phiếu",
-              "date": "2026-12-03"
+              "date": "2026-12-06"
             },
             {
-              "title": "PNJ đối mặt áp lực thanh khoản mua lại hàng hóa",
-              "impact": "negative",
+              "title": "VNDirect muốn thành lập công ty con tại VIFC",
+              "impact": "neutral",
               "source": "CafeF Chứng khoán",
-              "date": "2026-12-02"
+              "date": "2026-12-06"
+            },
+            {
+              "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
+              "impact": "positive",
+              "source": "CafeF Chứng khoán",
+              "date": "2026-12-06"
             }
           ],
-          "total": 20
+          "total": 45
         },
         {
           "id": "realestate",
           "label": "Bất động sản",
-          "positive": 8,
-          "neutral": 2,
-          "negative": 2,
+          "positive": 9,
+          "neutral": 5,
+          "negative": 4,
           "headlines": [
             {
-              "title": "Dự án metro hơn 65.000 tỷ đồng kết nối TP.HCM với sân bay Long Thành có diễn biến mới",
-              "impact": "positive",
-              "source": "CafeF Bất động sản",
-              "date": "2026-12-03"
-            },
-            {
-              "title": "Tiến độ thi công tuyến đường kết nối sân bay Gia Bình đạt 503 tỷ đồng",
+              "title": "Áp dụng cơ chế định giá đất mới từ 1/7/2027: Áp lực lên chi phí đầu vào dự án",
               "impact": "neutral",
               "source": "CafeF Bất động sản",
-              "date": "2026-12-02"
+              "date": "2026-12-06"
             },
             {
-              "title": "Hàng không kiến nghị lùi khai thác Long Thành giai đoạn 1",
-              "impact": "negative",
-              "source": "CafeF Bất động sản",
-              "date": "2026-12-02"
+              "title": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi suất 12,5%/năm",
+              "impact": "neutral",
+              "source": "CafeF Chứng khoán",
+              "date": "2026-12-05"
             },
             {
-              "title": "HHV chi 370 tỷ đồng tăng sở hữu tại ICV Việt Nam",
+              "title": "Hòn đảo lớn chuẩn bị đón 21 dự án với quy mô hơn 186.000 tỷ đồng",
               "impact": "positive",
               "source": "CafeF Bất động sản",
-              "date": "2026-12-02"
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Bộ Tài chính đề xuất trao quyền địa phương đánh thuế đất bỏ hoang 0,2%",
+              "impact": "neutral",
+              "source": "CafeF Bất động sản",
+              "date": "2026-12-04"
             }
           ],
-          "total": 12
+          "total": 18
         },
         {
           "id": "finance",
           "label": "Tài chính & Vĩ mô VN",
-          "positive": 3,
-          "neutral": 5,
-          "negative": 2,
+          "positive": 11,
+          "neutral": 8,
+          "negative": 6,
           "headlines": [
             {
-              "title": "Giá USD ngân hàng lập đỉnh kỷ lục mới",
+              "title": "Giá vàng miếng chốt tuần ở mức 134–138 triệu đồng/lượng",
+              "impact": "positive",
+              "source": "CafeF Tài chính - Ngân hàng",
+              "date": "2026-12-06"
+            },
+            {
+              "title": "Bitcoin mất gần 70% giá trị từ đỉnh lịch sử",
               "impact": "negative",
               "source": "VnExpress Kinh doanh",
-              "date": "2026-12-03"
+              "date": "2026-12-06"
             },
             {
-              "title": "Ông Phạm Nhật Vượng rót 1,9 tỷ USD vào VinFast trong hai năm",
+              "title": "Giá vàng miếng tăng 2,5 triệu đồng, chạm ngưỡng 138 triệu đồng/lượng",
               "impact": "neutral",
               "source": "VnExpress Kinh doanh",
-              "date": "2026-12-03"
+              "date": "2026-12-05"
             },
             {
-              "title": "Tỷ phú Phạm Nhật Vượng rót 1,9 tỷ USD vào VinFast trong hai năm",
-              "impact": "neutral",
-              "source": "VnExpress Kinh doanh",
-              "date": "2026-12-03"
-            },
-            {
-              "title": "Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm",
+              "title": "SpaceX đặt mục tiêu đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
               "impact": "positive",
               "source": "VnExpress Kinh doanh",
-              "date": "2026-12-03"
+              "date": "2026-12-05"
             }
           ],
-          "total": 10
+          "total": 25
         }
       ],
       "reports": [
@@ -486,109 +486,130 @@
           "pillar": "vn_macro_banking",
           "pillarLabel": "Vĩ mô, Tiền tệ & Ngân hàng VN",
           "category": "banking",
-          "title": "Bơm thanh khoản kỷ lục và đỉnh tỷ giá: Thử thách kép cuối năm",
-          "subtitle": "NHNN bơm mạnh hơn 152.000 tỷ đồng và hoán đổi ngoại tệ để cứu thanh khoản, đẩy giá bán USD lên mức kỷ lục 26.555 đồng.",
-          "impact": "negative",
-          "focusTag": "Tỷ giá & Thanh khoản",
-          "executiveSummary": "Thanh khoản hệ thống ngân hàng được giải tỏa áp lực nhờ động thái bơm ròng mạnh mẽ và hoán đổi ngoại tệ kỳ hạn từ Ngân hàng Nhà nước. Tuy nhiên, lượng tiền đồng lớn bơm ra đã trực tiếp đẩy tỷ giá bán tại các ngân hàng thương mại chạm mốc đỉnh lịch sử 26.555 VND/USD.",
-          "externalPressure": "Áp lực từ chỉ số DXY duy trì ở vùng cao quốc tế tiếp tục phối hợp bồi đắp sức ép ngoại biên lên đà tăng của tỷ giá USD/VND trong nước.",
+          "title": "Bơm ròng giải tỏa thanh khoản và bài toán cân bằng tỷ giá",
+          "subtitle": "NHNN bơm hơn 200.000 tỷ đồng qua OMO và FX Swap khi tỷ giá vượt ngưỡng 26.000",
+          "impact": "neutral",
+          "focusTag": "Điều tiết thanh khoản",
+          "executiveSummary": "Ngân hàng Nhà nước chủ động bơm ròng đột biến hơn 152.000 tỷ đồng và hoàn tất giao dịch hoán đổi ngoại tệ 2 tỷ USD nhằm giải tỏa áp lực vốn cao điểm cuối năm. Dù vậy, tỷ giá USD/VND leo thang lên 26.073 đang thu hẹp dư địa nới lỏng và đòi hỏi cơ quan điều hành duy trì trạng thái thận trọng.",
+          "externalPressure": "Đồng USD quốc tế phục hồi kết hợp chênh lệch lãi suất VND - USD thu hẹp khiến tỷ giá USD/VND chạm 26.073, duy trì sức ép thường trực lên thị trường ngoại hối nội địa.",
           "keyMetrics": [
             {
-              "label": "Tỷ giá bán USD (NHTM)",
-              "value": "26.555 VND",
-              "change": "+",
-              "note": "VnExpress (03/12/2026)"
+              "label": "Tỷ giá USD/VND",
+              "value": "26.073",
+              "change": "+0,96% (1 tuần)",
+              "note": "Dữ liệu thị trường chốt ngày 06/12/2026"
             },
             {
-              "label": "Tỷ giá trung tâm",
-              "value": "25.700 VND/USD",
-              "change": "0",
-              "note": "NHNN (02/12/2026)"
-            },
-            {
-              "label": "Thanh khoản bơm qua hoán đổi USD",
-              "value": "2 tỷ USD (~50.000 tỷ VND)",
-              "change": "+",
-              "note": "CafeF, VnExpress (03/12/2026)"
-            },
-            {
-              "label": "Quy mô bơm ròng ngắn hạn hệ thống",
+              "label": "Quy mô bơm ròng 6 phiên NHNN",
               "value": "> 152.000 tỷ VND",
-              "change": "+ (6 phiên)",
-              "note": "CafeF (03/12/2026)"
+              "change": "Bơm ròng mạnh",
+              "note": "CafeF ghi nhận đến 03/12/2026"
+            },
+            {
+              "label": "Giao dịch FX Swap 6 tháng",
+              "value": "2 tỷ USD (~50.000 tỷ VND)",
+              "change": "Cung ứng thanh khoản",
+              "note": "CafeF & VnExpress ngày 04/12/2026"
+            },
+            {
+              "label": "Lãi suất huy động 9 tháng",
+              "value": "4,1% - 6,6%/năm",
+              "change": "Phân hóa",
+              "note": "Khảo sát 7 NHTM ngày 06/12/2026"
             }
           ],
           "verifiedFacts": [
-            "Ngân hàng Nhà nước (NHNN) thực hiện nghiệp vụ hoán đổi ngoại tệ kỳ hạn 6 tháng trị giá 2 tỷ USD, đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ cân đối vốn cuối năm (VnExpress, CafeF, 03/12/2026).",
-            "Tỷ giá USD tại nhiều ngân hàng thương mại đồng loạt tăng mạnh sáng 3/12/2026, lập đỉnh kỷ lục mới ở mức 26.555 đồng (VnExpress Kinh doanh, 03/12/2026).",
-            "Tỷ giá trung tâm ngày 2/12/2026 được NHNN niêm yết ở mức 25.700 đồng/USD (CafeF, 02/12/2026).",
-            "NHNN bơm ròng hơn 152.000 tỷ đồng vào hệ thống ngân hàng chỉ trong sáu phiên gần đây nhằm hỗ trợ thanh khoản hệ thống (CafeF, 03/12/2026)."
+            "Ngân hàng Nhà nước hoàn tất giao dịch hoán đổi ngoại tệ (FX Swap) trị giá 2 tỷ USD kỳ hạn 6 tháng vào ngày 04/12/2026, bơm gần 50.000 tỷ đồng ra thị trường để hỗ trợ thanh khoản cuối năm; nhu cầu tham gia của các ngân hàng đạt trên 5,3 tỷ USD, gấp hơn 2,6 lần lượng chào thầu (Nguồn: CafeF, VnExpress).",
+            "NHNN đã thực hiện bơm ròng hơn 152.000 tỷ đồng vào hệ thống ngân hàng qua 6 phiên giao dịch liên tiếp tính đến ngày 03/12/2026, đảo chiều chính sách sau chuỗi tháng hút ròng nhằm hạ nhiệt áp lực lãi suất (Nguồn: CafeF).",
+            "Tỷ giá USD/VND thị trường đóng cửa tuần ở mức 26.073 VND/USD (ngày 06/12/2026), tăng 0,96% trong 1 tuần và tăng 1,53% trong 1 tháng qua (Nguồn: Dữ liệu thị trường).",
+            "Lãi suất tiền gửi kỳ hạn 9 tháng tại các NHTM (MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB) duy trì biên độ phân hóa từ 4,1% đến 6,6%/năm ghi nhận ngày 06/12/2026 (Nguồn: CafeF).",
+            "Áp lực xử lý nợ xấu gia tăng khi các NHTM nhà nước đẩy mạnh thu giữ tài sản bảo đảm lớn, điển hình như BIDV và VietinBank xử lý nợ xấu gần 170 tỷ đồng của Công ty TNHH Trung Thành Thái Nguyên (Nguồn: CafeF)."
           ],
           "sectorRadar": null,
           "causalFlow": [
             {
               "stage": "1. Sự kiện gốc",
-              "detail": "Nhu cầu ngoại tệ và thanh khoản VND căng thẳng dịp cuối năm khiến NHNN bơm ròng mạnh >152.000 tỷ đồng và hoán đổi 2 tỷ USD."
+              "detail": "NHNN bơm ròng hơn 152.000 tỷ đồng qua OMO và bơm gần 50.000 tỷ đồng qua gói hoán đổi ngoại tệ 2 tỷ USD."
             },
             {
               "stage": "2. Cơ chế truyền dẫn",
-              "detail": "Bơm tiền đồng qua hoán đổi và OMO giúp hạ nhiệt áp lực vốn ngắn hạn cho ngân hàng, nhưng đồng thời tạo sức ép lớn đẩy tỷ giá lên mức kỷ lục."
+              "detail": "Thanh khoản tiền đồng được bổ sung dồi dào giúp hạ nhiệt lãi suất nhưng đồng thời gia tăng áp lực lên tỷ giá USD/VND."
             },
             {
               "stage": "3. Tác động thực tế",
-              "detail": "Hệ thống ngân hàng hạ nhiệt thanh khoản và kỳ vọng lan tỏa dòng tiền, trong khi nhóm doanh nghiệp nợ ngoại tệ và nhập khẩu chịu chi phí tăng cao."
+              "detail": "Chi phí vốn ngân hàng bớt căng thẳng, trong khi nhóm doanh nghiệp nhập khẩu chịu sức ép tỷ giá và nợ xấu thúc đẩy xử lý tài sản bảo đảm."
             }
           ],
           "bullBear": {
             "bull": [
-              "NHNN can thiệp quyết liệt qua OMO và hoán đổi ngoại tệ giúp triệt tiêu rủi ro thiếu hụt vốn ngắn hạn cho các tổ chức tín dụng dịp cao điểm.",
-              "Thanh khoản dồi dào kìm hãm đà tăng phi mã của lãi suất liên ngân hàng, giữ ổn định mặt bằng lãi suất cho vay nền kinh tế."
+              "Tháo gỡ điểm nghẽn thanh khoản hệ thống đúng giai đoạn cao điểm mà không gây tổn hại dự trữ ngoại hối vĩnh viễn.",
+              "Kỳ vọng bình ổn mặt bằng lãi suất cho vay, tạo điểm tựa ổn định tâm lý dòng tiền trên thị trường tài sản."
             ],
             "bear": [
-              "Tỷ giá lập đỉnh 26.555 đồng phản ánh dư địa điều hành chính sách bị thu hẹp khi phải đánh đổi giữa cứu thanh khoản và ổn định ngoại hối.",
-              "Bơm lượng lớn tiền đồng gia tăng rủi ro lạm phát kỳ vọng và áp lực dài hạn lên thị trường ngoại hối nội địa."
+              "Tỷ giá USD/VND tăng lên 26.073 (+0,96% tuần) làm hẹp biên độ can thiệp nới lỏng tiền tệ trong ngắn hạn.",
+              "Hiện tượng ngân hàng ráo riết siết thu hồi tài sản bảo đảm phản ánh rủi ro trích lập nợ xấu gia tăng vào cuối năm."
             ]
           },
           "scenarios": {
             "base": {
               "prob": "55%",
-              "title": "Cân bằng kiểm soát",
-              "trigger": "NHNN linh hoạt kết hợp phát hành tín phiếu hoặc can thiệp ngoại tệ khi cần thiết",
-              "outcome": "Thanh khoản hệ thống ổn định, tỷ giá dao động vùng đỉnh nhưng không bứt phá sốc thêm"
+              "title": "Cân bằng thận trọng",
+              "trigger": "Tỷ giá dao động quanh vùng 26.000 - 26.200, thanh khoản liên ngân hàng duy trì trạng thái ổn định",
+              "outcome": "NHNN điều tiết nhịp nhàng lượng OMO đáo hạn, mặt bằng lãi suất huy động 9 tháng giữ biên độ 4,1% - 6,6%/năm."
             },
             "bull": {
               "prob": "25%",
-              "title": "Hạ nhiệt ngoại biên",
-              "trigger": "Chỉ số DXY quốc tế suy yếu mạnh và nguồn cung ngoại tệ nội địa cải thiện",
-              "outcome": "Áp lực tỷ giá giảm bớt, tạo dư địa thoải mái hơn cho điều hành tiền tệ"
+              "title": "Áp lực ngoại tệ hạ nhiệt",
+              "trigger": "Đồng USD quốc tế suy yếu và nguồn kiều hối, ngoại tệ cuối năm giải tỏa căng thẳng tỷ giá",
+              "outcome": "USD/VND điều chỉnh về dưới ngưỡng 26.000, tạo không gian mở rộng thanh khoản cho hệ thống ngân hàng."
             },
             "bear": {
               "prob": "20%",
-              "title": "Đứt gãy tỷ giá",
-              "trigger": "Nhu cầu USD nội địa tăng vọt vượt kiểm soát và áp lực từ thị trường quốc tế leo thang",
-              "outcome": "Tỷ giá vượt các mốc kháng cự mới, buộc NHNN phải thắt chặt lại thanh khoản liên ngân hàng"
+              "title": "Sức ép tỷ giá tái bùng phát",
+              "trigger": "Tỷ giá bứt phá mạnh qua mốc 26.200, nhu cầu tích trữ ngoại tệ của hệ thống tiếp tục tăng",
+              "outcome": "NHNN buộc phải đảo chiều sang hút ròng tiền đồng hoặc can thiệp bán ngoại tệ, làm tăng trở lại chi phí vốn."
             }
           },
           "upcomingEvents": [
             {
               "timing": "Tuần 50/2026",
-              "indicator": "Động thái đáo hạn lượng bơm ròng OMO và tỷ giá trung tâm",
-              "watchLevel": "Biến động tỷ giá sát mốc 26.600 VND/USD"
+              "indicator": "Khối lượng đáo hạn OMO & biến động tỷ giá USD/VND",
+              "watchLevel": "Ngưỡng kháng cự tỷ giá 26.100 - 26.200 VND/USD"
             }
           ],
           "paragraphs": [
             "## Luận giải chiều sâu & Điểm nghẽn cốt lõi",
-            "Thực trạng điều hành chính sách tiền tệ tuần qua cho thấy rõ bài toán đánh đổi kinh điển giữa hai mục tiêu trọng yếu: ổn định giá trị đồng nội tệ và đảm bảo an toàn thanh khoản hệ thống. Khi các tổ chức tín dụng bước vào giai đoạn cao điểm cuối năm với nhu cầu tín dụng và chi trả thanh khoản dâng cao, việc NHNN phải bơm ròng quy mô lớn thông qua kênh nghiệp vụ thị trường mở và hoán đổi ngoại tệ là giải pháp mang tính mệnh lệnh để tránh cú sốc lãi suất liên ngân hàng. Tuy nhiên, cơ chế bơm tiền đồng này lại vô hình trung làm gia tăng lượng VND lưu thông, đặt áp lực trực tiếp lên thị trường ngoại hối vốn đang chịu tải bởi các yếu tố quốc tế.",
-            "Hệ quả nhãn tiền là tỷ giá bán USD tại các ngân hàng thương mại đã thiết lập đỉnh lịch sử mới. Điểm nghẽn cốt lõi hiện nằm ở chỗ dư địa chính sách của cơ quan quản lý ngày càng bị thu hẹp trong bối cảnh các biện pháp hỗ trợ thanh khoản ngắn hạn lại là tác nhân nuôi dưỡng rủi ro tỷ giá. Nếu tình trạng này kéo dài, các doanh nghiệp có cấu trúc chi phí phụ thuộc vào nguyên liệu nhập khẩu hoặc có nghĩa vụ nợ bằng ngoại tệ lớn sẽ phải gánh chịu áp lực biên lợi nhuận thu hẹp đáng kể, tạo hiệu ứng lan truyền ngược lại sức khỏe tài chính chung.",
+            "Việc NHNN triển khai công cụ hoán đổi ngoại tệ kỳ hạn 6 tháng quy mô 2 tỷ USD kết hợp với việc bơm ròng hơn 152.000 tỷ đồng qua OMO cho thấy ưu tiên hàng đầu là cung ứng thanh khoản tiền đồng phục vụ cao điểm thanh toán. Lượng đặt thầu vượt gấp 2,6 lần quy mô chào thầu phản ánh rõ nét cơn khát nguồn vốn kỳ hạn tại các ngân hàng thương mại nhằm đáp ứng các chỉ số an toàn cuối năm.",
+            "Tuy nhiên, động thái bơm ròng mạnh tay đã khiến chênh lệch lãi suất giữa hai đồng tiền tiếp tục duy trì ở mức bất lợi cho VND, kích hoạt áp lực tăng giá đẩy USD/VND chạm 26.073. Trong khi bài toán thanh khoản tạm thời được giải quyết, áp lực xử lý tài sản bảo đảm và gánh nặng chi phí trích lập dự phòng tại các ngân hàng lớn đang đặt ra thách thức đáng kể đối với chất lượng bảng cân đối tài sản.",
             "## Hàm ý phân bổ & Quản trị rủi ro",
-            "Từ góc độ phân bổ tài sản và quản trị danh mục, nhà đầu tư cần nhận thức rõ rằng môi trường thanh khoản dồi dào nhờ bơm tiền ngắn hạn không đồng nghĩa với việc dòng tiền sẽ dễ dàng lan tỏa dài hạn vào các tài sản có độ rủi ro cao như chứng khoán hay bất động sản. Rủi ro tỷ giá leo thang buộc nhà điều hành phải thận trọng hơn trong việc duy trì chính sách nới lỏng kéo dài, qua đó làm gia tăng độ trễ của các gói kích thích kinh tế thực chất. Chiến lược tối ưu trong giai đoạn này là ưu tiên tỷ trọng tiền mặt hợp lý và chọn lọc kỹ các doanh nghiệp có khả năng tự chủ nguồn ngoại tệ hoặc có đòn bẩy tài chính an toàn.",
-            "Bên cạnh đó, việc theo dõi sát sao các chỉ báo về biến động lãi suất liên ngân hàng và trạng thái ngoại tệ của các ngân hàng thương mại là nhiệm vụ tối quan trọng. Nhà đầu tư cần tránh trạng thái tâm lý hưng phấn ngắn hạn dựa trên lượng tiền bơm ròng kỹ thuật, thay vào đó cần lường trước kịch bản NHNN buộc phải thực hiện các biện pháp thắt chặt kỹ thuật nếu áp lực tỷ giá vượt ngưỡng chịu đựng của nền kinh tế, nhằm bảo vệ danh mục khỏi các biến động bất ngờ từ chính sách tiền tệ."
+            "Sự đảo chiều cung ứng vốn mang lại bộ đệm chi phí đầu vào tạm thời cho các tổ chức tín dụng và cải thiện tâm lý dòng tiền thị trường. Dù vậy, nhà đầu tư cần cẩn trọng trước sự phân hóa sâu sắc; các doanh nghiệp phụ thuộc nguồn nguyên liệu nhập khẩu hoặc có dư nợ ngoại tệ lớn sẽ đối mặt với chi phí tài chính đội lên đáng kể khi tỷ giá neo cao.",
+            "Chiến lược thực chiến đòi hỏi nhà đầu tư theo dõi sát biến động quanh mốc 26.100 của tỷ giá để nhận diện sớm phản ứng chính sách tiếp theo. Việc tái cơ cấu danh mục nên ưu tiên những định chế tài chính sở hữu tỷ lệ bao phủ nợ xấu vững chắc, hạn chế sử dụng đòn bẩy cao ở các nhóm tài sản nhạy cảm với sự đảo chiều của van thanh khoản."
           ],
           "sources": [
             {
-              "name": "VnExpress Kinh doanh",
-              "title": "Giá USD ngân hàng lập đỉnh kỷ lục mới",
-              "url": "https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html"
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Lãi suất tiết kiệm 9 tháng phân hóa từ 4,1% đến 6,6%/năm ngày 6/12",
+              "url": "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "BIDV và VietinBank xử lý tài sản bảo đảm của doanh nghiệp nợ xấu lớn",
+              "url": "https://cafef.vn/bidv-thong-bao-thu-giu-xe-mercedes-benz-gls-600-cua-mot-doanh-nghiep-lon-tai-thai-nguyen-vietinbank-cung-dinh-no-xau-hon-169-ty-dong-18826120609560452.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Ngân hàng Nhà nước hoán đổi 2 tỷ USD, bơm gần 50.000 tỷ đồng hỗ trợ thanh khoản",
+              "url": "https://cafef.vn/nong-ngan-hang-nha-nuoc-hoan-doi-thanh-cong-2-ty-usd-bom-gan-50000-ty-dong-ra-thi-truong-trong-ngay-4-12-188261204124857997.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Tỷ giá USD tăng vọt dưới sức ép chênh lệch lãi suất và thị trường quốc tế",
+              "url": "https://cafef.vn/ty-gia-usd-bat-ngo-tang-vot-chuyen-gi-dang-xay-ra-188261204003330219.chn"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?",
+              "url": "https://cafef.vn/nhnn-bat-ngo-bom-hon-152000-ty-dong-chung-khoan-viet-nam-sap-don-song-tien-188261203151046793.chn"
             },
             {
               "name": "VnExpress Kinh doanh",
@@ -599,38 +620,55 @@
               "name": "CafeF Tài chính - Ngân hàng",
               "title": "Ngân hàng Nhà nước sẵn sàng can thiệp thị trường ngoại tệ khi cần thiết",
               "url": "https://cafef.vn/ngan-hang-nhà-nuoc-san-sang-can-thiep-thi-trường-ngoai-te-khi-can-thiet-188261202141433663.chn"
-            },
-            {
-              "name": "CafeF Tài chính - Ngân hàng",
-              "title": "Lãnh đạo NHNN bơm mạnh 2 tỷ USD hỗ trợ thanh khoản hệ thống cuối năm 2026",
-              "url": "https://cafef.vn/lanh-dao-nhnn-noi-gi-ve-tinh-hinh-lai-suat-ty-gia-thanh-khoan-cuoi-nam-2026-188261202134645898.chn"
-            },
-            {
-              "name": "CafeF Tài chính - Ngân hàng",
-              "title": "Sáng 2/12: NHNN niêm yết tỷ giá trung tâm ở mức 25.700 đồng",
-              "url": "https://cafef.vn/sang-2-12-nhnn-niem-yet-ty-gia-trung-tam-o-muc-25700-dong-188261202110536206.chn"
-            },
-            {
-              "name": "CafeF Chứng khoán",
-              "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?",
-              "url": "https://cafef.vn/nhnn-bat-ngo-bom-hon-152000-ty-dong-chung-khoan-viet-nam-sap-don-song-tien-188261203151046793.chn"
             }
           ],
           "terms": [
             {
-              "term": "Nghiệp vụ hoán đổi ngoại tệ",
-              "meaning": "Giao dịch mua bán ngoại tệ kết hợp kỳ hạn giữa ngân hàng trung ương và các tổ chức tín dụng nhằm cung ứng tiền đồng đồng thời cam kết mua lại ngoại tệ trong tương lai.",
-              "context": "Giải pháp mạnh tay được NHNN sử dụng để bơm gần 50.000 tỷ đồng ra thị trường nhằm giải tỏa căng thẳng thanh khoản cuối năm.",
+              "term": "hoán đổi ngoại tệ",
+              "meaning": "Nghiệp vụ tài chính kết hợp mua và bán đồng thời một lượng ngoại tệ nhất định ở hai thời điểm khác nhau với tỷ giá xác định trước.",
+              "context": "Công cụ được NHNN sử dụng để bơm gần 50.000 tỷ VND ra hệ thống mà không làm sụt giảm vĩnh viễn dự trữ ngoại hối.",
               "quiz": {
-                "question": "Bản chất của nghiệp vụ hoán đổi ngoại tệ kỳ hạn 6 tháng do NHNN thực hiện là gì?",
+                "question": "Mục đích chính của NHNN khi thực hiện hoán đổi ngoại tệ 6 tháng trong bối cảnh này là gì?",
                 "options": [
-                  "Bơm tiền đồng ra thị trường và hỗ trợ cân đối vốn ngắn hạn cho tổ chức tín dụng",
-                  "Mua hẳn ngoại tệ vĩnh viễn để tăng dự trữ ngoại hỏa quốc gia",
-                  "Hút tiền đồng về để triệt tiêu hoàn toàn lạm phát cơ bản",
-                  "Cố định tỷ giá không bao giờ thay đổi trong dài hạn"
+                  "Bơm thanh khoản VND ngắn hạn mà không làm giảm quy mô dự trữ ngoại tệ dài hạn",
+                  "Bán đứt ngoại tệ để hạ nhiệt tỷ giá vĩnh viễn",
+                  "Hút bớt tiền đồng khỏi lưu thông nhằm thắt chặt tiền tệ",
+                  "Thay thế hoàn toàn nghiệp vụ cho vay qua kênh OMO"
                 ],
                 "correctIndex": 0,
-                "explanation": "Nghiệp vụ hoán đổi ngoại tệ cung cấp thanh khoản tiền đồng tạm thời cho hệ thống ngân hàng trong ngắn và trung hạn."
+                "explanation": "FX Swap cho phép cung ứng tiền đồng vào hệ thống và cam kết mua lại ngoại tệ sau 6 tháng, bảo toàn quy mô dự trữ."
+              }
+            },
+            {
+              "term": "chênh lệch lãi suất",
+              "meaning": "Mức chênh giữa lãi suất huy động hoặc lãi suất liên ngân hàng của đồng nội tệ so với đồng ngoại tệ.",
+              "context": "Yếu tố tạo áp lực khiến đồng VND giảm giá khi dòng vốn có xu hướng dịch chuyển về tài sản mang lãi suất hấp dẫn hơn.",
+              "quiz": {
+                "question": "Khi chênh lệch lãi suất VND - USD bị thu hẹp hoặc ở mức âm, tỷ giá USD/VND thường chịu ảnh hưởng ra sao?",
+                "options": [
+                  "Chịu áp lực tăng giá do nhu cầu nắm giữ USD gia tăng",
+                  "Chịu áp lực giảm giá mạnh do dòng vốn USD chảy ồ ạt vào nội tệ",
+                  "Hoàn toàn không chịu tác động từ dòng vốn",
+                  "Đồng VND tự động tăng giá trị so với rổ tiền tệ"
+                ],
+                "correctIndex": 0,
+                "explanation": "Chênh lệch lãi suất VND thấp hơn hoặc thu hẹp so với USD kích thích nhu cầu nắm giữ đồng bạc xanh, gây áp lực tăng tỷ giá."
+              }
+            },
+            {
+              "term": "chi phí trích lập dự phòng",
+              "meaning": "Khoản chi phí ngân hàng phải hạch toán vào kết quả kinh doanh để dự phòng cho các tổn thất tín dụng tiềm ẩn.",
+              "context": "Khoản mục có nguy cơ tăng mạnh cuối năm khi các ngân hàng đẩy mạnh thu giữ và xử lý tài sản bảo đảm nợ xấu.",
+              "quiz": {
+                "question": "Chi phí trích lập dự phòng tăng cao sẽ ảnh hưởng trực tiếp như thế nào đến báo cáo tài chính của ngân hàng?",
+                "options": [
+                  "Làm sụt giảm lợi nhuận trước thuế của ngân hàng",
+                  "Làm tăng ngay lập tức nguồn thu nhập lãi thuần",
+                  "Làm giảm tỷ lệ nợ xấu trên sổ sách tự động",
+                  "Làm tăng giá trị vốn điều lệ đăng ký"
+                ],
+                "correctIndex": 0,
+                "explanation": "Chi phí dự phòng rủi ro tín dụng được trừ trực tiếp vào lợi nhuận thuần từ hoạt động kinh doanh, làm giảm lợi nhuận trước thuế."
               }
             }
           ]
@@ -640,106 +678,60 @@
           "pillar": "vn_stocks_flow",
           "pillarLabel": "Chứng khoán & Dòng tiền VN",
           "category": "stocks",
-          "title": "VN-Index Rung Lắc Sâu: Khối Ngoại Xả Mạnh Và Dòng Tiền Phân Hóa",
-          "subtitle": "Áp lực bán ròng quy mô lớn kết hợp vĩ mô toàn cầu đẩy thị trường vào nhịp điều chỉnh kỹ thuật.",
-          "impact": "negative",
+          "title": "VN-Index Tuần 49/2026: Dòng tiền nội địa đối trọng áp lực ngoại",
+          "subtitle": "Khối ngoại rút ròng kỷ lục nhưng lực cầu nội và nhóm vốn hóa nhỏ tạo điểm tựa phục hồi ngắn hạn",
+          "impact": "neutral",
           "focusTag": "Dòng tiền phân hóa",
-          "executiveSummary": "VN-Index lùi về mốc 1,649.74 điểm dưới áp lực bán ròng liên tục của khối ngoại và yếu tố vĩ mô bất định. Dòng tiền nội có xu hướng xoay tua nhanh giữa các nhóm ngành phòng thủ thay vì tập trung diện rộng.",
+          "executiveSummary": "VN-Index giữ vững mốc 1,659.55 điểm (+0.34% 1W) nhờ lực cầu bắt đáy và sự đảo chiều mua ròng nhẹ của khối ngoại và tự doanh phiên cuối tuần. Tuy nhiên, áp lực rút vốn lũy kế hơn 133 ngàn tỷ đồng sau 11 tháng tiếp tục tạo sức ì lớn lên xu hướng trung hạn.",
           "externalPressure": "",
           "keyMetrics": [
             {
               "label": "VN-Index",
-              "value": "1,649.74 điểm",
-              "change": "-1.2% (1D) / +1.23% (1W)",
-              "note": "DNSE (03/12/2026)"
+              "value": "1,659.55 điểm",
+              "change": "+0.34% (1W) / -4.24% (1M)",
+              "note": "DNSE, 04/12/2026"
             },
             {
-              "label": "Thanh khoản HOSE",
-              "value": "13.7 ngàn tỷ đồng",
-              "change": "+8% phiên 02/12",
+              "label": "Khối ngoại (Lũy kế 11M 2026)",
+              "value": ">133.000 tỷ đồng",
+              "change": "Rút ròng kỷ lục",
               "note": "Vietstock"
             },
             {
-              "label": "Khối ngoại giao dịch",
-              "value": "Bán ròng gần 1.000 tỷ đồng",
-              "change": "Tiếp tục xả hàng mạnh",
-              "note": "CafeF (03/12/2026)"
+              "label": "Khối ngoại (Phiên 04/12)",
+              "value": "+180 tỷ đồng",
+              "change": "Đảo chiều mua ròng",
+              "note": "Vietstock"
             },
             {
-              "label": "Bất động sản (Nhóm ngành)",
-              "value": "-5.26% (1W) / -20.22% (1Q)",
-              "change": "Giảm sâu nhất",
-              "note": "DNSE / Dữ liệu thực tế"
+              "label": "Tự doanh (Phiên 04/12)",
+              "value": "+351 tỷ đồng",
+              "change": "Giải ngân tập trung MWG, KBC",
+              "note": "Vietstock"
             }
           ],
           "verifiedFacts": [
-            "VN-Index đóng cửa tại 1,649.74 điểm tính đến ngày 03/12/2026 (Nguồn: DNSE), biến động 1D -1.2%, 1W +1.23%, 1M -2.93%, 1Q -10.97%.",
-            "Khối ngoại tiếp tục bán ròng mạnh, đáng chú ý có phiên xả hàng gần 1.000 tỷ đồng trong ngày VN-Index giảm sâu (Nguồn: CafeF, 03/12/2026).",
-            "Thanh khoản HOSE phiên 02/12/2026 đạt 13.7 ngàn tỷ đồng, tăng gần 8% trong phiên VN-Index giảm 6.3 điểm về 1,669.7 điểm (Nguồn: Vietstock).",
-            "Phiên đầu tháng 12 (01/12/2026), VN-Index bật tăng mạnh hơn 23 điểm nhờ lực mua nhóm tài chính và bất động sản (Nguồn: Vietstock).",
-            "Áp lực điều chỉnh đến từ lãi suất neo cao, khối ngoại bán ròng và rủi ro địa chính trị thế giới mặc dù thị trường đã được nâng hạng (Nguồn: VnExpress, 03/12/2026)."
+            "VN-Index chốt tuần 49/2026 (30/11 - 04/12/2026) tại mức 1,659.55 điểm, tăng nhẹ 0.34% theo tuần nhưng giảm 4.24% theo tháng và 8.9% theo quý (Nguồn: DNSE, Vietstock)",
+            "Phiên hồi phục 04/12 giúp VN-Index tăng 9.81 điểm (+0.59%), với 364 mã tăng và 325 mã giảm, đánh dấu việc khối ngoại đảo chiều mua ròng 180 tỷ đồng (tâm điểm FPT) và tự doanh giải ngân ròng 351 tỷ đồng (tập trung MWG, KBC) (Nguồn: Vietstock)",
+            "Lũy kế 11 tháng đầu năm 2026, khối ngoại rút ròng kỷ lục hơn 133 ngàn tỷ đồng trên sàn HOSE, trong đó riêng tháng 11 bán ròng hơn 11,3 ngàn tỷ đồng (Nguồn: Vietstock)",
+            "Cổ phiếu ngân hàng nhỏ ghi nhận đợt bứt phá mạnh: KLB tăng hơn 51% sau 8 phiên (tăng trần liên tiếp), MSB có giao dịch thỏa thuận đột biến gần 1.926 tỷ đồng (hơn 118,4 triệu cổ phiếu) (Nguồn: CafeF, Vietstock)",
+            "Hiệu suất thực tế các nhóm ngành tính đến 04/12/2026: CNTT & Bán lẻ tăng 2.69% (1W) / giảm 9.21% (1M); Ngân hàng tăng 2.59% (1W) / giảm 5.2% (1M); Bất động sản giảm 4.12% (1W) / giảm 18.35% (1Q) (Nguồn: DNSE)"
           ],
           "sectorRadar": {
             "mode": "price",
-            "summary": "Sự phân hóa diễn ra gay gắt khi nhóm Bất động sản chịu áp lực xả hàng mạnh, trong khi Dầu khí và Ngân hàng cố gắng đóng vai trò neo giữ nhịp độ.",
+            "summary": "Dòng tiền thể hiện sự phân hóa rõ nét, tập trung mạnh ở nhóm vốn hóa nhỏ và các cổ phiếu trụ cột đơn lẻ.",
             "sectors": [
-              {
-                "id": "realestate",
-                "name": "Bất động sản",
-                "direction": "down",
-                "intensity": 85,
-                "timeframeKey": "1Q",
-                "chosenTimeframe": "Quý",
-                "timeframeReason": "Khung quý phản ánh rõ nhất xu hướng giảm sâu kéo dài do áp lực pháp lý dự án và chi phí vốn đè nặng.",
-                "verifiedMove": "-5.26% (1W) và -20.22% (1Q), chịu mức sụt giảm nặng nề nhất toàn thị trường.",
-                "catalyst": "Lực bán tháo diện rộng và rủi ro dòng tiền đáo hạn trái phiếu.",
-                "watchNext": "Khả năng tái cấu trúc nợ và tiến độ tháo gỡ pháp lý tại các dự án trọng điểm.",
-                "tickers": [
-                  "VHM",
-                  "NLG",
-                  "KDH"
-                ],
-                "perf": {
-                  "1D": -3.58,
-                  "1W": -5.26,
-                  "1M": -2.82,
-                  "1Q": -20.22
-                }
-              },
-              {
-                "id": "energy",
-                "name": "Dầu khí & Năng lượng",
-                "direction": "up",
-                "intensity": 70,
-                "timeframeKey": "1W",
-                "chosenTimeframe": "Tuần",
-                "timeframeReason": "Khung tuần bắt trọn nhịp bứt phá ngắn hạn nhờ sự dịch chuyển của dòng tiền đầu cơ.",
-                "verifiedMove": "+5.39% (1W), dẫn đầu đà phục hồi trong tuần giao dịch nhiều biến động.",
-                "catalyst": "Biến động địa chính trị thế giới và kỳ vọng giá năng lượng duy trì ở vùng cao.",
-                "watchNext": "Diễn biến giá năng lượng toàn cầu và dòng tiền chốt lời ngắn hạn.",
-                "tickers": [
-                  "GAS",
-                  "PVD",
-                  "BSR"
-                ],
-                "perf": {
-                  "1D": -0.91,
-                  "1W": 5.39,
-                  "1M": -6.97,
-                  "1Q": -12.8
-                }
-              },
               {
                 "id": "banking",
                 "name": "Ngân hàng",
-                "direction": "mixed",
-                "intensity": 65,
+                "direction": "up",
+                "intensity": 85,
                 "timeframeKey": "1W",
                 "chosenTimeframe": "Tuần",
-                "timeframeReason": "Khung tuần thể hiện chính xác nỗ lực nâng đỡ chỉ số trong các phiên giao dịch giằng co.",
-                "verifiedMove": "+3.0% (1W) nhưng ghi nhận áp lực điều chỉnh -0.92% trong phiên 03/12.",
-                "catalyst": "Lực mua bắt đáy từ dòng tiền nội ở các cổ phiếu vốn hóa lớn nhóm tài chính.",
-                "watchNext": "Thanh khoản khớp lệnh và áp lực trích lập dự phòng cuối năm.",
+                "timeframeReason": "Khung 1 tuần phản ánh đúng cú bứt phá mạnh mẽ của nhóm ngân hàng nhỏ với các nhịp tăng trần liên tiếp.",
+                "verifiedMove": "Tăng 2.59% theo tuần, nổi bật mã KLB tăng hơn 51% sau 8 phiên và giao dịch thỏa thuận lớn tại MSB.",
+                "catalyst": "Dòng tiền đầu cơ đầu ngành nhỏ và thông tin giao dịch thỏa thuận đột biến.",
+                "watchNext": "Sự lan tỏa dòng tiền sang các mã ngân hàng tầm trung.",
                 "tickers": [
                   "VCB",
                   "BID",
@@ -748,10 +740,55 @@
                   "MBB"
                 ],
                 "perf": {
-                  "1D": -0.92,
-                  "1W": 3.0,
-                  "1M": -3.89,
-                  "1Q": -10.75
+                  "1D": 1.02,
+                  "1W": 2.59,
+                  "1M": -5.2,
+                  "1Q": -8.23
+                }
+              },
+              {
+                "id": "tech_retail",
+                "name": "CNTT & Bán lẻ",
+                "direction": "up",
+                "intensity": 75,
+                "timeframeKey": "1W",
+                "chosenTimeframe": "Tuần",
+                "timeframeReason": "Khung 1 tuần ghi nhận sự quay lại của dòng tiền lớn tại các cổ phiếu trụ cột như FPT và MWG.",
+                "verifiedMove": "Tăng 2.69% theo tuần, đóng góp tích cực vào đà hồi phục chung của chỉ số.",
+                "catalyst": "Khối ngoại và tự doanh tập trung giải ngân ròng vào các mã bluechips này trong phiên 04/12.",
+                "watchNext": "Độ bền của lực cầu ngoại tại các cổ phiếu đầu ngành.",
+                "tickers": [
+                  "FPT",
+                  "MWG"
+                ],
+                "perf": {
+                  "1D": 2.5,
+                  "1W": 2.69,
+                  "1M": -9.21,
+                  "1Q": -15.0
+                }
+              },
+              {
+                "id": "realestate",
+                "name": "Bất động sản",
+                "direction": "down",
+                "intensity": 70,
+                "timeframeKey": "1Q",
+                "chosenTimeframe": "Quý",
+                "timeframeReason": "Khung 1 quý phản ánh chính xác nhịp điều chỉnh sâu kéo dài (-18.35%) do áp lực định giá và dòng tiền thận trọng.",
+                "verifiedMove": "Giảm 4.12% (1W) và giảm sâu 18.35% tính theo quý (1Q).",
+                "catalyst": "Tâm lý thận trọng chung và thanh khoản hạn chế trên diện rộng.",
+                "watchNext": "Tín hiệu tháo gỡ pháp lý dự án và dòng tiền bắt đáy.",
+                "tickers": [
+                  "VHM",
+                  "NLG",
+                  "KDH"
+                ],
+                "perf": {
+                  "1D": 1.78,
+                  "1W": -4.12,
+                  "1M": -5.36,
+                  "1Q": -18.35
                 }
               },
               {
@@ -759,22 +796,22 @@
                 "name": "Chứng khoán",
                 "direction": "mixed",
                 "intensity": 60,
-                "timeframeKey": "1Q",
-                "chosenTimeframe": "Quý",
-                "timeframeReason": "Khung quý phản ánh sự suy yếu của thanh khoản chung và áp lực chiết khấu định giá.",
-                "verifiedMove": "-14.28% (1Q) với biên độ giao dịch hẹp theo tuần (+0.16%).",
-                "catalyst": "Thanh khoản HOSE trồi sụt quanh ngưỡng 13.7 ngàn tỷ đồng.",
-                "watchNext": "Động thái giao dịch của khối ngoại và giá trị khớp lệnh toàn thị trường.",
+                "timeframeKey": "1M",
+                "chosenTimeframe": "Tháng",
+                "timeframeReason": "Khung 1 tháng cho thấy nhịp tích lũy giằng co quanh vùng trũng thanh khoản của nhóm nhạy cảm thị trường.",
+                "verifiedMove": "Tăng nhẹ 0.88% (1W) nhưng vẫn giảm 7.78% theo tháng (1M).",
+                "catalyst": "Thanh khoản chung toàn thị trường ở mức thấp ảnh hưởng trực tiếp đến kỳ vọng doanh thu môi giới.",
+                "watchNext": "Biến động thanh khoản khớp lệnh toàn sàn HOSE.",
                 "tickers": [
                   "SSI",
                   "VCI",
                   "HCM"
                 ],
                 "perf": {
-                  "1D": -0.53,
-                  "1W": 0.16,
-                  "1M": -3.1,
-                  "1Q": -14.28
+                  "1D": 0.27,
+                  "1W": 0.88,
+                  "1M": -7.78,
+                  "1Q": -13.0
                 }
               }
             ]
@@ -782,109 +819,129 @@
           "causalFlow": [
             {
               "stage": "1. Sự kiện gốc",
-              "detail": "Áp lực lãi suất neo cao, rủi ro địa chính trị thế giới và xu hướng bán ròng gần 1.000 tỷ đồng của khối ngoại."
+              "detail": "Khối ngoại duy trì áp lực rút vốn kỷ lục vượt 133 ngàn tỷ đồng sau 11 tháng làm suy yếu tâm lý chung."
             },
             {
               "stage": "2. Cơ chế truyền dẫn",
-              "detail": "Lực cung chủ động chiếm ưu thế quanh vùng kháng cự, kích hoạt rủi ro call margin cục bộ tại nhóm cổ phiếu đầu cơ."
+              "detail": "Dòng tiền nội địa phân hóa mạnh, rút khỏi các nhóm ngành yếu và dồn lực vào cổ phiếu trụ cột cùng nhóm vốn hóa nhỏ."
             },
             {
               "stage": "3. Tác động thực tế",
-              "detail": "VN-Index lùi về mốc 1,649.74 điểm, dòng tiền rút khỏi Bất động sản và dịch chuyển sang Dầu khí, Ngân hàng."
+              "detail": "VN-Index hồi phục nhẹ lên 1,659.55 điểm nhờ phiên mua ròng đảo chiều ngày 04/12 của khối ngoại và tự doanh."
             }
           ],
           "bullBear": {
             "bull": [
-              "Thị trường đã chính thức được nâng hạng, tạo bệ phóng thu hút dòng vốn trung và dài hạn.",
-              "Định giá P/E toàn thị trường lùi về vùng hấp dẫn, kích thích dòng tiền nội gom hàng trong các phiên rung lắc."
+              "Khối ngoại và tự doanh đồng thuận mua ròng trở lại trong phiên 04/12, thắp lên kỳ vọng tạo đáy ngắn hạn.",
+              "Dòng tiền thông minh vẫn duy trì cục bộ ở nhóm ngân hàng nhỏ và các mã bán lẻ, công nghệ dẫn dắt."
             ],
             "bear": [
-              "Khối ngoại duy trì xả hàng quy mô lớn gây áp lực trực tiếp lên các cổ phiếu trụ cột.",
-              "Môi trường lãi suất vĩ mô và rủi ro địa chính trị tiếp tục làm gia tăng độ bất định."
+              "Quy mô rút ròng lịch sử của khối ngoại tiếp tục là rủi ro cấu trúc đè nặng trung hạn.",
+              "Thanh khoản chung toàn thị trường thấp phản ánh sự thiếu hụt dòng tiền lan tỏa diện rộng."
             ]
           },
           "scenarios": {
             "base": {
               "prob": "55%",
               "title": "Giằng co tích lũy",
-              "trigger": "Thanh khoản duy trì ổn định quanh 13-15 ngàn tỷ đồng.",
-              "outcome": "VN-Index dao động biên độ hẹp quanh vùng 1,640 - 1,665 điểm."
+              "trigger": "Thanh khoản duy trì ở mức trung bình thấp",
+              "outcome": "VN-Index dao động biên độ hẹp quanh vùng 1,640 - 1,670 điểm với dòng tiền phân hóa."
             },
             "bull": {
               "prob": "25%",
-              "title": "Hồi phục kỹ thuật",
-              "trigger": "Khối ngoại chậm lại đà bán ròng và lực cầu ngân hàng gia tăng.",
-              "outcome": "Chỉ số thử thách lại vùng kháng cự phía trên 1,675 điểm."
+              "title": "Hồi phục mở rộng",
+              "trigger": "Khối ngoại duy trì mua ròng nhiều phiên liên tiếp",
+              "outcome": "Dòng tiền lan tỏa rộng hơn giúp chỉ số chinh phục lại các mốc kháng cự cao hơn."
             },
             "bear": {
               "prob": "20%",
-              "title": "Rũ bỏ sâu hơn",
-              "trigger": "Áp lực bán tháo lan rộng kích hoạt giải chấp diện rộng.",
-              "outcome": "VN-Index xuyên thủng ngưỡng hỗ trợ mạnh, lùi về kiểm định vùng sâu hơn."
+              "title": "Thủng hỗ trợ ngắn hạn",
+              "trigger": "Áp lực bán ngoại gia tăng mạnh kèm tỷ giá biến động",
+              "outcome": "Thị trường mất mốc hỗ trợ kỹ thuật và kiểm định lại vùng trũng thanh khoản thấp hơn."
             }
           },
           "upcomingEvents": [
             {
-              "timing": "Tuần 49/2026",
-              "indicator": "Thống kê giao dịch khối ngoại và thanh khoản HOSE",
-              "watchLevel": "Ngưỡng bán ròng trên 1.000 tỷ đồng/phiên"
+              "timing": "Tuần tới",
+              "indicator": "Thanh khoản khớp lệnh bình quân HOSE",
+              "watchLevel": "Dưới hoặc trên mức trung bình 20 phiên"
+            },
+            {
+              "timing": "Tuần tới",
+              "indicator": "Biến động giao dịch khối ngoại",
+              "watchLevel": "Tín hiệu duy trì mua ròng hay quay lại bán ròng"
             }
           ],
           "paragraphs": [
             "## Luận giải chiều sâu & Điểm nghẽn cốt lõi",
-            "Áp lực điều chỉnh hiện tại không chỉ phản ánh tâm lý thận trọng ngắn hạn mà còn là hệ quả của việc dòng vốn ngoại rút ròng liên tục trong bối cảnh vĩ mô toàn cầu nhiều biến động. Việc khối ngoại xả hàng quy mô lớn tạo ra lực cản trực tiếp lên các cổ phiếu vốn hóa lớn, khiến các nỗ lực bứt phá của thị trường nhanh chóng bị triệt tiêu khi chạm các vùng kháng cự kỹ thuật quan trọng.",
-            "Bên cạnh đó, sự phân hóa dòng tiền giữa các nhóm ngành cho thấy nhà đầu tư đang có xu hướng tái cơ cấu danh mục sang các tài sản mang tính phòng thủ hoặc hưởng lợi từ chuỗi cung ứng năng lượng. Điều này làm gia tăng biên độ dao động và bào mòn sức mua ở những nhóm ngành có độ nhạy cao với đòn bẩy tài chính như Bất động sản hay Chứng khoán.",
+            "Thị trường đang đối mặt với bài toán lệch pha nghiêm trọng giữa dòng vốn ngoại và nội lực khối nội. Trong khi khối ngoại duy trì xu hướng rút vốn kỷ lục vượt 133 ngàn tỷ đồng sau 11 tháng, áp lực này tạo ra sự bóp méo định giá tại nhiều cổ phiếu vốn hóa lớn, khiến VN-Index thiếu đi bệ đỡ vĩ mô vững chắc từ dòng vốn quốc tế.",
+            "Tuy nhiên, phản ứng của dòng tiền nội địa lại mang tính cục bộ và linh hoạt cao. Thay vì tháo chạy hoàn toàn, dòng tiền thông minh chuyển dịch mạnh vào các phân khúc ngách như cổ phiếu ngân hàng nhỏ (KLB, MSB) hay các trụ cột công nghệ, bán lẻ (FPT, MWG), tạo ra các 'đảo thanh khoản' đi ngược xu hướng chung của toàn thị trường.",
             "## Hàm ý phân bổ & Quản trị rủi ro",
-            "Trong bối cảnh thanh khoản thị trường trồi sụt và áp lực bán ròng từ khối ngoại chưa có dấu hiệu dừng lại, nhà đầu tư cần ưu tiên quản trị tỷ trọng tiền mặt thay vì vội vã bắt đáy diện rộng. Việc kiểm soát đòn bẩy tài chính là yếu tố then chốt để tránh rủi ro call margin cục bộ khi thị trường xuất hiện các nhịp rũ bỏ bất ngờ.",
-            "Chiến lược phân bổ tối ưu là tập trung theo dõi các nhóm ngành có nền tảng cơ bản vững chắc, biên an toàn cao và ít chịu ảnh hưởng tiêu cực từ chi phí vốn. Việc kiên nhẫn chờ đợi tín hiệu xác nhận cân bằng từ dòng tiền lớn sẽ giúp tối ưu hóa hiệu suất đầu tư và hạn chế rủi ro chớp nhoáng."
+            "Trong bối cảnh thanh khoản toàn thị trường suy giảm và sự phân hóa đạt đỉnh, chiến lược phân bổ tỷ trọng cần ưu tiên tính thanh khoản cơ bản và tránh các nhịp đuổi giá ngắn hạn ở những cổ phiếu đã có sóng tăng nóng. Việc kiểm soát chặt chẽ tỷ lệ đòn bẩy tài chính là chìa khóa sống còn khi cấu trúc dòng tiền ngoại chưa đảo chiều xu hướng rút vốn dài hạn.",
+            "Nhà đầu tư nên tập trung quan sát tín hiệu từ nhóm cổ phiếu dẫn dắt và trạng thái giao dịch của khối tự doanh, khối ngoại để nhận diện thời điểm dòng tiền lớn thực sự quay lại xác lập xu hướng tăng bền vững thay vì các nhịp hồi kỹ thuật mang tính đơn lẻ."
           ],
           "sources": [
             {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Chứng khoán tuần 30/11-04/12/2026: VN-Index hồi nhẹ cuối tuần, áp lực dòng tiền chưa dứt",
+              "url": "http://vietstock.vn/2026/12/chung-khoan-tuan-3011-04122026-thanh-khoan-am-dam-1636-1520970.htm"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "VN-Index phục hồi phiên chiều 04/12, khối ngoại quay lại mua ròng",
+              "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0412-vn-index-phuc-hoi-trong-phien-chio-khoi-ngoai-quay-lai-mua-rong-1636-1520725.htm"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Cổ phiếu ngân hàng nhỏ bứt phá mạnh mẽ",
+              "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-hon-30-trong-tuan-qua-188261206002933063.chn"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Khối ngoại đảo chiều mua ròng 180 tỷ, tự doanh gom 351 tỷ MWG và KBC",
+              "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0412-khoi-ngoai-mua-rong-tu-doanh-gom-mwg-va-kbc-830-1521023.htm"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Khối ngoại rút ròng kỷ lục hơn 133 ngàn tỷ đồng sau 11 tháng năm 2026",
+              "url": "http://vietstock.vn/2026/12/khoi-ngoai-ban-rong-ky-luc-hon-133-ngan-ty-dong-sau-11-thang-830-1520788.htm"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Phân hóa nhóm ngân hàng: MSB sang tay gần 1.926 tỷ, KLB tăng hơn 51% sau 8 phiên",
+              "url": "http://vietstock.vn/2026/12/mot-co-phieu-ngan-hang-thoa-thuan-gan-1926-ty-phien-0412-ma-khac-tang-hon-51-sau-8-phien-830-1520939.htm"
+            },
+            {
               "name": "VnExpress Kinh doanh",
-              "title": "Nguyên nhân thị trường chứng khoán giảm điểm sau khi nâng hạng",
-              "url": "https://vnexpress.net/vi-sao-chung-khoan-giam-sau-khi-nang-hang-5150758.html"
+              "title": "Khối ngoại mua ròng kéo chứng khoán tăng gần 10 điểm",
+              "url": "https://vnexpress.net/chung-khoan-tang-theo-da-mua-rong-cua-khoi-ngoai-5152437.html"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Khối ngoại xả hàng gần 1.000 tỷ đồng khi VN-Index giảm sâu",
+              "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn"
             },
             {
               "name": "Vietstock Cổ phiếu",
               "title": "Theo dấu dòng tiền cá mập 02/12: Khối ngoại và tự doanh ngược chiều, cổ phiếu ngân hàng là tâm điểm",
               "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0212-khoi-ngoai-va-tu-doanh-nguoc-chieu-co-phieu-ngan-hang-la-tam-diem-830-1520139.htm"
-            },
-            {
-              "name": "Vietstock Cổ phiếu",
-              "title": "VN-Index bật tăng mạnh hơn 23 điểm trong phiên đầu tháng 12",
-              "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0112-nhom-tai-chinh-bat-dong-san-tich-cuc-vn-index-bat-tang-manh-1636-1519500.htm"
-            },
-            {
-              "name": "Vietstock Cổ phiếu",
-              "title": "VN-Index bật tăng mạnh hơn 23 điểm nhờ lực đẩy từ nhóm tài chính và bất động sản",
-              "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0112-nhom-tai-chinj-bat-dong-san-tich-cuc-vn-index-bat-tang-manh-1636-1519500.htm"
-            },
-            {
-              "name": "Vietstock Cổ phiếu",
-              "title": "Thị trường chứng khoán rung lắc mạnh quanh vùng kháng cự: Thanh khoản phân hóa và áp lực Call Margin cục bộ",
-              "url": "https://vietstock.vn/chung-khoan.htm"
-            },
-            {
-              "name": "CafeF Chứng khoán",
-              "title": "Khối ngoại thẳng tay bán ròng gần 1.000 tỷ đồng trong ngày VN-Index giảm sâu, đâu là tâm điểm \"xả hàng\"?",
-              "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn"
             }
           ],
           "terms": [
             {
-              "term": "call margin cục bộ",
-              "meaning": "Hiện tượng công ty chứng khoán bắt buộc bán bớt tài sản ký quỹ của nhà đầu tư tại một số mã cổ phiếu giảm sâu.",
-              "context": "Áp lực bán tháo tại nhóm Bất động sản có nguy cơ châm ngòi cho các đợt call margin cục bộ.",
+              "term": "Rủi ro cấu trúc",
+              "meaning": "Những biến đổi mang tính hệ thống và dài hạn trong cấu trúc cung cầu hoặc nền tảng vĩ mô của thị trường.",
+              "context": "Áp lực rút vốn dài hạn của khối ngoại được xem là rủi ro cấu trúc đè nặng lên xu hướng trung hạn của VN-Index.",
               "quiz": {
-                "question": "Call margin cục bộ thường xảy ra khi nào?",
+                "question": "Rủi ro cấu trúc trên thị trường chứng khoán thường gắn liền với yếu tố nào?",
                 "options": [
-                  "Khi thị trường hoặc một nhóm cổ phiếu giảm điểm mạnh làm tỷ lệ ký quỹ xuống dưới mức an toàn",
-                  "Khi khối ngoại mua ròng liên tiếp trong nhiều phiên",
-                  "Khi Ngân hàng Nhà nước hạ lãi suất điều hành",
-                  "Khi thanh khoản toàn thị trường bùng nổ vượt mức trung bình 20 phiên"
+                  "Biến động giá trong phiên",
+                  "Xu hướng dòng vốn và nền tảng vĩ mô dài hạn",
+                  "Tâm lý giao dịch của nhà đầu tư cá nhân trong 1 ngày",
+                  "Sự thay đổi kỹ thuật của hệ thống giao dịch"
                 ],
-                "correctIndex": 0,
-                "explanation": "Call margin xảy ra khi giá trị tài sản ròng của tài khoản ký quỹ vi phạm tỷ lệ duy trì theo quy định."
+                "correctIndex": 1,
+                "explanation": "Rủi ro cấu trúc phản ánh những yếu tố nền tảng và dài hạn tác động đến cân đối cung cầu toàn thị trường."
               }
             }
           ]
@@ -894,152 +951,157 @@
           "pillar": "vn_realestate_focus",
           "pillarLabel": "Bất động sản & Chuyên đề nóng VN",
           "category": "realestate",
-          "title": "Bất động sản Tuần 49/2026: Pháp lý tháo gỡ và xung lực hạ tầng liên vùng",
-          "subtitle": "TP.HCM siết hạn chót xử lý 429 dự án tồn đọng trong bối cảnh các siêu hạ tầng giao thông và đô thị tăng tốc giải ngân.",
-          "impact": "positive",
-          "focusTag": "Pháp lý tháo gỡ",
-          "executiveSummary": "Thị trường ghi nhận bước ngoặt khi TP.HCM quyết liệt yêu cầu tháo gỡ 429 dự án tồn đọng trước ngày 15/12/2026 kết hợp với việc giao hơn 10ha đất cho doanh nghiệp triển khai dự án mới. Song song đó, các đại dự án hạ tầng như metro nối dài và cầu Trần Hưng Đạo đang tạo động lực lan tỏa giá trị cho bất động sản khu vực.",
+          "title": "Bất động sản Tuần 49/2026: Sức ép định giá đất mới và định giá trái phiếu",
+          "subtitle": "Thị trường đối diện cơ chế định giá đất mới, thuế đất bỏ hoang và chi phí vốn trái phiếu doanh nghiệp tăng cao",
+          "impact": "negative",
+          "focusTag": "Định giá & Trái phiếu",
+          "executiveSummary": "Thị trường bất động sản tuần 49/2026 chịu áp lực từ các đề xuất pháp lý mới như định giá đất sát thị trường từ 1/7/2027 và thuế đất bỏ hoang 0,2%, trong khi các doanh nghiệp vẫn phải huy động vốn qua kênh trái phiếu với lãi suất cao. Cổ phiếu ngành có nhịp rung lắc mạnh khi dòng tiền phân hóa rõ nét quanh các dự án hạ tầng lớn.",
           "externalPressure": "",
           "keyMetrics": [
             {
-              "label": "Tổng vốn đầu tư Metro Bến Thành - Suối Tiên nối dài",
-              "value": "65.573 tỷ đồng",
-              "change": "Bước tiến mới",
-              "note": "CafeF, 03/12/2026"
+              "label": "Lãi suất phát hành trái phiếu Vinhomes",
+              "value": "12,5%/năm",
+              "change": "Kỳ hạn 24 tháng",
+              "note": "CafeF Chứng khoán, 05/12/2026"
             },
             {
-              "label": "Tổng vốn đầu tư Cầu Trần Hưng Đạo",
-              "value": "16.200 tỷ đồng",
-              "change": "Thi công đạt 55,9%",
-              "note": "CafeF, 02/12/2026"
+              "label": "Quy mô phát hành trái phiếu Vinhomes",
+              "value": "3.000 tỷ đồng",
+              "change": "Lô nợ mới",
+              "note": "CafeF Chứng khoán, 05/12/2026"
             },
             {
-              "label": "Quy mô bàn giao đất Dự án DatXanh Homes Park City",
-              "value": "> 10 ha",
-              "change": "Hoàn tất giao đất",
-              "note": "CafeF, 02/12/2026"
+              "label": "Tổng vốn đầu tư 21 công trình APEC",
+              "value": "186.000 tỷ đồng",
+              "change": "Sun Group đóng góp gần 150.000 tỷ đồng",
+              "note": "CafeF Bất động sản, 05/12/2026"
             },
             {
-              "label": "Số lượng dự án tồn đọng TP.HCM cần tháo gỡ pháp lý",
-              "value": "429 dự án",
-              "change": "Hạn chót 15/12/2026",
-              "note": "CafeF, 02/12/2026"
+              "label": "Thuế suất đề xuất đối với đất bỏ hoang",
+              "value": "0,2%",
+              "change": "Không hạn mức, từ 1/7/2027",
+              "note": "CafeF Bất động sản, 04/12/2026"
             }
           ],
           "verifiedFacts": [
-            "Dự án metro kết nối TP.HCM với Đồng Nai và sân bay Long Thành (mở rộng tuyến Bến Thành - Suối Tiên) có tổng mức đầu tư 65.573 tỷ đồng, chiều dài khoảng 43,5 km, tốc độ thiết kế tối đa 120 km/h (CafeF, 03/12/2026).",
-            "Tuyến đường kết nối sân bay Gia Bình (Bắc Ninh) do Sun Group đầu tư đã bàn giao 97% mặt bằng (392ha), song giá trị thi công mới đạt 503 tỷ đồng, tương đương 2,6% hợp đồng (CafeF, 02/12/2026).",
-            "Siêu đô thị lấn biển Cần Giờ bước vào giai đoạn tăng tốc sau gần 2 năm khởi công với quy mô nhân lực hàng chục nghìn công nhân (CafeF, 02/12/2026).",
-            "Công ty con của DXG (Đầu tư Phước Sơn) được bàn giao hơn 10ha đất để triển khai dự án khu nhà ở cao tầng DatXanh Homes Park City tại TP.HCM (CafeF, 02/12/2026).",
-            "Cầu Trần Hưng Đạo tổng vốn 16.200 tỷ đồng (Sun Group) đạt tiến độ thi công 55,9% giá trị xây lắp, vượt kế hoạch 53%, dự kiến hoàn thành tháng 6/2027 (CafeF, 02/12/2026)."
+            "Cơ chế định giá đất mới chính thức có hiệu lực từ ngày 1/7/2027 (CafeF Bất động sản, 06/12/2026).",
+            "Vinhomes hoàn tất phát hành lô trái phiếu 3.000 tỷ đồng, kỳ hạn 24 tháng, lãi suất cố định 12,5%/năm (CafeF Chứng khoán, 05/12/2026).",
+            "Địa phương chuẩn bị 21 công trình cho APEC 2027 với hơn 186.000 tỷ đồng, Sun Group đầu tư gần 150.000 tỷ đồng (CafeF Bất động sản, 05/12/2026).",
+            "Bộ Tài chính đề xuất trao quyền cho địa phương áp thuế đất bỏ hoang 0,2% không hạn mức từ 1/7/2027 (CafeF Bất động sản, 04/12/2026).",
+            "Cổ phiếu Vinhomes có thời điểm nằm sàn, kéo VN-Index giảm 20 điểm trong tuần (VnExpress Kinh doanh, 03/12/2026)."
           ],
           "sectorRadar": null,
           "causalFlow": [
             {
               "stage": "1. Sự kiện gốc",
-              "detail": "TP.HCM đặt hạn chót tháo gỡ 429 dự án tồn đọng trước 15/12/2026 và cấp quỹ đất mới cho chủ đầu tư cùng dòng vốn hạ tầng trọng điểm."
+              "detail": "Chính sách định giá đất mới từ 1/7/2027, đề xuất thuế đất bỏ hoang 0,2% và hoạt động phát hành trái phiếu doanh nghiệp lãi suất 12,5%/năm."
             },
             {
               "stage": "2. Cơ chế truyền dẫn",
-              "detail": "Động thái pháp lý mạnh mẽ giúp khơi thông quỹ đất sạch, loại bỏ rủi ro đình trệ và kích hoạt lại các chuỗi giá trị xây dựng."
+              "detail": "Làm thay đổi nghĩa vụ tài chính đất đai, đội chi phí đầu vào và gia tăng áp lực chi phí vốn lên cả chủ đầu tư lẫn người mua nhà."
             },
             {
               "stage": "3. Tác động thực tế",
-              "detail": "Nhóm doanh nghiệp sở hữu quỹ đất lớn và năng lực triển khai thực tế hưởng lợi trực tiếp từ sự ấm lên của môi trường pháp lý."
+              "detail": "Cổ phiếu BĐS biến động mạnh, VN-Index chịu lực kéo giảm và dòng vốn đầu tư phân hóa mạnh vào các dự án hạ tầng trọng điểm."
             }
           ],
           "bullBear": {
             "bull": [
-              "Nút thắt pháp lý dần được gỡ bỏ qua mốc hạn chót 15/12/2026 của TP.HCM và các quyết định giao đất thực tế.",
-              "Hạ tầng giao thông lớn như metro 65.573 tỷ đồng và cầu Trần Hưng Đạo vượt tiến độ thi công làm gia tăng giá trị BĐS."
+              "Hạ tầng trọng điểm như chuỗi công trình APEC 2027 (186.000 tỷ đồng) và tuyến metro Long Thành tạo động lực dài hạn.",
+              "Doanh nghiệp đầu ngành như Vinhomes vẫn huy động thành công 3.000 tỷ đồng trái phiếu để củng cố thanh khoản."
             ],
             "bear": [
-              "Độ trễ giải ngân thực tế tại một số dự án còn lớn, ví dụ đường nối sân bay Gia Bình mặt bằng đã xong 97% nhưng thi công mới đạt 2,6%.",
-              "Áp lực thời hạn hành chính gấp gáp dễ dẫn đến nguy cơ quá tải hoặc xử lý hình thức đối với khối lượng 429 dự án tồn đọng."
+              "Định giá đất mới và thuế đất bỏ hoang 0,2% từ 1/7/2027 làm tăng mạnh chi phí nắm giữ tài sản và đầu vào dự án.",
+              "Mặt bằng lãi suất phát hành trái phiếu ở mức 12,5%/năm thử thách biên lợi nhuận và dòng tiền của các chủ đầu tư."
             ]
           },
           "scenarios": {
             "base": {
               "prob": "55%",
-              "title": "Kịch bản Phục hồi Phân hóa",
-              "trigger": "Chính quyền hoàn thành xử lý một phần đáng kể trong 429 dự án đúng hạn chót.",
-              "outcome": "Dòng tiền tập trung vào các chủ đầu tư uy tín có pháp lý sạch và các khu vực hưởng lợi trực tiếp từ hạ tầng."
+              "title": "Phân hóa dòng tiền và tái cấu trúc",
+              "trigger": "Chính sách pháp lý được làm rõ dần; hạ tầng giải ngân đúng tiến độ",
+              "outcome": "Cổ phiếu BĐS đi ngang và phân hóa, dòng vốn tập trung vào doanh nghiệp có quỹ đất sạch và năng lực triển khai hạ tầng."
             },
             "bull": {
               "prob": "25%",
-              "title": "Kịch bản Tăng tốc Toàn diện",
-              "trigger": "Các vướng mắc pháp lý lớn được tháo gỡ triệt để vượt kỳ vọng kèm tín dụng BĐS nới lỏng hiệu quả.",
-              "outcome": "Thanh khoản thị trường cải thiện mạnh mẽ, thúc đẩy các đại đô thị lấn biển và vệ tinh bứt phá."
+              "title": "Bứt phá nhờ thông tin hạ tầng",
+              "trigger": "Tiến độ các dự án APEC và Metro Long Thành vượt kế hoạch; thanh khoản thị trường cải thiện",
+              "outcome": "Tâm lý nhà đầu tư hồi phục nhanh, giúp nhóm cổ phiếu vốn hóa lớn thu hút dòng tiền trở lại."
             },
             "bear": {
               "prob": "20%",
-              "title": "Kịch bản Điểm nghẽn Kéo dài",
-              "trigger": "Tiến độ tháo gỡ 429 dự án chậm hơn cam kết và vướng mắc đền bù hạ tầng tiếp tục cản trở.",
-              "outcome": "Tâm lý thận trọng duy trì, thanh khoản trầm lắng ở phân khúc dân cư thứ cấp."
+              "title": "Áp lực chi phí tài chính diện rộng",
+              "trigger": "Lãi suất huy động duy trì đỉnh; các quy định về thuế đất gây phản ứng tiêu cực ngắn hạn",
+              "outcome": "Cổ phiếu BĐS tiếp tục chịu áp lực điều chỉnh sâu, kéo chỉ số chung sụt giảm mạnh khi lực bán gia tăng."
             }
           },
           "upcomingEvents": [
             {
-              "timing": "15/12/2026",
-              "indicator": "Hạn chót TP.HCM xử lý vướng mắc 429 công trình, dự án tồn đọng",
-              "watchLevel": "Mức độ hoàn thành cam kết pháp lý của các cơ quan chức năng"
+              "timing": "Sắp tới",
+              "indicator": "Tiến độ triển khai 21 công trình APEC 2027",
+              "watchLevel": "Mức độ giải ngân vốn đầu tư thực tế"
             }
           ],
           "paragraphs": [
             "## Luận giải chiều sâu & Điểm nghẽn cốt lõi",
-            "Sự dịch chuyển của dòng vốn và niềm tin trên thị trường bất động sản hiện xoay quanh trục pháp lý và khả năng hiện thực hóa hạ tầng giao thông. Việc TP.HCM áp dụng mốc thời gian hành chính cụ thể (15/12/2026) đối với 429 dự án tồn đọng cho thấy nỗ lực chuyển hóa các điểm nghẽn lịch sử thành nguồn cung tiềm năng cho thị trường. Tuy nhiên, thách thức lớn nhất không nằm ở chủ trương mà ở năng lực phối hợp liên ngành để giải quyết các vướng mắc về định giá đất, nghĩa vụ tài chính bổ sung và thủ tục quy hoạch vốn đã kéo dài nhiều năm.",
-            "Bên cạnh đó, dữ liệu thực tế từ các đại dự án hạ tầng cho thấy sự phân hóa rõ rệt giữa tốc độ giải phóng mặt bằng và giá trị thi công thực tế. Đơn cử như việc bàn giao mặt bằng đạt tỷ lệ rất cao nhưng tỷ trọng giá trị xây lắp hoàn thành còn khiêm tốn phản ánh những điểm nghẽn về nguồn lực tài chính ngắn hạn của nhà đầu tư hoặc thủ tục pháp lý cấu thành dự án thành phần. Điều này đòi hỏi nhà đầu tư phải nhìn thấu qua những con số bề nổi về quy mô vốn đầu tư để đánh giá đúng năng lực triển khai thực chất.",
+            "Sự thay đổi về khung pháp lý đất đai từ giữa năm 2027 đang cấu trúc lại toàn diện mô hình kinh doanh của các nhà phát triển bất động sản. Việc áp dụng cơ chế định giá sát với thị trường kết hợp với sắc thuế đất bỏ hoang không hạn mức triệt tiêu hoàn toàn chiến lược găm giữ đất nguyên liệu giá rẻ. Các doanh nghiệp buộc phải đẩy nhanh chu kỳ triển khai dự án thay vì tích lũy quỹ đất dài hạn chờ thời điểm.",
+            "Bên cạnh đó, việc phụ thuộc vào kênh huy động vốn trái phiếu với chi phí lãi suất cố định ở mức cao phản ánh bài toán thanh khoản căng thẳng. Khi nguồn vốn tín dụng ngân hàng bị siết chặt đối với các phân khúc rủi ro, áp lực trả gốc và lãi trái phiếu đáo hạn tạo ra điểm nghẽn thanh khoản nghiêm trọng cho các chủ đầu tư thiếu dòng tiền vận hành ổn định từ bán hàng.",
             "## Hàm ý phân bổ & Quản trị rủi ro",
-            "Trong bối cảnh thị trường đang chuyển pha từ giai đoạn chờ đợi sang sàng lọc, chiến lược phân bổ danh mục cần bám sát tiến độ thực thi của các chủ đầu tư sở hữu quỹ đất đã hoàn thiện pháp lý cơ bản. Các doanh nghiệp được bàn giao đất sạch hoặc có dự án nằm trong danh sách được tháo gỡ khẩn cấp sẽ có lợi thế lớn về dòng tiền tương lai, giảm thiểu rủi ro đình trệ vốn. Ngược lại, việc theo đuổi các tài sản mang tính kỳ vọng hạ tầng dài hạn mà thiếu đi minh chứng về tiến độ thi công thực tế sẽ tiềm ẩn rủi ro kẹt thanh khoản.",
-            "Về mặt quản trị rủi ro, nhà đầu tư cần thiết lập các ngưỡng dừng lỗ dựa trên mốc thời gian thực hiện cam kết pháp lý của cơ quan quản lý nhà nước. Việc theo sát các chỉ báo hành chính như thời hạn chót xử lý dự án tồn đọng hay tỷ lệ giải ngân thực tế của các công trình trọng điểm sẽ cung cấp tín hiệu sớm để điều chỉnh tỷ trọng phân bổ, tránh sa đà vào các đợt sóng thông tin mang tính ngắn hạn."
+            "Trong bối cảnh chi phí vốn leo thang và chính sách tài khóa thắt chặt đối với tài sản không sản xuất, nhà đầu tư cần dịch chuyển trọng tâm sang các doanh nghiệp sở hữu tỷ lệ đòn bẩy tài chính thấp và minh bạch dòng tiền. Các chủ đầu tư tập trung vào phân khúc nhu cầu thực và gắn liền với các đại dự án hạ tầng giao thông trọng điểm sẽ có sức chống chịu tốt hơn trước những biến động về chi phí đầu vào.",
+            "Công tác quản trị danh mục đòi hỏi sự thận trọng cao đối với nhóm cổ phiếu có tỷ lệ phát hành trái phiếu lớn đáo hạn trong giai đoạn 2026-2027. Nhà đầu tư cần theo dõi sát sao tiến độ pháp lý của từng dự án cụ thể để đánh giá chính xác khả năng chuyển hóa quỹ đất thành dòng tiền thực tế thay vì chỉ nhìn vào giá trị danh nghĩa."
           ],
           "sources": [
             {
               "name": "CafeF Bất động sản",
+              "title": "Áp dụng cơ chế định giá đất mới từ 1/7/2027: Áp lực lên chi phí đầu vào dự án",
+              "url": "https://cafef.vn/ap-dung-co-che-dinh-gia-dat-moi-gia-bat-dong-san-bien-dong-ra-sao-18826120614325813.chn"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi suất 12,5%/năm",
+              "url": "https://cafef.vn/them-3000-ty-dong-trai-phieu-do-ve-vinhomes-18826120508540272.chn"
+            },
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Hòn đảo lớn chuẩn bị đón 21 dự án với quy mô hơn 186.000 tỷ đồng",
+              "url": "https://cafef.vn/hon-dao-dep-bac-nhat-chau-a-lien-tuc-duoc-oscar-du-lich-vinh-danh-sap-don-21-du-an-hon-186000-ty-dong-rieng-sun-group-da-dau-tu-gan-150000-ty-dong-188261204153358269.chn"
+            },
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Bộ Tài chính đề xuất trao quyền địa phương đánh thuế đất bỏ hoang 0,2%",
+              "url": "https://cafef.vn/bo-tai-chinh-de-xuat-giao-dia-phuong-xac-dinh-dat-bo-hoang-chiu-thue-188261204152609088.chn"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Doanh nghiệp bất động sản đối diện phép thử chi phí vốn năm 2027",
+              "url": "https://cafef.vn/doanh-nghiep-bat-dong-san-sap-doi-dien-phep-thu-lon-trong-nam-2027-188261203165447585.chn"
+            },
+            {
+              "name": "VnExpress Kinh doanh",
+              "title": "Cổ phiếu bất động sản rung lắc mạnh",
+              "url": "https://vnexpress.net/co-phieu-bat-dong-san-rung-lac-man-5151979.html"
+            },
+            {
+              "name": "CafeF Bất động sản",
               "title": "Dự án metro hơn 65.000 tỷ đồng kết nối TP.HCM với sân bay Long Thành có diễn biến mới",
               "url": "https://cafef.vn/tuyen-metro-hon-65000-ty-ket-noi-thanh-pho-giau-nhat-viet-nam-vui-sieu-san-bay-16-ty-usd-co-dien-bien-quan-trong-188261203134348085.chn"
-            },
-            {
-              "name": "CafeF Bất động sản",
-              "title": "Tiến độ thi công tuyến đường kết nối sân bay Gia Bình đạt 503 tỷ đồng",
-              "url": "https://cafef.vn/dien-bien-moi-nhat-ve-tuyen-duong-rong-gap-3-lines-duong-bang-san-bay-do-sun-group-dau-tu-ket-noi-truc-tiep-ha-noi-voi-san-bay-lon-nhat-mien-bac-188261202134222665.chn"
-            },
-            {
-              "name": "CafeF Bất động sản",
-              "title": "Cận cảnh siêu đô thị lấn biển Cần Giờ: Hàng chục nghìn công nhân thi công xuyên ngày đêm",
-              "url": "https://cafef.vn/can-canh-dai-cong-truong-can-gio-voi-hang-chuc-nghin-cong-nhan-18826120212264134.chn"
-            },
-            {
-              "name": "CafeF Bất động sản",
-              "title": "Công ty con của DXG được giao hơn 10ha đất làm khu nhà ở cao tầng tại TP.HCM",
-              "url": "https://cafef.vn/cong-ty-con-cua-dxg-duoc-giao-hon-10ha-dat-lam-khu-nha-o-cao-tang-tai-tphcm-188261202105909742.chn"
-            },
-            {
-              "name": "CafeF Bất động sản",
-              "title": "Cầu Trần Hưng Đạo 16.200 tỷ đồng: Động lực hạ tầng thúc đẩy bất động sản khu vực sông Hồng",
-              "url": "https://cafef.vn/sieu-cau-vuot-song-hong-16200-ty-dong-noi-khu-pho-co-voi-long-bien-do-sun-group-trien-khai-se-su-dung-hon-26000-tan-ket-cau-thep-co-cau-kien-nang-gan-100-tan-du-kien-hoan-thanh-vao-thang-6-2027-188261202104956476.chn"
-            },
-            {
-              "name": "CafeF Bất động sản",
-              "title": "TP.HCM quyết liệt tháo gỡ khó khăn cho 429 dự án tồn đọng trước ngày 15/12/2026",
-              "url": "https://cafef.vn/tphcm-thao-go-kho-khan-vuong-mac-429-cong-trinh-du-an-ton-dong-188261202095724397.chn"
             }
           ],
           "terms": [
             {
-              "term": "quỹ đất sạch",
-              "meaning": "Diện tích đất đã hoàn thành toàn bộ công tác đền bù giải phóng mặt bằng và hoàn thiện các thủ tục pháp lý cơ bản.",
-              "context": "Yếu tố cốt lõi giúp các doanh nghiệp bất động sản như DXG có thể triển khai ngay dự án mà không bị vướng mắc pháp lý kéo dài.",
+              "term": "Nghĩa vụ tài chính đất đai",
+              "meaning": "Khoản tiền nhà đầu tư phải nộp cho nhà nước khi được giao hoặc cho thuê đất",
+              "context": "Sẽ gia tăng đáng kể dưới cơ chế định giá đất mới áp dụng từ tháng 7/2027.",
               "quiz": {
-                "question": "Đâu là đặc điểm chính của quỹ đất sạch trong đầu tư bất động sản?",
+                "question": "Nghĩa vụ tài chính đất đai chịu tác động lớn nhất từ yếu tố nào sắp tới?",
                 "options": [
-                  "Đã hoàn thành giải phóng mặt bằng và pháp lý cơ bản",
-                  "Chỉ mới có quy hoạch trên giấy chưa đền bù",
-                  "Nằm hoàn toàn ở khu vực nông thôn vùng sâu",
-                  "Chưa được cơ quan nhà nước phê duyệt quy hoạch"
+                  "Cơ chế định giá đất mới",
+                  "Lệ phí trước bạ",
+                  "Thuế thu nhập doanh nghiệp",
+                  "Phí môi giới"
                 ],
                 "correctIndex": 0,
-                "explanation": "Quỹ đất sạch là đất đã được giải phóng mặt bằng và có đủ điều kiện pháp lý để triển khai xây dựng ngay."
+                "explanation": "Cơ chế định giá đất mới làm thay đổi trực tiếp cách tính tiền sử dụng đất và chi phí đầu vào của dự án."
               }
             }
           ]
