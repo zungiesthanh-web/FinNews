@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-12-07 12:57 ICT",
+  "updatedAt": "2026-12-07 17:02 ICT",
   "articles": [
+    {
+      "id": "art_e80d10679e",
+      "title": "Nỗi sợ trên thị trường Bitcoin lên cao nhất mọi thời đại",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/noi-so-tren-thi-truong-bitcoin-len-cao-nhat-moi-thoi-dai-5153296.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/108556431-gettyimages-hong-kon-1422-1894-1796626954.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-SbkLuGlFMm9MHIhEYCYvA",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-07",
+      "summary": "Chỉ số biến động Bitcoin có lúc vượt 146%, cao hơn đỉnh cũ hồi sàn FTX sập năm 2022 giữa làn sóng bán tháo và lo ngại bảo mật.",
+      "highlights": [
+        "Chỉ số biến động Bitcoin có lúc vượt 146%",
+        "Vượt đỉnh cũ hồi sàn FTX sập năm 2022",
+        "Gắn liền với làn sóng bán tháo và lo ngại bảo mật"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chỉ số biến động của tài sản số Bitcoin có thời điểm ghi nhận mức vượt 146%, xô đổ kỷ lục cũ thiết lập trong giai đoạn sàn FTX sập vào năm 2022. Biến động cực đoan này diễn ra trong bối cảnh áp lực bán tháo lan rộng toàn diện đi kèm các mối lo ngại thường trực về vấn đề bảo mật.",
+        "## Tác động thực tế",
+        "Sự leo thang của tâm lý hoảng loạn tạo ra làn sóng Force Sell dây chuyền trên các vị thế đòn bẩy cao, làm suy yếu nghiêm trọng khẩu vị rủi ro của dòng tiền đầu cơ trên toàn bộ các lớp tài sản số thay thế (altcoin).",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao diễn biến thanh khoản trên các sàn giao dịch lớn và các mốc hỗ trợ kỹ thuật trọng yếu của giá Bitcoin. Đồng thời, các thông báo chính thức liên quan đến sự cố bảo mật (nếu có) sẽ là yếu tố quyết định nhịp độ hồi phục hay tiếp tục dò đáy của thị trường."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động bán giải chấp tài sản của người vay khi giá trị tài sản thế chấp giảm xuống dưới ngưỡng an toàn nhằm thu hồi khoản vay cho bên cho vay.",
+          "context": "Mức biến động vượt 146% kích hoạt hàng loạt lệnh Force Sell trên các nền tảng phái sinh tiền mã hóa.",
+          "quiz": {
+            "question": "Bản chất của Force Sell trong giao dịch tài chính là gì?",
+            "options": [
+              "Hệ thống tự động bán tài sản khi chạm ngưỡng rủi ro",
+              "Nhà đầu tư chủ động chốt lời toàn bộ danh mục",
+              "Ngân hàng trung ương bơm tiền cứu trợ",
+              "Doanh nghiệp mua lại cổ phiếu quỹ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell (bán giải chấp) xảy ra tự động theo cơ chế quản trị rủi ro khi tài sản ký quỹ không đủ tỷ lệ duy trì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2e76583188",
+      "title": "Cổ phiếu ngân hàng nhỏ nhất sàn TP HCM tăng gấp rưỡi trong nửa tháng",
+      "source": "VnExpress Kinh dòng",
+      "url": "https://vnexpress.net/co-phieu-ngan-hang-nho-nhat-san-tp-hcm-tang-gap-ruoi-trong-nua-thang-5153241.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/233A8006-7984-1796625714.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MdSSREFLc-OjbfpEaijTWA",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-07",
+      "summary": "Cổ phiếu KienlongBank lội ngược dòng tăng hơn 60% sau 9 phiên đi lên liên tiếp bất chấp xu hướng chung của toàn sàn.",
+      "highlights": [
+        "KienlongBank từng có vốn hóa nhỏ nhất sàn TP HCM",
+        "Tăng hơn 60% chỉ sau 9 phiên đi lên liên tiếp",
+        "Lội ngược dòng thành công so với diễn biến chung của thị trường"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngược dòng xu thế chung của toàn sàn giao dịch TP HCM, mã chứng khoán đại diện cho KienlongBank - nhà băng từng giữ quy mô vốn hóa nhỏ nhất sàn - đã bứt phá ngoạn mục với mức tăng trưởng vượt 60% thông qua chuỗi 9 phiên tăng điểm liên tiếp chỉ trong nửa tháng.",
+        "## Tác động thực tế",
+        "Đà tăng tốc mạnh mẽ ở nhóm vốn hóa nhỏ phản ánh dòng tiền đầu cơ đang có xu hướng lan tỏa tìm kiếm cơ hội riêng lẻ tại các mã chưa tăng nhiều thay vì tập trung vào nhóm dẫn dắt truyền thống, qua đó kích hoạt tâm lý hưng phấn ngắn hạn cục bộ.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát kỹ thanh khoản khớp lệnh hàng ngày và áp lực chốt lời tiềm tàng từ nhóm cổ đông lớn khi thị giá đã ghi nhận mức tăng gấp rưỡi trong thời gian ngắn. Biên độ dao động giá tại các phiên tiếp theo sẽ kiểm chứng lực cầu thực sự."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_f93a6bac73",
+      "title": "TP HCM lần đầu thu ngân sách hơn một triệu tỷ đồng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-hon-mot-trieu-ty-dong-5153150.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/tphcm-1796611543-3265-1796611612.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=g3m_tJw_HfPJr2oa8lu5TQ",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-07",
+      "summary": "Số liệu năm 2026 ghi nhận TP HCM lần đầu tiên vượt mốc thu ngân sách một triệu tỷ đồng, tăng gần 25% so với năm trước.",
+      "highlights": [
+        "Thu ngân sách năm 2026 ước vượt một triệu tỷ đồng",
+        "Ghi nhận mốc lịch sử lần đầu tiên đạt được",
+        "Tăng trưởng gần 25% so với năm trước"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong năm 2026, số thu ngân sách trên địa bàn TP HCM lần đầu tiên trong lịch sử vượt mốc một triệu tỷ đồng, tương ứng với tốc độ tăng trưởng ấn tượng gần 25% so với kết quả thực hiện của năm liền trước.",
+        "## Tác động thực tế",
+        "Kết quả thu ngân sách vượt trội tạo dư địa tài khóa rất lớn cho địa phương trọng điểm này trong việc đẩy mạnh giải ngân đầu tư công, phát triển hạ tầng chiến lược và củng cố năng lực chi trả cho các công trình trọng điểm.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ giải ngân nguồn vốn đầu tư công từ nguồn ngân sách vượt thu này vào các dự án hạ tầng giao thông và đô thị. Hiệu quả phân bổ nguồn lực sẽ tác động trực tiếp đến sự phục hồi của các ngành liên quan như xây dựng và vật liệu."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_22db6de1a9",
+      "title": "Sáng 7/12: Tỷ giá tại các ngân hàng thương mại giảm mạnh",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/sang-7-12-ty-gia-tai-cac-ngan-hang-thuong-mai-giam-manh-188261207140458389.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796627017086-17966270211391118973833.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-07",
+      "summary": "NHNN niêm yết tỷ giá trung tâm ở mức 25.695 đồng, trong khi giá mua-bán USD tại các ngân hàng thương mại đồng loạt giảm mạnh 100-300 đồng so với phiên trước.",
+      "highlights": [
+        "Tỷ giá trung tâm ngày 7/12: 25.695 đồng",
+        "Biên độ giảm giá mua-bán USD: 100-300 đồng",
+        "Khảo sát tại tất cả các ngân hàng thương mại sáng ngày 7/12"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nNgày 7/12, Ngân hàng Nhà nước niêm yết tỷ giá trung tâm ở mức 25.695 đồng. Khảo sát tại các ngân hàng thương mại vào sáng cùng ngày ghi nhận giá mua và bán đồng đô la Mỹ được điều chỉnh hạ nhiệt mạnh mẽ với biên độ phổ biến từ 100 đến 300 đồng so với phiên liền trước.",
+        "## Tác động thực tế\nĐộng thái hạ bậc giao dịch ngoại tệ này giúp xoa dịu áp lực tỷ giá đang đè nặng lên các nghĩa vụ thanh toán ngoại tệ và chi phí nhập khẩu nguyên vật liệu của các doanh nghiệp trong nước. Khi chênh lệch giữa giá mua và bán ngoại tệ thu hẹp, áp lực lên trạng thái ngoại tệ của hệ thống tài chính được giải tỏa đáng kể.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần tiếp tục quan sát diễn biến chỉ số đồng đô la Mỹ trên thị trường quốc tế cũng như động thái can thiệp qua nghiệp vụ thị trường mở từ nhà điều hành trong các phiên tới. Liệu xu hướng hạ nhiệt này có được duy trì bền vững hay chỉ là sự điều chỉnh kỹ thuật ngắn hạn?"
+      ],
+      "terms": [
+        {
+          "term": "Bid-Ask Spread",
+          "meaning": "Khoảng cách chênh lệch giữa mức giá mà người mua sẵn sàng trả và mức giá mà người bán đồng ý giao dịch trên thị trường.",
+          "context": "Việc tỷ giá niêm yết thu hẹp phản ánh sự thay đổi của chênh lệch này tại các nhà băng.",
+          "quiz": {
+            "question": "Bid-Ask Spread thể hiện điều gì trên thị trường tài chính?",
+            "options": [
+              "Độ rộng chênh lệch giữa giá mua và giá bán",
+              "Mức chi trả cổ tức cho cổ đông",
+              "Tỷ lệ dự trữ bắt buộc của nhà điều hành",
+              "Biên độ lợi nhuận gộp của doanh nghiệp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bid-Ask Spread là khoảng cách giữa giá mua cao nhất và giá bán thấp nhất."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_8a1dca7ee6",
+      "title": "Vingroup kiến nghị gỡ vướng dự án Thung lũng Silicon 6.000ha tại Hà Nội",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/vingroup-muon-xay-thung-lung-silicon-6000ha-o-phia-nam-ha-noi-kien-nghi-chu-tich-thanh-pho-chi-dao-go-vuong-188261207145840429.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796630299401-17966303007331036243032.jpg",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-07",
+      "summary": "Vingroup kiến nghị Chủ tịch UBND TP Hà Nội chỉ đạo các sở ngành hướng dẫn thủ tục đầu tư cho Trung tâm Khoa học công nghệ và Sản xuất công nghệ cao quy mô 6.000ha.",
+      "highlights": [
+        "Quy mô dự án: Khoảng 6.000ha",
+        "Vị trí: Phía Nam thành phố Hà Nội",
+        "Chủ thể kiến nghị: Vingroup đề xuất Chủ tịch UBND TP Hà Nội"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTập đoàn Vingroup vừa gửi kiến nghị trực tiếp đến Chủ tịch Ủy ban Nhân dân Thành phố Hà Nội, yêu cầu chỉ đạo các cơ quan chức năng khẩn trương hướng dẫn các thủ tục pháp lý liên quan. Mục tiêu là để triển khai dự án Trung tâm Khoa học công nghệ, Đổi mới sáng tạo và Sản xuất công nghệ cao với quy mô diện tích lên tới khoảng 6.000ha nằm ở khu vực phía Nam thủ đô.",
+        "## Tác động thực tế\nĐề xuất này định hình chiến lược mở rộng không gian đô thị và thu hút các nguồn lực phát triển hạ tầng công nghệ quy mô lớn về phía Nam Hà Nội. Tuy nhiên, với quy mô sử dụng đất khổng lồ, tiến độ triển khai sẽ phụ thuộc lớn vào tốc độ phê duyệt quy hoạch và các cơ chế pháp lý đặc thù.",
+        "## Điểm cần theo dõi tiếp\nGiới quan sát đang chờ phản hồi chính thức từ Chủ tịch Ủy ban Nhân dân Thành phố Hà Nội cùng chỉ đạo phân công cụ thể cho các sở ban ngành liên quan. Các mốc thời gian hoàn thiện thủ tục pháp lý ban đầu sẽ là tín hiệu xác định tính khả thi của siêu dự án này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_54a3093a0f",
+      "title": "TP.HCM phê duyệt dự án sửa đổi, bổ sung Bảng giá đất áp dụng từ 1/1/2027",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/tphcm-phe-duyet-du-an-sua-doi-bo-sung-bang-gia-dat-ap-dung-tu-ngay-1-1-2027-188261207135237432.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796626329112-17966263299501133281462.png",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-07",
+      "summary": "Ủy ban Nhân dân Thành phố Hồ Chí Minh ban hành Quyết định phê duyệt dự án sửa đổi, bổ sung Bảng giá đất chính thức áp dụng từ ngày 1/1/2027.",
+      "highlights": [
+        "Thời điểm áp dụng chính thức: Ngày 1/1/2027",
+        "Cơ quan ban hành: UBND TP.HCM",
+        "Nội dung: Phê duyệt dự án sửa đổi, bổ sung Bảng giá đất"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nỦy ban Nhân dân Thành phố Hồ Chí Minh vừa chính thức thông qua Quyết định phê duyệt dự án sửa đổi, bổ sung Bảng giá đất trên toàn địa bàn. Văn bản này xác định mốc thời điểm có hiệu lực thi hành bắt đầu từ ngày 1/1/2027.",
+        "## Tác động thực tế\nViệc điều chỉnh khung giá pháp lý này trực tiếp làm thay đổi chi phí tính tiền sử dụng đất, các loại thuế phí liên quan đến chuyển nhượng quyền sử dụng đất và nghĩa vụ tài chính của người dân lẫn doanh nghiệp. Điều này tác động đáng kể đến chi phí đầu vào của các dự án phát triển khu dân cư trong tương lai.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi các văn bản hướng dẫn chi tiết phương pháp tính toán và các hệ số điều chỉnh đi kèm từ các cơ quan quản lý chuyên ngành. Lộ trình triển khai cụ thể trong thời gian tới sẽ định hình mức độ tác động chi phí thực tế đối với các dự án."
+      ],
+      "terms": []
+    },
     {
       "id": "art_6312480966",
       "title": "Giá USD giảm mạnh",
