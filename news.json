@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-07 07:34 ICT",
+  "updatedAt": "2026-12-07 12:57 ICT",
   "articles": [
+    {
+      "id": "art_6312480966",
+      "title": "Giá USD giảm mạnh",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796615738-8237-1796616163.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=shSgVyi7ysM8wgIGoYFKLg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-07",
+      "summary": "Giá USD ngân hàng ghi nhận phiên thứ hai liên tiếp giảm mạnh sau chuỗi tăng nóng tuần trước.",
+      "highlights": [
+        "Giảm mạnh phiên thứ hai liên tiếp",
+        "Lùi về vùng 26.150 đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá USD tại các nhà băng có phiên giảm mạnh thứ hai liên tiếp, kéo tỷ giá lùi về vùng 26.150 đồng sau khi đã tăng vọt lên mức cao vào tuần trước đó.",
+        "## Tác động thực tế",
+        "Biến động này giúp hạ nhiệt áp lực ngoại tệ lên các doanh nghiệp có nghĩa vụ nợ gốc ngoại tệ hoặc nhập khẩu nguyên liệu, qua đó cải thiện phần nào biên lợi nhuận gộp.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao động thái can thiệp từ nhà điều hành tiền tệ và diễn biến của chỉ số DXY trên thị trường quốc tế trong các phiên tới. Liệu xu hướng hạ nhiệt này có duy trì vững chắc hay chỉ là nhịp điều chỉnh kỹ thuật ngắn hạn?"
+      ],
+      "terms": [
+        {
+          "term": "biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và tổng doanh thu thuần, đo lường khả năng sinh lời từ hoạt động sản xuất cốt lõi trước khi trừ chi phí vận hành.",
+          "context": "Việc giá USD giảm giúp giảm chi phí đầu vào bằng ngoại tệ, qua đó hỗ trợ cải thiện biên lợi nhuận gộp cho các doanh nghiệp nhập khẩu.",
+          "quiz": {
+            "question": "Chỉ số biên lợi nhuận gộp đo lường điều gì?",
+            "options": [
+              "Khả năng sinh lời từ doanh thu thuần sau khi trừ giá vốn hàng bán",
+              "Tỷ lệ lợi nhuận ròng trên tổng tài sản bình quân",
+              "Khả năng thanh toán ngắn hạn của doanh nghiệp",
+              "Hiệu quả quản lý chi phí bán hàng và quản lý doanh nghiệp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp phản ánh phần trăm doanh thu còn lại sau khi đã trừ đi giá vốn hàng bán."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_f590a23642",
+      "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-km-dan-ha-nhiet-5153059.html",
+      "image": "",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-07",
+      "summary": "Chứng khoán chỉ hưng phấn ngắn hạn rồi nhanh chóng quay lại trạng thái ảm đạm do tốc độ hạ nhiệt của chi phí huy động vốn tiết kiệm chậm và không đồng đều.",
+      "highlights": [
+        "Lãi suất tiết kiệm hạ nhiệt với tốc độ chậm",
+        "Mức độ hạ nhiệt không đồng đều giữa các nhà băng",
+        "Thị trường chỉ hưng phấn vài phiên rồi ảm đạm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Dù mặt bằng chi phí huy động vốn tiết kiệm đang có xu hướng hạ nhiệt, tốc độ giảm lại diễn ra chậm và thiếu sự đồng đều, dẫn đến việc thị trường chứng khoán chỉ duy trì được sự hưng phấn trong vài phiên ngắn ngủi rồi nhanh chóng rơi vào trạng thái ảm đạm.",
+        "## Tác động thực tế",
+        "Sự chập chờn của dòng tiền cho thấy lực đẩy từ việc dịch chuyển kênh giữ tiền chưa đủ mạnh để kích hoạt một con sóng lớn, khiến định giá P/E của toàn sàn thiếu động lực bứt phá bền vững.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát thêm tốc độ nới lỏng chi phí huy động vốn thực tế tại các tổ chức nhận gửi tiền lớn. Sức hút của kênh tài sản này sẽ phụ thuộc vào mức độ lan tỏa của dòng tiền nhàn rỗi."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số so sánh giữa giá hiện tại của một phần vốn chủ sở hữu với phần thu nhập ròng trên mỗi phần vốn đó.",
+          "context": "Định giá P/E thiếu động lực bứt phá khi thị trường chứng khoán không duy trì được dòng tiền hưng phấn.",
+          "quiz": {
+            "question": "Hệ số P/E cao thường phản ánh điều gì?",
+            "options": [
+              "Kỳ vọng tăng trưởng cao của thị trường hoặc giá đang ở vùng đắt đỏ",
+              "Doanh nghiệp đang đứng trước nguy cơ phá sản",
+              "Tỷ suất cổ tức tiền mặt cực kỳ cao",
+              "Tài sản ngắn hạn vượt trội nợ phải trả"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E cao thường cho thấy nhà đầu tư sẵn sàng trả giá đắt hơn cho mỗi đồng thu nhập nhờ kỳ vọng tăng trưởng mạnh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_24fb789b3c",
+      "title": "Nhà kinh tế trưởng của Chứng khoán ACB: Vốn ngoại trên sàn đã hụt hơn 30 tỷ USD sau 4 năm",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/nha-kinh-te-truong-cua-chung-khoan-acb-von-ngoai-tren-san-da-hut-hon-30-ty-usd-sau-4-nam-188261207115332011.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796619186201-179661918671795092119.jpg",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-07",
+      "summary": "ACBS thống kê vốn ngoại trên sàn sụt giảm hơn 30 tỷ USD trong 4 năm qua, trong khi tổng giá trị M&A 10 tháng đầu năm 2026 chỉ đạt 2,16 tỷ USD.",
+      "highlights": [
+        "Hụt hơn 30 tỷ USD vốn ngoại trên sàn trong 4 năm",
+        "Tổng giá trị M&A 10 tháng đầu năm 2026 đạt 2,16 tỷ USD",
+        "Giá trị M&A bằng khoảng 1/5 tổng giá trị của cả năm 2021"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thống kê từ ACBS chỉ ra rằng thị trường chứng khoán Việt Nam đã chứng kiến dòng vốn ngoại sụt giảm hơn 30 tỷ USD chỉ tính riêng trong 4 năm qua. Song song đó, tổng giá trị hoạt động M&A công bố trong 10 tháng đầu năm 2026 chỉ còn vỏn vẹn 2,16 tỷ USD, tương đương khoảng 1/5 so với tổng quy mô của cả năm 2021.",
+        "## Tác động thực tế",
+        "Sự rút lui kéo dài của dòng tiền nước ngoài làm suy yếu đáng kể quy mô vốn hóa chung và tạo áp lực đè nặng lên các lớp tài sản rủi ro. Các thương vụ mua bán sáp nhập cũng bị thu hẹp quy mô rõ rệt do thanh khoản chung không mấy thuận lợi.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các biện pháp cải cách chính sách nhằm thu hút lại dòng vốn ngoại và tiến trình nâng hạng thị trường trong thời gian tới. Liệu các thay đổi này có đủ sức đảo chiều xu hướng rút vốn hay không?"
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_02a510e4a6",
+      "title": "Lãi suất liên ngân hàng hạ nhiệt và NHNN hút ròng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/lai-suat-lien-ngan-hang-ha-nhiet-188261207094520382.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796611488077-17966114883991744633090.jpg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-07",
+      "summary": "Lãi suất liên ngân hàng giảm ở phần lớn kỳ hạn ngắn trong tuần 30/11 - 4/12/2026, trong khi Ngân hàng Nhà nước chuyển sang hút ròng hơn 11.000 tỷ đồng qua kênh thị trường mở.",
+      "highlights": [
+        "Lãi suất liên ngân hàng giảm ở phần lớn các kỳ hạn ngắn tuần 30/11 - 4/12/2026",
+        "Ngân hàng Nhà nước hút ròng hơn 11.000 tỷ đồng trên thị trường mở",
+        "Trước đó NHNN đã bơm ròng hơn 120.000 tỷ đồng trong tuần cuối tháng 11"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong tuần giao dịch từ 30/11 - 4/12/2026, lãi suất liên ngân hàng ghi nhận xu hướng giảm ở phần lớn các kỳ hạn ngắn. Song song với đó, trên kênh OMO, Ngân hàng Nhà nước đã chuyển trạng thái sang hút ròng hơn 11.000 tỷ đồng, đảo chiều so với động thái bơm ròng mạnh tay hơn 120.000 tỷ đồng trong tuần cuối tháng 11.",
+        "## Tác động thực tế",
+        "Động thái hút ròng trở lại cho thấy nhà điều hành đang chủ động cân đối lại lượng tiền gửi dư thừa trong hệ thống sau giai đoạn bơm mạnh trước đó, giúp hạ nhiệt áp lực ngắn hạn. Việc lãi suất liên ngân hàng hạ nhiệt phản ánh thanh khoản của các tổ chức tín dụng đang duy trì ở trạng thái ổn định, giảm bớt chi phí vốn vay ngắn hạn giữa các nhà băng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục quan sát khối lượng trúng thầu và suất sinh lợi trên kênh OMO trong các phiên tiếp theo để phán đoán xu hướng điều tiết tiền tệ của cơ quan quản lý. Cân đối cung cầu vốn ngắn hạn giữa các thành viên cũng là biến số quan trọng ảnh hưởng đến chi phí huy động."
+      ],
+      "terms": [
+        {
+          "term": "OMO",
+          "meaning": "Công cụ giao dịch mua bán giấy tờ có giá do cơ quan điều hành thực hiện nhằm điều tiết lượng tiền cung ứng và chi phí vốn ngắn hạn.",
+          "context": "Việc Ngân hàng Nhà nước chuyển sang hút ròng qua OMO phản ánh sự thay đổi trong việc điều tiết thanh khoản hệ thống.",
+          "quiz": {
+            "question": "Mục đích chính của việc nhà điều hành hút ròng qua OMO là gì?",
+            "options": [
+              "Điều tiết và cân đối lượng tiền dư thừa trong hệ thống",
+              "Tăng trưởng dư nợ toàn hệ thống ngay lập tức",
+              "Pha loãng giá trị chứng khoán niêm yết",
+              "Thay đổi tỷ giá hối đoái trung tâm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hút ròng qua OMO giúp cơ quan quản lý điều tiết lượng tiền gửi dư thừa và kiểm soát chi phí vốn ngắn hạn của hệ thống."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a1556fface",
+      "title": "Áp lực bán nhóm bất động sản đẩy VN-Index giảm sâu",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-ap-luc-ban-o-tru-bat-dong-san-tiep-tuc-tang-dong-tien-giao-dich-thoa-thuan-tang-manh-1636-1521247.htm",
+      "image": "https://image.vietstock.vn/2026/12/07/bo-gau-avata-010-2_944184.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-07",
+      "summary": "Phiên giao dịch ngày 07/12/2026 ghi nhận VN-Index nới đà giảm xuống hơn 10 điểm về mức 1,649.47 điểm do áp lực bán tại các mã vốn hóa lớn thuộc nhóm bất động sản.",
+      "highlights": [
+        "VN-Index giảm hơn 10 điểm về 1,649.47 điểm lúc 10h30 ngày 07/12/2026",
+        "Biên độ dao động trong phiên ghi nhận từ 1,648.74 đến 1,656.78 điểm",
+        "Thanh khoản khớp lệnh HOSE tăng 5.4 lần từ 401.54 tỷ đồng lên 2,175.75 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tính đến 10h30 trong phiên giao dịch ngày 07/12/2026, chỉ số VN-Index đã nới rộng đà giảm từ mức 3.68 điểm lúc đầu phiên lên hơn 10 điểm, lùi về mốc 1,649.47 điểm trong biên độ biến động từ 1,648.74 đến 1,656.78 điểm. Đáng chú ý, thanh khoản khớp lệnh trên sàn HOSE tăng mạnh gấp 5.4 lần, từ 401.54 tỷ đồng vươn lên đạt 2,175.75 tỷ đồng.",
+        "## Tác động thực tế",
+        "Áp lực xả hàng gia tăng đột biến tại các mã trụ cột thuộc nhóm bất động sản đã kéo theo tâm lý thận trọng lan rộng toàn diện. Sự bùng nổ của thanh khoản khớp lệnh đi kèm đà giảm sâu cho thấy lực cung bán tháo đang áp đảo hoàn toàn bên mua, tạo sức nặng đè ép định giá chung.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao diễn biến tại các vùng hỗ trợ kỹ thuật quan trọng của VN-Index và biên độ dao động của các cổ phiếu trọng yếu. Động thái giao dịch thỏa thuận cùng lực cầu bắt đáy tại các mốc điểm sâu sẽ quyết định nhịp hồi phục ngắn hạn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_3f1ea7d7a8",
+      "title": "Tháng 11 ghi nhận lượng tài khoản mở mới cao nhất 8 tháng",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/gan-2815-ngan-tai-khoan-chung-khoan-duoc-mo-moi-trong-thang-11-830-1521263.htm",
+      "image": "https://image.vietstock.vn/2026/12/07/so-tk-t-11-2026-hinhnen-1_1019723.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-07",
+      "summary": "Số liệu từ VSDC cho thấy thị trường ghi nhận gần 281.5 ngàn tài khoản mở mới trong tháng 11/2026, đánh dấu mức cao nhất trong 8 tháng qua dù thanh khoản chung đi xuống.",
+      "highlights": [
+        "Gần 281.5 ngàn tài khoản tăng thêm trong tháng 11/2026 theo số liệu VSDC",
+        "Mức cao nhất ghi nhận được trong khoảng thời gian 8 tháng qua",
+        "Sự gia tăng diễn ra trong bối cảnh thanh khoản toàn thị trường tiếp tục đi xuống"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo thông tin từ Tổng Công ty Lưu ký và Bù trừ Chứng khoán Việt Nam (VSDC), thị trường vừa qua đã bổ sung gần 281.5 ngàn tài khoản mở mới trong suốt tháng 11/2026. Con số này thiết lập mức cao kỷ lục trong vòng 8 tháng gần đây, đi ngược lại với thực tế thanh khoản chung đang có xu hướng đi xuống.",
+        "## Tác động thực tế",
+        "Sự gia tăng đột biến về số lượng tài khoản mới cho thấy dòng tiền tiềm năng từ các cá nhân vẫn giữ sự quan tâm lớn đối với kênh tài sản này bất chấp các biến động ngắn hạn về thanh khoản. Đây là cơ sở nền tảng giúp củng cố quy mô giao dịch trong trung và dài hạn khi các điều kiện vĩ mô và định giá trở nên thuận lợi hơn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi liệu lượng tài khoản mới mở này có thực sự chuyển hóa thành dòng tiền tham gia giao dịch thực tế hay chỉ ở trạng thái chờ đợi. Tốc độ chuyển dịch của dòng vốn cá nhân sẽ định hình xu hướng phục hồi của các chỉ số chính."
+      ],
+      "terms": []
+    },
     {
       "id": "art_14be2a2394",
       "title": "Chứng khoán chưa bùng nổ dù lãi suất tiết kiệm hạ nhiệt",
