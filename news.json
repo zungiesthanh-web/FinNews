@@ -1,6 +1,180 @@
 {
-  "updatedAt": "2026-12-07 17:02 ICT",
+  "updatedAt": "2026-12-08 07:45 ICT",
   "articles": [
+    {
+      "id": "art_d0fa938843",
+      "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/wm1-wm1-huy-1796665089-4128-1796665133.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LnDbK3UYy_KvYD7iVH9ePg",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-08",
+      "summary": "Nhiều nhà băng phải hạ mục tiêu lợi nhuận sau gần hai tháng giảm chi phí vay theo chỉ đạo điều hành.",
+      "highlights": [
+        "VietABank, Vietbank và SeABank hạ mục tiêu",
+        "Mức giảm từ vài trăm đến nghìn tỷ đồng",
+        "Nguyên nhân từ việc giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "VietABank, Vietbank và SeABank đồng loạt điều chỉnh mục tiêu năm nay giảm từ vài trăm đến nghìn tỷ đồng sau khi đã thực hiện việc hạ chi phí vay theo chỉ đạo từ cơ quan quản lý tiền tệ trong gần hai tháng qua.",
+        "## Tác động thực tế",
+        "Việc thu hẹp biên lãi thuần trực tiếp làm giảm khả năng sinh lời của các nhà băng khi chi phí đầu vào không giảm tương ứng với tốc độ hạ đầu ra. Biên độ NIM chịu áp lực lớn khi nhà băng phải ưu tiên hỗ trợ khách hàng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao báo cáo tài chính quý cuối năm để đo lường mức độ ảnh hưởng thực tế lên các chỉ tiêu sinh lời. Các động thái điều chỉnh kế hoạch tiếp theo của toàn hệ thống cũng là yếu tố quan trọng cần canh."
+      ],
+      "terms": [
+        {
+          "term": "NIM",
+          "meaning": "Chỉ số đo lường chênh lệch giữa tiền thu từ hoạt động cho vay và chi phí trả cho tiền gửi.",
+          "context": "Chỉ số này chịu áp lực thu hẹp khi các nhà băng hạ chi phí vay theo chỉ đạo điều hành.",
+          "quiz": {
+            "question": "Chỉ số NIM phản ánh điều gì trong hoạt động của nhà băng?",
+            "options": [
+              "Hiệu quả sinh lời từ hoạt động vay và gửi",
+              "Tỷ lệ nợ khó đòi trong danh mục",
+              "Tỷ lệ an toàn vốn tối thiểu",
+              "Quy mô tài sản ngắn hạn"
+            ],
+            "correctIndex": 0,
+            "explanation": "NIM là thước đo chênh lệch lãi suất giữa đầu ra và đầu vào."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_794175a7a1",
+      "title": "Người dân bớt để tiền trong tài khoản thanh toán",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796656154-9761-1796656194.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Gzn5cpglSITf92r1XPAQ9g",
+      "category": "finance",
+      "impact": "neutral",
+      "publishedAt": "2026-12-08",
+      "summary": "Số dư không kỳ hạn của khách hàng cá nhân tiếp tục suy giảm trong bối cảnh biểu phí huy động đi lên.",
+      "highlights": [
+        "Lượng tiền gửi thanh toán giảm xuống 1,176 triệu tỷ",
+        "Bối cảnh lãi suất tiết kiệm lên cao"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Lượng tiền gửi thanh toán của người dân tại ngân hàng tiếp tục giảm xuống mức 1,176 triệu tỷ đồng. Sự dịch chuyển này diễn ra trong bối cảnh biểu lãi suất tiết kiệm có xu hướng tăng cao.",
+        "## Tác động thực tế",
+        "Dòng tiền nhàn rỗi đang rút khỏi tài khoản không kỳ hạn để chuyển dịch sang các kỳ hạn gửi dài hơn nhằm tối ưu hóa suất sinh lời. Điều này khiến nguồn vốn giá rẻ của hệ thống bị thu hẹp đáng kể.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sự dịch chuyển của tỷ trọng nguồn vốn không kỳ hạn trong tổng huy động của toàn hệ thống. Xu hướng này sẽ quyết định áp lực chi phí đầu vào đối với các nhà băng trong thời gian tới."
+      ],
+      "terms": [
+        {
+          "term": "CASA",
+          "meaning": "Tỷ trọng tiền gửi không kỳ hạn của khách hàng tại các tổ chức nhận gửi tiền.",
+          "context": "Chỉ số này suy giảm khi người dân rút bớt tiền khỏi tài khoản thanh toán để tìm kiếm mức sinh lời cao hơn.",
+          "quiz": {
+            "question": "Thuật ngữ CASA đại diện cho nguồn vốn nào?",
+            "options": [
+              "Tiền gửi không kỳ hạn chi phí thấp",
+              "Trái phiếu phát hành dài hạn",
+              "Khoản vay liên ngân hàng",
+              "Vốn chủ sở hữu bổ sung"
+            ],
+            "correctIndex": 0,
+            "explanation": "CASA là nguồn vốn không kỳ hạn giúp nhà băng tối ưu hóa chi phí huy động."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_61470d3a13",
+      "title": "Diễn biến đáng chú ý về lợi nhuận ngân hàng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/dien-bien-dang-chu-y-ve-loi-nhuan-ngan-hang-18826120722243632.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/bank-cropped-1765077254111-17966569624712082665383-0-0-697-1116-crop-179665696556422042318.jpg",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-08",
+      "summary": "Một số tổ chức tín dụng cắt giảm mạnh kế hoạch tài chính năm 2026 trước thời điểm khóa sổ.",
+      "highlights": [
+        "Còn chưa đầy một tháng kết thúc năm tài chính 2026",
+        "Điều chỉnh giảm mục tiêu trước thuế từ 10% đến gần 20%",
+        "So với kế hoạch đại hội đồng cổ đông thông qua hồi đầu năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chỉ còn chưa đầy một tháng nữa là kết thúc năm tài chính 2026, một số ngân hàng đã điều chỉnh giảm mục tiêu lợi nhuận trước thuế từ 10% đến gần 20% so với kế hoạch được đại hội đồng cổ đông thông qua hồi đầu năm.",
+        "## Tác động thực tế",
+        "Việc hạ thấp chỉ tiêu tài chính ngay trước thời điểm khóa sổ cho thấy áp lực từ việc thực thi các chính sách hỗ trợ chi phí vay đã phản ánh rõ nét vào kết quả kinh doanh cuối năm của các nhà băng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư nên quan sát kỹ lưỡng các nghị quyết điều chỉnh kế hoạch từ ban điều hành cũng như phương án phân phối quỹ cuối năm. Các dữ liệu này sẽ là cơ sở quan trọng để đánh giá chính xác sức khỏe tài chính của từng tổ chức."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4ed1cdc49a",
+      "title": "Tín dụng tiến sát mục tiêu tăng trưởng 15%",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/tin-dung-tien-sat-muc-tieu-tang-truong-15-188261205153825285.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796645088324-1796645088693943292564.png",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-08",
+      "summary": "Đến cuối tháng 11/2026, tín dụng toàn hệ thống đạt 21,2 triệu tỷ đồng, tăng 14,4%, hướng đến mốc 15% cả năm.",
+      "highlights": [
+        "Dư nợ tín dụng toàn hệ thống đạt 21,2 triệu tỷ đồng",
+        "Tốc độ tăng trưởng tín dụng đạt 14,4% tính đến cuối tháng 11/2026",
+        "Mục tiêu tăng trưởng toàn năm đặt ra ở mức 15%"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTính đến cuối tháng 11/2026, dư nợ tín dụng toàn hệ thống đã đạt 21,2 triệu tỷ đồng, tương ứng mức tăng trưởng 14,4% so với đầu năm và chỉ còn cách mục tiêu 15% một khoảng cách rất ngắn.",
+        "## Tác động thực tế\nViệc tăng trưởng tín dụng đạt 14,4% cho thấy khả năng hấp thụ vốn của nền kinh tế đang hồi phục mạnh mẽ vào giai đoạn cuối năm, trực tiếp hỗ trợ kết quả kinh doanh của nhóm ngân hàng thông qua việc mở rộng quy mô tài sản sinh lãi.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao liệu toàn hệ thống có chính thức chạm mốc 15% trong tháng 12 hay không và chất lượng tài sản đi kèm sau đợt tăng tốc giải ngân này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_8103374366",
+      "title": "Chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-188261207205152535.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796651484348-17966514857932054648528.webp",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-08",
+      "summary": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, TP Đồng Nai gắn liền với Cảng hàng không quốc tế Long Thành.",
+      "highlights": [
+        "Bộ Chính trị đồng ý chủ trương thành lập",
+        "Khu kinh tế đặc biệt Long Thành đặt tại TP Đồng Nai",
+        "Gắn liền với Cảng hàng không quốc tế Long Thành"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nBộ Chính trị vừa chính thức đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành tại TP Đồng Nai, với định hướng phát triển gắn liền trực tiếp cùng Cảng hàng không quốc tế Long Thành.",
+        "## Tác động thực tế\nThông tin này tạo động lực tăng trưởng mạnh mẽ cho phân khúc bất động sản khu công nghiệp và hạ tầng vùng phụ cận, thu hút dòng vốn đầu tư công và tư nhân vào khu vực kinh tế trọng điểm phía Nam.",
+        "## Điểm cần theo dõi tiếp\nCác bước triển khai cụ thể về khung pháp lý, quy hoạch chi tiết và tiến độ xây dựng hạ tầng tiếp theo của dự án là những yếu tố cốt lõi cần quan sát."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_474e49aaab",
+      "title": "Dòng tiền dịch chuyển sang nhóm ngân hàng, rút khỏi bất động sản và chứng khoán",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/dong-tien-tap-trung-o-nhom-ngan-hang-rut-khoi-bat-dong-san-chung-khoan-830-1521460.htm",
+      "image": "https://image.vietstock.vn/2026/12/07/vsg-Untitled_1647577.png",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-08",
+      "summary": "Thanh khoản chung suy yếu khi dòng tiền rút khỏi bất động sản và chứng khoán, tập trung hoàn toàn vào nhóm ngân hàng.",
+      "highlights": [
+        "Thanh khoản toàn thị trường tiếp tục suy yếu",
+        "Nhóm bất động sản và chứng khoán là tâm điểm bị rút tiền",
+        "Nhóm ngân hàng trở thành điểm sáng thu hút dòng tiền"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nThanh khoản trên toàn thị trường tiếp tục ghi nhận sự suy yếu trong bối cảnh dòng tiền có sự phân hóa mạnh, rút khỏi nhóm bất động sản và chứng khoán để tập trung trú ẩn tại nhóm ngân hàng.",
+        "## Tác động thực tế\nSự dịch chuyển dòng tiền này khiến các nhóm ngành bị rút vốn gặp áp lực điều chỉnh thanh khoản ngắn hạn, trong khi nhóm ngân hàng hưởng lợi nhờ lực cầu tập trung và duy trì vị thế dẫn dắt.",
+        "## Điểm cần theo dõi tiếp\nCần quan sát độ bền của dòng tiền tại nhóm ngân hàng và thời điểm dòng tiền lớn quay trở lại các phân khúc chịu áp lực rút vốn gần đây."
+      ],
+      "terms": []
+    },
     {
       "id": "art_e80d10679e",
       "title": "Nỗi sợ trên thị trường Bitcoin lên cao nhất mọi thời đại",
@@ -7040,62 +7214,6 @@
             ],
             "correctIndex": 1,
             "explanation": "Hạ cánh mềm là trạng thái cân bằng hiếm có: lạm phát hạ nhiệt về mục tiêu nhưng tăng trưởng kinh tế và việc làm vẫn giữ vững."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_init_fin_05",
-      "title": "Doanh nghiệp sản xuất đẩy mạnh tái cấu trúc nợ vay: Tối ưu chi phí vốn WACC trước chu kỳ đầu tư mới",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/kinh-doanh",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-11-30",
-      "summary": "Nhiều doanh nghiệp niêm yết tận dụng mặt bằng lãi suất trung dài hạn hợp lý để mua lại trái phiếu trước hạn và cơ cấu lại tỷ trọng nợ vay, giúp giảm chi phí sử dụng vốn bình quân WACC.",
-      "highlights": [
-        "Giá trị mua lại trái phiếu doanh nghiệp trước hạn tăng đều trong nửa cuối năm.",
-        "Cơ cấu vốn lành mạnh giúp cải thiện hệ số thanh toán lãi vay và nâng hạng tín nhiệm.",
-        "Các doanh nghiệp có WACC thấp sở hữu lợi thế rõ rệt khi mở rộng nhà máy mới."
-      ],
-      "paragraphs": [
-        "Sau giai đoạn đối mặt với áp lực chi phí tài chính leo thang, làn sóng tái cấu trúc bảng cân đối kế toán đang diễn ra mạnh mẽ tại khối doanh nghiệp sản xuất và hạ tầng lớn. Thay vì duy trì các khoản vay ngắn hạn lãi suất thả nổi đầy rủi ro, nhiều công ty chủ động đàm phán nguồn vốn dài hạn với lãi suất cố định tốt hơn hoặc thực hiện mua lại trái phiếu doanh nghiệp trước hạn.",
-        "## Tối ưu chi phí vốn bình quân WACC",
-        "Trong tài chính doanh nghiệp, việc cân bằng hợp lý giữa nợ vay và vốn chủ sở hữu giúp hạ thấp chi phí sử dụng vốn bình quân gia quyền WACC. Khi WACC giảm xuống, giá trị hiện tại ròng của các dự án mở rộng công suất sẽ tăng lên, đồng nghĩa doanh nghiệp có thêm nhiều dự án khả thi để tạo ra giá trị gia tăng cho cổ đông trong dài hạn.",
-        "## Lá chắn thuế và giới hạn an toàn",
-        "Mặc dù chi phí lãi vay mang lại lợi ích lá chắn thuế giúp giảm thuế thu nhập doanh nghiệp phải nộp, các chuyên gia tài chính cảnh báo việc lạm dụng đòn bẩy quá cao sẽ làm tăng chi phí kiệt quệ tài chính. Các doanh nghiệp đầu ngành hiện nay có xu hướng giữ tỷ lệ nợ vay ròng trên vốn chủ sở hữu ở mức thận trọng dưới 0,8 lần để đảm bảo an toàn trước các cú sốc kinh tế."
-      ],
-      "terms": [
-        {
-          "term": "WACC",
-          "meaning": "Chi phí sử dụng vốn bình quân gia quyền (Weighted Average Cost of Capital) — mức lãi suất tối thiểu mà doanh nghiệp cần kiếm được từ hoạt động kinh doanh để thỏa mãn cả chủ nợ và cổ đông.",
-          "context": "Doanh nghiệp tái cấu trúc nợ thành công sẽ hạ được WACC, giúp các dự án đầu tư mở rộng trở nên hiệu quả và sinh lời cao hơn.",
-          "quiz": {
-            "question": "Ý nghĩa quan trọng nhất của chỉ số WACC đối với một doanh nghiệp là gì?",
-            "options": [
-              "Là tổng doanh thu bán hàng trong một quý",
-              "Là chi phí vốn bình quân của cả nợ vay và vốn chủ sở hữu, làm ngưỡng tối thiểu để đánh giá hiệu quả dự án",
-              "Là thuế suất thuế giá trị gia tăng (VAT)",
-              "Là tốc độ tăng giá cổ phiếu trong 1 tuần"
-            ],
-            "correctIndex": 1,
-            "explanation": "WACC phản ánh chi phí huy động vốn trung bình; một dự án chỉ thực sự tạo ra giá trị khi tỷ suất sinh lời lớn hơn WACC."
-          }
-        },
-        {
-          "term": "lá chắn thuế",
-          "meaning": "Lợi ích tiết kiệm thuế thu nhập doanh nghiệp nhờ các khoản chi phí được khấu trừ hợp pháp (như chi phí lãi vay hoặc khấu hao tài sản cố định).",
-          "context": "Vay nợ giúp doanh nghiệp được trừ lãi vay trước khi tính thuế, nhưng nếu vay quá đà thì rủi ro phá sản sẽ lớn hơn lợi ích lá chắn thuế.",
-          "quiz": {
-            "question": "Tại sao chi phí lãi vay lại tạo ra 'lá chắn thuế' cho doanh nghiệp?",
-            "options": [
-              "Vì doanh nghiệp vay nợ sẽ được miễn hoàn toàn mọi loại thuế",
-              "Vì chi phí lãi vay được trừ ra khỏi thu nhập chịu thuế, giúp giảm số thuế thu nhập doanh nghiệp phải nộp",
-              "Vì ngân hàng sẽ đóng thuế thay cho doanh nghiệp",
-              "Vì lãi vay được cộng thẳng vào lợi nhuận ròng"
-            ],
-            "correctIndex": 1,
-            "explanation": "Chi phí lãi vay hợp lệ được tính vào chi phí trước thuế, làm giảm thu nhập chịu thuế và từ đó giảm số tiền thuế phải nộp."
           }
         }
       ]
