@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-12-09 07:50 ICT",
+  "updatedAt": "2026-12-09 13:28 ICT",
   "articles": [
+    {
+      "id": "art_049af05155",
+      "title": "Làn sóng bán tháo hàng tỷ USD sau cú rơi của Bitcoin",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/lan-song-ban-thao-hang-ty-usd-sau-cu-roi-cua-bitcoin-5154060.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/108562921-gettyimages-w575-jpe-6679-9381-1796784715.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MdJvgWXwbP5DgfUMiO2_fw",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-09",
+      "summary": "Bitcoin sụt giảm hơn 70% từ đỉnh khiến hàng tỷ USD vị thế bị thanh lý và doanh nghiệp phải bán tiền số trả nợ.",
+      "highlights": [
+        "Bitcoin giảm hơn 70% từ đỉnh",
+        "Hàng tỷ USD vị thế bị thanh lý",
+        "Doanh nghiệp bán tiền số trả nợ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường ghi nhận đà sụt giảm mạnh khi Bitcoin giảm hơn 70% từ đỉnh, châm ngòi cho làn sóng Force Sell làm bốc hơi hàng tỷ USD vị thế đòn bẩy. Tình trạng này buộc nhiều doanh nghiệp nắm giữ tài sản số phải bán tháo lượng lớn tiền mã hóa để trang trải các nghĩa vụ nợ, đẩy mức lỗ của nhiều người tham gia lên ngưỡng kỷ lục.",
+        "## Tác động thực tế",
+        "Cú sụt giảm sâu tác động trực tiếp tiêu cực đến tâm lý rủi ro toàn cầu, khiến dòng tiền rút mạnh khỏi các tài sản có độ biến động cao. Các tổ chức tài chính và doanh nghiệp có tỷ lệ đòn bẩy lớn trong danh mục chịu áp lực thanh khoản trực tiếp, dẫn đến tình trạng căng thẳng nguồn vốn ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao quy mô các lệnh giải chấp tiếp theo trên các sàn giao dịch lớn. Bên cạnh đó, diễn biến dòng tiền tại các quỹ ETF và động thái tài chính của các công ty nắm giữ lượng lớn tài sản số sẽ quyết định việc thị trường tạo đáy hay tiếp tục dò đáy."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động bán bắt buộc tài sản của nhà đầu tư khi giá trị tài sản ký quỹ giảm xuống dưới tỷ lệ an toàn quy định.",
+          "context": "Force Sell diễn ra hàng loạt khi Bitcoin sụt giảm hơn 70% từ đỉnh, kích hoạt làn sóng thanh lý hàng tỷ USD vị thế.",
+          "quiz": {
+            "question": "Hiện tượng Force Sell xảy ra khi nào?",
+            "options": [
+              "Khi tài sản ký quỹ xuống dưới tỷ lệ an toàn",
+              "Khi doanh nghiệp chia cổ tức bằng tiền",
+              "Khi lãi suất liên ngân hàng tăng vọt",
+              "Khi biên lợi nhuận gộp thu hẹp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell (bán giải chấp) xảy ra khi tài khoản không duy trì đủ tỷ lệ ký quỹ theo yêu cầu của sàn hoặc tổ chức cho vay."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_c48cd8c137",
+      "title": "VNSteel muốn chi 339 tỷ đồng để tạm ứng cổ tức 2026",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/vnsteel-muon-chi-339-ty-dong-de-tam-ung-co-tuc-2026-188261209105926772.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/avatar1796788742237-17967887425411245515657.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-09",
+      "summary": "VNSteel tiến hành lấy ý kiến cổ đông phương án tạm ứng cổ tức năm 2026 bằng tiền mặt tỷ lệ 5%, tổng chi 339 tỷ đồng.",
+      "highlights": [
+        "Tạm ứng cổ tức 2026 bằng tiền",
+        "Tỷ lệ thực hiện 5%",
+        "Tổng dự chi 339 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "VNSteel đang triển khai lấy ý kiến cổ đông về phương án phân phối lợi nhuận thông qua việc tạm ứng cổ tức năm 2026 bằng tiền mặt với tỷ lệ 5%. Theo kế hoạch, tổng số tiền dự kiến chi ra cho đợt chi trả này là 339 tỷ đồng từ nguồn tích lũy của doanh nghiệp.",
+        "## Tác động thực tế",
+        "Động thái chi trả tiền mặt tỷ lệ 5% tác động tích cực đến tâm lý cổ đông, thể hiện dòng tiền thuần ổn định của doanh nghiệp trong giai đoạn kinh doanh nhiều biến động. Việc này củng cố niềm tin về khả năng tự chủ tài chính và cam kết chia sẻ quyền lợi với người sở hữu phần vốn góp.",
+        "## Điểm cần theo dõi tiếp",
+        "Cổ đông cần theo dõi tỷ lệ đồng thuận trong đợt lấy ý kiến và thông báo ngày chốt quyền chính thức từ công ty. Ngoài ra, việc duy trì dòng tiền này trong các quý tới phụ thuộc vào kết quả tiêu thụ sản phẩm và biên lợi nhuận gộp của ngành thép."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_babbda895c",
+      "title": "Xử phạt Chứng khoán ACB",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/xu-phat-chung-khoan-acb-188261209105741155.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/avatar1796788640428-17967886407761647735039.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-09",
+      "summary": "Công ty Cổ phần Chứng khoán ACB vừa chính thức nhận quyết định xử phạt vi phạm hành chính trong lĩnh vực chứng khoán.",
+      "highlights": [
+        "Xử phạt vi phạm hành chính",
+        "Lĩnh vực chứng khoán và thị trường chứng khoán",
+        "Tổ chức bị xử phạt: Chứng khoán ACB"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Cơ quan chức năng đã ban hành quyết định xử phạt vi phạm hành chính đối với Chứng khoán ACB do có các hành vi vi phạm quy định pháp luật trong lĩnh vực chứng khoán và thị trường chứng khoán. Quyết định này ghi nhận việc tuân thủ các quy tắc pháp lý bị xem nhẹ tại một số nghiệp vụ hoạt động của công ty.",
+        "## Tác động thực tế",
+        "Thông tin xử phạt tạo áp lực tâm lý ngắn hạn lên uy tín của tổ chức trung gian này, đồng thời là lời nhắc nhở khắt khe về việc tuân thủ khung pháp lý đối với các đơn vị cùng ngành. Điều này có thể khiến cơ quan quản lý siết chặt hơn công tác thanh tra toàn diện các nghiệp vụ môi giới và tư vấn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi công bố chi tiết về hành vi vi phạm cụ thể cũng như các biện pháp khắc phục hậu quả mà Chứng khoán ACB phải thực hiện. Phản ứng của khách hàng và các đối tác liên quan sau quyết định xử phạt cũng là yếu tố quan trọng cần quan sát."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_646d1abe76",
+      "title": "ACBS bị phạt và buộc thu hồi chứng quyền, hoàn tiền cho nhà đầu tư",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/sai-pham-trong-chao-ban-chung-quyen-acbs-phai-thu-hoi-chung-quotan-hoan-tien-cho-nha-dau-tu-188261209113443826.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-09",
+      "summary": "Công ty TNHH Chứng khoán ACB (ACBS) nhận quyết định xử phạt 217,5 triệu đồng và buộc phải thu hồi chứng khoán đã phát hành, hoàn trả tiền kèm lãi phát sinh cho nhà đầu tư có yêu cầu do sai phạm quy định chào bán và công bố thông tin.",
+      "highlights": [
+        "Mức phạt tiền: 217,5 triệu đồng",
+        "Biện pháp khắc phục: thu hồi chứng khoán đã phát hành, hoàn trả tiền mua hoặc tiền đặt cọc cùng lãi phát sinh",
+        "Đơn vị vi phạm: Công ty TNHH Chứng khoán ACB (ACBS)"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nCông ty TNHH Chứng khoán ACB (ACBS) vừa chính thức bị xử phạt với số tiền 217,5 triệu đồng do vi phạm các quy định liên quan đến hồ sơ chào bán chứng quyền và công bố thông tin. Không dừng lại ở hình thức phạt tiền, cơ quan chức năng còn yêu cầu ACBS phải thực hiện biện pháp khắc phục hậu quả là thu hồi toàn bộ lượng chứng khoán đã phát hành, đồng thời hoàn trả lại tiền mua hoặc tiền đặt cọc cùng với khoản lãi phát sinh cho những người sở hữu có yêu cầu.",
+        "## Tác động thực tế\nQuyết định xử phạt và yêu cầu hoàn tiền này tạo ra áp lực pháp lý và rủi ro tuân thủ trực tiếp đối với hoạt động kinh doanh của ACBS, đặc biệt trong mảng sản phẩm phái sinh có cấu trúc phức tạp. Sự việc này cũng làm dấy lên những lo ngại về quy trình kiểm soát nội bộ và minh bạch thông tin trong khâu phát hành sản phẩm, có thể ảnh hưởng tiêu cực đến niềm tin của người tham gia giao dịch đối với các đợt phát hành tương tự trên toàn ngành.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao tiến độ hoàn trả tiền và lãi phát sinh của ACBS cho các bên liên quan theo đúng yêu cầu. Bên cạnh đó, các động thái thanh tra hoặc rà soát diện rộng đối với các đợt chào bán sản phẩm phái sinh tương tự tại các công ty cùng ngành cũng là yếu tố cần lưu tâm."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c70e025087",
+      "title": "Giá vàng miếng SJC hạ 1 triệu đồng/lượng về mốc 136 triệu đồng/lượng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/gia-vang-giam-1-trieu-dong-luong-188261209093332427.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/avatar1796783602656-17967836028991488043113.webp",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-09",
+      "summary": "Thị trường vàng trong nước ghi nhận đợt điều chỉnh giảm 1 triệu đồng/lượng trong phiên giao dịch buổi sáng, đưa giá vàng miếng SJC lùi về mốc 136 triệu đồng/lượng.",
+      "highlights": [
+        "Mức giảm giá: 1 triệu đồng/lượng",
+        "Mốc giá hiện tại: 136 triệu đồng/lượng (vàng miếng SJC)",
+        "Thời điểm ghi nhận: Sáng ngày 9/12"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nVào buổi sáng ngày 9/12, thị trường kim loại quý trong nước ghi nhận nhịp biến động đi xuống rõ rệt với mức giảm 1 triệu đồng/lượng. Sau khi điều chỉnh, giá vàng miếng SJC đã chính thức lùi về giao dịch tại mốc 136 triệu đồng/lượng, phản ánh áp lực điều chỉnh ngắn hạn của mặt hàng này.",
+        "## Tác động thực tế\nĐộng thái sụt giảm mạnh đẩy rủi ro biến động giá tăng cao đối với những người đang nắm giữ tài sản này trong ngắn hạn, làm thay đổi đáng kể kỳ vọng sinh lời. Dòng tiền trú ẩn có thể sẽ có những bước dịch chuyển thận trọng hơn khi giá biến động mạnh theo chiều hướng đi xuống ở ngưỡng giá cao.",
+        "## Điểm cần theo dõi tiếp\nNgười quan tâm cần tiếp tục theo dõi diễn biến cung cầu trong nước cũng như các biến động của giá kim loại quý trên bình diện toàn cầu để đánh giá xu hướng tiếp theo. Các chính sách quản lý giao dịch vàng cũng là yếu tố then chốt định hình biên độ biến động trong thời gian tới."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4f9685a5ee",
+      "title": "Trump gây sức ép hạ lãi suất trước thềm phán quyết chính sách của Fed",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-09",
+      "summary": "Trong bối cảnh Fed chuẩn bị đưa ra phán quyết chính sách với kỳ vọng nâng lãi suất thêm 25 điểm cơ bản lên vùng 4%-4,25% nhằm hạ nhiệt lạm phát vượt mục tiêu, ông Trump đã đưa ra yêu cầu về mức chi phí đi vay thấp nhất trong số các quốc gia.",
+      "highlights": [
+        "Kỳ vọng chính sách của Fed: tăng 25 điểm cơ bản",
+        "Biên độ lãi suất dự kiến: 4%-4,25%",
+        "Mục tiêu của Fed: kiểm soát lạm phát vượt mục tiêu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTrước thềm công bố phán quyết chính sách quan trọng, giới quan sát kỳ vọng cơ quan điều hành tiền tệ Mỹ (Fed) sẽ tiến hành nâng chi phí đi vay thêm 25 điểm cơ bản, đưa biên độ lãi suất lên mức 4%-4,25% nhằm kiềm chế mức tăng giá cả vượt mục tiêu đề ra. Song song với diễn biến này, ông Trump đã lên tiếng yêu cầu đưa mức lãi suất xuống thấp nhất 'so với bất kỳ quốc gia nào', tạo thêm áp lực chính trị lớn lên cơ quan hoạch định.",
+        "## Tác động thực tế\nSức ép chính trị kết hợp với định hướng điều hành thắt chặt nhằm chống lại áp lực tăng giá tạo ra sự giằng co lớn về tâm lý đối với các quỹ và dòng tiền toàn cầu. Kỳ vọng nâng lãi suất lên vùng 4%-4,25% tiếp tục duy trì sức ép định giá lên các tài sản rủi ro và ngoại hối, trong khi những tuyên bố từ giới chính trị gia làm gia tăng thêm mức độ bất định của chính sách vĩ mô.",
+        "## Điểm cần theo dõi tiếp\nSự kiện quyết định chính sách chính thức và bài phát biểu đi kèm của Fed sẽ là tâm điểm điều tiết các thị trường tài chính quốc tế trong thời gian tới. Phản ứng của các tài sản neo theo đồng đô la Mỹ sau phán quyết này sẽ định hình xu hướng dòng vốn toàn cầu."
+      ],
+      "terms": [
+        {
+          "term": "điểm cơ bản",
+          "meaning": "Đơn vị đo lường dùng trong tài chính để mô tả sự thay đổi của tỷ lệ phần trăm, trong đó 1 điểm cơ bản tương đương với 0,01% hoặc 0,0001.",
+          "context": "Mức tăng 25 điểm cơ bản thể hiện quy mô điều chỉnh chi phí đi vay mà Fed dự kiến thực hiện để kiềm chế áp lực giá cả.",
+          "quiz": {
+            "question": "50 điểm cơ bản quy đổi ra phần trăm bằng bao nhiêu?",
+            "options": [
+              "0,05%",
+              "0,5%",
+              "5%",
+              "50%"
+            ],
+            "correctIndex": 1,
+            "explanation": "100 điểm cơ bản bằng 1%, do đó 50 điểm cơ bản tương đương 0,5%."
+          }
+        }
+      ]
+    },
     {
       "id": "art_dec3376d71",
       "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
