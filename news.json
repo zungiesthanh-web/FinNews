@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-10 08:02 ICT",
+  "updatedAt": "2026-12-10 13:37 ICT",
   "articles": [
+    {
+      "id": "art_a0bf8e97e7",
+      "title": "VIB hạ 0,5 điểm phần trăm lãi suất tiền gửi trực tuyến",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/wm1-wm1-dsc-1796876936-3823-1796877059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OgN0B61syFjXRCB5-DI9fQ",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-10",
+      "summary": "VIB trở thành nhà băng thứ ba giảm lãi suất huy động trong hai tuần qua, áp dụng hạ 0,5 điểm phần trăm cho tiền gửi trực tuyến từ kỳ hạn 6 tháng trở lên.",
+      "highlights": [
+        "VIB hạ 0,5 điểm phần trăm lãi suất tiền gửi trực tuyến",
+        "Áp dụng cho kỳ hạn từ 6 tháng trở lên",
+        "Chấm dứt gần nửa năm duy trì lãi suất niêm yết 7% một năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau gần nửa năm duy trì lãi suất niêm yết ở mức 7% một năm, VIB vừa chính thức hạ 0,5 điểm phần trăm đối với hình thức tiền gửi trực tuyến áp dụng cho các kỳ hạn từ 6 tháng trở lên. Đây là tổ chức tín dụng thứ ba trong hệ thống thực hiện động thái hạ chi phí huy động vốn chỉ trong vòng hai tuần qua.",
+        "## Tác động thực tế",
+        "Việc các nhà băng đồng loạt hạ chi phí đầu vào trực tiếp làm giảm NIM của toàn hệ thống nếu tốc độ cho ra không giảm tương ứng. Tuy nhiên, điều này phản ánh áp lực chi phí huy động đang hạ nhiệt và hỗ trợ giảm chi phí vốn cho các hợp đồng tài trợ mới, tạo đà tối ưu hóa chi phí vận hành cho các tổ chức trung gian tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao liệu động thái này có lan rộng sang các ngân hàng thương mại cổ phần khác trong hệ thống hay không. Cùng với đó, mức độ dịch chuyển của dòng tiền gửi sang các kênh tài sản khác như bất động sản hay giấy tờ có giá là biến số cần đánh giá thêm."
+      ],
+      "terms": [
+        {
+          "term": "NIM",
+          "meaning": "Chênh lệch giữa thu nhập từ tài sản sinh lãi và chi phí trả cho các khoản nợ phải trả",
+          "context": "Việc giảm chi phí huy động trực tiếp tác động làm thay đổi biên độ sinh lời này của tổ chức tín dụng.",
+          "quiz": {
+            "question": "Chỉ số nào phản ánh biên độ sinh lời ròng từ hoạt động tài trợ của nhà băng?",
+            "options": [
+              "NIM",
+              "EBITDA",
+              "P/E",
+              "WACC"
+            ],
+            "correctIndex": 0,
+            "explanation": "NIM là chỉ số đo lường chênh lệch giữa lãi thu về từ cho vay và chi phí trả cho tiền gửi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_680cc457d4",
+      "title": "Hoa Sen Group xin ý kiến cổ đông mua lại tối đa 100 triệu cổ phiếu HSG",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/hoa-sen-group-xin-y-kien-co-dong-mua-lai-toi-da-100-trieu-co-phieu-hsg-188261210131508008.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796883274029-17968832753041099836016.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-10",
+      "summary": "Hoa Sen Group lên kế hoạch lấy ý kiến cổ đông để mua lại tối đa 100 triệu cổ phiếu mã HSG nhằm bảo vệ quyền lợi nhà đầu tư và giữ vững giá trị doanh nghiệp.",
+      "highlights": [
+        "Số lượng mua lại tối đa: 100 triệu cổ phiếu HSG",
+        "Mục đích: Chủ động bảo vệ quyền lợi cổ đông và nhà đầu tư",
+        "Giữ gìn uy tín và giá trị nội tại của mã HSG"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ban lãnh đạo Hoa Sen Group vừa chính thức thông báo trình cổ đông xin ý kiến về phương án mua lại tối đa 100 triệu đơn vị giao dịch mã HSG. Doanh nghiệp nhấn mạnh đây là biện pháp chiến lược nhằm chủ động bảo vệ quyền lợi thiết thực của cổ đông và nhà đầu tư.",
+        "## Tác động thực tế",
+        "Động thái gom lại lượng lớn giấy tờ sở hữu ngoài thị trường giúp giảm lượng lưu hành, qua đó cải thiện các chỉ số định giá cơ bản như P/E hoặc P/B trên mỗi đơn vị sở hữu. Quyết định này đồng thời truyền đi tín hiệu tích cực về việc nội bộ tự tin vào giá trị nội tại của doanh nghiệp.",
+        "## Điểm cần theo dõi tiếp",
+        "Cổ đông cần tiếp tục theo dõi tỷ lệ biểu quyết đồng thuận tại đại hội và phương án nguồn tiền chi trả cho thương vụ này. Thời gian triển khai cụ thể cùng mức giá chào mua dự kiến sẽ là yếu tố quyết định phản ứng thực tế của thị trường."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số đo lường giữa giá thị trường và mức sinh lời ròng trên mỗi đơn vị sở hữu",
+          "context": "Việc giảm số lượng lưu hành thông qua giao dịch mua lại có thể làm thay đổi cấu trúc định giá cơ bản này.",
+          "quiz": {
+            "question": "Hệ số so sánh giữa giá thị trường và mức sinh lời ròng mỗi đơn vị sở hữu gọi là gì?",
+            "options": [
+              "P/E",
+              "NIM",
+              "OMO",
+              "CASA"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E là hệ số giá trên mức sinh lời ròng, dùng để đánh giá định giá cơ bản."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_7371ea365e",
+      "title": "Giá vàng SJC và vàng nhẫn 9999 biến động theo quyết định của Fed",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/gia-vang-sang-10-12-the-gioi-bat-tang-manh-vang-sjc-vang-nhan-9999-lieu-co-tang-theo-188261210070738289.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796884459973-17968844602471507730360.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-10",
+      "summary": "Giá vàng thế giới ghi nhận mức bật tăng mạnh ngay sau khi Cục Dự trữ Liên gia Mỹ (Fed) công bố quyết định điều chỉnh lãi suất chính sách.",
+      "highlights": [
+        "Giá vàng thế giới bật tăng mạnh",
+        "Nguyên nhân: Fed quyết định điều chỉnh lãi suất chính sách",
+        "Tác động lan truyền tới giá vàng SJC và vàng nhẫn 9999"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường kim loại quý quốc tế vừa ghi nhận đợt biến động mạnh khi giá vàng thế giới bật tăng đáng kể. Diễn biến này lập tức xuất hiện sau khi Cục Dự trữ Liên bang Mỹ (Fed) đưa ra quyết định điều chỉnh chính sách lãi suất.",
+        "## Tác động thực tế",
+        "Sự leo thang của thị trường quốc tế trực tiếp tạo áp lực kéo theo giá vàng SJC và vàng nhẫn 9999 trong nước biến động cùng chiều. Điều này làm thay đổi dòng tiền phân bổ của nhà đầu tư giữa các kênh tài sản trú ẩn an toàn và các kênh sinh lời rủi ro cao hơn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các phát biểu tiếp theo từ chủ tịch Fed về lộ trình chính sách tiền tệ trong thời gian tới. Đồng thời, biên độ chênh lệch giữa giá vàng trong nước và thế giới cũng là yếu tố cần quan tâm để tránh rủi ro biến động ngắn hạn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_cf89107626",
+      "title": "NHNN công bố số liệu tiền gửi tháng 9/2026 với phân loại mới",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/chinh-thuc-cong-bo-tien-gui-dan-cu-chinh-quyen-dia-phuong-to-chuc-tai-chinh-phi-tai-chinh-tai-he-thong-ngan-hang-188261210105832758.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796875078483-1796875079199738644042.jpg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-10",
+      "summary": "NHNN chính thức phát hành số liệu tiền gửi tháng 9/2026 áp dụng cấu trúc phân loại mới, tách bạch chi tiết các nhóm thành phần thay vì chỉ gom chung tổ chức kinh tế và dân cư.",
+      "highlights": [
+        "Công bố số liệu tiền gửi tháng 9/2026",
+        "Áp dụng cấu trúc phân loại mới",
+        "Tách biệt rõ các nhóm thành phần tiền gửi"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng Nhà nước vừa chính thức công bố số liệu tiền gửi tính đến tháng 9/2026 theo cơ cấu phân loại hoàn toàn mới. Thay vì duy trì cách chia cũ chỉ gồm hai nhóm tổ chức kinh tế và dân cư, hệ thống dữ liệu nay đã tách bạch rõ các dòng tiền từ dân cư, chính quyền địa phương, tổ chức tài chính và các tổ chức phi tài chính.",
+        "## Tác động thực tế",
+        "Việc minh bạch hóa chi tiết các cấu phần tiền gửi giúp các nhà phân tích và cơ quan quản lý nhìn nhận chính xác hơn về nguồn gốc dòng vốn và cơ cấu huy động của hệ thống ngân hàng. Điều này cung cấp cơ sở dữ liệu sát thực để đánh giá năng lực điều hành thanh khoản và cấu trúc chi phí vốn của các tổ chức tín dụng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các bản tin thống kê tiếp theo của Ngân hàng Nhà nước để đánh giá xu hướng dịch chuyển dòng tiền giữa các nhóm thành phần này. Sự biến động tỷ trọng của từng nhóm sẽ phản ánh rõ nét sức khỏe và khẩu vị phân bổ vốn của toàn hệ thống."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_f0926bc46b",
+      "title": "Khối ngoại và tự doanh cùng đảo chiều mua ròng khi VN-Index tăng mạnh",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0912-khoi-ngoai-va-tu-doanh-cung-dao-chieu-mua-rong-khi-vn-index-tang-vot-830-1522474.htm",
+      "image": "https://image.vietstock.vn/2026/12/09/dong-tien-ca-map-27-7_171652.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-10",
+      "summary": "Phiên 09/12 chứng kiến VN-Index bứt phá 29 điểm lên mức 1,671.98 điểm, đi kèm động thái đảo chiều mua ròng đồng thuận từ cả khối ngoại và tự doanh sau chuỗi bán ròng mạnh trước đó.",
+      "highlights": [
+        "VN-Index tăng vọt 29 điểm lên 1,671.98 điểm",
+        "Khối ngoại và tự doanh đồng loạt mua ròng",
+        "Đảo chiều từ mức bán ròng trên 2 ngàn tỷ đồng phiên trước"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 09/12, các dòng tiền lớn từ khối ngoại và tự doanh đã đồng loạt đảo chiều mua ròng khi VN-Index tăng vọt 29 điểm, chính thức chạm mốc 1,671.98 điểm. Diễn biến này đánh dấu sự quay đầu ngoạn mục của cả hai khối sau khi họ từng ghi nhận mức bán ròng lên tới trên 2 ngàn tỷ đồng ở phiên liền trước.",
+        "## Tác động thực tế",
+        "Sự đồng thuận quay lại mua ròng từ các lực lượng tạo lập và dòng tiền lớn giúp củng cố mạnh mẽ tâm lý giao dịch toàn thị trường, giải tỏa áp lực đè nặng từ các phiên xả hàng trước đó. Nhịp bứt phá này cải thiện rõ rệt thanh khoản và tạo đà tăng giá lan tỏa sang nhiều nhóm ngành trọng điểm.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới phân tích cần quan sát liệu đà mua ròng của khối ngoại và tự doanh có duy trì qua nhiều phiên liên tiếp hay chỉ là hiện tượng mua gom kỹ thuật ngắn hạn. Thanh khoản toàn sàn trong các phiên tới sẽ là thước đo chính xác để xác thực độ bền của xu hướng hồi phục."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_58c38afdf8",
+      "title": "Fed thực hiện đợt tăng lãi suất trong bối cảnh quyết định mới",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-10",
+      "summary": "Cục Dự trữ Liên bang Mỹ đã thông qua quyết định nâng lãi suất thêm một phần tư điểm phần trăm trong cuộc họp ngày thứ Tư.",
+      "highlights": [
+        "Fed tăng lãi suất một phần tư điểm phần trăm",
+        "Diễn ra vào ngày thứ Tư",
+        "Đi kèm họp báo của Warsh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Cục Dự trữ Liên bang Mỹ (Fed) trong ngày thứ Tư đã chính thức đưa ra quyết định thực hiện đợt tăng lãi suất với mức điều chỉnh một phần tư điểm phần trăm. Động thái này được công bố song song với buổi họp báo của Warsh nhằm giải thích chi tiết các điểm nhấn cốt lõi từ cơ quan điều hành.",
+        "## Tác động thực tế",
+        "Việc cơ quan tiền lực lớn nhất thế giới tiếp tục nâng chi phí đi vay tạo sức ép trực tiếp lên các thị trường tài chính toàn cầu và cấu trúc định giá tài sản rủi ro. Biên độ điều chỉnh này buộc các dòng vốn quốc tế phải tái cấu trúc danh mục để thích ứng với môi trường tiền tệ thắt chặt.",
+        "## Điểm cần theo dõi tiếp",
+        "Các nhà đầu tư cần theo dõi sát sao phản ứng của lợi suất trái phiếu chính phủ và chỉ số sức mạnh đồng đô la Mỹ trong các phiên tới. Phát biểu tiếp theo từ các quan chức thành viên sẽ định hình rõ hơn lộ trình chính sách tiền tệ trong giai đoạn tới."
+      ],
+      "terms": []
+    },
     {
       "id": "art_47bb3c8a54",
       "title": "Fed tăng lãi suất",
