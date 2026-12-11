@@ -1,6 +1,155 @@
 {
-  "updatedAt": "2026-12-11 13:26 ICT",
+  "updatedAt": "2026-12-11 17:30 ICT",
   "articles": [
+    {
+      "id": "art_aec5dbe18b",
+      "title": "Cổ phiếu KienlongBank rớt giá sau giải thích không can thiệp giao dịch",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/co-phieu-kienlongbank-rot-gia-sau-giai-thich-khong-can-thiep-vao-giao-dich-5155026.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/233a7637-1796966134-1792-1796966140.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0T3Q4EMoGV-_7dEx5s2tNQ",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-11",
+      "summary": "Cổ phiếu KienlongBank mất hơn 4% trong phiên sáng sau khi lãnh đạo khẳng định không can thiệp vào chuỗi 5 phiên tăng trần liên tiếp.",
+      "highlights": [
+        "Mất hơn 4% giá trị trong phiên sáng",
+        "Chuỗi tăng trần 5 phiên liên tục trước đó",
+        "Lãnh đạo khẳng định không can thiệp giao dịch"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nCổ phiếu KienlongBank sáng nay sụt giảm hơn 4% sau khi ban lãnh đạo lên tiếng khẳng định không can thiệp vào giao dịch cổ phiếu trong chuỗi tăng trần kéo dài 5 phiên liên tục trước đó.",
+        "## Tác động thực tế\nThông tin phủ nhận việc can thiệp kết hợp với nhịp điều chỉnh giá mạnh cho thấy áp lực chốt lời lớn xuất hiện ngay khi tâm lý bên mua không còn được neo giữ bởi kỳ vọng ngoại lực hay sự can thiệp từ nội bộ tổ chức.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát diễn biến thanh khoản và biên độ dao động giá trong các phiên tới để xác định liệu đây là nhịp điều chỉnh kỹ thuật hay sự đảo chiều xu hướng sau chuỗi tăng nóng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_761a3c23d7",
+      "title": "Mã bất động sản KCN bị tự doanh bán ròng gần 700 tỷ đồng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/mot-ma-bat-dong-san-kcn-bat-ngo-bi-ban-rong-gan-700-ty-dong-phien-cuoi-tuan-188261211171628703.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/11/avatar1796984132531-17969841329481037664000.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-11",
+      "summary": "Khối tự doanh công ty chứng khoán ghi nhận mức bán ròng 771 tỷ đồng trên HoSE trong phiên cuối tuần, trong đó một mã bất động sản khu công nghiệp bị xả gần 700 tỷ đồng.",
+      "highlights": [
+        "Tự doanh bán ròng 771 tỷ đồng trên HoSE",
+        "Một mã bất động sản KCN bị xả gần 700 tỷ đồng",
+        "Giao dịch diễn ra trong phiên cuối tuần"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTrong phiên giao dịch cuối tuần, khối tự doanh công ty chứng khoán ghi nhận mức bán ròng tổng cộng 771 tỷ đồng trên sàn HoSE, tâm điểm lực bán tập trung mạnh vào một mã thuộc lĩnh vực bất động sản khu công nghiệp với quy mô gần 700 tỷ đồng.",
+        "## Tác động thực tế\nĐộng thái xả hàng quy mô lớn từ bộ phận tự doanh tạo áp lực điều chỉnh trực diện lên định giá ngắn hạn của mã tài sản này, đồng thời phản ánh xu hướng tái cơ cấu danh mục hoặc phòng ngừa rủi ro của các tổ chức trung gian tài chính.",
+        "## Điểm cần theo dõi tiếp\nCần quan sát xem liệu khối tự doanh có tiếp tục duy trì đà xả ròng này ở các phiên tiếp theo hay không và phản ứng của lực cầu nội địa có đủ khả năng hấp thụ lượng cung đột biến này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_8fb67c33ff",
+      "title": "Khối ngoại xả hơn 500 tỷ đồng một mã ngân hàng phiên cuối tuần",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/khoi-ngoai-manh-tay-xa-hon-500-ty-dong-mot-co-phieu-ngan-hang-trong-phien-cuoi-tuan-188261211155936216.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/11/avatar1796979559024-1796979559531225144800.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-11",
+      "summary": "Khối ngoại bán ròng 744 tỷ đồng trên cả 3 sàn trong phiên, trong đó tập trung mạnh tay xả hơn 500 tỷ đồng vào một mã ngân hàng.",
+      "highlights": [
+        "Khối ngoại bán ròng 744 tỷ đồng trên cả 3 sàn",
+        "Hơn 500 tỷ đồng bị rút khỏi một cổ phiếu ngân hàng",
+        "Giao dịch diễn ra trong phiên cuối tuần"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nGiao dịch của khối ngoại là điểm trừ rõ rệt khi họ đẩy mạnh bán ròng tổng cộng 744 tỷ đồng trên cả 3 sàn trong phiên cuối tuần, trọng tâm là việc xả hơn 500 tỷ đồng vào duy nhất một mã ngân hàng.",
+        "## Tác động thực tế\nÁp lực rút vốn ngoại quy mô lớn tại nhóm nhà băng trụ cột gây sức ép đè nặng lên điểm số chung toàn sàn, đồng thời phản ánh xu hướng dịch chuyển danh mục của dòng vốn ngoại khi đối mặt với các biến số vĩ mô hoặc chiến lược phân bổ tài sản toàn cầu.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi liệu đà rút ròng của khối ngoại có lan sang các nhóm ngành trọng điểm khác hay đây chỉ là giao dịch cơ cấu mang tính đơn lẻ của một quỹ lớn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_433e88e389",
+      "title": "SHB nâng vốn điều lệ lên hơn 53.000 tỷ đồng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/shb-chinh-thuc-nang-von-dieu-le-len-53228-ty-dong-va-tiep-tuc-thuc-hien-tang-von-len-hon-58000-ty-dong-188261211131449797.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/11/photo1796959995720-1796959998239697012603-17969697292872016223005.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-11",
+      "summary": "Ngân hàng Nhà nước chấp thuận nâng vốn điều lệ SHB lên 53.228 tỷ đồng và tiếp tục kế hoạch đẩy mốc này vượt 58.000 tỷ đồng.",
+      "highlights": [
+        "Vốn điều lệ mới đạt 53.228 tỷ đồng",
+        "Kế hoạch tiếp theo tăng lên hơn 58.000 tỷ đồng",
+        "Hoàn tất ba đợt chào bán và phát hành cổ phiếu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nNgân hàng Nhà nước đã có văn bản chấp thuận sửa đổi mức vốn điều lệ mới tại Giấy phép thành lập và hoạt động của Ngân hàng TMCP Sài Gòn – Hà Nội (SHB) lên 53.228 tỷ đồng. Động thái này diễn ra sau khi nhà băng hoàn tất thành công ba đợt chào bán và phát hành cổ phiếu, đồng thời chuẩn bị tiếp tục triển khai kế hoạch nới rộng quy mô vốn lên hơn 58.000 tỷ đồng.",
+        "## Tác động thực tế\nViệc mở rộng quy mô vốn tự có giúp nhà băng cải thiện mạnh mẽ các hệ số an toàn vốn, nâng cao bộ đệm phòng thủ trước rủi ro tín dụng và tạo dư địa để mở rộng hạn mức tăng trưởng tài sản sinh lời trong giai đoạn tới. Nguồn lực tài chính dày dặn hơn cũng củng cố năng lực cạnh tranh và hỗ trợ các chỉ tiêu sinh lời cốt lõi của tổ chức.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần tiếp tục theo dõi tiến độ hoàn tất các thủ tục pháp lý cho đợt phát hành tiếp theo để đưa quy mô vốn chạm mốc trên 58.000 tỷ đồng. Bên cạnh đó, hiệu quả sử dụng nguồn vốn mới nhằm tối ưu hóa các tỷ suất sinh lời cũng là yếu tố quan trọng cần đánh giá."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_a44f69abc8",
+      "title": "Đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/dau-gia-thanh-cong-3790-can-ho-tai-dinh-cu-thu-thiem-18826121114441817.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/11/avatar1796975044203-17969750446821967986812.webp",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-11",
+      "summary": "Phiên đấu giá lần thứ 5 cho 3.790 căn hộ tái định cư Thủ Thiêm đã thành công với sự tham gia của 2 doanh nghiệp, thu về hơn 18.313 tỷ đồng.",
+      "highlights": [
+        "Quy mô đấu giá: 3.790 căn hộ Thủ Thiêm",
+        "Số lượng tham gia: 2 doanh nghiệp",
+        "Giá trị trúng đấu giá: hơn 18.313 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTại phiên đấu giá lần thứ 5, quỹ 3.790 căn hộ tái định cư thuộc Khu đô thị mới Thủ Thiêm ghi nhận sự tham gia của 2 doanh nghiệp. Cuộc đấu giá đã kết thúc thành công với tổng giá trị đạt hơn 18.313 tỷ đồng, cao hơn 60 tỷ đồng so với mức giá khởi điểm ban đầu sau nhiều lần ế ẩm trước đó.",
+        "## Tác động thực tế\nSự kiện này giải quyết thành công bài toán tồn đọng tài sản công kéo dài, đồng thời khơi thông nguồn lực tài chính lớn cho ngân sách thành phố. Việc các nhà đầu tư chi hàng chục nghìn tỷ đồng gom quỹ căn hộ lớn phát tín hiệu tích cực về sự ấm lên của phân khúc bất động sản đô thị trung tâm.",
+        "## Điểm cần theo dõi tiếp\nCần theo dõi năng lực tài chính thực tế và tiến độ triển khai, khai thác số lượng căn hộ trúng thầu của hai doanh nghiệp tham gia. Ngoài ra, cách thức giải quyết các thủ tục pháp lý tiếp theo sẽ phản ánh mức độ thông thoáng của môi trường đầu tư khu vực này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_38b5f012ec",
+      "title": "Hơn 104 triệu cổ phiếu LPB được giao dịch thỏa thuận",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/hon-104-trieu-cp-lpb-duoc-sang-tay-tri-gia-gan-3254-ty-830-1523029.htm",
+      "image": "https://image.vietstock.vn/2026/12/11/lpb-2_1540217.png",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-11",
+      "summary": "Giao dịch thỏa thuận đột biến gần 3.254 tỷ đồng tương ứng hơn 104 triệu cổ phiếu LPB diễn ra trong phiên 11/12 với mức giá 31.200 đồng/cp.",
+      "highlights": [
+        "Khối lượng giao dịch: hơn 104 triệu cổ phiếu LPB",
+        "Giá trị giao dịch: gần 3,254 tỷ đồng",
+        "Mức giá thỏa thuận: 31.200 đồng/cp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nPhiên giao dịch ngày 11/12 ghi nhận khối lượng thỏa thuận đột biến với hơn 104 triệu đơn vị của Ngân hàng TMCP Lộc Phát (LPBank, HOSE: LPB) được sang tay. Tổng giá trị của thương vụ đạt gần 3,254 tỷ đồng, tương ứng với mức giá bình quân 31.200 đồng/cp.",
+        "## Tác động thực tế\nGiao dịch thỏa thuận quy mô lớn phản ánh sự dịch chuyển dòng tiền đáng kể giữa các nhóm cổ đông lớn hoặc tổ chức, giúp hạn chế tối đa việc gây nhiễu loạn biến động giá trên sàn niêm yết. Mức giá khớp lệnh lớn này cũng phần nào thiết lập một vùng định giá tham chiếu quan trọng cho các nhà đầu tư quan tâm đến mã tài sản này.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi các thông báo tiếp theo về danh tính cổ đông lớn hoặc các bên liên quan trực tiếp đến đợt sang tay khối lượng lớn này. Phản ứng của giá trên thị trường giao dịch chung cũng là dữ liệu cần quan sát để đánh giá tâm lý cung cầu."
+      ],
+      "terms": [
+        {
+          "term": "Giao dịch thỏa thuận",
+          "meaning": "Phương thức khớp lệnh trực tiếp giữa các bên mua và bán thông qua thỏa thuận trước về khối lượng và giá",
+          "context": "Gần 3.254 tỷ đồng giá trị LPB được chuyển nhượng qua phương thức này giúp giảm thiểu tác động gây sốc lên bảng điện tử.",
+          "quiz": {
+            "question": "Đặc điểm cơ bản của phương thức giao dịch thỏa thuận trên thị trường chứng khoán là gì?",
+            "options": [
+              "Bên mua và bên bán tự thỏa thuận các điều kiện về giá và khối lượng",
+              "Khớp lệnh tự động hoàn toàn dựa vào nguyên tắc ưu tiên thời gian",
+              "Chỉ áp dụng riêng cho các nhà đầu tư cá nhân nhỏ lẻ",
+              "Không cần thông qua hệ thống giao dịch của sở giao dịch"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phương thức thỏa thuận cho phép các bên tự định đoạt giá và khối lượng ngoài cơ chế khớp lệnh tự động liên tục."
+          }
+        }
+      ]
+    },
     {
       "id": "art_88190a4b87",
       "title": "Giá vàng SJC giảm mạnh 1,2 triệu đồng/lượng",
