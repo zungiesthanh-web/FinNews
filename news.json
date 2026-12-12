@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-12-12 07:56 ICT",
+  "updatedAt": "2026-12-12 13:16 ICT",
   "articles": [
+    {
+      "id": "art_4bf5a90800",
+      "title": "Cổ phiếu HNX chuyển sàn HoSE áp dụng biên độ 7%",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/co-phieu-hnx-chuyen-sang-hose-se-co-bien-do-7-5155186.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/233a7300-1796991731-7967-1796991820.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1HSt2KwDfQi4SSRVD95uOg",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-12",
+      "summary": "Gần 300 mã niêm yết chuyển từ HNX sang HoSE vào cuối tháng 12 sẽ áp dụng biên độ dao động giá 7% thay vì mức cũ 10%.",
+      "highlights": [
+        "Gần 300 cổ phiếu chuyển từ HNX sang HoSE",
+        "Thời điểm thực hiện vào cuối tháng 12",
+        "Biên độ mới điều chỉnh về mức 7%"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Gần 300 cổ phiếu chuẩn bị chuyển giao dịch từ HNX sang sàn HoSE vào cuối tháng 12. Theo quy định mới, các mã này sẽ chịu biên độ dao động giá 7%, giảm so với mức 10% đang áp dụng tại sàn cũ.",
+        "## Tác động thực tế",
+        "Việc thu hẹp biên độ xuống 7% giúp giảm bớt mức độ biến động giá hàng ngày của nhóm mã này, qua đó hạn chế rủi ro biên độ lớn cho danh mục của người tham gia giao dịch nhưng cũng làm giảm tốc độ bứt phá hoặc sụt giảm trong ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát sát sao thời điểm chính thức chuyển sàn và diễn biến thanh khoản thực tế của nhóm gần 300 mã này sau khi điều chỉnh biên độ. Đồng thời, theo dõi phản ứng của dòng tiền lớn xem có sự dịch chuyển đáng kể nào hay không."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_ba6c104198",
+      "title": "VNM ETF cơ cấu danh mục quý 4: Bán sạch 3 mã và dự kiến mua mạnh VHM",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/tuan-toi-quy-etf-gan-11000-ty-se-ban-sa-ch-3-co-phieu-viet-nam-du-kien-mua-manh-vhm-188261212093616747.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-12",
+      "summary": "Quỹ ETF quy mô gần 11.000 tỷ đồng chuẩn bị hoàn tất đợt cơ cấu danh mục quý 4 với động thái thoái vốn toàn bộ 3 mã và gia tăng tỷ trọng VHM.",
+      "highlights": [
+        "Quy mô quỹ ETF gần 11.000 tỷ đồng",
+        "Thực hiện cơ cấu danh mục quý 4 trong tuần tới",
+        "Bán sạch 3 mã Việt Nam và dự kiến mua mạnh VHM"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong kỳ cơ cấu danh mục quý 4, quỹ ETF có quy mô gần 11.000 tỷ đồng chuẩn bị thực hiện các giao dịch tái cân đối mạnh mẽ. Cụ thể, quỹ này sẽ bán sạch toàn bộ 3 mã trong danh mục và dự kiến giải ngân mua mạnh VHM vào tuần tới.",
+        "## Tác động thực tế",
+        "Hoạt động cơ cấu của các quỹ quy mô lớn thường tạo ra các bước biến động ngắn hạn về khối lượng khớp lệnh và giá của các mã chịu ảnh hưởng trực tiếp. Mã VHM có thể đón nhận lượng cầu đột biến trong ngắn hạn nhờ kế hoạch mua mạnh từ quỹ.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà giao dịch cần theo dõi sát các phiên giao dịch tuần tới để nắm bắt lực mua/bán thực tế vào thời điểm quỹ hoàn tất việc tái cơ cấu danh mục. Đánh giá sự biến động về giá của VHM và 3 mã bị thoái vốn để tìm điểm vào hợp lý."
+      ],
+      "terms": [
+        {
+          "term": "Cơ cấu danh mục",
+          "meaning": "Hoạt động định kỳ của các quỹ đầu tư nhằm điều chỉnh tỷ trọng các tài sản để bám sát chỉ số tham chiếu hoặc chiến lược đề ra.",
+          "context": "Quỹ ETF gần 11.000 tỷ đồng thực hiện hoạt động này trong quý 4 bằng cách thoái sạch 3 mã và mua mạnh VHM.",
+          "quiz": {
+            "question": "Mục đích chính của hoạt động cơ cấu danh mục định kỳ đối với quỹ ETF là gì?",
+            "options": [
+              "Đảm bảo bám sát chỉ số tham chiếu và tỷ trọng quy định",
+              "Tránh hoàn toàn các khoản thua lỗ ngắn hạn",
+              "Pha loãng tỷ lệ sở hữu của cổ đông lớn",
+              "Tăng vốn điều lệ ngay lập tức"
+            ],
+            "correctIndex": 0,
+            "explanation": "Quỹ ETF thực hiện cơ cấu để bám sát biến động và tỷ trọng của bộ chỉ số cơ sở mà quỹ đang mô phỏng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_10245aac02",
+      "title": "Doanh nghiệp 1 tháng tuổi trúng đấu giá 3.790 căn hộ tái định cư Thủ Thiêm hơn 18.313 tỷ đồng",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/lo-dien-doanh-nghiep-1-thang-tuoi-trung-dau-gia-3790-can-tai-dinh-cu-o-thu-thiem-voi-gia-hon-18313-ty-dong-188261212085102806.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797040237536-1797040238053247212864.jpg",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-12",
+      "summary": "Công ty Cổ phần Đầu tư và Phát triển Bất động sản Solistia vừa trúng đấu giá 3.790 căn hộ tái định cư tại Thủ Thiêm với tổng giá trị hơn 18.313 tỷ đồng.",
+      "highlights": [
+        "Đơn vị trúng đấu giá là Công ty CP Đầu tư và Phát triển Bất động sản Solistia",
+        "Doanh nghiệp mới thành lập hơn một tháng với vốn điều lệ đăng ký 8.600 tỷ đồng",
+        "Trúng đấu giá 3.790 căn hộ tái định cư tại Thủ Thiêm (TP.HCM) với giá hơn 18.313 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Công ty CP Đầu tư và Phát triển Bất động sản Solistia, một pháp nhân mới thành lập hơn một tháng có vốn điều lệ đăng ký 8.600 tỷ đồng, vừa chính thức trúng đấu giá 3.790 căn hộ tái định cư tại khu đô thị Thủ Thiêm, TP.HCM. Tổng giá trị trúng đấu giá lên tới hơn 18.313 tỷ đồng.",
+        "## Tác động thực tế",
+        "Thương vụ quy mô lớn này phản ánh nguồn lực tài chính đáng kể của pháp nhân mới thành lập, đồng thời thu hút sự chú ý của toàn ngành về khả năng triển khai khối lượng tài sản hàng nghìn căn hộ tại khu vực trọng điểm Thủ Thiêm.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần tiếp tục theo dõi tiến độ hoàn thành nghĩa vụ tài chính của đơn vị trúng đấu giá theo đúng cam kết hợp đồng. Bên cạnh đó, quan sát các kế hoạch tiếp theo của doanh nghiệp này đối với số lượng 3.790 căn hộ tái định cư vừa sở hữu."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_19e15a9b22",
+      "title": "Khối ngoại và tự doanh bán ròng mạnh trên HOSE ngày 11/12",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1112-khoi-ngoai-tu-doanh-ban-manh-2-ma-co-phieu-830-1523147.htm",
+      "image": "https://image.vietstock.vn/2026/12/11/theo-dau-dong-tien-ca-map_174139.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-12",
+      "summary": "Áp lực rút vốn diễn ra đồng loạt khi khối ngoại và tự doanh công ty chứng khoán bán ròng mạnh trên sàn HOSE trong phiên 11/12.",
+      "highlights": [
+        "Khối ngoại bán ròng 779 tỷ đồng",
+        "Tự doanh công ty chứng khoán bán ròng 771 tỷ đồng",
+        "Giao dịch tập trung trên sàn HOSE"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Phiên giao dịch ngày 11/12 chứng kiến áp lực xả hàng quy mô lớn từ hai nhóm nhà đầu tư tổ chức lớn. Cụ thể, khối ngoại tiếp tục xu hướng rút vốn với giá trị bán ròng 779 tỷ đồng, trong khi khối tự doanh công ty chứng khoán cũng quay đầu bán ròng 771 tỷ đồng trên sàn HOSE.",
+        "## Tác động thực tế",
+        "Động thái đồng loạt rút ròng gần 1.500 tỷ đồng từ cả khối ngoại và tự doanh tạo tâm lý thận trọng ngắn hạn lên dòng tiền nội, làm gia tăng rủi ro điều chỉnh giá trị tài sản ròng của các quỹ và danh mục tự doanh.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát xu hướng giao dịch của hai khối này trong các phiên tới xem áp lực rút ròng có tiếp tục duy trì hay không. Đồng thời, cần quan sát phản ứng của vùng hỗ trợ kỹ thuật trên sàn HOSE để đánh giá lại sức khỏe của lực cầu nội."
+      ],
+      "terms": [
+        {
+          "term": "tự doanh",
+          "meaning": "Hoạt động giao dịch mua bán tài sản tài chính bằng chính nguồn vốn của công ty chứng khoán.",
+          "context": "Nhóm tự doanh công ty chứng khoán đã quay đầu bán ròng mạnh 771 tỷ đồng trên sàn HOSE trong phiên 11/12.",
+          "quiz": {
+            "question": "Hoạt động tự doanh của công ty chứng khoán sử dụng nguồn vốn nào là chính?",
+            "options": [
+              "Vốn tự có của công ty",
+              "Tiền gửi tiết kiệm của người dân",
+              "Vốn ngân sách nhà nước",
+              "Vốn vay từ quỹ bảo hiểm xã hội"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tự doanh là nghiệp vụ công ty chứng khoán dùng nguồn vốn chủ sở hữu để tự giao dịch kiếm lợi nhuận."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_e5173d2ab8",
+      "title": "Doanh số bán lẻ Mỹ tăng chậm nhất 18 tháng trong tháng 11",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-12",
+      "summary": "Theo CNBC/NRF Retail Monitor, doanh số bán lẻ Mỹ tháng 11 ghi nhận mức tăng trưởng thấp nhất trong 18 tháng dù mùa mua sắm cuối năm đã khởi động.",
+      "highlights": [
+        "Doanh số bán lẻ tháng 11 tăng 0.2%",
+        "Mức tăng so với cùng kỳ năm trước đạt 3.4%",
+        "Ghi nhận mức tăng trưởng thấp nhất trong 18 tháng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Dữ liệu từ CNBC/NRF Retail Monitor cho thấy doanh số bán lẻ tại Mỹ trong tháng 11 chỉ tăng nhẹ 0.2% so với tháng trước và tăng 3.4% so với cùng kỳ năm trước khi hoạt động mua sắm mùa lễ hội bắt đầu diễn ra.",
+        "## Tác động thực tế",
+        "Việc doanh số bán lẻ chạm mức tăng trưởng thấp nhất trong 18 tháng phản ánh sức mua của người tiêu dùng đang chững lại, có thể ảnh hưởng đến biên lợi nhuận của các nhà bán lẻ và triển vọng chung của toàn nền kinh tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần tiếp tục theo dõi số liệu chi tiêu trong phần còn lại của mùa lễ hội để xác định xem sự chậm lại này chỉ mang tính tạm thời hay là xu hướng tiêu dùng thận trọng kéo dài. Các dữ liệu này đóng vai trò quan trọng trong việc đánh giá sức khỏe tiêu dùng của hộ gia đình."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_da4a9ac74c",
+      "title": "Cập nhật các điểm thay đổi trong tuyên bố mới của Fed",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-12",
+      "summary": "Bản tuyên bố mới nhất của Ủy ban Thị trường Mở Liên bang (FOMC) có sự điều chỉnh so với kỳ họp tháng 10 trước đó.",
+      "highlights": [
+        "So sánh tuyên bố của FOMC vào ngày thứ Tư với kỳ họp tháng 10",
+        "Ghi nhận các điểm thay đổi trong văn bản chính sách"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Văn bản tuyên bố của Ủy ban Thị trường Mở Liên bang (FOMC) công bố vào ngày thứ Tư đã xuất hiện một số điểm điều chỉnh ngôn từ khi đặt lên bàn cân so sánh với tuyên bố được phát hành sau cuộc họp hoạch định chính sách vào tháng 10.",
+        "## Tác động thực tế",
+        "Mọi sự thay đổi về câu chữ trong tuyên bố của cơ quan quản lý tiền tệ đều tác động trực tiếp đến kỳ vọng của giới phân tích về lộ trình chính sách, qua đó ảnh hưởng gián tiếp đến biến động của lợi suất tài sản và dòng vốn toàn cầu.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới chuyên môn sẽ tiếp tục phân tích kỹ lưỡng các văn bản biên bản cuộc họp tiếp theo để tìm kiếm manh mối rõ ràng hơn về hướng đi tiếp theo của chính sách tiền tệ. Phản ứng của các loại tài sản tài chính cũng cần được giám sát chặt chẽ."
+      ],
+      "terms": []
+    },
     {
       "id": "art_1b6ffa39e8",
       "title": "Khối ngoại bán ròng hơn 2.200 tỷ đồng, FPT ngược dòng được gom mạnh",
