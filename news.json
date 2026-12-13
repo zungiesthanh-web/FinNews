@@ -1,6 +1,273 @@
 {
-  "updatedAt": "2026-12-12 17:05 ICT",
+  "updatedAt": "2026-12-13 08:08 ICT",
   "articles": [
+    {
+      "id": "art_151a945978",
+      "title": "SGI Capital: Áp lực trả nợ vay mua nhà khiến nhà đầu tư bán bớt cổ phiếu",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/sgi-capital-nha-dau-tu-ban-co-phieu-de-tra-no-vay-mua-nha-5155387.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/td5-1797053624-8990-1797053698.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O_N7h8YwNl0uo62WouKc5Q",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-13",
+      "summary": "Nhiều nhà đầu tư buộc phải bán cổ phiếu để thanh toán các khoản nợ vay mua nhà khi thanh khoản thị trường địa ốc suy giảm.",
+      "highlights": [
+        "Báo cáo SGI Capital ghi nhận xu hướng bán cổ phiếu để xoay xở dòng tiền trả nợ vay mua nhà",
+        "Giao dịch bất động sản chững lại làm giảm khả năng thanh lý tài sản địa ốc để trả nợ",
+        "Áp lực nghĩa vụ nợ chuyển dịch trực tiếp sang nguồn vốn trên thị trường cổ phiếu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo quan sát từ SGI Capital, áp lực trả nợ vay mua nhà gia tăng cùng sự sụt giảm thanh khoản giao dịch bất động sản đang buộc nhiều cá nhân phải bán cổ phiếu nhằm chủ động thanh toán các nghĩa vụ tài chính định kỳ.",
+        "## Tác động thực tế",
+        "Hiện tượng này tạo áp lực cung ngắn hạn lên thị trường chứng khoán khi tài sản có tính thanh khoản cao bị rút vốn để bù đắp cho các khoản nợ từ tài sản kém thanh khoản, làm suy giảm dòng tiền cá nhân trong nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát diễn biến thanh khoản giao dịch thứ cấp của bất động sản dân cư và mặt bằng lãi suất cho vay thế chấp trong các tháng tới để đánh giá thời điểm áp lực rút vốn này hạ nhiệt."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_78cc156f3e",
+      "title": "Việt Nam áp sát ngưỡng Investment Grade của Big 3 xếp hạng tín nhiệm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/viet-nam-chi-con-cach-dung-mot-bac-de-cham-cot-moc-quan-trong-tren-thi-truong-tai-chinh-quoc-te-188261212230504895.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797091476370-17970914767681647605032.jpg",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-13",
+      "summary": "Việt Nam hiện chỉ còn cách ngưỡng xếp hạng đầu tư đúng một bậc tại cả 3 tổ chức định hạng lớn nhất thế giới gồm Moody’s, S&P và Fitch.",
+      "highlights": [
+        "Cả ba tổ chức Moody’s, S&P và Fitch đồng thuận xếp Việt Nam cách ngưỡng an toàn đúng 1 bậc",
+        "Cột mốc quan trọng giúp giảm chi phí vay nợ quốc tế của Chính phủ và doanh nghiệp",
+        "Tạo cơ hội đón dòng vốn lớn từ các định chế tài chính toàn cầu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tại cả ba tổ chức xếp hạng tín nhiệm lớn nhất thế giới (Big 3) gồm Moody’s, S&P và Fitch, mức xếp hạng tín nhiệm quốc gia của Việt Nam hiện chỉ còn cách ngưỡng Investment Grade đúng một bậc duy nhất.",
+        "## Tác động thực tế",
+        "Nếu nâng hạng thành công, chi phí phát hành trái phiếu quốc tế của quốc gia và khối doanh nghiệp sẽ giảm đáng kể, đồng thời mở đường cho các quỹ hưu trí và định chế tài chính toàn cầu phân bổ vốn quy mô lớn vào Việt Nam.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các kỳ đánh giá xếp hạng tín nhiệm định kỳ tiếp theo của Big 3, đi cùng chỉ số an toàn tài khóa và tiến độ xử lý nợ xấu ngành ngân hàng."
+      ],
+      "terms": [
+        {
+          "term": "Investment Grade",
+          "meaning": "Mức định hạng tín nhiệm biểu thị rủi ro vỡ nợ thấp, cho phép tổ chức phát hành tiếp cận nguồn vốn lớn với chi phí vay ưu đãi.",
+          "context": "Việt Nam chỉ còn cách mức Investment Grade một bậc, giúp mở rộng cửa đón dòng vốn từ các quỹ quốc tế.",
+          "quiz": {
+            "question": "Lợi ích cốt lõi khi một quốc gia đạt được mức xếp hạng Investment Grade là gì?",
+            "options": [
+              "Giảm chi phí huy động vốn quốc tế và mở rộng khả năng tiếp cận các quỹ lớn",
+              "Được xóa toàn bộ nợ công hiện có từ các tổ chức đa phương",
+              "Được tự động nâng hạng lên thị trường phát triển ngay lập tức",
+              "Được miễn hoàn toàn thuế quan xuất khẩu sang các nước phát triển"
+            ],
+            "correctIndex": 0,
+            "explanation": "Investment Grade chứng nhận mức độ an toàn tín dụng cao, giúp giảm lợi suất phát hành nợ và đáp ứng tiêu chuẩn giải ngân của các quỹ hưu trí, quỹ ngoại quy mô lớn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_5e973f3340",
+      "title": "Quỹ VNM ETF gần 11.000 tỷ đồng chuẩn bị bán sạch 3 mã, dự kiến mua mạnh VHM",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/tuan-toi-quy-etf-gan-11000-ty-se-ban-sach-3-co-phieu-viet-nam-du-kien-mua-manh-vhm-188261212093616747.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797042942528-1797042943338821807989.png",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-13",
+      "summary": "VNM ETF quy mô gần 11.000 tỷ đồng bước vào đợt cơ cấu danh mục quý 4, dự kiến loại bỏ 3 cổ phiếu Việt Nam và mua bổ sung mạnh mã VHM.",
+      "highlights": [
+        "Quy mô danh mục của quỹ VNM ETF đạt xấp xỉ 11.000 tỷ đồng",
+        "Dự kiến bán sạch toàn bộ 3 cổ phiếu Việt Nam trong đợt cơ cấu quý 4",
+        "Kế hoạch mua mạnh cổ phiếu VHM vào tuần tới"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Quỹ VNM ETF với tổng tài sản gần 11.000 tỷ đồng sẽ tiến hành đợt Portfolio Rebalancing quý 4 trong tuần tới, với kế hoạch bán sạch toàn bộ vị thế tại 3 cổ phiếu Việt Nam và dự kiến mua mạnh mã VHM.",
+        "## Tác động thực tế",
+        "Động thái này tạo áp lực cung kỹ thuật đột ngột lên 3 mã bị loại bỏ, đồng thời mang lại lực cầu đối ứng thụ động đáng kể hỗ trợ thanh khoản và thị giá của VHM trước phiên giao dịch tái cơ cấu.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát diễn biến phiên khớp lệnh định kỳ đóng cửa (ATC) ngày thứ Sáu tuần tới khi quỹ hoàn tất giao dịch, cùng động thái hấp thụ đối ứng của khối tự doanh và khối ngoại."
+      ],
+      "terms": [
+        {
+          "term": "Portfolio Rebalancing",
+          "meaning": "Hoạt động định kỳ mua bán tài sản nhằm đưa tỷ trọng danh mục trở về đúng mục tiêu chiến lược hoặc chỉ số tham chiếu quy định.",
+          "context": "VNM ETF thực hiện Portfolio Rebalancing định kỳ quý 4, tạo ra biến động khối lượng lớn trên các mã VHM và 3 mã bị bán.",
+          "quiz": {
+            "question": "Mục đích chính của việc một quỹ chỉ số ETF thực hiện Portfolio Rebalancing định kỳ là gì?",
+            "options": [
+              "Đưa tỷ trọng tài sản thực tế bám sát theo rổ chỉ số tham chiếu",
+              "Đầu cơ lướt sóng để tối đa hóa lợi nhuận chênh lệch giá ngắn hạn",
+              "Bán sạch tài sản nhằm giải thể quỹ và hoàn tiền cho chứng chỉ quỹ",
+              "Thay đổi toàn bộ chiến lược đầu tư sang tài sản phi rủi ro"
+            ],
+            "correctIndex": 0,
+            "explanation": "Portfolio Rebalancing định kỳ giúp quỹ thụ động điều chỉnh lại tỷ trọng để giảm thiểu sai số bám sát (tracking error) so với chỉ số cơ sở."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_295bd51d4d",
+      "title": "Ủy ban Basel đề xuất siết nguyên tắc quản trị rủi ro thanh khoản ngân hàng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/basel-de-xuat-cap-nhat-nguyen-tac-quan-tri-rui-ro-thanh-khoan-ngan-hang-188261212231740017.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797092221666-1797092222020629643702.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-13",
+      "summary": "Ủy ban Basel về Giám sát ngân hàng (BCBS) đề xuất rà soát và cập nhật các nguyên tắc quản lý rủi ro thanh khoản nhằm tăng khả năng chống chịu trước các cú sốc rút tiền chớp nhoáng.",
+      "highlights": [
+        "BCBS đề xuất cập nhật các nguyên tắc giám sát rủi ro thanh khoản trên toàn cầu.",
+        "Tập trung nâng cao khả năng ứng phó của hệ thống ngân hàng trước các cú sốc dòng tiền mới.",
+        "Yêu cầu các định chế tài chính thích ứng với sự thay đổi của thị trường công nghệ số."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ủy ban Basel về Giám sát ngân hàng (BCBS) vừa đưa ra đề xuất rà soát và cập nhật một số nguyên tắc quản lý, giám sát rủi ro thanh khoản. Động thái này nhằm phản ánh những biến động nhanh chóng của thị trường tài chính quốc tế và gia tăng sức chịu đựng của các định chế trước các đợt rút vốn quy mô lớn trong thời gian ngắn.",
+        "## Tác động thực tế",
+        "Việc chuẩn hóa khung pháp lý thanh khoản quốc tế sẽ buộc các ngân hàng phải kiểm soát chặt chẽ hơn bộ đệm thanh khoản và tỷ lệ bao phủ thanh khoản (LCR). Các ngân hàng thương mại có thể phải tăng tỷ trọng tài sản có tính thanh khoản cao, chấp nhận hạ bớt biên lãi thuần (NIM) để ưu tiên an toàn hệ thống trước rủi ro lan truyền.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần theo dõi văn bản hướng dẫn chi tiết của BCBS và lộ trình áp dụng từ các cơ quan thanh tra giám sát ngân hàng nội địa. Mức độ tác động lên chi phí vốn của các nhà băng sẽ phụ thuộc vào các ngưỡng tỷ lệ an toàn mới được ban hành."
+      ],
+      "terms": [
+        {
+          "term": "LCR",
+          "meaning": "Tỷ lệ đo lường khả năng nắm giữ tài sản có tính thanh khoản cao của ngân hàng nhằm đáp ứng nhu cầu rút tiền trong kịch bản căng thẳng kéo dài 30 ngày.",
+          "context": "BCBS yêu cầu các định chế cải thiện LCR để đối phó với nguy cơ rút tiền nhanh trên nền tảng số.",
+          "quiz": {
+            "question": "Chỉ số LCR đo lường điều gì trong hệ thống ngân hàng?",
+            "options": [
+              "Khả năng đáp ứng dòng tiền ra ròng bằng tài sản có tính thanh khoản cao trong 30 ngày căng thẳng",
+              "Tỷ lệ an toàn vốn tối thiểu trên tổng tài sản có rủi ro",
+              "Mức độ sinh lời từ danh mục cho vay so với chi phí huy động",
+              "Tỷ lệ nợ xấu trên tổng dư nợ tín dụng"
+            ],
+            "correctIndex": 0,
+            "explanation": "LCR (Liquidity Coverage Ratio) phản ánh khả năng thanh khoản ngắn hạn trong vòng 30 ngày khi xảy ra kịch bản khủng hoảng."
+          }
+        },
+        {
+          "term": "NIM",
+          "meaning": "Tỷ lệ chênh lệch phần trăm giữa thu nhập lãi thuần từ tài sản sinh lời và chi phí phải trả cho các nguồn vốn huy động.",
+          "context": "Việc dự trữ nhiều tài sản an toàn thanh khoản cao có thể kéo giảm NIM của các nhà băng.",
+          "quiz": {
+            "question": "NIM của ngân hàng phản ánh chỉ tiêu quan trọng nào?",
+            "options": [
+              "Hiệu quả biên sinh lời giữa hoạt động cho vay/đầu tư và chi phí huy động vốn",
+              "Tỷ lệ nợ khó đòi được trích lập dự phòng đầy đủ",
+              "Khối lượng tiền gửi không kỳ hạn trên tổng tiền gửi",
+              "Tỷ trọng vốn chủ sở hữu trên tổng tài sản"
+            ],
+            "correctIndex": 0,
+            "explanation": "NIM (Net Interest Margin) là biên lãi thuần, đo lường chênh lệch lãi suất thu được từ tài sản sinh lời so với chi phí trả cho nguồn vốn huy động."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_503eed56b1",
+      "title": "TPBank đề xuất cho phép ngân hàng tư nhân nhận tiền gửi Kho bạc Nhà nước",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/de-xuat-ngan-hang-tu-nhan-duoc-nhan-tien-gui-cua-kho-bac-nha-nuoc-188261212161146514.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797066689817-1797066690443683443293.webp",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-13",
+      "summary": "TPBank kiến nghị mở rộng đối tượng đấu thầu nhận tiền gửi có kỳ hạn của Kho bạc Nhà nước cho các ngân hàng tư nhân đủ chuẩn, trong khi nhóm Big 4 muốn siết chặt tiêu chí an toàn.",
+      "highlights": [
+        "TPBank đề xuất mở rộng nguồn tiền gửi có kỳ hạn từ Kho bạc Nhà nước sang khối ngân hàng tư nhân.",
+        "Yêu cầu các đơn vị tham gia phải đáp ứng năng lực tài chính và quản trị rủi ro nghiêm ngặt.",
+        "Nhóm ngân hàng có vốn nhà nước đề nghị duy trì tiêu chuẩn chọn lọc khắt khe nhằm bảo đảm an toàn dòng vốn."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "TPBank vừa đề xuất mở rộng đối tượng nhận tiền gửi có kỳ hạn từ nguồn ngân quỹ nhà nước tạm thời nhàn rỗi sang cả các ngân hàng thương mại cổ phần tư nhân đạt chuẩn an toàn tài chính và quản trị rủi ro. Ngược lại, một số ngân hàng thương mại có vốn nhà nước kiến nghị duy trì tiêu chuẩn lựa chọn chặt chẽ nhằm bảo toàn nguồn tiền công.",
+        "## Tác động thực tế",
+        "Nếu đề xuất được chấp thuận, khối tư nhân sẽ có cơ hội tiếp cận dòng vốn chi phí thấp quy mô lớn, giúp hạ nhiệt lãi suất liên ngân hàng và cải thiện chi phí vốn đầu vào. Đồng thời, thị trường huy động vốn sẽ cạnh tranh bình đẳng hơn, giảm bớt sự phụ thuộc của nguồn tiền Kho bạc vào nhóm ngân hàng thương mại nhà nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi phản hồi chính thức từ Bộ Tài chính và Ngân hàng Nhà nước về khung tiêu chí chấm điểm tín nhiệm để cấp phép đấu thầu tiền gửi. Kết quả này sẽ quyết định mức độ phân bổ lại dòng tiền trong hệ thống giữa nhóm tư nhân và nhóm quốc doanh."
+      ],
+      "terms": [
+        {
+          "term": "lãi suất liên ngân hàng",
+          "meaning": "Mức lãi suất áp dụng cho các khoản vay mượn vốn ngắn hạn giữa các ngân hàng thương mại trên thị trường liên ngân hàng.",
+          "context": "Dòng tiền từ Kho bạc Nhà nước phân bổ rộng hơn có thể giúp hạ nhiệt lãi suất liên ngân hàng.",
+          "quiz": {
+            "question": "Lãi suất liên ngân hàng thay đổi chủ yếu phản ánh điều gì?",
+            "options": [
+              "Mức độ dồi dào hoặc căng thẳng vốn ngắn hạn giữa các ngân hàng",
+              "Mức lạm phát mục tiêu hàng năm của chính phủ",
+              "Lợi tức trái phiếu doanh nghiệp kỳ hạn dài",
+              "Mức chia cổ tức bằng tiền mặt của các công ty niêm yết"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lãi suất liên ngân hàng là chi phí vay mượn vốn giữa các nhà băng, phản ánh trực tiếp tình trạng vốn ngắn hạn trong hệ thống ngân hàng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a1d61ce397",
+      "title": "Quan chức Fed cảnh báo lạm phát xấu đi do dịch vụ và làn sóng đầu tư AI",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-13",
+      "summary": "Chủ tịch Fed Chicago Austan Goolsbee lo ngại áp lực giá cả đang xấu đi bởi khu vực dịch vụ và chi phí hạ tầng AI, trong khi Thống đốc Waller ủng hộ khả năng tăng thêm lãi suất.",
+      "highlights": [
+        "Austan Goolsbee cảnh báo giá cả dịch vụ và hạ tầng phục vụ AI đang gây sức ép lớn lên lạm phát.",
+        "Christopher Waller thúc đẩy quan điểm sẵn sàng tăng thêm lãi suất điều hành nếu cần thiết.",
+        "Tín hiệu thắt chặt tiền tệ gia tăng bất định cho thị trường tài chính toàn cầu."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chủ tịch Cục Dự trữ Liên bang Chicago Austan Goolsbee vừa bày tỏ lo ngại về việc áp lực giá cả đang xấu đi, tập trung ở nhóm dịch vụ và các sản phẩm gắn liền với làn sóng phát triển hạ tầng trí tuệ nhân tạo (AI). Cùng thời điểm, Thống đốc Fed Christopher Waller tiếp tục củng cố lập trường ủng hộ các đợt tăng lãi suất tiếp theo nếu tiến trình kiềm chế giá cả bị đình trệ.",
+        "## Tác động thực tế",
+        "Quan điểm cứng rắn từ hai quan chức Fed làm đảo lộn kỳ vọng nới lỏng tiền tệ của thị trường tài chính, đẩy lợi suất trái phiếu kho bạc Mỹ kỳ hạn dài tăng trở lại. Biến động này củng cố sức mạnh của chỉ số DXY, gây sức ép tỷ giá lên các đồng tiền mới nổi và tạo áp lực định giá tiêu cực cho nhóm cổ phiếu công nghệ có tỷ lệ đòn bẩy cao.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần theo sát báo cáo Core PCE tiếp theo để xác định liệu sức ép từ ngành AI và dịch vụ có lan rộng hay không. Ngoài ra, biểu đồ Dot Plot tại kỳ họp sắp tới của FOMC sẽ là căn cứ then chốt để định giá lại chu kỳ chính sách tiền tệ."
+      ],
+      "terms": [
+        {
+          "term": "DXY",
+          "meaning": "Chỉ số đo lường giá trị của đồng đô la Mỹ so với rổ gồm 6 loại ngoại tệ lớn trên thế giới.",
+          "context": "Tín hiệu Fed giữ lãi suất cao thúc đẩy chỉ số DXY mạnh lên, gây sức ép tỷ giá lên các thị trường mới nổi.",
+          "quiz": {
+            "question": "Chỉ số DXY phản ánh biến động giá trị của đồng tiền nào?",
+            "options": [
+              "Đồng đô la Mỹ so với rổ 6 đồng tiền chủ chốt khác",
+              "Đồng tiền chung châu Âu (EUR) so với đồng bạc xanh",
+              "Đồng tiền của toàn bộ các quốc gia phát triển trong nhóm G20",
+              "Mức giá vàng quốc tế quy đổi sang USD"
+            ],
+            "correctIndex": 0,
+            "explanation": "US Dollar Index (DXY) là chỉ số đo sức mạnh của USD so với rổ 6 đồng tiền mạnh gồm EUR, JPY, GBP, CAD, SEK và CHF."
+          }
+        },
+        {
+          "term": "Core PCE",
+          "meaning": "Chỉ số giá chi tiêu tiêu dùng cá nhân loại trừ hai thành phần biến động mạnh là năng lượng và lương thực, thước đo lạm phát ưa thích của Fed.",
+          "context": "Nhà đầu tư chờ đợi số liệu Core PCE để đánh giá khả năng tăng lãi suất tiếp theo.",
+          "quiz": {
+            "question": "Chỉ số Core PCE khác chỉ số PCE thông thường ở điểm cốt lõi nào?",
+            "options": [
+              "Loại trừ nhóm chi phí năng lượng và lương thực biến động mạnh",
+              "Chỉ tính giá hàng hóa xuất khẩu của doanh nghiệp",
+              "Bao gồm toàn bộ chi tiêu đầu tư công của chính phủ",
+              "Không tính đến chi phí y tế và giáo dục tư nhân"
+            ],
+            "correctIndex": 0,
+            "explanation": "Core PCE (lạm phát PCE lõi) loại bỏ thực phẩm và năng lượng nhằm đo lường chính xác hơn xu hướng lạm phát cơ bản dài hạn."
+          }
+        }
+      ]
+    },
     {
       "id": "art_a69afd4d86",
       "title": "Lâm Đồng nghiên cứu tuyến đường ven biển hơn 20.700 tỷ đồng",
@@ -3769,616 +4036,6 @@
         "Những rủi ro vĩ mô này tạo tâm lý thận trọng cho các dòng vốn ngoại quốc trên các hàn biểu đồ toàn cầu. Biến động từ các tài sản rủi ro cao có thể lan truyền áp lực tỷ giá và chi phí huy động vốn trên bình diện quốc tế.",
         "## Điểm cần theo dõi tiếp",
         "Nhà đầu tư cần theo dõi các chỉ số vật giá tiêu dùng cập nhật từ các nền kinh tế lớn và diễn biến giao dịch của các tài sản công nghệ. Phản ứng của các cơ quan quản lý tiền tệ quốc tế trước các cú sốc tiềm tàng sẽ là định hướng then chốt."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_046c4998c1",
-      "title": "Giá vàng miếng tăng 2,5 triệu đồng, chạm ngưỡng 138 triệu đồng/lượng",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/233A0921-7034-1796439224.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7mJWJfZ6n1hgyMReZ7Ez2A",
-      "category": "finance",
-      "impact": "neutral",
-      "publishedAt": "2026-12-05",
-      "summary": "Các thương hiệu đồng loạt tăng giá bán vàng miếng thêm 2,5 triệu đồng, đưa quy mô giao dịch lên mức 138 triệu đồng/lượng bám sát đà tăng thế giới.",
-      "highlights": [
-        "Mỗi lượng vàng miếng tăng thêm 2,5 triệu đồng",
-        "Giá bán chạm ngưỡng 138 triệu đồng/lượng",
-        "Xu hướng đi lên đồng pha với biến động thị trường quốc tế"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Các thương hiệu kinh doanh kim hoàn trong nước đồng loạt điều chỉnh tăng giá bán vàng miếng thêm 2,5 triệu đồng, đưa thị giá lên ngưỡng 138 triệu đồng một lượng. Đợt điều chỉnh này tiếp tục nối dài đà đi lên theo sát diễn biến giá kim loại quý trên thị trường thế giới.",
-        "## Tác động thực tế",
-        "Mức tăng nhanh của tài sản phòng thủ tạo áp lực tâm lý đối với dòng tiền tích lũy của khu vực dân cư. Khi biên độ giá nới rộng theo đà quốc tế, các giao dịch mua đuổi ngắn hạn đối mặt với rủi ro biến động giá nếu thị trường xuất hiện nhịp đảo chiều.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần bám sát các biến số tác động lên giá kim loại quý toàn cầu và các biện pháp điều tiết thị trường từ cơ quan quản lý. Việc theo dõi chênh lệch giá mua - bán trong nước cũng rất cần thiết để quản trị rủi ro thanh khoản."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_cfa6fc6cbc",
-      "title": "SpaceX đặt mục tiêu đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-5152572.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm31-wm31-base641796361732937538970-7313-9027-1796399368.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZqHYBigVsu1NzmgrK-lb1g",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "Phó chủ tịch SpaceX cho biết tập đoàn hướng tới đưa Việt Nam trở thành trung tâm sản xuất thiết bị Starlink cho khu vực và toàn cầu.",
-      "highlights": [
-        "Mục tiêu đưa Việt Nam thành cứ điểm sản xuất thiết bị Starlink toàn cầu",
-        "Tuyên bố được đưa ra bởi Phó chủ tịch SpaceX Ryan Goodnight",
-        "Thúc đẩy triển vọng chuỗi cung ứng công nghệ cao tại Việt Nam"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Theo ông Ryan Goodnight - Phó chủ tịch tập đoàn SpaceX, doanh nghiệp công nghệ này đang hướng tới mục tiêu đưa Việt Nam trở thành trung tâm sản xuất thiết bị Starlink tại khu vực cũng như trên toàn thế giới.",
-        "## Tác động thực tế",
-        "Tuyên bố này tạo xung lực tích cực cho kỳ vọng dòng vốn đầu tư công nghệ cao vào Việt Nam, đồng thời mở rộng tiềm năng việc làm và đơn hàng cho các phân khúc công nghiệp phụ trợ, cơ khí chính xác và hạ tầng khu công nghiệp.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi lộ trình giải ngân vốn thực tế, địa điểm lựa chọn nhà xưởng và tiến trình đàm phán cấp phép dịch vụ internet vệ tinh tại thị trường nội địa. Đây là các cột mốc quan trọng để cụ thể hóa cam kết của tập đoàn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d7e7ca2b3f",
-      "title": "Chủ tịch DIC Corp bị bán giải chấp hơn 40 triệu cổ phiếu, mới đạt 40% kế hoạch năm",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796453632583-1796453633138437534985.webp",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-05",
-      "summary": "Gia đình Chủ tịch HĐQT DIC Corp bị bán giải chấp hơn 40 triệu cổ phiếu từ đầu năm, trong khi doanh nghiệp mới chỉ hoàn thành 40% kế hoạch.",
-      "highlights": [
-        "Gia đình Chủ tịch Nguyễn Hùng Cường bị bán giải chấp hơn 40 triệu cổ phiếu",
-        "DIC Corp mới chỉ hoàn thành 40% chỉ tiêu kế hoạch cả năm",
-        "Nhân sự cấp cao của doanh nghiệp liên tục biến động"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Từ đầu năm đến nay, gia đình ông Nguyễn Hùng Cường - Chủ tịch Hội đồng quản trị DIC Corp đã bị công ty chứng khoán thực hiện Force Sell tổng cộng hơn 40 triệu cổ phiếu. Đi kèm với làn sóng biến động liên tục ở các vị trí nhân sự cấp cao, kết quả hoạt động của doanh nghiệp hiện mới chỉ hoàn thành 40% kế hoạch năm.",
-        "## Tác động thực tế",
-        "Quy mô bán giải chấp lớn từ nhóm cổ đông lãnh đạo tạo nguồn cung áp đảo trên sàn giao dịch, ảnh hưởng trực tiếp tới tâm lý của nhà đầu tư và độ ổn định thị giá. Việc kết quả kinh doanh chỉ đạt 40% kế hoạch phản ánh tiến độ bán hàng và bàn giao dự án chậm chạp, ảnh hưởng tiêu cực tới định giá của doanh nghiệp.",
-        "## Điểm cần theo dõi tiếp",
-        "Thị trường cần theo dõi diễn biến tỷ lệ đòn bẩy tài chính còn lại của nhóm cổ đông sáng lập để đánh giá nguy cơ giải chấp tiếp diễn. Bên cạnh đó, các thông tin về việc ổn định bộ máy điều hành và tiến độ ghi nhận dòng tiền cuối năm sẽ là biến số then chốt."
-      ],
-      "terms": [
-        {
-          "term": "Force Sell",
-          "meaning": "Lệnh cưỡng chế bán bớt danh mục tài sản của khách hàng do công ty chứng khoán thực hiện khi tỷ lệ ký quỹ xuống dưới mức an toàn.",
-          "context": "Ám chỉ việc bên cho vay chủ động bán hơn 40 triệu cổ phiếu của gia đình Chủ tịch DIC Corp do tài khoản vi phạm tỷ lệ tài sản bảo đảm.",
-          "quiz": {
-            "question": "Lệnh Force Sell thường được công ty chứng khoán tự động kích hoạt trong trường hợp nào?",
-            "options": [
-              "Tỷ lệ an toàn tài khoản giảm xuống dưới ngưỡng xử lý và khách hàng không bổ sung ký quỹ kịp thời",
-              "Doanh nghiệp phát hành cổ phiếu thưởng cho toàn bộ cổ đông hiện hữu",
-              "Cổ phiếu trên tài khoản nhà đầu tư tăng giá trần liên tiếp nhiều phiên",
-              "Đại hội đồng cổ đông thông qua nghị quyết chia tách cổ phiếu"
-            ],
-            "correctIndex": 0,
-            "explanation": "Force Sell là cơ chế tự bảo vệ nguồn vốn của bên cho vay khi tài khoản vi phạm ngưỡng duy trì mà nhà đầu tư không nộp tiền hoặc nộp thêm tài sản bảo đảm."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_ca018f080f",
-      "title": "Làn sóng rút vốn ETF crypto vượt 1 tỷ USD, Bitcoin bốc hơi 65% từ đỉnh",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/buon-cua-thi-truong-crypto-hon-1-ty-usd-thao-chay-khoi-cac-quy-etf-bitcoin-boc-hoi-65-tu-dinh-188261205110840177.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/bitcoin-giam-gia-17964434493061226922981-7-50-539-901-crop-17964434550391054562392.jpg",
-      "category": "finance",
-      "impact": "negative",
-      "publishedAt": "2026-12-05",
-      "summary": "Hơn 1 tỷ USD bị rút ròng khỏi các quỹ ETF tiền mã hóa khi Bitcoin đã sụt giảm khoảng 65% so với mức đỉnh lịch sử thiết lập hồi tháng 10 năm ngoái.",
-      "highlights": [
-        "Hơn 1 tỷ USD tháo chạy khỏi các quỹ ETF tiền mã hóa.",
-        "Bitcoin bốc hơi khoảng 65% giá trị so với đỉnh lịch sử tháng 10 năm ngoái.",
-        "Làn sóng rút vốn của dòng tiền tổ chức vẫn chưa có dấu hiệu dừng lại."
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Làn sóng thoái vốn khỏi các quỹ ETF tiền mã hóa vẫn đang diễn biến phức tạp và chưa có dấu hiệu hạ nhiệt. Theo thống kê, hơn 1 tỷ USD đã tháo chạy khỏi các quỹ ETF tiền số trong đợt điều chỉnh này, kéo theo thị giá Bitcoin bốc hơi khoảng 65% giá trị so với mức đỉnh lịch sử từng thiết lập hồi tháng 10 năm ngoái.",
-        "## Tác động thực tế",
-        "Mức sụt giảm sâu từ đỉnh (Drawdown) tới 65% của Bitcoin phản ánh sự suy yếu rõ rệt của khẩu vị rủi ro từ các định chế tài chính lớn. Áp lực rút vốn quy mô lớn khỏi các quỹ ETF làm suy giảm thanh khoản hệ thống, đồng thời kích hoạt nguy cơ thanh lý vị thế đòn bẩy trên thị trường phái sinh crypto.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát số liệu dòng tiền ròng hàng ngày tại các quỹ ETF Bitcoin lớn để nhận diện thời điểm áp lực bán tháo tạo đáy. Ngoài ra, việc giữ vững các mốc hỗ trợ kỹ thuật trung hạn sẽ quyết định khả năng thị trường có rơi vào chu kỳ đóng băng kéo dài hay không."
-      ],
-      "terms": [
-        {
-          "term": "Drawdown",
-          "meaning": "Thước đo mức sụt giảm giá trị từ đỉnh cao nhất xuống đáy thấp nhất của một tài sản hoặc danh mục trong một chu kỳ nhất định trước khi tạo đỉnh mới.",
-          "context": "Mô tả mức tổn thất vốn lên tới 65% của Bitcoin so với vùng giá kỷ lục từng thiết lập vào tháng 10 năm trước.",
-          "quiz": {
-            "question": "Trong quản trị rủi ro đầu tư, chỉ số Drawdown phản ánh điều gì?",
-            "options": [
-              "Mức giảm tối đa từ đỉnh xuống đáy của giá tài sản trong một chu kỳ",
-              "Tỷ lệ sinh lời bình quân hàng năm của danh mục",
-              "Mức chênh lệch giữa giá mua và giá bán tại một thời điểm",
-              "Tốc độ tăng trưởng lợi nhuận sau thuế của doanh nghiệp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Drawdown đo lường mức độ sụt giảm từ đỉnh cao nhất đến đáy thấp nhất của tài sản, là chỉ báo quan trọng đánh giá rủi ro giảm giá."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_b80f10f012",
-      "title": "Nhóm CII gom thêm 969.100 cổ phiếu PC1, nâng sở hữu lên 15,02% vốn",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/nhom-cii-nang-so-huu-tai-pc1-len-hon-15-von-188261205114015861.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796445546039-1796445546942272399616.jpg",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "CII Invest vừa mua thêm 969.100 cổ phiếu PC1, chính thức nâng tỷ lệ sở hữu của cả nhóm CII lên 15,02% vốn điều lệ tại PC1.",
-      "highlights": [
-        "CII Invest mua vào thành công 969.100 cổ phiếu PC1.",
-        "Tỷ lệ sở hữu của nhóm CII tại PC1 tăng lên mức 15,02% vốn.",
-        "Gia tăng tầm ảnh hưởng cổ đông chiến lược trong lĩnh vực hạ tầng, năng lượng."
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "CII Invest thông báo đã hoàn tất mua vào 969.100 cổ phiếu PC1. Sau giao dịch này, tổng tỷ lệ sở hữu của nhóm cổ đông CII tại Công ty Cổ phần PC1 đã chính thức tăng lên mức 15,02% vốn điều lệ.",
-        "## Tác động thực tế",
-        "Việc nhóm CII nâng tỷ trọng vượt mốc 15% vốn giúp gia tăng quyền biểu quyết và củng cố vị thế chiến lược tại PC1 – doanh nghiệp đầu ngành về xây lắp điện và hạ tầng năng lượng. Động thái gom mua thêm từ nhóm cổ đông lớn cũng mang lại sự hỗ trợ tích cực cho thanh khoản và định giá giao dịch của mã cổ phiếu này trên thị trường.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi liệu nhóm CII có tiếp tục mua gom để hướng tới tỷ lệ sở hữu 20% nhằm ghi nhận PC1 thành công ty liên kết theo phương pháp vốn chủ sở hữu hay không. Thêm vào đó, khả năng tham gia vào Hội đồng quản trị PC1 trong kỳ họp đại hội cổ đông tới sẽ là biến số then chốt."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_3ca9765c4d",
-      "title": "Khối ngoại đảo chiều mua ròng 180 tỷ, tự doanh gom 351 tỷ MWG và KBC",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0412-khoi-ngoai-mua-rong-tu-doanh-gom-mwg-va-kbc-830-1521023.htm",
-      "image": "https://image.vietstock.vn/2026/12/04/ca mat hut tien_1740263.jpg",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "Phiên 04/12 ghi nhận sự đồng thuận tích cực khi khối ngoại mua ròng 180 tỷ đồng (tập trung FPT) và tự doanh giải ngân ròng 351 tỷ đồng vào MWG, KBC.",
-      "highlights": [
-        "Khối ngoại đảo chiều mua ròng 180 tỷ đồng trên sàn HOSE, tâm điểm là FPT.",
-        "Khối tự doanh giải ngân ròng 351 tỷ đồng, áp đảo tại MWG và KBC.",
-        "Động thái đồng thuận giải ngân giữa hai dòng tiền tổ chức lớn sau chuỗi ngày bán ròng."
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Phiên giao dịch ngày 04/12 ghi nhận tín hiệu khả quan khi hai dòng tiền lớn đồng loạt mua ròng. Khối ngoại đảo chiều mua ròng 180 tỷ đồng với tâm điểm giải ngân là FPT. Cùng chiều, khối Tự doanh các công ty chứng khoán cũng chi ròng 351 tỷ đồng trên sàn HOSE, tập trung phần lớn vào hai mã MWG và KBC.",
-        "## Tác động thực tế",
-        "Sự đồng pha giải ngân của cả vốn ngoại lẫn khối định chế trong nước sau giai đoạn bán ròng đã hỗ trợ tích cực cho tâm lý thị trường. Lực mua tập trung vào các mã trụ cột thuộc nhóm công nghệ (FPT), bán lẻ (MWG) và bất động sản khu công nghiệp (KBC) góp phần tạo vùng đệm nâng đỡ chỉ số chung.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tính liên tục của động thái mua ròng từ tự doanh và khối ngoại trong các phiên tới để kiểm chứng xem đây là dòng tiền đón đầu xu hướng mới hay chỉ là hoạt động tái cơ cấu danh mục ngắn hạn. Đồng thời, phản ứng cung cầu của MWG, KBC khi tiến sát các ngưỡng cản kỹ thuật sẽ quyết định độ bền của nhịp phục hồi."
-      ],
-      "terms": [
-        {
-          "term": "Tự doanh",
-          "meaning": "Hoạt động công ty chứng khoán tự sử dụng nguồn vốn của chính mình để mua bán tài sản tài chính nhằm tìm kiếm lợi nhuận, tách biệt với nghiệp vụ môi giới cho khách hàng.",
-          "context": "Phản ánh chiến lược giải ngân của các định chế nội địa khi chi ròng 351 tỷ đồng gom MWG và KBC trong phiên 04/12.",
-          "quiz": {
-            "question": "Bản chất của hoạt động tự doanh tại các công ty chứng khoán là gì?",
-            "options": [
-              "Công ty dùng chính nguồn vốn của mình để giao dịch chứng khoán kiếm lời",
-              "Công ty quản lý tài khoản ủy thác đầu tư thay cho khách hàng cá nhân",
-              "Nghiệp vụ làm trung gian khớp lệnh hưởng phí giao dịch",
-              "Hoạt động cung cấp dịch vụ cho vay ký quỹ cho nhà đầu tư"
-            ],
-            "correctIndex": 0,
-            "explanation": "Tự doanh (Proprietary Trading) là hoạt động công ty chứng khoán đóng vai trò là nhà đầu tư, tự bỏ vốn của mình ra giao dịch để kiếm lợi nhuận."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_4a256d3552",
-      "title": "Jensen Huang mất 10 tỷ USD sau phiên điều trần của Nvidia",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/ap26337552927634-1796432390-9255-1796432429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hihmvtuP32Dt9r8NoG1Zdg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-05",
-      "summary": "Tài sản của CEO Jensen Huang sụt giảm 10 tỷ USD chỉ trong một phiên do cổ phiếu Nvidia lao dốc sau phiên điều trần.",
-      "highlights": [
-        "Tài sản CEO Nvidia bốc hơi 10 tỷ USD chỉ trong một phiên giao dịch",
-        "Cổ phiếu Nvidia lao dốc mạnh ngay sau phiên điều trần của Jensen Huang",
-        "Áp lực điều chỉnh định giá lan rộng sang nhóm cổ phiếu bán dẫn"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Giá cổ phiếu Nvidia ghi nhận đà lao dốc mạnh ngay sau phiên điều trần của CEO Jensen Huang. Nhịp giảm sâu này đã khiến khối tài sản ròng cá nhân của ông bốc hơi 10 tỷ USD chỉ trong một phiên giao dịch duy nhất.",
-        "## Tác động thực tế",
-        "Cú sụt giảm mạnh này phản ánh sự thận trọng gia tăng từ các tổ chức tài chính trước các rủi ro pháp lý và quy định quản lý công nghệ, đồng thời gây sức ép điều chỉnh lên bội số P/E của toàn bộ nhóm ngành bán dẫn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát các văn bản kết luận hoặc động thái pháp lý tiếp theo sau phiên điều trần. Đồng thời, lực cầu đỡ giá tại các mốc hỗ trợ kỹ thuật của cổ phiếu hãng chip này sẽ là chỉ báo quan trọng cho tâm lý ngành công nghệ."
-      ],
-      "terms": [
-        {
-          "term": "P/E",
-          "meaning": "Tỷ số đo lường mức giá thị trường sẵn sàng trả cho một đơn vị lợi nhuận sau thuế của doanh nghiệp.",
-          "context": "Thước đo định giá được thị trường dùng để đánh giá lại nhóm cổ phiếu bán dẫn sau biến cố điều trần.",
-          "quiz": {
-            "question": "Chỉ số P/E (Price to Earnings) phản ánh điều gì trong phân tích đầu tư?",
-            "options": [
-              "Mức giá nhà đầu tư sẵn sàng trả cho mỗi đồng lợi nhuận tạo ra",
-              "Tỷ lệ nợ vay trên tổng nguồn vốn của công ty",
-              "Mức chi trả cổ tức bằng tiền mặt hàng năm",
-              "Tỷ suất sinh lời trên tổng tài sản bình quân"
-            ],
-            "correctIndex": 0,
-            "explanation": "P/E đo lường mức giá thị trường của cổ phiếu so với thu nhập trên mỗi cổ phần (EPS), cho biết nhà đầu tư chấp nhận trả bao nhiêu đồng cho mỗi đồng lợi nhuận."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_080d7488fd",
-      "title": "Giá vàng thế giới tăng phiên thứ ba liên tiếp, áp sát mốc 3.800 USD",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/goldbarsreuters-1796429976-3378-1796429986.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mInnOtoe59mwG2IvQZS6vg",
-      "category": "macro",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "Giá vàng thế giới tiến sát mốc 3.800 USD sau chuỗi tăng 3 phiên liên tiếp nhờ dữ liệu việc làm Mỹ suy yếu và làn sóng tháo chạy khỏi tiền mã hóa.",
-      "highlights": [
-        "Giá vàng thế giới tăng 3 phiên liên tiếp, áp sát ngưỡng 3.800 USD",
-        "Báo cáo thị trường việc làm Mỹ phát tín hiệu suy yếu",
-        "Dòng vốn bán tháo từ kênh tiền mã hóa tìm nơi trú ẩn an toàn"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Giá vàng thế giới tiếp tục duy trì đà tăng phiên thứ 3 liên tiếp và leo lên sát mốc 3.800 USD. Động lực thúc đẩy kim loại quý tăng vọt đến từ số liệu báo cáo việc làm Mỹ phát tín hiệu yếu đi, cùng với làn sóng bán tháo dữ dội đang diễn ra trên thị trường tiền số toàn cầu.",
-        "## Tác động thực tế",
-        "Tín hiệu thị trường lao động Mỹ hạ nhiệt làm gia tăng kỳ vọng về lộ trình nới lỏng tiền tệ, trực tiếp hỗ trợ giá vàng. Song song đó, tâm lý tháo chạy khỏi thị trường tiền mã hóa đã tạo ra sự luân chuyển dòng tiền lớn sang vàng như một kênh trú ẩn truyền thống.",
-        "## Điểm cần theo dõi tiếp",
-        "Mốc tâm lý 3.800 USD sẽ là ngưỡng cản kỹ thuật quan trọng quyết định xu hướng tiếp theo. Nhà đầu tư cần chú ý diễn biến dòng vốn tại các quỹ ETF vàng và các cập nhật vĩ mô bổ sung từ Mỹ."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_537c72f4f5",
-      "title": "Thị trường tiền mã hóa mất 200 tỷ USD trong 24 giờ do áp lực công nghệ lượng tử",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796447248858-1796447249671737783386.webp",
-      "category": "finance",
-      "impact": "negative",
-      "publishedAt": "2026-12-05",
-      "summary": "Thị trường tiền mã hóa bốc hơi 200 tỷ USD trong 24 giờ khi Bitcoin giảm gần 14% xuống đáy kể từ tháng 8/2024 trước nỗi lo máy tính lượng tử.",
-      "highlights": [
-        "Toàn bộ thị trường tiền mã hóa mất 200 tỷ USD giá trị trong vòng 24 giờ",
-        "Bitcoin giảm gần 14%, thiết lập mức thấp nhất tính từ tháng 8/2024",
-        "Cảnh báo về rủi ro máy tính lượng tử phá vỡ hệ thống bảo mật mật mã học"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thị trường tiền mã hóa đã bốc hơi 200 tỷ USD chỉ trong vòng 24 giờ qua. Bitcoin lao dốc gần 14%, chạm mức thấp nhất kể từ tháng 8/2024 sau khi xuất hiện hàng loạt cảnh báo về nguy cơ máy tính lượng tử có thể đe dọa trực tiếp đến cấu trúc bảo mật mật mã học của toàn hệ thống.",
-        "## Tác động thực tế",
-        "Đà rơi nhanh đột ngột đã kích hoạt làn sóng Force Sell trên các sàn giao dịch phái sinh do vị thế đòn bẩy vi phạm ngưỡng an toàn. Mối lo ngại về công nghệ lượng tử tạo ra cú sốc tâm lý sâu sắc, thúc đẩy dòng vốn tháo chạy khỏi các tài sản mã hóa để tìm đến tài sản an toàn hơn.",
-        "## Điểm cần theo dõi tiếp",
-        "Vùng giá thấp nhất xác lập từ tháng 8/2024 của Bitcoin sẽ là điểm tựa kiểm định lực cầu bắt đáy. Bên cạnh đó, phản ứng kỹ thuật từ các tổ chức phát triển blockchain về giải pháp mã hóa kháng lượng tử sẽ là biến số then chốt để ổn định niềm tin thị trường."
-      ],
-      "terms": [
-        {
-          "term": "Force Sell",
-          "meaning": "Lệnh cưỡng bức thanh lý tài sản cầm cố từ đơn vị cung cấp đòn bẩy khi tài khoản rơi xuống dưới tỷ lệ an toàn quy định.",
-          "context": "Làn sóng bán tháo bắt buộc trên thị trường phái sinh khi giá Bitcoin bất ngờ lao dốc gần 14%.",
-          "quiz": {
-            "question": "Lệnh Force Sell thường được kích hoạt trong trường hợp nào?",
-            "options": [
-              "Khi tài khoản dùng đòn bẩy bị sụt giảm chạm ngưỡng thanh lý cưỡng bức",
-              "Khi doanh nghiệp tiến hành mua lại cổ phiếu quỹ trên thị trường mở",
-              "Khi nhà đầu tư chủ động chốt lời tài sản sau chu kỳ tăng dài hạn",
-              "Khi cơ quan quản lý đình chỉ giao dịch tạm thời toàn sàn"
-            ],
-            "correctIndex": 0,
-            "explanation": "Force Sell là hành động bán cưỡng bức được hệ thống sàn hoặc công ty môi giới thực hiện khi tài khoản vi phạm tỷ lệ ký quỹ mà người dùng không nộp thêm tiền ký quỹ."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_cc0cd4a2ef",
-      "title": "Vinhomes huy động thành công 3.000 tỷ đồng trái phiếu lãi suất 12,5%/năm",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/them-3000-ty-dong-trai-phieu-do-ve-vinhomes-18826120508540272.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796435635712-1796435636027200127846.jpg",
-      "category": "realestate",
-      "impact": "neutral",
-      "publishedAt": "2026-12-05",
-      "summary": "Vinhomes vừa hoàn tất phát hành lô nợ mới trị giá 3.000 tỷ đồng với kỳ hạn 24 tháng và mức lãi suất cố định 12,5%/năm.",
-      "highlights": [
-        "Quy mô phát hành: 3.000 tỷ đồng",
-        "Kỳ hạn: 24 tháng",
-        "Lãi suất: Cố định 12,5%/năm"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Vinhomes vừa phát hành thành công lô nợ trị giá 3.000 tỷ đồng. Lô này có kỳ hạn 24 tháng với mức lãi suất cố định 12,5%/năm, bổ sung nguồn tiền mặt đáng kể cho doanh nghiệp trong giai đoạn cuối năm 2026.",
-        "## Tác động thực tế",
-        "Thương vụ giúp củng cố bộ đệm thanh khoản ngắn và trung hạn để Vinhomes triển khai các dự án đại đô thị cũng như tái cơ cấu dòng tiền trả nợ. Tuy nhiên, mức lãi suất cố định 12,5%/năm ở vùng tương đối cao so với mặt bằng nợ vay ngân hàng, điều này sẽ trực tiếp đẩy WACC của doanh nghiệp lên và tạo thêm áp lực chi phí tài chính định kỳ.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi mục đích giải ngân cụ thể của 3.000 tỷ đồng này vào từng dự án thành phần, đồng thời canh lịch đáo hạn các lô nợ đến hạn trong 12-24 tháng tới để đánh giá khả năng cân đối dòng tiền của Vinhomes."
-      ],
-      "terms": [
-        {
-          "term": "WACC",
-          "meaning": "Chi phí sử dụng vốn bình quân gia quyền từ cả nguồn nợ vay lẫn vốn chủ sở hữu mà doanh nghiệp phải chi trả để tài trợ cho hoạt động.",
-          "context": "Lô nợ mới với mức lãi suất cố định 12,5%/năm đẩy mặt bằng chi phí vốn của Vinhomes lên cao hơn.",
-          "quiz": {
-            "question": "Khi một doanh nghiệp huy động nợ mới với lãi suất cao hơn mặt bằng chung, chỉ số WACC sẽ biến động thế nào?",
-            "options": [
-              "Tăng lên, phản ánh chi phí tài trợ vốn của doanh nghiệp đắt đỏ hơn",
-              "Giảm xuống, vì doanh nghiệp có thêm tiền mặt dự trữ",
-              "Không đổi, vì lãi suất nợ vay không ảnh hưởng tới vốn chủ sở hữu",
-              "Luôn luôn bằng 0 nếu nợ có kỳ hạn dưới 24 tháng"
-            ],
-            "correctIndex": 0,
-            "explanation": "WACC tính trung bình trọng số giữa chi phí nợ và chi phí vốn chủ; lãi suất vay nợ tăng làm chi phí nợ sau thuế tăng, kéo WACC tăng."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_ed0cb2cda3",
-      "title": "Khối ngoại rút ròng kỷ lục hơn 133 ngàn tỷ đồng sau 11 tháng năm 2026",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/khoi-ngoai-ban-rong-ky-luc-hon-133-ngan-ty-dong-sau-11-thang-830-1520788.htm",
-      "image": "https://image.vietstock.vn/2026/12/04/khoi-ngoai-hinhnen-04-12-2026-1_1415878.png",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-05",
-      "summary": "Khối ngoại bán ròng thêm hơn 11,3 ngàn tỷ đồng trên HOSE trong tháng 11, nâng lũy kế 11 tháng đầu năm 2026 vượt mốc kỷ lục 133 ngàn tỷ đồng.",
-      "highlights": [
-        "Bán ròng tháng 11/2026: hơn 11,3 ngàn tỷ đồng trên HOSE",
-        "Lũy kế 11 tháng: rút ròng vượt 133 ngàn tỷ đồng",
-        "Xác lập quy mô rút vốn kỷ lục từ nhóm nhà đầu tư ngoại"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thị trường chứng khoán Việt Nam tiếp tục chịu áp lực rút vốn mạnh từ dòng tiền ngoại trong tháng 11/2026 với giá trị bán ròng hơn 11,3 ngàn tỷ đồng riêng trên sàn HOSE. Lũy kế 11 tháng đầu năm 2026, quy mô bán ròng của khối ngoại đã chính thức vượt ngưỡng 133 ngàn tỷ đồng, mức cao kỷ lục trong lịch sử thị trường.",
-        "## Tác động thực tế",
-        "Lượng cung hàng khổng lồ liên tục được xả ra làm triệt tiêu lực đỡ giá ở nhóm cổ phiếu vốn hóa lớn, buộc dòng tiền cá nhân trong nước phải hấp thụ toàn bộ áp lực bán. Dòng vốn ngoại dịch chuyển rút về các tài sản định danh bằng đồng bạc xanh trong bối cảnh DXY duy trì sức mạnh, đồng thời ép định giá P/E toàn thị trường rơi về vùng chiết khấu sâu hơn dự kiến.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi động thái chốt NAV cuối năm vào tháng 12/2026 của các quỹ ngoại để xem áp lực bán ròng có hạ nhiệt hay không, cùng với các động thái tỷ giá và biến động DXY trên thị trường quốc tế."
-      ],
-      "terms": [
-        {
-          "term": "P/E",
-          "meaning": "Hệ số định giá đo lường mức giá thị trường mà nhà đầu tư chấp nhận chi trả cho mỗi một đồng lợi nhuận sau thuế của doanh nghiệp.",
-          "context": "Lực bán ròng kéo dài đè nặng lên thị giá cổ phiếu lớn, làm co hẹp hệ số định giá chung của sàn chứng khoán.",
-          "quiz": {
-            "question": "Hệ số P/E của một chỉ số thị trường giảm xuống trong điều kiện lợi nhuận doanh nghiệp đi ngang phản ánh điều gì?",
-            "options": [
-              "Mặt bằng thị giá cổ phiếu đang bị điều chỉnh giảm xuống mức rẻ hơn",
-              "Thị trường đang được định giá quá cao so với lịch sử",
-              "Doanh nghiệp ngừng chi trả cổ tức cho cổ đông",
-              "Dòng tiền ngoại đang mua ròng ồ ạt trở lại"
-            ],
-            "correctIndex": 0,
-            "explanation": "P/E = Giá / Lợi nhuận (P/E giảm khi Price giảm trong khi Earnings không đổi, nghĩa là giá đã rẻ đi tương đối so với lợi nhuận tạo ra)."
-          }
-        },
-        {
-          "term": "DXY",
-          "meaning": "Chỉ số đo lường giá trị đồng đô la Mỹ so với rổ gồm 6 ngoại tệ mạnh trên toàn cầu.",
-          "context": "Chỉ số này neo cao kích hoạt tâm lý rút vốn khỏi các thị trường cận biên và mới nổi về các tài sản định danh bằng USD.",
-          "quiz": {
-            "question": "Khi chỉ số DXY tăng vọt, dòng vốn ngoại gián tiếp tại các thị trường mới nổi thường có xu hướng nào?",
-            "options": [
-              "Có xu hướng rút ròng để hồi hương vốn hoặc trú ẩn vào tài sản định danh USD",
-              "Tăng cường giải ngân bắt đáy vì chi phí vốn rẻ hơn",
-              "Không chịu bất kỳ tác động nào từ tỷ giá tiền tệ",
-              "Chuyển toàn bộ danh mục sang tiền mặt nội tệ"
-            ],
-            "correctIndex": 0,
-            "explanation": "DXY tăng biểu thị đồng USD mạnh lên, gây áp lực mất giá lên nội tệ các thị trường mới nổi và thúc đẩy nhà đầu tư nước ngoài bán ròng rút vốn."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_b7f836fead",
-      "title": "Phân hóa nhóm ngân hàng: MSB sang tay gần 1.926 tỷ, KLB tăng hơn 51% sau 8 phiên",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/mot-co-phieu-ngan-hang-thoa-thuan-gan-1926-ty-phien-0412-ma-khac-tang-hon-51-sau-8-phien-830-1520939.htm",
-      "image": "https://image.vietstock.vn/2026/12/04/cp-bank-2_1626461.png",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-05",
-      "summary": "Phiên 04/12 ghi nhận hơn 118,4 triệu cổ phiếu MSB sang tay qua kênh thỏa thuận đạt gần 1.926 tỷ đồng, trong khi KLB tăng trần phiên thứ 2, leo dốc hơn 51% sau 8 phiên.",
-      "highlights": [
-        "MSB thỏa thuận hơn 118,4 triệu cổ phiếu, giá trị gần 1.926 tỷ đồng với giá cao hơn thị giá",
-        "KLB tăng kịch trần phiên thứ 2 liên tiếp",
-        "Chuỗi tăng 8 phiên của KLB đạt biên độ trên 51%"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Nhóm cổ phiếu nhà băng ghi nhận sự phân hóa dòng tiền mạnh mẽ trong phiên 04/12. Đáng chú ý, hơn 118,4 triệu cổ phiếu MSB đã được chuyển nhượng thông qua giao dịch thỏa thuận với tổng giá trị gần 1.926 tỷ đồng tại mức giá cao hơn thị giá trên sàn; cùng thời điểm, cổ phiếu KLB tiếp tục tăng trần phiên thứ 2 liên tiếp, nâng tổng mức tăng sau 8 phiên leo dốc vượt 51%.",
-        "## Tác động thực tế",
-        "Giao dịch quy mô lớn ở MSB phản ánh việc tái cấu trúc lượng cổ phần của các nhóm cổ đông lớn hoặc chuyển nhượng cổ phần chiến lược mà không gây chấn động giá khớp lệnh trên bảng điện tử. Trong khi đó, đà tăng sốc của KLB cho thấy dòng tiền đầu cơ cục bộ đang tập trung vào các mã ngân hàng quy mô vừa và nhỏ có cơ cấu cổ đông cô đặc, tạo tâm lý hưng phấn ngắn hạn nhưng tiềm ẩn rủi ro rung lắc mạnh.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi các công bố thay đổi sở hữu của cổ đông lớn tại MSB để xác định danh tính bên mua/bán, cũng như cảnh giác với áp lực chốt lời đột ngột tại KLB khi lượng hàng đua giá cao về tài khoản sau nhịp tăng hơn 51%."
-      ],
-      "terms": [
-        {
-          "term": "giao dịch thỏa thuận",
-          "meaning": "Phương thức giao dịch trong đó bên mua và bên bán tự thống nhất giá và khối lượng, sau đó chuyển giao dịch vào hệ thống sở để hoàn tất mà không qua khớp lệnh mở trên bảng điện tử.",
-          "context": "Lượng cổ phần lớn trị giá gần 1.926 tỷ đồng của MSB được thực hiện ngoài khớp lệnh để tránh làm biến động lệch lạc thị giá khớp lệnh mở.",
-          "quiz": {
-            "question": "Mục đích chính của việc sử dụng giao dịch thỏa thuận cho các lệnh có khối lượng lớn là gì?",
-            "options": [
-              "Hạn chế tác động làm trượt giá quá mạnh trên bảng điện tử khớp lệnh liên tục",
-              "Tránh phải chịu thuế và phí giao dịch chứng khoán theo quy định",
-              "Bắt buộc mức giá giao dịch phải luôn bằng giá sàn của ngày hôm đó",
-              "Không cần công bố thông tin nếu quy mô trên 5% vốn điều lệ"
-            ],
-            "correctIndex": 0,
-            "explanation": "Giao dịch thỏa thuận giúp bên mua và bên bán chuyển nhượng các lô lớn ở mức giá cố định được thỏa thuận trước mà không làm bóp méo cung cầu trên sổ lệnh khớp lệnh thông thường."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_2651d90f99",
-      "title": "Khối ngoại mua ròng kéo chứng khoán tăng gần 10 điểm",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/chung-khoan-tang-theo-da-mua-rong-cua-khoi-ngoai-5152437.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/233a7300-1796372997-9331-1796373057.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ID2qqeG6gHRvvQ7xb8d-3w",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "Nhà đầu tư nước ngoài quay lại mua ròng với tâm điểm FPT, giúp dòng tiền cải thiện và nâng chỉ số chứng khoán tăng gần 10 điểm.",
-      "highlights": [
-        "Khối ngoại quay lại mua ròng",
-        "FPT là tâm điểm giao dịch",
-        "Thị trường tăng gần 10 điểm"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Nhà đầu tư nước ngoài đã chuyển trạng thái sang mua ròng với mã tâm điểm là FPT. Động thái này ngay lập tức kích hoạt thanh khoản và dòng tiền trên toàn thị trường được cải thiện đáng kể, giúp chỉ số chứng khoán bật tăng gần 10 điểm trong phiên.",
-        "## Tác động thực tế",
-        "Động thái giải ngân của khối ngoại đóng vai trò như một chất xúc tác cải thiện tâm lý giao dịch, giúp dòng tiền nội tự tin hơn. Việc lực cầu ngoại tập trung vào cổ phiếu lớn như FPT trực tiếp nâng đỡ điểm số và tạo hiệu ứng lan tỏa tích cực ra các nhóm ngành khác trên bảng điện tử.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần quan sát xem xu hướng mua ròng của khối ngoại có duy trì bền vững trong các phiên tới hay chỉ mang tính chất ngắn hạn. Bên cạnh đó, diễn biến thanh khoản chung của toàn thị trường sẽ là thước đo quan trọng để xác nhận độ lan tỏa của dòng tiền."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d659f53d7c",
-      "title": "Hợp nhất HoSE và HNX với hai bảng giao dịch mới",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/hop-nhat-2-san-giao-dich-hose-va-hnx-se-ra-sao-188261204170313865.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/2026-12-04-16-54-35-17963784927241663205800-54-0-854-1280-crop-17963784970831242277303.jpg",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-05",
-      "summary": "Toàn bộ cổ phiếu niêm yết dự kiến tập trung về HoSE và phân chia thành Prime Board cùng Standard Board dựa trên nhiều tiêu chí khắt khe.",
-      "highlights": [
-        "Tập trung toàn bộ cổ phiếu về HoSE",
-        "Chia thành Prime Board và Standard Board",
-        "Xét vốn hóa, trạng thái giám sát và tỷ lệ tự do chuyển nhượng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Toàn bộ cổ phiếu niêm yết theo kế hoạch hợp nhất sẽ được quy tụ về một mối tại HoSE và phân loại thành hai bảng giao dịch gồm Prime Board và Standard Board. Tiêu chí phân loại không chỉ dựa vào quy mô vốn mà còn đánh giá dựa trên trạng thái giám sát, tỷ lệ cổ phiếu tự do chuyển nhượng và giới hạn sở hữu nước ngoài.",
-        "## Tác động thực tế",
-        "Việc sắp xếp lại cấu trúc giao dịch giúp minh bạch hóa chất lượng hàng hóa trên sàn, tạo chuẩn mực phân loại rõ ràng cho cộng đồng tài chính. Các doanh nghiệp đạt chuẩn vào bảng cao cấp sẽ dễ dàng thu hút dòng vốn tổ chức lớn, trong khi các đơn vị chưa đạt sẽ chịu áp lực phải chuẩn hóa lại quản trị và tuân thủ.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi các văn bản hướng dẫn chi tiết về lộ trình triển khai và thời điểm chính thức vận hành mô hình hai bảng giao dịch mới này. Phản ứng của các doanh nghiệp đang niêm yết trong việc đáp ứng các bộ tiêu chí khắt khe cũng là điểm mấu chốt cần lưu tâm."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_f232ef15cb",
-      "title": "Vietcombank chào bán riêng lẻ gần 18.000 tỷ đồng cổ phiếu",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/6-nha-dau-tu-sap-chi-gan-18000-ty-dong-mua-co-phieu-vietcombank-voi-gia-49815-dong-188261205010216528.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/img3635-17964072683402121149496-0-0-1250-2000-crop-17964072850871712642538.jpeg",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "Vietcombank chốt danh sách 6 nhà đầu tư mua riêng lẻ gần 17.820 tỷ đồng với giá 49.815 đồng mỗi cổ phiếu, trong đó Mizuho mua nhiều nhất và SCIC lần đầu tham gia.",
-      "highlights": [
-        "Tổng số tiền dự kiến thu về gần 17.820 tỷ đồng",
-        "Giá chào bán chốt ở mức 49.815 đồng",
-        "Mizuho mua nhiều nhất và SCIC lần đầu làm cổ đông"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Sau thời gian dài chờ đợi, Vietcombank đã hoàn tất chốt giá chào bán riêng lẻ ở mức 49.815 đồng cho 6 nhà đầu tư, dự kiến mang lại tổng nguồn thu gần 17.820 tỷ đồng. Trong đợt này, Mizuho tiếp tục là bên mua khối lượng lớn nhất, đồng thời ghi nhận dấu mốc SCIC lần đầu tiên chính thức trở thành cổ đông.",
-        "## Tác động thực tế",
-        "Thương vụ bơm một lượng vốn khổng lồ gần 18.000 tỷ đồng này giúp nhà băng gia tăng mạnh mẽ quy mô vốn chủ sở hữu, tạo bệ phóng vững chắc để mở rộng hạn mức tăng trưởng tín dụng và củng cố các bộ đệm an toàn vốn. Việc các định chế lớn tiếp tục rót vốn thể hiện niềm tin chiến lược vào triển vọng dài hạn của nhà băng quy mô hàng đầu này.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tiến độ hoàn tất thủ tục pháp lý, thời điểm dòng tiền thực sự được hạch toán vào bảng cân đối kế toán của ngân hàng. Tác động của nguồn vốn mới này tới các chỉ số an toàn vốn và năng lực mở rộng hoạt động trong các quý tiếp theo cũng cần được kiểm chứng."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_1e8c6b4599",
-      "title": "Thị trường việc làm Mỹ suy yếu bất ngờ tháng 11",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "image": "",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-05",
-      "summary": "Số liệu việc làm tháng 11 giảm sụt mạnh 6.000 việc làm, trái ngược với các dấu hiệu ổn định trước đó và làm gia tăng phức tạp cho các quyết định điều hành của Fed.",
-      "highlights": [
-        "Bảng lương tháng 11 giảm 6.000 việc làm",
-        "Tỷ lệ thất nghiệp có chiều hướng nhích giảm nhẹ",
-        "Số liệu mới đi ngược lại các tín hiệu ổn định lao động trước đó"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nThị trường lao động ghi nhận mức sụt giảm bất ngờ 6.000 việc làm trong tháng 11, đi ngược lại các dấu hiệu ổn định từng xuất hiện trước đó mặc dù tỷ lệ thất nghiệp có xu hướng nhích giảm nhẹ.",
-        "## Tác động thực tế\nSự sụt giảm này tạo ra góc nhìn trái chiều đối với chu kỳ nới lỏng chính sách tiền tệ, khiến các nhà quản lý quỹ phải cân nhắc lại quỹ đạo thay đổi của lãi suất quỹ liên bang trong thời gian tới.",
-        "## Điểm cần theo dõi tiếp\nGiới phân tích cần quan sát thêm các dữ liệu vĩ mô bổ sung được công bố trước kỳ họp chính sách sắp tới. Phản ứng của đồng bạc xanh và lợi suất trái phiếu chính phủ sẽ là thước đo chính cho tâm lý rủi ro."
-      ],
-      "terms": [
-        {
-          "term": "Core PCE",
-          "meaning": "Chỉ số giá tiêu dùng cá nhân lõi, loại trừ các mặt hàng thực phẩm và năng lượng dễ biến động, là thước đo lạm phát ưa thích của ngân hàng trung ương.",
-          "context": "Việc dữ liệu việc làm biến động mạnh buộc giới đầu tư phải bám sát thêm chỉ số Core PCE để phán đoán hướng đi tiếp theo của chính sách tiền tệ.",
-          "quiz": {
-            "question": "Chỉ số Core PCE khác biệt chính so với CPI toàn phần ở điểm nào?",
-            "options": [
-              "Loại trừ thực phẩm và năng lượng",
-              "Chỉ đo lường giá nhà ở",
-              "Tính dựa trên giá xuất khẩu",
-              "Không bao gồm dịch vụ y tế"
-            ],
-            "correctIndex": 0,
-            "explanation": "Core PCE loại bỏ thực phẩm và năng lượng để phản ánh chính xác hơn xu hướng lạm phát cơ bản dài hạn."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_dbceaaf51c",
-      "title": "Hòn đảo lớn chuẩn bị đón 21 dự án với quy mô hơn 186.000 tỷ đồng",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/hon-dao-dep-bac-nhat-chau-a-lien-tuc-duoc-oscar-du-lich-vinh-danh-sap-don-21-du-an-hon-186000-ty-dong-rieng-sun-group-da-dau-tu-gan-150000-ty-dong-188261204153358269.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/trung-tam-hoi-nghi-apec-17963727289731359331129-0-150-844-1500-crop-1796372755230386732182.jpg",
-      "category": "realestate",
-      "impact": "positive",
-      "publishedAt": "2026-12-05",
-      "summary": "Địa phương này chuẩn bị đón 21 công trình phục vụ Hội nghị cấp cao APEC 2027 với tổng mức đầu tư hơn 186.000 tỷ đồng, trong đó Sun Group đóng góp gần 150.000 tỷ đồng.",
-      "highlights": [
-        "Tổng vốn đầu tư 21 công trình đạt hơn 186.000 tỷ đồng",
-        "Ngân sách Nhà nước chiếm khoảng 11% tổng vốn",
-        "Sun Group là nhà đầu tư lớn nhất với gần 150.000 tỷ đồng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nKhu vực này chuẩn bị triển khai 21 công trình phục vụ Hội nghị cấp cao APEC 2027 với tổng số vốn hơn 186.000 tỷ đồng, trong đó nguồn vốn từ ngân sách Nhà nước chiếm khoảng 11% và phần lớn còn lại đến từ khu vực tư nhân.",
-        "## Tác động thực tế\nTập đoàn Sun Group đóng vai trò chủ lực với số vốn cam kết gần 150.000 tỷ đồng, tạo đòn bẩy lớn cho hạ tầng du lịch và dịch vụ cao cấp, qua đó thúc đẩy dòng vốn giải ngân vào các dự án trọng điểm trong khu vực.",
-        "## Điểm cần theo dõi tiếp\nTiến độ thi công các công trình phục vụ APEC 2027 và kế hoạch giải phóng mặt bằng sẽ là yếu tố quyết định tốc độ hiện thực hóa nguồn vốn. Cần theo dõi biên độ tăng trưởng lượng khách du lịch lưu trú tại địa phương."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_60ab972229",
-      "title": "Hà Nội lên phương án huy động vốn phát triển mạng lưới metro",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/ha-noi-tinh-lay-von-tu-dau-de-phat-trien-mang-luoi-metro-5150543.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/wm1-wm1-huy3069-1796293353-7521-1796294564.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=09fqe4uKKQnoFCIV5RNU3w",
-      "category": "finance",
-      "impact": "neutral",
-      "publishedAt": "2026-12-05",
-      "summary": "Hà Nội dự kiến phát hành hơn 121.600 tỷ đồng trái phiếu và khai thác khoảng 450.000 tỷ đồng từ quỹ đất đô thị quanh ga metro để bổ sung nguồn lực làm hệ thống đường sắt đô thị.",
-      "highlights": [
-        "Dự kiến phát hành hơn 121.600 tỷ đồng trái phiếu",
-        "Khai thác khoảng 450.000 tỷ đồng từ quỹ đất quanh nhà ga",
-        "Kết hợp ngân sách thành phố để triển khai mạng lưới metro"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nHà Nội dự kiến huy động nguồn lực phát triển hệ thống metro thông qua việc kết hợp ngân sách thành phố, phát hành hơn 121.600 tỷ đồng trái phiếu và khai thác khoảng 450.000 tỷ đồng từ quỹ đất dọc theo các tuyến đường sắt.",
-        "## Tác động thực tế\nPhương án tự chủ nguồn vốn bằng cách phát hành giấy tờ có giá và mô hình phát triển đô thị quanh ga giúp giảm áp lực trực tiếp lên ngân sách trung ương, đồng thời tạo động lực tăng giá trị cho các quỹ đất thương mại dọc tuyến.",
-        "## Điểm cần theo dõi tiếp\nCơ chế pháp lý cụ thể cho việc đấu giá quỹ đất quanh nhà ga và sự chấp thuận của các cơ quan quản lý đối với kế hoạch phát hành khối lượng lớn giấy tờ có giá sẽ là những mốc bản lề."
       ],
       "terms": []
     }
