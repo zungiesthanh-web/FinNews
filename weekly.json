@@ -1,6 +1,1058 @@
 {
-  "updatedAt": "2026-12-06 22:19 ICT",
+  "updatedAt": "2026-12-13 22:41 ICT",
   "weeks": [
+    {
+      "schemaVersion": 2,
+      "weekId": "2026-W50",
+      "label": "Tuần 50/2026 (07/12 – 13/12)",
+      "publishedAt": "2026-12-13",
+      "generatedAt": "2026-12-13 22:41 ICT",
+      "postMortem": {
+        "previousWeekLabel": "Tuần 49/2026 (30/11 – 06/12)",
+        "summary": "Kịch bản giằng co tích lũy của VN-Index và áp lực điều tiết tỷ giá đã diễn ra sát thực tế, tuy nhiên áp lực rút vốn ngoại mạnh hơn dự kiến kết hợp động thái tăng lãi suất của Fed đã tạo thêm thử thách ngắn hạn.",
+        "hits": [
+          "VN-Index dao động giằng co quanh vùng biên độ dự báo và nhận lực cầu bắt đáy đối trọng.",
+          "Tỷ giá hạ nhiệt vào giữa tuần sau giai đoạn leo thang căng thẳng."
+        ],
+        "misses": [
+          "Khối ngoại và tự doanh bất ngờ gia tăng bán ròng với quy mô lớn hơn nhiều so với dự tính."
+        ]
+      },
+      "marketPulse": [
+        {
+          "id": "usd_vnd",
+          "label": "Tỷ giá USD/VND",
+          "value": "25.977 VND",
+          "delta": "-1,18% tuần",
+          "status": "positive",
+          "statusLabel": "Hạ nhiệt",
+          "note": "Tỷ giá trung tâm và ngoại tệ tự do hạ nhiệt sau khi NHNN và các NHTM ghi nhận chiều hướng giảm mua-bán."
+        },
+        {
+          "id": "gold",
+          "label": "Giá Vàng",
+          "value": "135,3 triệu đồng/lượng",
+          "delta": "-1,05% (TG)",
+          "status": "negative",
+          "statusLabel": "Điều chỉnh",
+          "note": "Giá vàng miếng SJC và thế giới đồng loạt giảm mạnh, lùi về vùng 135,3 - 136,5 triệu đồng/lượng."
+        },
+        {
+          "id": "vnindex",
+          "label": "Chỉ số VN-Index",
+          "value": "1.660,1 điểm",
+          "delta": "+0,03% tuần",
+          "status": "neutral",
+          "statusLabel": "Rung lắc / Giằng co",
+          "note": "VN-Index hồi phục ấn tượng giữa tuần nhờ lực cầu bắt đáy trước khi chịu áp lực bán ròng mạnh từ khối ngoại."
+        },
+        {
+          "id": "liquidity",
+          "label": "Thanh khoản",
+          "value": "Phân hóa mạnh",
+          "delta": "Dòng tiền tập trung ngân hàng",
+          "status": "neutral",
+          "statusLabel": "Thận trọng",
+          "note": "Thanh khoản chung ảm đạm, dòng tiền chủ yếu rút khỏi BĐS/chứng khoán và dồn vào nhóm ngân hàng."
+        }
+      ],
+      "marketCharts": {
+        "vnindex": {
+          "symbol": "VNINDEX",
+          "source": "DNSE",
+          "latest": 1660.1,
+          "asOf": "2026-12-11",
+          "perf": {
+            "1D": -0.71,
+            "1W": 0.03,
+            "1M": -4.97,
+            "1Q": -7.17
+          },
+          "chart": [
+            {
+              "date": "2026-09-04",
+              "value": 1853.08
+            },
+            {
+              "date": "2026-09-07",
+              "value": 1821.64
+            },
+            {
+              "date": "2026-09-08",
+              "value": 1830.44
+            },
+            {
+              "date": "2026-09-09",
+              "value": 1827.12
+            },
+            {
+              "date": "2026-09-10",
+              "value": 1829.23
+            },
+            {
+              "date": "2026-09-11",
+              "value": 1795.21
+            },
+            {
+              "date": "2026-09-14",
+              "value": 1788.23
+            },
+            {
+              "date": "2026-09-15",
+              "value": 1811.15
+            },
+            {
+              "date": "2026-09-16",
+              "value": 1810.11
+            },
+            {
+              "date": "2026-09-17",
+              "value": 1822.77
+            },
+            {
+              "date": "2026-09-18",
+              "value": 1815.66
+            },
+            {
+              "date": "2026-09-21",
+              "value": 1799.67
+            },
+            {
+              "date": "2026-09-22",
+              "value": 1816.93
+            },
+            {
+              "date": "2026-09-23",
+              "value": 1801.65
+            },
+            {
+              "date": "2026-09-24",
+              "value": 1775.09
+            },
+            {
+              "date": "2026-09-25",
+              "value": 1785.11
+            },
+            {
+              "date": "2026-09-28",
+              "value": 1780.68
+            },
+            {
+              "date": "2026-09-29",
+              "value": 1777.73
+            },
+            {
+              "date": "2026-09-30",
+              "value": 1768.62
+            },
+            {
+              "date": "2026-10-01",
+              "value": 1749.3
+            },
+            {
+              "date": "2026-10-02",
+              "value": 1737.71
+            },
+            {
+              "date": "2026-10-05",
+              "value": 1753.2
+            },
+            {
+              "date": "2026-10-06",
+              "value": 1759.08
+            },
+            {
+              "date": "2026-10-07",
+              "value": 1753.39
+            },
+            {
+              "date": "2026-10-08",
+              "value": 1738.97
+            },
+            {
+              "date": "2026-10-09",
+              "value": 1735.09
+            },
+            {
+              "date": "2026-10-12",
+              "value": 1720.98
+            },
+            {
+              "date": "2026-10-13",
+              "value": 1719.42
+            },
+            {
+              "date": "2026-10-14",
+              "value": 1704.87
+            },
+            {
+              "date": "2026-10-15",
+              "value": 1698.35
+            },
+            {
+              "date": "2026-10-16",
+              "value": 1705.91
+            },
+            {
+              "date": "2026-10-19",
+              "value": 1689.84
+            },
+            {
+              "date": "2026-10-20",
+              "value": 1691.97
+            },
+            {
+              "date": "2026-10-21",
+              "value": 1738.67
+            },
+            {
+              "date": "2026-10-22",
+              "value": 1760.63
+            },
+            {
+              "date": "2026-10-23",
+              "value": 1774.15
+            },
+            {
+              "date": "2026-10-26",
+              "value": 1763.55
+            },
+            {
+              "date": "2026-10-27",
+              "value": 1761.87
+            },
+            {
+              "date": "2026-10-28",
+              "value": 1766.65
+            },
+            {
+              "date": "2026-10-29",
+              "value": 1755.61
+            },
+            {
+              "date": "2026-10-30",
+              "value": 1741.62
+            },
+            {
+              "date": "2026-11-02",
+              "value": 1710.72
+            },
+            {
+              "date": "2026-11-03",
+              "value": 1699.62
+            },
+            {
+              "date": "2026-11-04",
+              "value": 1733.02
+            },
+            {
+              "date": "2026-11-05",
+              "value": 1740.73
+            },
+            {
+              "date": "2026-11-06",
+              "value": 1725.36
+            },
+            {
+              "date": "2026-11-09",
+              "value": 1714.32
+            },
+            {
+              "date": "2026-11-10",
+              "value": 1743.07
+            },
+            {
+              "date": "2026-11-11",
+              "value": 1746.9
+            },
+            {
+              "date": "2026-11-12",
+              "value": 1734.75
+            },
+            {
+              "date": "2026-11-13",
+              "value": 1734.93
+            },
+            {
+              "date": "2026-11-16",
+              "value": 1736.89
+            },
+            {
+              "date": "2026-11-17",
+              "value": 1726.72
+            },
+            {
+              "date": "2026-11-18",
+              "value": 1703.01
+            },
+            {
+              "date": "2026-11-19",
+              "value": 1689.62
+            },
+            {
+              "date": "2026-11-20",
+              "value": 1688.79
+            },
+            {
+              "date": "2026-11-23",
+              "value": 1697.14
+            },
+            {
+              "date": "2026-11-25",
+              "value": 1687.45
+            },
+            {
+              "date": "2026-11-26",
+              "value": 1629.68
+            },
+            {
+              "date": "2026-11-27",
+              "value": 1653.9
+            },
+            {
+              "date": "2026-11-30",
+              "value": 1652.64
+            },
+            {
+              "date": "2026-12-01",
+              "value": 1676.07
+            },
+            {
+              "date": "2026-12-02",
+              "value": 1669.74
+            },
+            {
+              "date": "2026-12-03",
+              "value": 1649.74
+            },
+            {
+              "date": "2026-12-04",
+              "value": 1659.55
+            },
+            {
+              "date": "2026-12-07",
+              "value": 1657.8
+            },
+            {
+              "date": "2026-12-08",
+              "value": 1642.96
+            },
+            {
+              "date": "2026-12-09",
+              "value": 1671.98
+            },
+            {
+              "date": "2026-12-10",
+              "value": 1672.03
+            },
+            {
+              "date": "2026-12-11",
+              "value": 1660.1
+            }
+          ]
+        }
+      },
+      "sentimentMap": [
+        {
+          "id": "banking",
+          "label": "Ngân hàng",
+          "positive": 11,
+          "neutral": 10,
+          "negative": 7,
+          "headlines": [
+            {
+              "title": "Một ngân hàng công bố 6 biểu lãi suất huy động mới",
+              "impact": "neutral",
+              "source": "CafeF Tài chính - Ngân hàng",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Nợ cần chú ý tại nhiều ngân hàng tăng rất mạnh, hơn 253.000 tỷ đồng có nguy cơ chuyển thành nợ xấu",
+              "impact": "negative",
+              "source": "CafeF Tài chính - Ngân hàng",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Ủy ban Basel đề xuất siết nguyên tắc quản trị rủi ro thanh khoản ngân hàng",
+              "impact": "neutral",
+              "source": "CafeF Tài chính - Ngân hàng",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "TPBank đề xuất cho phép ngân hàng tư nhân nhận tiền gửi Kho bạc Nhà nước",
+              "impact": "positive",
+              "source": "CafeF Tài chính - Ngân hàng",
+              "date": "2026-12-13"
+            }
+          ],
+          "total": 28
+        },
+        {
+          "id": "stocks",
+          "label": "Chứng khoán",
+          "positive": 16,
+          "neutral": 15,
+          "negative": 17,
+          "headlines": [
+            {
+              "title": "Ngành điện trước nguy cơ thiếu cung năm 2027, 75% cổ phiếu vẫn chìm trong sắc đỏ",
+              "impact": "neutral",
+              "source": "Vietstock Cổ phiếu",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Quỹ VNM ETF gần 11.000 tỷ đồng chuẩn bị bán sạch 3 mã, dự kiến mua mạnh VHM",
+              "impact": "neutral",
+              "source": "CafeF Chứng khoán",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "HOSE thống nhất biên độ 7% sau khi tiếp nhận cổ phiếu niêm yết HNX",
+              "impact": "neutral",
+              "source": "Vietstock Cổ phiếu",
+              "date": "2026-12-12"
+            },
+            {
+              "title": "Cổ phiếu HNX chuyển sàn HoSE áp dụng biên độ 7%",
+              "impact": "neutral",
+              "source": "VnExpress Kinh doanh",
+              "date": "2026-12-12"
+            }
+          ],
+          "total": 48
+        },
+        {
+          "id": "realestate",
+          "label": "Bất động sản",
+          "positive": 12,
+          "neutral": 6,
+          "negative": 2,
+          "headlines": [
+            {
+              "title": "Tín dụng bất động sản chiếm 25,6% dư nợ, WB lưu ý rủi ro dòng tiền",
+              "impact": "negative",
+              "source": "CafeF Bất động sản",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Doanh nghiệp bất động sản vay thêm 4,3 tỷ USD",
+              "impact": "neutral",
+              "source": "VnExpress Kinh doanh",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Cận cảnh 3.790 căn hộ Thủ Thiêm bỏ hoang nhiều năm vừa đấu giá thành công",
+              "impact": "positive",
+              "source": "CafeF Bất động sản",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Lâm Đồng nghiên cứu tuyến đường ven biển hơn 20.700 tỷ đồng",
+              "impact": "positive",
+              "source": "CafeF Bất động sản",
+              "date": "2026-12-12"
+            }
+          ],
+          "total": 20
+        },
+        {
+          "id": "finance",
+          "label": "Tài chính & Vĩ mô VN",
+          "positive": 7,
+          "neutral": 5,
+          "negative": 10,
+          "headlines": [
+            {
+              "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
+              "impact": "negative",
+              "source": "VnExpress Kinh doanh",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Áp lực trả nợ trái phiếu Chính phủ tăng đột biến năm 2035",
+              "impact": "neutral",
+              "source": "VnExpress Kinh doanh",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "SGI Capital: Áp lực trả nợ vay mua nhà khiến nhà đầu tư bán bớt cổ phiếu",
+              "impact": "negative",
+              "source": "VnExpress Kinh doanh",
+              "date": "2026-12-13"
+            },
+            {
+              "title": "Vàng và chứng khoán Mỹ đồng loạt lao dốc mạnh",
+              "impact": "negative",
+              "source": "VnExpress Kinh doanh",
+              "date": "2026-12-11"
+            }
+          ],
+          "total": 22
+        }
+      ],
+      "reports": [
+        {
+          "id": "wk_bb5313f381",
+          "pillar": "vn_macro_banking",
+          "pillarLabel": "Vĩ mô, Tiền tệ & Ngân hàng VN",
+          "category": "banking",
+          "title": "Tín dụng áp sát đích 15% & Áp lực chi phí vốn từ Fed",
+          "subtitle": "Hệ thống ngân hàng đối mặt bài toán cân đối thanh khoản khi tăng trưởng tín dụng cao đi kèm rủi ro nợ cần chú ý leo thang",
+          "impact": "negative",
+          "focusTag": "Tín dụng & Áp lực vốn",
+          "executiveSummary": "Tăng trưởng tín dụng 11 tháng chạm mốc 14,4% đặt áp lực lớn lên hạn mức toàn hệ thống trong bối cảnh Fed vừa nâng lãi suất 0,25%. Cùng lúc đó, quy mô nợ cần chú ý vượt 253.000 tỷ đồng đòi hỏi các nhà băng phải siết chặt khẩu vị rủi ro và đẩy mạnh trích lập dự phòng.",
+          "externalPressure": "Cục Dự trữ Liên bang Mỹ (Fed) chính thức nâng lãi suất thêm 0,25 điểm phần trăm vào đầu tháng 12/2026, làm gia tăng sức ép ngoại biên lên chi phí vốn và tỷ giá USD/VND dù tỷ giá vừa ghi nhận nhịp giảm ngắn hạn xuống 25.977.",
+          "keyMetrics": [
+            {
+              "label": "Tỷ giá USD/VND (Latest)",
+              "value": "25.977",
+              "change": "-1.18% (1W)",
+              "note": "VND=X (as of 2026-12-11)"
+            },
+            {
+              "label": "Tăng trưởng tín dụng hệ thống",
+              "value": "14.4%",
+              "change": "Đạt 21,2 triệu tỷ đồng",
+              "note": "Tính đến cuối tháng 11/2026, mục tiêu 15%"
+            },
+            {
+              "label": "Nợ cần chú ý (28 ngân hàng)",
+              "value": "> 253.000 tỷ đồng",
+              "change": "Tăng hơn 38.840 tỷ đồng/3 tháng",
+              "note": "Cuối quý III/2026"
+            }
+          ],
+          "verifiedFacts": [
+            "Tỷ giá USD/VND giao dịch ở mức 25.977 vào ngày 11/12/2026, ghi nhận mức giảm 1,18% trong tuần (Nguồn: VND=X).",
+            "Tín dụng toàn hệ thống đến cuối tháng 11/2026 đạt 21,2 triệu tỷ đồng, tăng 14,4%, áp sát mục tiêu 15% cả năm (Nguồn: CafeF).",
+            "Tổng nợ cần chú ý (Nhóm 2) của 28 ngân hàng tăng hơn 38.840 tỷ đồng sau 3 tháng, vượt mức 253.000 tỷ đồng vào cuối quý III/2026 (Nguồn: CafeF).",
+            "Cục Dự trữ Liên bang Mỹ (Fed) chính thức nâng lãi suất thêm 0,25 điểm phần trăm vào đầu tháng 12/2026 (Nguồn: CafeF)."
+          ],
+          "sectorRadar": null,
+          "causalFlow": [
+            {
+              "stage": "1. Sự kiện gốc",
+              "detail": "Fed nâng lãi suất 0,25% kết hợp tín dụng nội địa tăng mạnh 14,4% áp sát mục tiêu 15% cả năm."
+            },
+            {
+              "stage": "2. Cơ chế truyền dẫn",
+              "detail": "Nhu cầu vốn cuối năm đẩy mạnh cấp tín dụng trong khi áp lực lãi suất quốc tế gia tăng gây sức ép lớn lên thanh khoản hệ thống."
+            },
+            {
+              "stage": "3. Tác động thực tế",
+              "detail": "Nợ cần chú ý của 28 ngân hàng vượt 253.000 tỷ đồng, đe dọa trực tiếp đến chất lượng tài sản và chi phí dự phòng."
+            }
+          ],
+          "bullBear": {
+            "bull": [
+              "Tín dụng tăng trưởng 14,4% phản ánh sự phục hồi tích cực của các động lực kinh tế và khả năng hoàn thành kế hoạch 15% cả năm.",
+              "Dòng vốn được định hướng tập trung chặt chẽ vào sản xuất kinh doanh, giúp nâng cao hiệu quả phân bổ nguồn lực quốc gia."
+            ],
+            "bear": [
+              "Quy mô nợ cần chú ý (Nhóm 2) của 28 ngân hàng vượt 253.000 tỷ đồng (tăng hơn 38.840 tỷ đồng/3 tháng) tiềm ẩn rủi ro chuyển thành nợ xấu.",
+              "Động thái tăng lãi suất của Fed tiếp tục thách thức năng lực điều hành thanh khoản và chi phí huy động vốn của Ngân hàng Nhà nước."
+            ]
+          },
+          "scenarios": {
+            "base": {
+              "prob": "55%",
+              "title": "Cân bằng thanh khoản kiểm soát",
+              "trigger": "NHNN linh hoạt điều tiết OMO và tỷ giá duy trì ổn định",
+              "outcome": "Tín dụng đạt mục tiêu 15%, nợ nhóm 2 chững lại nhờ áp lực trích lập gia tăng."
+            },
+            "bull": {
+              "prob": "25%",
+              "title": "Hạ nhiệt chi phí vốn ngoại biên",
+              "trigger": "Đồng USD suy yếu nhanh giúp giảm áp lực tỷ giá và lãi suất",
+              "outcome": "Thanh khoản ngân hàng dồi dào, biên lãi ròng (NIM) được bảo vệ tốt hơn."
+            },
+            "bear": {
+              "prob": "20%",
+              "title": "Cú sốc thanh khoản và nợ xấu",
+              "trigger": "Tín dụng vượt trần 15% kết hợp nợ nhóm 2 chuyển hóa mạnh thành nợ xấu",
+              "outcome": "Áp lực trích lập dự phòng ăn mòn lợi nhuận ngành ngân hàng diện rộng."
+            }
+          },
+          "upcomingEvents": [
+            {
+              "timing": "Cuối tháng 12/2026",
+              "indicator": "Số liệu chính thức tăng trưởng tín dụng toàn hệ thống cả năm",
+              "watchLevel": "Mốc kỹ thuật 15%"
+            }
+          ],
+          "paragraphs": [
+            "## Luận giải chiều sâu & Điểm nghẽn cốt lõi",
+            "Việc tín dụng toàn hệ thống đạt 14,4% vào cuối tháng 11/2026 cho thấy nhu cầu hấp thụ vốn của nền kinh tế đang ở mức rất cao trong giai đoạn nước rút cuối năm. Tuy nhiên, sự tăng tốc này diễn ra song song với xu hướng thắt chặt tiền tệ từ thị trường quốc tế khi Fed vừa nâng lãi suất thêm 0,25 điểm phần trăm. Sự cộng hưởng giữa nhu cầu tín dụng nội địa áp sát trần và chi phí vốn ngoại biên gia tăng đặt ra thách thức lớn đối với khả năng tự cân đối thanh khoản của các ngân hàng thương mại.",
+            "Bên cạnh áp lực về lượng, chất lượng tài sản cũng đang bộc lộ điểm nghẽn đáng ngại khi tổng nợ cần chú ý của 28 ngân hàng đã vượt mốc 253.000 tỷ đồng, ghi nhận mức tăng hơn 38.840 tỷ đồng chỉ trong vòng 3 tháng. Sự phình ra của nhóm nợ tiềm ẩn rủi ro này phản ánh năng lực trả nợ của một bộ phận khách hàng đang chịu bào mòn, làm gia tăng khả năng dịch chuyển sang nợ xấu và đòi hỏi nguồn lực tài chính lớn để bao phủ rủi ro.",
+            "## Hàm ý phân bổ & Quản trị rủi ro",
+            "Trước sức ép kép từ hạn mức tín dụng sắp chạm trần và rủi ro chuyển dịch nhóm nợ, chiến lược phân bổ vốn cần dịch chuyển từ việc mở rộng quy mô sang ưu tiên quản trị chất lượng tài sản. Các nhà đầu tư và nhà quản trị cần đặc biệt chú ý đến bộ đệm dự phòng rủi ro tín dụng của từng tổ chức tài chính, bởi đây là yếu tố quyết định khả năng chống chịu trước áp lực trích lập gia tăng trong các quý tới.",
+            "Trong bối cảnh chi phí vốn chịu nhiều sức ép từ các yếu tố bên ngoài, sự phân hóa trong nội bộ hệ thống ngân hàng sẽ diễn ra mạnh mẽ hơn. Những ngân hàng có tỷ lệ vốn ngắn hạn cho vay trung dài hạn được kiểm soát tốt và cơ cấu danh mục cho vay tập trung vào các lĩnh vực sản xuất kinh doanh cốt lõi sẽ duy trì được biên độ lợi nhuận ổn định và hạn chế tối đa rủi ro hệ thống."
+          ],
+          "sources": [
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Nợ cần chú ý tại nhiều ngân hàng tăng rất mạnh, hơn 253.000 tỷ đồng có nguy cơ chuyển thành nợ xấu",
+              "url": "https://cafef.vn/no-can-chu-y-tai-nhieu-ngan-hang-tang-rat-manh-hon-253000-ty-dong-co-nguy-co-chuyen-thanh-nợ-xau-188261213110643698.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Fed nâng lãi suất thêm 0,25 điểm phần trăm và áp lực lên Việt Nam",
+              "url": "https://cafef.vn/fed-tang-lai-suat-viet-nam-chiu-tac-dong-gi-188261210111755723.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Chính phủ chỉ đạo NHNN về lãi suất, tỷ giá và tín dụng",
+              "url": "https://cafef.vn/chinh-phu-co-chi-dao-moi-doi-voi-ngan-hang-nhu-nuoc-ve-lai-suat-ty-gia-va-tin-dung-188261209162451572.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Tín dụng toàn hệ thống áp sát mốc 15%, định hướng ưu tiên sản xuất kinh doanh",
+              "url": "https://cafef.vn/tin-dung-cuoi-nam-ap-sat-muc-tieu-15-uu-tien-von-cho-san-xuat-kinh-doanh-188261208195113187.chn"
+            },
+            {
+              "name": "CafeF Tài chính - Ngân hàng",
+              "title": "Tín dụng tiến sát mục tiêu tăng trưởng 15%",
+              "url": "https://cafef.vn/tin-dung-tien-sat-muc-tieu-tang-truong-15-188261205153825285.chn"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Chi phí dự phòng rủi ro",
+              "meaning": "Khoản chi phí mà các ngân hàng phải trích lập để dự phòng cho những tổn thất có thể phát sinh từ các khoảncho vay có nguy cơ không thu hồi được.",
+              "context": "Khoản mục này chịu áp lực tăng mạnh trong báo cáo tuần khi nợ cần chú ý vượt mốc 253.000 tỷ đồng.",
+              "quiz": {
+                "question": "Chi phí dự phòng rủi ro tín dụng tăng cao chủ yếu phản ánh điều gì trong hệ thống ngân hàng?",
+                "options": [
+                  "Chất lượng tài sản và năng lực trả nợ của khách hàng đang chịu áp lực suy giảm",
+                  "Lợi nhuận của ngân hàng chắc chắn sẽ tăng trưởng đột biến",
+                  "Nhu cầu vay vốn của nền kinh tế đã hoàn toàn bão hòa",
+                  "Tỷ giá ngoại tệ trên thị trường quốc tế đã được ổn định"
+                ],
+                "correctIndex": 0,
+                "explanation": "Nợ cần chú ý và nợ xấu gia tăng buộc ngân hàng phải tăng trích lập dự phòng rủi ro để bảo vệ bộ đệm tài chính."
+              }
+            }
+          ]
+        },
+        {
+          "id": "wk_2249f66724",
+          "pillar": "vn_stocks_flow",
+          "pillarLabel": "Chứng khoán & Dòng tiền VN",
+          "category": "stocks",
+          "title": "VN-Index: Sức ép rút vốn ngoại và bài toán thanh khoản đòn bẩy",
+          "subtitle": "Tuần 50/2026 chứng kiến áp lực xả ròng diện rộng từ khối ngoại trong bối cảnh dư nợ margin neo cao và dòng tiền phân hóa mạnh.",
+          "impact": "negative",
+          "focusTag": "Rút vốn & Margin",
+          "executiveSummary": "Thị trường chịu áp lực điều chỉnh mạnh quanh mốc 1.660 điểm do khối ngoại bán ròng hơn 2.200 tỷ đồng và tự doanh xả hàng quy mô lớn. Dư nợ margin duy trì mức cao trong khi sức mua suy giảm tạo ra rủi ro phân hóa sâu sắc.",
+          "externalPressure": "",
+          "keyMetrics": [
+            {
+              "label": "VN-Index",
+              "value": "1,660.1 điểm",
+              "change": "-4.97% (1M)",
+              "note": "DNSE, 2026-12-11"
+            },
+            {
+              "label": "Khối ngoại bán ròng tuần",
+              "value": "> 2.200 tỷ đồng",
+              "change": "Tiếp tục rút vốn",
+              "note": "CafeF, Tuần 50/2026"
+            },
+            {
+              "label": "Nhóm Dầu khí & Năng lượng (1Q)",
+              "value": "GAS, PVD, BSR",
+              "change": "-18.56% (1Q)",
+              "note": "DNSE, 2026-12-11"
+            },
+            {
+              "label": "Nhóm Bất động sản (1M)",
+              "value": "VHM, NLG, KDH",
+              "change": "-14.69% (1M)",
+              "note": "DNSE, 2026-12-11"
+            }
+          ],
+          "verifiedFacts": [
+            "VN-Index tại thời điểm 11/12/2026 đạt 1,660.1 điểm, ghi nhận hiệu suất -0.71% (1D), +0.03% (1W), -4.97% (1M), và -7.17% (1Q) (Nguồn: DNSE).",
+            "Khối ngoại bán ròng hơn 2.200 tỷ đồng trong tuần 50/2026, trong đó cổ phiếu MCH bị xả gần 2.000 tỷ đồng và FPT được mua ròng ngược chiều (Nguồn: CafeF Chứng khoán, 12/12/2026).",
+            "SGI Capital ghi nhận dư nợ margin tiếp tục duy trì mức cao trong khi số dư tiền mặt trên tài khoản nhà đầu tư và sức mua liên tục suy giảm (Nguồn: CafeF Chứng khoán, 12/12/2026).",
+            "Quỹ VNM ETF quy mô gần 11.000 tỷ đồng chuẩn bị bán sạch 3 cổ phiếu Việt Nam và dự kiến mua mạnh VHM trong đợt cơ cấu danh mục quý 4 (Nguồn: CafeF Chứng khoán, 13/12/2026).",
+            "Phiên giao dịch 08/12/2026 chứng kiến tự doanh và khối ngoại đồng loạt bán ròng vượt mốc 4 ngàn tỷ đồng (Nguồn: Vietstock, 09/12/2026)."
+          ],
+          "sectorRadar": {
+            "mode": "price",
+            "summary": "Dòng tiền phân hóa rõ rệt khi nhóm tài chính - bất động sản chịu áp lực xả mạnh, trong khi các nhóm phòng thủ hoặc có thông tin cơ cấu quỹ giữ được nhịp giao dịch riêng.",
+            "sectors": [
+              {
+                "id": "banking",
+                "name": "Ngân hàng",
+                "direction": "down",
+                "intensity": 75,
+                "timeframeKey": "1M",
+                "chosenTimeframe": "Tháng",
+                "timeframeReason": "Khung tháng phản ánh trọn vẹn nhịp điều chỉnh kéo dài 8.05% do thiếu vắng dòng tiền lớn hỗ trợ.",
+                "verifiedMove": "-8.05% (1M), ghi nhận hiệu suất suy yếu tại nhóm VCB, BID, CTG, TCB, MBB tính đến 11/12/2026.",
+                "catalyst": "Áp lực rút vốn ngoại diện rộng và nhu cầu thanh khoản hệ thống.",
+                "watchNext": "Vùng hỗ trợ kỹ thuật trung hạn của các cổ phiếu vốn hóa lớn đầu ngành.",
+                "tickers": [
+                  "VCB",
+                  "BID",
+                  "CTG",
+                  "TCB",
+                  "MBB"
+                ],
+                "perf": {
+                  "1D": -0.94,
+                  "1W": -2.61,
+                  "1M": -8.05,
+                  "1Q": -9.52
+                }
+              },
+              {
+                "id": "realestate",
+                "name": "Bất động sản",
+                "direction": "down",
+                "intensity": 88,
+                "timeframeKey": "1M",
+                "chosenTimeframe": "Tháng",
+                "timeframeReason": "Khung tháng cho thấy mức độ tổn thương nặng nề nhất (-14.69%) dưới áp lực giảm giá diện rộng.",
+                "verifiedMove": "-14.69% (1M) đối với nhóm VHM, NLG, KDH tính đến 11/12/2026.",
+                "catalyst": "Sức mua trên tài khoản sụt giảm mạnh kết hợp định giá ngắn hạn chịu áp lực.",
+                "watchNext": "Động thái mua rổ ETF nội/ngoại đối với các mã vốn hóa lớn như VHM.",
+                "tickers": [
+                  "VHM",
+                  "NLG",
+                  "KDH"
+                ],
+                "perf": {
+                  "1D": -1.17,
+                  "1W": -3.83,
+                  "1M": -14.69,
+                  "1Q": -15.83
+                }
+              },
+              {
+                "id": "energy",
+                "name": "Dầu khí & Năng lượng",
+                "direction": "down",
+                "intensity": 92,
+                "timeframeKey": "1Q",
+                "chosenTimeframe": "Quý",
+                "timeframeReason": "Khung quý phản ánh xu hướng suy yếu cấu trúc dài hạn với mức giảm sâu nhất -18.56%.",
+                "verifiedMove": "-18.56% (1Q) cho thấy dòng tiền nội và ngoại đồng thuận rút khỏi GAS, PVD, BSR.",
+                "catalyst": "Biến động giá năng lượng toàn cầu và sự thiếu hụt dòng tiền đầu cơ.",
+                "watchNext": "Phản ứng của giá dầu thế giới và các mốc hỗ trợ kỹ thuật tuần.",
+                "tickers": [
+                  "GAS",
+                  "PVD",
+                  "BSR"
+                ],
+                "perf": {
+                  "1D": -3.84,
+                  "1W": -5.94,
+                  "1M": -7.54,
+                  "1Q": -18.56
+                }
+              },
+              {
+                "id": "tech_retail",
+                "name": "CNTT & Bán lẻ",
+                "direction": "mixed",
+                "intensity": 60,
+                "timeframeKey": "1W",
+                "chosenTimeframe": "Tuần",
+                "timeframeReason": "Khung tuần ghi nhận sự phân hóa cục bộ khi một số cổ phiếu lớn ngược dòng thành công.",
+                "verifiedMove": "+1.0% (1W) dù hiệu suất 1 tháng vẫn ghi nhận mức -5.15% (FPT, MWG).",
+                "catalyst": "Hoạt động tích lũy ngược chiều của khối ngoại tại một số cổ phiếu công nghệ đầu ngành.",
+                "watchNext": "Dòng tiền duy trì tỷ trọng ở các cổ phiếu có câu chuyện riêng.",
+                "tickers": [
+                  "FPT",
+                  "MWG"
+                ],
+                "perf": {
+                  "1D": -1.71,
+                  "1W": 1.0,
+                  "1M": -5.15,
+                  "1Q": -12.71
+                }
+              }
+            ]
+          },
+          "causalFlow": [
+            {
+              "stage": "1. Sự kiện gốc",
+              "detail": "Khối ngoại và tự doanh liên tục đẩy mạnh bán ròng quy mô lớn (vượt 4 ngàn tỷ đồng ngày 08/12 và hơn 2.200 tỷ đồng cả tuần)."
+            },
+            {
+              "stage": "2. Cơ chế truyền dẫn",
+              "detail": "Áp lực xả diện rộng làm suy yếu thanh khoản; dư nợ margin neo cao trong khi số dư tiền mặt tài khoản sụt giảm tạo rủi ro giải chấp."
+            },
+            {
+              "stage": "3. Tác động thực tế",
+              "detail": "VN-Index rung lắc quanh 1.660 điểm; các nhóm beta cao như Bất động sản và Dầu khí điều chỉnh sâu, dòng tiền phân hóa mạnh."
+            }
+          ],
+          "bullBear": {
+            "bull": [
+              "Sự xuất hiện của các nhịp đảo chiều mua ròng ngắn hạn từ khối ngoại và tự doanh khi VN-Index chạm vùng hỗ trợ.",
+              "Hoạt động tái cơ cấu của các quỹ lớn (như VNM ETF mua bổ sung VHM) tạo hiệu ứng hỗ trợ riêng lẻ."
+            ],
+            "bear": [
+              "Áp lực rút vốn ngoại diện rộng (bán ròng hơn 2.200 tỷ đồng tuần 50, xả mạnh MCH và nhóm tài chính).",
+              "Rủi ro đòn bẩy khi dư nợ margin duy trì mức cao trong khi sức mua thực tế sụt giảm, dễ kích hoạt hiệu ứng bán chéo."
+            ]
+          },
+          "scenarios": {
+            "base": {
+              "prob": "55%",
+              "title": "Giằng co tích lũy",
+              "trigger": "Lực cầu bắt đáy cân bằng lại áp lực bán ròng của khối ngoại quanh mốc 1.650 - 1.660 điểm.",
+              "outcome": "VN-Index dao động biên độ hẹp, dòng tiền dịch chuyển chọn lọc vào các cổ phiếu được quỹ ETF cơ cấu."
+            },
+            "bull": {
+              "prob": "25%",
+              "title": "Hồi phục kỹ thuật",
+              "trigger": "Khối ngoại tạm ngưng bán ròng kết hợp dòng tiền nội gia nhập mạnh mẽ ở nhóm bluechips.",
+              "outcome": "Chỉ số vượt qua các kháng cự ngắn hạn, tâm lý thị trường được củng cố tích cực."
+            },
+            "bear": {
+              "prob": "20%",
+              "title": "Thủng ngưỡng hỗ trợ",
+              "trigger": "Áp lực bán chéo gia tăng diện rộng khi dư nợ margin cao chạm ngưỡng kích hoạt lệnh call-margin.",
+              "outcome": "VN-Index xuyên thủng mốc 1.650 điểm, thanh khoản suy kiệt và lực cầu tạm lánh mặt."
+            }
+          },
+          "upcomingEvents": [
+            {
+              "timing": "Tuần 50/2026 - Cuối tuần",
+              "indicator": "Hoàn tất cơ cấu danh mục quỹ ETF quý 4",
+              "watchLevel": "Biến động mạnh tại các phiên ATC đối với nhóm cổ phiếu vốn hóa lớn"
+            },
+            {
+              "timing": "Tuần tới",
+              "indicator": "Số dư tiền mặt và tỷ lệ đòn bẩy margin toàn thị trường",
+              "watchLevel": "Rủi ro giải chấp tại các tài khoản cá nhân có tỷ lệ ký quỹ thấp"
+            }
+          ],
+          "paragraphs": [
+            "## Luận giải chiều sâu & Điểm nghẽn cốt lõi",
+            "Thị trường chứng khoán Việt Nam trong tuần 50/2026 đang đối mặt với sự bất cân xứng nghiêm trọng giữa cấu trúc thanh khoản và nguồn cung ngoại biên. Việc khối ngoại và tự doanh liên tục xả ròng quy mô lớn (vượt 4 ngàn tỷ đồng ngày 08/12 và hơn 2.200 tỷ đồng cả tuần) đã bóp nghẹt động lực tăng trưởng ngắn hạn của VN-Index. Đáng chú ý, dòng tiền không chỉ rút khỏi các cổ phiếu mang tính chu kỳ cao mà còn lan sang việc xả mạnh các tài sản lớn, làm suy yếu nền tảng hỗ trợ tâm lý của toàn bộ hệ thống.",
+            "Song song với áp lực ngoại biên, điểm nghẽn nội tại nằm ở trạng thái căng cứng của đòn bẩy tài chính. Dữ liệu từ SGI Capital chỉ ra rằng dư nợ margin tiếp tục neo ở vùng đỉnh trong khi số dư tiền mặt thực tế trên tài khoản nhà đầu tư cá nhân liên tục sụt giảm. Sự dịch chuyển ngược chiều này tạo ra một vùng đệm an toàn rất mỏng, khiến thị trường cực kỳ nhạy cảm với các cú sốc giảm điểm và dễ dẫn đến hiện tượng bán chéo diện rộng khi các tài khoản chạm ngưỡng ký quỹ tối thiểu.",
+            "## Hàm ý phân bổ & Quản trị rủi ro",
+            "Trong bối cảnh dòng tiền phân hóa sâu sắc và xu hướng rút vốn ngoại chưa có dấu hiệu dừng lại, chiến lược phân bổ danh mục cần chuyển dịch triệt để sang trạng thái phòng thủ. Nhà đầu tư tuyệt đối hạn chế việc sử dụng đòn bẩy cao ở các nhóm ngành có độ nhạy cảm lớn với thị trường chung như Bất động sản hay Dầu khí. Việc duy trì một tỷ trọng tiền mặt hợp lý trên tài khoản sẽ giúp bảo vệ sức mua trước các rủi ro biến động bất ngờ trong các phiên cơ cấu quỹ.",
+            "Thay vì giải ngân đuổi theo các nhịp hồi phục kỹ thuật ngắn hạn, việc quan sát dòng tiền thông minh tại các cổ phiếu có thông tin hỗ trợ từ hoạt động cơ cấu danh mục định kỳ (như các mã được quỹ VNM ETF tăng tỷ trọng) sẽ là phương pháp tối ưu hơn. Quản trị rủi ro trong giai đoạn này đòi hỏi sự kỷ luật cao độ trong việc tuân thủ các nguyên tắc cắt lỗ nhằm tránh bị kẹt hàng trong các nhịp điều chỉnh sâu của thị trường."
+          ],
+          "sources": [
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Quỹ VNM ETF gần 11.000 tỷ đồng chuẩn bị bán sạch 3 mã, dự kiến mua mạnh VHM",
+              "url": "https://cafef.vn/tuan-toi-quy-etf-gan-11000-ty-se-ban-sach-3-co-phieu-viet-nam-du-kien-mua-manh-vhm-188261212093616747.chn"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Khối ngoại bán ròng hơn 2.200 tỷ đồng, FPT ngược dòng được gom mạnh",
+              "url": "https://cafef.vn/khoi-ngoai-ban-rong-hon-2200-ty-dong-trong-tuan-mot-co-phieu-bluechip-bi-xa-gan-2000-ty-188261212012811861.chn"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Dư nợ margin duy trì mức cao, tiền mặt tài khoản suy giảm",
+              "url": "https://cafef.vn/sgi-capital-chung-khoan-viet-nam-dang-xuat-hien-mot-hien-tuong-chua-tung-co-trong-lich-su-188261211223609801.chn"
+            },
+            {
+              "name": "CafeF Chứng khoán",
+              "title": "Khối ngoại xả hơn 500 tỷ đồng một mã ngân hàng phiên cuối tuần",
+              "url": "https://cafef.vn/khoi-ngoai-manh-tay-xa-hon-500-ty-dong-mot-co-phieu-ngan-hang-trong-phien-cuoi-tuan-188261211155936216.chn"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Khối ngoại và tự doanh cùng đảo chiều mua ròng khi VN-Index tăng mạnh",
+              "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0912-khoi-ngoai-va-tu-doanh-cung-dao-chieu-mua-rong-khi-vn-index-tang-vot-830-1522474.htm"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Áp lực xả hàng mạnh: Tự doanh và khối ngoại bán ròng hơn 4 ngàn tỷ đồng trong phiên 08/12",
+              "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0812-tu-doanh-va-khoi-ngoai-ban-rong-hon-4-ngan-ty-dong-830-1522040.htm"
+            },
+            {
+              "name": "Vietstock Cổ phiếu",
+              "title": "Dòng tiền dịch chuyển sang nhóm ngân hàng, rút khỏi bất động sản và chứng khoán",
+              "url": "http://vietstock.vn/2026/12/dong-tien-tap-trung-o-nhom-ngan-hang-rut-khoi-bat-dong-san-chung-khoan-830-1521460.htm"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Bán chéo",
+              "meaning": "Hiện tượng nhà đầu tư buộc phải bán các cổ phiếu tốt còn lại trong danh mục để bù đắp thua lỗ hoặc đáp ứng tỷ lệ ký quỹ cho mã đang giảm sâu.",
+              "context": "Rủi ro này hiển hiện khi dư nợ margin neo cao trong khi sức mua thực tế sụt giảm mạnh.",
+              "quiz": {
+                "question": "Hiện tượng bán chéo thường xảy ra do nguyên nhân cốt lõi nào trên thị trường?",
+                "options": [
+                  "Áp lực gọi ký quỹ từ các tài khoản sử dụng đòn bẩy cao khi thị trường giảm sâu",
+                  "Khối ngoại tăng cường mua ròng toàn bộ danh mục",
+                  "Lãi suất huy động liên ngân hàng tăng vọt",
+                  "Doanh nghiệp niêm phong báo cáo tài chính quý"
+                ],
+                "correctIndex": 0,
+                "explanation": "Bán chéo xuất phát từ nhu cầu bù đắp thanh khoản và đáp ứng tỷ lệ margin khi tài khoản chạm ngưỡng cảnh báo rủi ro."
+              }
+            }
+          ]
+        },
+        {
+          "id": "wk_13962c9545",
+          "pillar": "vn_realestate_focus",
+          "pillarLabel": "Bất động sản & Chuyên đề nóng VN",
+          "category": "realestate",
+          "title": "Bất động sản Tuần 50/2026: Thanh khoản đấu giá đối trọng áp lực tín dụng",
+          "subtitle": "Điểm sáng từ thương vụ Thủ Thiêm và siêu dự án tỷ USD giáp mặt thách thức dòng tiền hệ thống",
+          "impact": "neutral",
+          "focusTag": "Dòng tiền phân hóa",
+          "executiveSummary": "Thị trường BĐS ghi nhận điểm sáng thanh khoản từ việc đấu giá thành công 3.790 căn hộ Thủ Thiêm (18.313 tỷ đồng) và quy mô vốn kỷ lục của Vinhomes Global Centre. Tuy nhiên, sức ép từ tỷ trọng tín dụng 25,6% và cảnh báo rủi ro dòng tiền đòi hỏi sự phân bổ thận trọng.",
+          "externalPressure": "",
+          "keyMetrics": [
+            {
+              "label": "Giá trị đấu giá Thủ Thiêm",
+              "value": "18.313 tỷ đồng",
+              "change": "Thành công sau 4 lần thất bại",
+              "note": "CafeF, 11-13/12/2026"
+            },
+            {
+              "label": "Tỷ trọng tín dụng BĐS",
+              "value": "25,6%",
+              "change": "Tính đến tháng 8/2026",
+              "note": "CafeF, 13/12/2026"
+            },
+            {
+              "label": "Dư nợ BĐS nhà ở tăng thêm",
+              "value": "112.379 tỷ đồng (~4,3 tỷ USD)",
+              "change": "Tính đến 30/9/2026",
+              "note": "VnExpress, 13/12/2026"
+            },
+            {
+              "label": "Vốn đầu tư Vinhomes Global Centre",
+              "value": "1,22 triệu tỷ đồng (~47 tỷ USD)",
+              "change": "Nâng quy mô siêu dự án 9.100ha",
+              "note": "CafeF, 11/12/2026"
+            }
+          ],
+          "verifiedFacts": [
+            "3.790 căn hộ tái định cư Thủ Thiêm được đấu giá thành công với tổng giá trị hơn 18.313 tỷ đồng sau 4 lần thất bại trước đó (CafeF, 11-13/12/2026).",
+            "Dư nợ tín dụng bất động sản đạt 25,6% tổng cho vay toàn hệ thống tính đến tháng 8/2026, trong đó khoảng một nửa thuộc về nhóm vay chủ đầu tư (CafeF, 13/12/2026).",
+            "Dư nợ tăng thêm của các doanh nghiệp bất động sản nhà ở đạt 112.379 tỷ đồng (tương đương 4,3 tỷ USD) tính đến 30/9/2026, với Vinhomes chiếm 84% mức tăng này (VnExpress, 13/12/2026).",
+            "UBND TP Hà Nội chấp thuận nâng vốn đầu tư dự án Khu đô thị Trung tâm thể thao Quốc tế - Vinhomes Global Centre (hơn 9.100ha) lên hơn 1,22 triệu tỷ đồng tương đương 47 tỷ USD (CafeF, 11/12/2026)."
+          ],
+          "sectorRadar": null,
+          "causalFlow": [
+            {
+              "stage": "1. Sự kiện gốc",
+              "detail": "Đấu giá thành công 3.790 căn hộ Thủ Thiêm (18.313 tỷ đồng) và phê duyệt vốn Vinhomes Global Centre lên 47 tỷ USD song hành cùng tỷ trọng tín dụng BĐS chạm mốc 25,6%."
+            },
+            {
+              "stage": "2. Cơ chế truyền dẫn",
+              "detail": "Tín dụng tập trung mạnh vào doanh nghiệp lớn (Vinhomes chiếm 84% dư nợ nhà ở tăng thêm) kết hợp khơi thông tài sản công giúp giải tỏa áp lực tồn kho."
+            },
+            {
+              "stage": "3. Tác động thực tế",
+              "detail": "Tạo động lực thanh khoản cho nhóm doanh nghiệp đầu ngành đồng thời làm gia tăng thách thức kiểm soát đòn bẩy tài chính và tiến độ dự án toàn hệ thống."
+            }
+          ],
+          "bullBear": {
+            "bull": [
+              "Thanh khoản và niềm tin thị trường cải thiện rõ qua kết quả đấu giá 3.790 căn hộ Thủ Thiêm thu về 18.313 tỷ đồng.",
+              "Doanh nghiệp đầu ngành tiếp cận nguồn vốn lớn (vay thêm 4,3 tỷ USD) triển khai các siêu dự án quy mô kỷ lục như Vinhomes Global Centre."
+            ],
+            "bear": [
+              "Ngân hàng Thế giới (WB) cảnh báo rủi ro dòng tiền do tín dụng BĐS chiếm tỷ trọng cao (25,6%) kèm hiện tượng tồn kho và giá biến động.",
+              "Áp lực đòn bẩy tài chính dồn vào số ít chủ đầu tư lớn, tiềm ẩn rủi ro nợ xấu nếu tiến độ thực hiện chậm trễ."
+            ]
+          },
+          "scenarios": {
+            "base": {
+              "prob": "55%",
+              "title": "Phân hóa dòng vốn",
+              "trigger": "Tín dụng duy trì kiểm soát chặt chẽ nhóm đầu cơ",
+              "outcome": "Doanh nghiệp lớn có nền tảng pháp lý tốt tiếp tục chiếm lĩnh thị trường, trong khi dự án nhỏ gặp khó khăn thanh khoản."
+            },
+            "bull": {
+              "prob": "25%",
+              "title": "Khơi thông diện rộng",
+              "trigger": "Thủ tục pháp lý các dự án tiếp tục được tháo gỡ nhanh chóng",
+              "outcome": "Dòng tiền xã hội quay trở lại mạnh mẽ, đẩy nhanh tốc độ hấp thụ hàng tồn kho trên toàn hệ thống."
+            },
+            "bear": {
+              "prob": "20%",
+              "title": "Thắt chặt tín dụng",
+              "trigger": "Rủi ro nợ xấu gia tăng khiến các ngân hàng siết chặt hạn mức cho vay",
+              "outcome": "Áp lực trả nợ trái phiếu và vay ngắn hạn đè nặng lên các chủ đầu tư có tỷ lệ đòn bẩy cao."
+            }
+          },
+          "upcomingEvents": [
+            {
+              "timing": "Tuần tới",
+              "indicator": "Báo cáo cập nhật tiến độ giải ngân tín dụng BĐS của Ngân hàng Nhà nước",
+              "watchLevel": "Mức ngưỡng an toàn 26% tổng dư nợ"
+            }
+          ],
+          "paragraphs": [
+            "## Luận giải chiều sâu & Điểm nghẽn cốt lõi",
+            "Sự kiện đấu giá thành công 3.790 căn hộ Thủ Thiêm mang lại hơn 18.313 tỷ đồng không chỉ giải quyết bài toán tài sản công bỏ hoang mà còn tạo xung lực tâm lý tích cực cho phân khúc cao cấp. Song song đó, việc Vinhomes Global Centre được nâng vốn lên 47 tỷ USD phản ánh xu hướng tập trung hóa nguồn lực vào các nhà phát triển bất động sản quy mô lớn, minh chứng qua việc nhóm này chiếm tới 84% mức tăng dư nợ BĐS nhà ở. Tuy nhiên, sự tập trung quá lớn này tạo ra độ trễ thanh khoản tại các phân khúc thứ cấp và làm gia tăng hệ số đòn bẩy tài chính trên toàn hệ thống.",
+            "Ở góc độ vĩ mô, cảnh báo từ Ngân hàng Thế giới (WB) về tỷ trọng tín dụng BĐS đạt 25,6% cho thấy rủi ro dòng tiền đang tiềm ẩn khi thị trường đối mặt với hiện tượng chững lại ở một số khu vực và áp lực tồn kho. Cơ chế truyền dẫn tín dụng hiện tại đang ưu tiên nhóm chủ đầu tư lớn (chiếm một nửa dư nợ tín dụng BĐS), điều này tuy đảm bảo tiến độ các siêu dự án nhưng lại thu hẹp khả năng tiếp cận vốn của các doanh nghiệp quy mô trung bình và nhỏ, làm gia tăng rủi ro mất cân đối cung cầu dài hạn.",
+            "## Hàm ý phân bổ & Quản trị rủi ro",
+            "Trong bối cảnh dòng tiền phân hóa mạnh mẽ, nhà đầu tư cá nhân cần áp dụng chiến lược phòng thủ chọn lọc, ưu tiên các doanh nghiệp có năng lực tài chính lành mạnh, tỷ lệ đòn bẩy thấp và pháp lý dự án hoàn thiện. Tránh xa các phân khúc đầu cơ ngắn hạn dựa trên kỳ vọng tăng giá đất nền tại các khu vực chưa hoàn thiện hạ tầng kết nối. Việc theo sát các chỉ số về dòng tiền và giới hạn tín dụng hệ thống là chìa khóa để bảo vệ danh mục trước các biến động chu kỳ.",
+            "Đối với các tổ chức tín dụng và nhà quản lý, việc giám sát chặt chẽ tiến độ triển khai của các siêu dự án là cực kỳ cần thiết để ngăn chặn tình trạng đứt gãy dòng tiền trung hạn. Việc kiểm soát chất lượng tài sản đảm bảo thông qua các đợt đấu giá thành công như tại Thủ Thiêm cần được nhân rộng để tạo mặt bằng giá trị thực, thay vì để dòng vốn tín dụng chảy tràn lan vào các hoạt động đầu cơ đẩy giá."
+          ],
+          "sources": [
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Tín dụng bất động sản chiếm 25,6% dư nợ, WB lưu ý rủi ro dòng tiền",
+              "url": "https://cafef.vn/tin-dung-bat-dong-san-chiem-256-du-no-wb-luu-y-rui-ro-dong-tien-188261213145114885.chn"
+            },
+            {
+              "name": "VnExpress Kinh doanh",
+              "title": "Doanh nghiệp bất động sản vay thêm 4,3 tỷ USD",
+              "url": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html"
+            },
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Cận cảnh 3.790 căn hộ Thủ Thiêm bỏ hoang nhiều năm vừa đấu giá thành công",
+              "url": "https://cafef.vn/can-canh-3790-can-ho-thu-thiem-bo-hoang-nhieu-nam-vua-dau-gia-thanh-cong-188261213132643599.chn"
+            },
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Đấu giá thành công 3.790 căn hộ tại Thủ Thiêm",
+              "url": "https://cafef.vn/dau-gia-thanh-cong-3790-can-ho-tai-thu-thiem-voi-gia-18313-ty-dong-188261212105033473.chn"
+            },
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm",
+              "url": "https://cafef.vn/dau-gia-thanh-cong-3790-can-ho-tai-dinh-cu-thu-thiem-18826121114441817.chn"
+            },
+            {
+              "name": "CafeF Bất động sản",
+              "title": "Vinhomes Global Centre tăng vốn đầu tư lên 47 tỷ USD",
+              "url": "https://cafef.vn/sieu-du-an-hon-9100ha-cua-ty-phu-pham-nhat-vuong-chinh-thuc-duoc-tang-von-dau-tu-len-47-ty-usd-tro-thanh-du-an-lon-nhat-lich-su-18826121112916456.chn"
+            }
+          ],
+          "terms": [
+            {
+              "term": "hệ số đòn bẩy tài chính",
+              "meaning": "Tỷ lệ sử dụng vốn vay so với vốn chủ sở hữu nhằm khuếch đại khả năng sinh lời của doanh nghiệp",
+              "context": "Áp lực đòn bẩy tài chính tập trung cao vào các chủ đầu tư lớn khi dư nợ tăng thêm hàng chục nghìn tỷ đồng.",
+              "quiz": {
+                "question": "Hệ số đòn bẩy tài chính cao thể hiện điều gì đối với doanh nghiệp bất động sản?",
+                "options": [
+                  "Rủi ro trả nợ lớn khi thị trường biến động",
+                  "Doanh nghiệp hoàn toàn tự chủ về nguồn vốn",
+                  "Thanh khoản luôn ở trạng thái an toàn tuyệt đối",
+                  "Không chịu tác động từ lãi suất ngân hàng"
+                ],
+                "correctIndex": 0,
+                "explanation": "Sử dụng đòn bẩy cao giúp tăng lợi nhuận khi thị trường thuận lợi nhưng đồng thời đẩy rủi ro phá sản hoặc mất khả năng thanh khoản lên cao khi thị trường gặp khó khăn."
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "weekId": "2026-W49",
