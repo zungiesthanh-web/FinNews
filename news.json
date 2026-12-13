@@ -1,6 +1,145 @@
 {
-  "updatedAt": "2026-12-13 13:54 ICT",
+  "updatedAt": "2026-12-13 17:14 ICT",
   "articles": [
+    {
+      "id": "art_b809d8c8ed",
+      "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-huy7274-1797075195-4489-1797076212.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=H9L0HTzFpaTXvimDxtWTww",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-13",
+      "summary": "Kiểm toán Nhà nước chỉ ra việc tập trung phát hành kỳ hạn 10 năm năm ngoái khiến nghĩa vụ trả nợ trái phiếu Chính phủ năm 2035 tăng vọt lên gần 462.000 tỷ đồng.",
+      "highlights": [
+        "Nghĩa vụ trả nợ năm 2035 tăng đột biến lên gần 462.000 tỷ đồng",
+        "Nguyên nhân do tập trung phát hành kỳ hạn 10 năm trong năm ngoái",
+        "Số liệu được công bố theo báo cáo của Kiểm toán Nhà nước"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTheo báo cáo từ Kiểm toán Nhà nước, việc tập trung phát hành giấy tờ có giá năm ngoái vào kỳ hạn 10 năm đang tạo ra một đỉnh nợ tập trung trong tương lai. Cụ thể, số nợ đến hạn trả vào năm 2035 sẽ tăng đột biến, vươn lên mức gần 462.000 tỷ đồng.",
+        "## Tác động thực tế\nĐỉnh trả nợ tập trung vào một năm cụ thể sẽ tạo sức ép lớn lên cân đối ngân sách nhà nước và nhu cầu huy động vốn đảo chiều trong giai đoạn đó. Điều này đòi hỏi cơ quan quản lý phải có chiến lược cơ cấu lại danh mục nợ công và chuẩn bị sẵn các công cụ quản lý đường cong lợi suất nhằm giảm thiểu rủi ro tái cấp vốn.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát các kế hoạch phát hành dài hạn tiếp theo của Kho bạc Nhà nước để xem xét định hướng giãn kỳ hạn nợ. Các chỉ số về thâm hụt ngân sách và nghĩa vụ trả nợ trực tiếp hàng năm cũng là thước đo quan trọng để đánh giá độ trễ rủi ro này."
+      ],
+      "terms": [
+        {
+          "term": "đường cong lợi suất",
+          "meaning": "Đồ thị biểu diễn mối quan hệ giữa lợi suất của các giấy tờ có giá và các kỳ hạn đáo hạn khác nhau tại một thời điểm.",
+          "context": "Việc quản lý đường cong lợi suất giúp cơ quan quản lý kiểm soát chi phí huy động vốn khi đối mặt với các đỉnh nợ tập trung như năm 2035.",
+          "quiz": {
+            "question": "Đường cong lợi suất phản ánh yếu tố nào sau đây?",
+            "options": [
+              "Mối quan hệ giữa lợi suất và kỳ hạn đáo hạn",
+              "Tỷ lệ lạm phát dự kiến theo từng tháng",
+              "Biến động giá cổ phiếu trên sàn giao dịch",
+              "Tỷ suất sinh lời của doanh nghiệp phi tài chính"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đường cong lợi suất thể hiện mức lợi suất của các công cụ nợ ở các mốc kỳ hạn khác nhau từ ngắn đến dài hạn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a97ec99de6",
+      "title": "Một ngân hàng công bố 6 biểu lãi suất huy động mới",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/mot-ngan-hang-cong-bo-6-bieu-lai-suat-huy-dong-moi-188261213163729929.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797154594894-1797154595300190207587.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-13",
+      "summary": "Từ 12/12/2026, một nhà băng điều chỉnh giảm lãi suất tiết kiệm VND lĩnh cuối kỳ tại quầy kỳ hạn 6-13 tháng xuống 5,55%/năm, trong khi hình thức trực tuyến giữ nguyên 5,75%/năm.",
+      "highlights": [
+        "Áp dụng biểu mới từ ngày 12/12/2026",
+        "Lãi suất tại quầy kỳ hạn 6-13 tháng giảm từ 5,75% xuống 5,55%/năm",
+        "Lãi suất trực tuyến cùng kỳ hạn duy trì ổn định ở mức 5,75%/năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTừ ngày 12/12/2026, một tổ chức nhận gửi tiền đã công bố 6 biểu lãi suất huy động mới. Điểm đáng chú ý là nhà băng này giảm lãi suất tiết kiệm VND lĩnh cuối kỳ tại quầy đối với các kỳ hạn từ 6 đến 13 tháng, từ mức 5,75% xuống còn 5,55%/năm. Trong khi đó, nhóm kỳ hạn này nếu gửi theo hình thức trực tuyến vẫn được giữ nguyên ở mức 5,75%/năm.",
+        "## Tác động thực tế\nĐộng thái hạ biểu phí huy động tại quầy phản ánh nỗ lực tối ưu hóa chi phí đầu vào của nhà băng này, đồng thời tạo khoảng cách để khuyến khích khách hàng dịch chuyển sang kênh trực tuyến nhằm tiết giảm chi phí vận hành. Điều này có thể tác động đến chiến lược phân bổ nguồn vốn ngắn và trung hạn của khách hàng cá nhân.",
+        "## Điểm cần theo dõi tiếp\nCần quan sát xem các tổ chức nhận gửi tiền khác có nối gót điều chỉnh giảm biểu phí theo hay không trong bối cảnh thanh khoản hệ thống đang biến động. Sự chênh lệch giữa kênh tại quầy và trực tuyến cũng là biến số phản ánh xu hướng số hóa giao dịch của khách hàng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_e9e3b32d14",
+      "title": "Tín dụng bất động sản chiếm 25,6% dư nợ, WB lưu ý rủi ro dòng tiền",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/tin-dung-bat-dong-san-chiem-256-du-no-wb-luu-y-rui-ro-dong-tien-188261213145114885.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797148255048-1797148255464156326083.png",
+      "category": "realestate",
+      "impact": "negative",
+      "publishedAt": "2026-12-13",
+      "summary": "Đến tháng 8/2026, dư nợ tín dụng bất động sản đạt 25,6% tổng cho vay toàn hệ thống, với WB cảnh báo rủi ro về tiến độ dự án, sức mua và yêu cầu giám sát chặt dòng tiền.",
+      "highlights": [
+        "Dư nợ tín dụng bất động sản đạt 25,6% tổng cho vay toàn hệ thống vào tháng 8/2026",
+        "Khoảng một nửa dư nợ thuộc về nhóm vay chủ đầu tư",
+        "WB lưu ý rủi ro khi giao dịch chững lại, tồn kho tăng và giá tại Hà Nội điều chỉnh giảm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTheo dữ liệu đến tháng 8/2026, dư nợ tín dụng bất động sản đã nâng lên mức 25,6% tổng cho vay của toàn hệ thống. Trong cơ cấu này, nhóm vay là các chủ đầu tư chiếm khoảng một nửa. Ngân hàng Thế giới (WB) lưu ý rằng phân khúc này đang trở nên nhạy cảm hơn trước tiến độ dự án và sức mua thực tế.",
+        "## Tác động thực tế\nKhi giao dịch chững lại, tồn kho gia tăng và giá bán tại Hà Nội điều chỉnh giảm, áp lực trả nợ của các chủ đầu tư đè nặng lên bảng cân đối của các tổ chức cho vay. Điều này làm gia tăng rủi ro nợ xấu tiềm ẩn nếu dòng tiền dự án không được kiểm soát chặt chẽ, buộc hệ thống phải tăng cường trích lập dự phòng.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao tiến độ pháp lý và khả năng tiêu thụ của các dự án trọng điểm trong thời gian tới. Các chỉ số về tỷ lệ trích lập dự phòng rủi ro và diễn biến nợ xấu của nhóm nhà băng có tỷ trọng cho vay xây dựng lớn sẽ là yếu tố quyết định sức khỏe tài chính."
+      ],
+      "terms": [
+        {
+          "term": "tỷ lệ bao phủ nợ xấu",
+          "meaning": "Thước đo mức độ dự phòng mà một tổ chức cho vay chuẩn bị để sẵn sàng xử lý các khoản nợ có vấn đề.",
+          "context": "WB nhấn mạnh tầm quan trọng của việc trích lập dự phòng rủi ro trong bối cảnh tín dụng nhà đất chiếm tỷ trọng lớn và đối mặt với rủi ro dòng tiền.",
+          "quiz": {
+            "question": "Tỷ lệ bao phủ nợ xấu cao thể hiện điều gì?",
+            "options": [
+              "Tổ chức cho vay có bộ đệm dự phòng vững chắc trước rủi ro",
+              "Tỷ lệ khách hàng trả nợ đúng hạn đạt 100%",
+              "Chi phí hoạt động của nhà băng đã được cắt giảm triệt để",
+              "Dư nợ cho vay lĩnh vực xây dựng đang ở mức thấp nhất"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tỷ lệ bao phủ nợ xấu cao cho thấy nhà băng đã chuẩn bị sẵn nguồn lực dự phòng lớn để hấp thụ các khoản nợ có khả năng mất vốn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_175ac5c683",
+      "title": "Janus Henderson phát cảnh báo thị trường tăng giá trong bối cảnh rủi ro tăng trưởng",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-13",
+      "summary": "Janus Henderson Investors đưa ra cảnh báo thị trường tăng giá khi những lo ngại về rủi ro tăng trưởng gia tăng, tạo ra thế tiến thoái lưỡng nan cho Cục Dự trữ Liên bang.",
+      "highlights": [
+        "Janus Henderson Investors phát đi cảnh báo thị trường tăng giá",
+        "Mối lo ngại về rủi ro tăng trưởng đang leo thang",
+        "Cục Dự trữ Liên bang đối mặt với tình thế nan giải"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nMichael Contopoulos từ Janus Henderson Investors đưa ra cảnh báo thị trường tăng giá trong bối cảnh các mối lo ngại về rủi ro tăng trưởng đang leo thang. Tình hình này cho thấy một bài toán khó hoặc tình thế tiến thoái lưỡng nan có thể đang hình thành đối với Cục Dự trữ Liên bang.",
+        "## Tác động thực tế\nNhững lo ngại về rủi ro tăng trưởng kết hợp với cảnh báo từ các quỹ lớn tạo ra áp lực tâm lý mạnh mẽ lên dòng tiền, khiến nhà đầu tư thận trọng hơn với các tài sản rủi ro. Điều này trực tiếp ảnh hưởng đến kỳ vọng về quỹ đạo chi phí vốn và phản ứng chính sách sắp tới của cơ quan quản lý tiền tệ.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát các dữ liệu vĩ mô sắp công bố để đo lường mức độ suy yếu của chu kỳ kinh tế hiện tại. Phản ứng thực tế từ các quan chức hoạch định chính sách tiền tệ trong các phiên họp tới sẽ là chìa khóa định hình xu hướng định giá tài sản."
+      ],
+      "terms": [
+        {
+          "term": "đường cong lợi suất",
+          "meaning": "Đồ thị thể hiện mối quan hệ giữa lợi tức và thời gian đáo hạn của các loại giấy tờ có giá.",
+          "context": "Biến động của biểu đồ này thường phản ánh kỳ vọng của dòng tiền về rủi ro tăng trưởng và động thái chi phí đi vay.",
+          "quiz": {
+            "question": "Đường cong lợi suất đảo ngược thường báo hiệu điều gì?",
+            "options": [
+              "Rủi ro suy thoái kinh tế tăng cao",
+              "Tăng trưởng bùng nổ mạnh mẽ",
+              "Lạm phát về mức âm",
+              "Chi phí đi vay giảm mạnh vĩnh viễn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đảo ngược lợi suất là dấu hiệu lịch sử cho thấy rủi ro suy thoái hoặc chu kỳ tăng trưởng chững lại."
+          }
+        }
+      ]
+    },
     {
       "id": "art_8a8eaef75b",
       "title": "Doanh nghiệp bất động sản vay thêm 4,3 tỷ USD",
