@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-14 07:57 ICT",
+  "updatedAt": "2026-12-14 13:53 ICT",
   "articles": [
+    {
+      "id": "art_080a125d3d",
+      "title": "Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/2024-03-19T230332Z-1447834591-3249-1711-1797227522.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PDCoOahJU2GKbwgu7hONjw",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "Vietnam Airlines thuê 19 máy bay hơn 3 tỷ USD và Sun PhuQuoc Airways mua tối đa 20 máy bay từ Boeing.",
+      "highlights": [
+        "Vietnam Airlines thuê 19 chiếc 737-8 hơn 3 tỷ USD",
+        "Thỏa thuận hợp tác về động cơ",
+        "Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Vietnam Airlines đã ký hợp đồng thuê 19 chiếc 737-8 với tổng trị giá hơn 3 tỷ USD, đồng thời ký kết thỏa thuận hợp tác về động cơ. Song song đó, Sun PhuQuoc Airways cũng đạt thỏa thuận mua tối đa 20 máy bay Boeing 777X.",
+        "## Tác động thực tế",
+        "Thỏa thuận quy mô lớn này tạo áp lực ngoại tệ ngắn hạn nhưng mở rộng năng lực khai thác đội bay cho các hãng hàng không, đồng thời cải thiện quan hệ thương mại hàng không giữa hai nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ bàn giao phương tiện vận tải và các điều khoản tài chính đi kèm. Liệu chi phí thuê tài chính có làm gia tăng áp lực đòn bẩy ngắn hạn cho doanh nghiệp hay không là yếu tố cần quan sát thêm."
+      ],
+      "terms": [
+        {
+          "term": "Thuê tài chính",
+          "meaning": "Hình thức thuê tài sản dài hạn trong đó bên thuê chịu gần như toàn bộ rủi ro và lợi ích gắn liền với tài sản.",
+          "context": "Vietnam Airlines áp dụng hình thức này cho 19 chiếc 737-8 trị giá hơn 3 tỷ USD.",
+          "quiz": {
+            "question": "Bản chất của hợp đồng thuê tài chính đối với tài sản dài hạn là gì?",
+            "options": [
+              "Bên thuê chịu hầu hết rủi ro và lợi ích gắn liền với tài sản",
+              "Bên cho thuê chịu toàn bộ chi phí bảo dưỡng",
+              "Chỉ mang tính chất thuê ngắn hạn vài tháng",
+              "Không được ghi nhận vào tài sản cố định"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thuê tài chính chuyển giao phần lớn rủi ro và lợi ích gắn liền với quyền sở hữu tài sản cho bên thuê."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_b73e3135e7",
+      "title": "Cổ phiếu ngân hàng tăng đột biến 100% sau 3 tuần, vượt đỉnh lịch sử",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-dot-bien-100-sau-3-tuan-vuot-dinh-lich-su-18826121413432928.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797230579375-1797230579871455788856.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "Một mã băng qua đỉnh lịch sử với mức tăng 100% chỉ trong chưa đầy một tháng, gia tăng 7.500 tỷ đồng vốn hóa.",
+      "highlights": [
+        "Tăng đột biến 100% sau 3 tuần",
+        "Vượt đỉnh lịch sử",
+        "Vốn hóa tăng thêm khoảng 7.500 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chỉ trong chưa đầy một tháng, một mã ngành tài chính đã ghi nhận mức tăng trưởng giá 100%, chính thức vượt qua đỉnh lịch sử. Sự bứt phá này giúp quy mô vốn hóa của nhà băng tăng thêm khoảng 7.500 tỷ đồng.",
+        "## Tác động thực tế",
+        "Đà tăng phi mã phản ánh kỳ vọng tích cực của dòng tiền đầu cơ vào nhóm tài chính, qua đó cải thiện đáng kể định giá P/B của tổ chức phát hành nhưng đồng thời kéo theo rủi ro điều chỉnh kỹ thuật khi biên độ biến động quá lớn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát thanh khoản khớp lệnh tại vùng giá đỉnh và phản ứng của dòng tiền lớn. Liệu áp lực chốt lời ngắn hạn có xuất hiện khi nhiều tài khoản đạt mức sinh lời kỷ lục?"
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c672a5f667",
+      "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797217413955-17972174143031765512878.jpg",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-14",
+      "summary": "Vinhomes tăng vốn dự án Hạ Long Xanh thêm 13.000 tỷ đồng và lên kế hoạch phát hành giấy tờ có giá trị lớn.",
+      "highlights": [
+        "Tăng vốn đầu tư dự án Hạ Long Xanh thêm 13.000 tỷ đồng",
+        "Kế hoạch huy động 9.000 tỷ đồng giấy tờ nợ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Công ty cổ phần Vinhomes vừa quyết định tăng vốn đầu tư cho đại dự án Hạ Long Xanh thêm 13.000 tỷ đồng. Để phục vụ nhu cầu tài chính, doanh nghiệp đồng thời lên kế hoạch huy động 9.000 tỷ đồng thông qua kênh phát hành trái phiếu.",
+        "## Tác động thực tế",
+        "Động thái này cho thấy quyết tâm đẩy nhanh tiến độ triển khai quỹ đất lớn nhưng cũng làm gia tăng nghĩa vụ nợ vay của nhà phát triển. Áp lực dòng tiền trả gốc và lãi trong tương lai sẽ đè nặng lên hiệu quả hoạt động kinh doanh.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tỷ lệ hấp thụ của đợt phát hành 9.000 tỷ đồng giấy tờ nợ sắp tới cùng mức lãi suất chào bán thực tế. Tiến độ xây dựng thực tế tại đại dự án Hạ Long Xanh là bản lề quyết định dòng tiền dài hạn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_35500f7e6e",
+      "title": "Bắt tạm giam ông Trần Văn Phương, Bí thư đặc khu Cát Hải",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/bat-tam-giam-ong-tran-van-phuong-bi-thu-dac-cat-hai-nguyen-giam-doc-so-tnmt-hai-phong-18826121412295133.chn",
+      "image": "",
+      "category": "realestate",
+      "impact": "negative",
+      "publishedAt": "2026-12-14",
+      "summary": "Ban Thường vụ Thành ủy Hải Phòng khai trừ ra khỏi Đảng đối với ông Trần Văn Phương do bị Cơ quan CSĐT - Bộ Công an khởi tố, bắt tạm giam về tội Nhận hối lộ.",
+      "highlights": [
+        "Ông Trần Văn Phương giữ chức Bí thư Đảng ủy, Chủ tịch HĐND đặc khu Cát Hải và nguyên Giám đốc Sở TN&MT Hải Phòng",
+        "Bị khởi tố, bắt tạm giam về tội Nhận hối lộ",
+        "Bị kỷ luật bằng hình thức khai trừ ra khỏi Đảng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ban Thường vụ Thành ủy Hải Phòng vừa quyết định thi hành kỷ luật bằng hình thức khai trừ ra khỏi Đảng đối với ông Trần Văn Phương, Bí thư Đảng ủy kiêm Chủ tịch HĐND đặc khu Cát Hải. Nguyên nhân là do ông Phương đã bị Cơ quan Cảnh sát điều tra Bộ Công an khởi tố và bắt tạm giam với tội danh Nhận hối lộ trong thời gian giữ chức vụ Giám đốc Sở Tài nguyên và Môi trường Hải Phòng.",
+        "## Tác động thực tế",
+        "Việc các lãnh đạo cấp cao quản lý đất đai và địa phương vướng vòng lao lý cho thấy công tác thanh tra, kiểm tra pháp lý đang được siết chặt mạnh mẽ. Điều này có thể gây tâm lý thận trọng, làm chậm các quyết định phê duyệt dự án đất đai tại khu vực này trong ngắn hạn, đồng thời tạo áp lực rà soát pháp lý toàn diện đối với các chủ đầu tư liên quan.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các thông báo tiếp theo từ cơ quan điều tra về phạm vi mở rộng vụ án. Các quyết định thay thế nhân sự chủ chốt tại đặc khu Cát Hải sẽ là yếu tố quyết định tốc độ hồi phục của các thủ tục hành chính tại đây."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_ce34bc0e4e",
+      "title": "Dược Cửu Long giảm sàn 19 phiên liên tiếp",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/duoc-cuu-long-giam-san-19-phien-lien-tiep-830-1523518.htm",
+      "image": "https://image.vietstock.vn/2026/12/14/DCL-san-thumb_1120588.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-14",
+      "summary": "Cổ phiếu DCL của CTCP Dược phẩm Cửu Long tiếp tục ghi nhận phiên giảm sàn thứ 19 liên tiếp trong phiên sáng 14/12 dù doanh nghiệp đã có 3 lần đưa giải trình.",
+      "highlights": [
+        "Mã chứng khoán DCL giao dịch ở mức giá sàn",
+        "Chuỗi giảm sàn kéo dài 19 phiên liên tiếp",
+        "Doanh nghiệp đã 3 lần đưa giải trình với cùng nội dung"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch sáng 14/12, mã DCL của CTCP Dược phẩm Cửu Long tiếp tục rơi xuống mức giá sàn. Đây là phiên thứ 19 liên tiếp cổ phiếu này chịu áp lực bán tháo và giảm sàn, trong bối cảnh doanh nghiệp đã có tổng cộng 3 lần phải đưa văn bản giải trình với cùng một nội dung.",
+        "## Tác động thực tế",
+        "Hiện tượng giảm sàn trắng bên mua kéo dài liên tiếp tạo áp lực giải chấp tài sản cực lớn đối với các tài khoản ký quỹ đang ôm mã này. Thanh khoản bị đóng băng hoàn toàn khiến tài sản của cổ đông nhỏ lẻ bị bào mòn nghiêm trọng và gây tâm lý hoang mang lan rộng sang các mã cùng ngành dược phẩm.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát các thông tin giải trình chính thức tiếp theo từ ban lãnh đạo CTCP Dược phẩm Cửu Long để làm rõ nguyên nhân gốc rễ. Đồng thời, các công ty môi giới sẽ phải tiến hành các biện pháp quản trị rủi ro liên quan đến tài khoản ký quỹ của cổ đông."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty chứng khoán tự động bán giải chấp tài sản của khách hàng khi tỷ lệ tài sản sụt giảm dưới ngưỡng an toàn.",
+          "context": "Chuỗi giảm sàn 19 phiên liên tiếp của DCL khả năng cao kích hoạt lệnh Force Sell trên diện rộng đối với các tài khoản sử dụng đòn bẩy.",
+          "quiz": {
+            "question": "Bản chất của Force Sell là gì?",
+            "options": [
+              "Công ty chứng khoán tự động bán tài sản khi tài khoản vi phạm tỷ lệ ký quỹ an toàn",
+              "Nhà đầu tư chủ động mua thêm lượng lớn tài sản giá rẻ",
+              "Doanh nghiệp phát hành thêm cổ phần để gọi vốn",
+              "Ngân hàng trung ương hạ hạn mức cấp tín dụng"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell là cơ chế tự động bán bớt tài sản của công ty chứng khoán nhằm thu hồi nợ vay ký quỹ khi giá trị tài sản đảm bảo giảm sâu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2318da8387",
+      "title": "Gỡ nút thắt giá điện cho Data center và tác động đến nhóm công nghệ",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
+      "image": "https://image.vietstock.vn/2026/12/14/cpcongnghe1312.png",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-14",
+      "summary": "Sự thiếu nhất quán trong cơ chế tính giá điện đang bào mòn biên lợi nhuận của các doanh nghiệp vận hành hệ thống 24/7 như Viettel, FPT, CMC.",
+      "highlights": [
+        "Các doanh nghiệp chịu ảnh hưởng gồm Viettel, FPT, CMC",
+        "Hệ thống trung tâm dữ liệu phải vận hành liên tục 24/7",
+        "Thiếu nhất quán trong cơ chế tính giá điện gây áp lực lên chi phí vận hành"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Các tập đoàn công nghệ lớn như Viettel, FPT và CMC đang phải đối mặt với bài toán chi phí khi vận hành hệ thống trung tâm dữ liệu 24/7. Vấn đề cốt lõi nằm ở sự thiếu nhất quán trong cơ chế tính giá điện, trực tiếp bào mòn hiệu quả hoạt động và đặt dấu hỏi về sức hấp dẫn của hạ tầng số Việt Nam.",
+        "## Tác động thực tế",
+        "Chi phí năng lượng chiếm tỷ trọng lớn trong cơ cấu chi phí vận hành của hạ tầng máy chủ quy mô lớn. Việc thiếu một khung chính sách giá điện ổn định, đồng bộ sẽ làm suy giảm sức hút của nhóm ngành này đối với các dòng vốn trung và dài hạn chuyên biệt về hạ tầng số.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các động thái chính sách từ cơ quan quản lý năng lượng trong việc ban hành quy định giá điện chuyên biệt cho các trung tâm dữ liệu. Phản ứng của các doanh nghiệp công nghệ lớn về giải pháp tối ưu hóa năng lượng cũng là yếu tố quan trọng."
+      ],
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Lợi nhuận trước lãi vay, thuế và khấu hao, phản ánh khả năng sinh lời từ hoạt động cốt lõi.",
+          "context": "Chi phí năng lượng tăng cao do cơ chế giá điện bất hợp lý sẽ trực tiếp làm xói mòn chỉ số EBITDA của các doanh nghiệp vận hành trung tâm dữ liệu.",
+          "quiz": {
+            "question": "Chỉ số EBITDA loại bỏ những yếu tố tài chính nào?",
+            "options": [
+              "Chi phí lãi vay, thuế thu nhập và chi phí khấu hao tài sản",
+              "Chỉ chi phí nguyên vật liệu đầu vào và nhân công",
+              "Thu nhập từ hoạt động tài chính và bất động sản",
+              "Toàn bộ chi phí quản lý và bán hàng"
+            ],
+            "correctIndex": 0,
+            "explanation": "EBITDA viết tắt từ Earnings Before Interest, Taxes, Depreciation, and Amortization, dùng để đánh giá năng lực tạo ra tiền từ hoạt động kinh doanh thuần túy."
+          }
+        }
+      ]
+    },
     {
       "id": "art_641b9f113e",
       "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
