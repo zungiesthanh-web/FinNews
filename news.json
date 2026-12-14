@@ -1,6 +1,199 @@
 {
-  "updatedAt": "2026-12-14 13:53 ICT",
+  "updatedAt": "2026-12-14 17:43 ICT",
   "articles": [
+    {
+      "id": "art_c462924982",
+      "title": "'Siết' giới hạn đầu tư trái phiếu: Thách thức lớn cho danh mục công ty chứng khoán",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/siet-gioi-han-dau-tu-trai-phieu-cac-cong-ty-chung-khoan-dang-rot-von-ra-sao-188261214170105024.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797242436064-17972424363721421188473.webp",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-14",
+      "summary": "Bộ Tài chính đề xuất giới hạn tổng giá trị đầu tư giấy tờ nợ của một tổ chức phát hành tại định chế môi giới không vượt quá 15% vốn chủ sở hữu, đặt áp lực lớn lên lượng tài sản nắm giữ hàng trăm nghìn tỷ đồng.",
+      "highlights": [
+        "Đề xuất giới hạn đầu tư giấy tờ nợ của một tổ chức phát hành không quá 15% vốn chủ sở hữu",
+        "Các định chế môi giới đang nắm giữ lượng lớn giấy tờ nợ lên tới hàng trăm nghìn tỷ đồng",
+        "Quy định do Bộ Tài chính đề xuất nhằm kiểm soát rủi ro hệ thống"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Bộ Tài chính vừa đưa ra đề xuất quan trọng về việc giới hạn tổng giá trị đầu tư trái phiếu doanh nghiệp của một tổ chức phát hành tại công ty chứng khoán không vượt quá 15% vốn chủ sở hữu. Hiện tại, các công ty chứng khoán đang nắm giữ lượng lớn trái phiếu lên tới hàng trăm nghìn tỷ đồng, tạo ra sự quan tâm lớn về cách thức các đơn vị này đang rót vốn.",
+        "## Tác động thực tế",
+        "Quy định mới này nếu áp dụng sẽ trực tiếp buộc các công ty chứng khoán phải cơ cấu lại danh mục tự doanh, giảm tỷ trọng nắm giữ giấy tờ nợ của từng tổ chức phát hành đơn lẻ để tuân thủ ngưỡng 15% vốn chủ sở hữu. Điều này ảnh hưởng mạnh đến chiến lược phân bổ nguồn vốn và hiệu suất sinh lời từ mảng tự doanh của các định chế này.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát phản ứng chính sách từ cơ quan quản lý và lộ trình áp dụng quy định. Đồng thời, việc các công ty chứng khoán xử lý lượng giấy tờ nợ vượt hạn mức như thế nào là biến số cốt lõi."
+      ],
+      "terms": [
+        {
+          "term": "Vốn chủ sở hữu",
+          "meaning": "Tổng nguồn vốn ròng thuộc quyền sở hữu của các cổ đông trong một tổ chức",
+          "context": "Làm căn cứ để tính toán và giới hạn tỷ lệ đầu tư giấy tờ nợ tối đa theo đề xuất mới",
+          "quiz": {
+            "question": "Vốn chủ sở hữu trong bối cảnh giới hạn đầu tư đóng vai trò gì?",
+            "options": [
+              "Làm mốc tham chiếu để tính tỷ lệ 15% giá trị đầu tư tối đa",
+              "Xác định tổng số lượng cổ phiếu niêm yết",
+              "Quyết định mức chi trả cổ tức hàng năm",
+              "Đo lường năng lực thanh khoản ngắn hạn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đề xuất mới dùng vốn chủ sở hữu làm tỷ trọng mẫu để giới hạn mức đầu tư vào một tổ chức phát hành."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_0880922eb7",
+      "title": "Thống nhất một sàn giao dịch: Thay đổi lịch sử cho VN-Index và nhóm cổ phiếu HNX",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/dung-2-tuần-nua-hang-trieu-nha-dau-tu-chung-khoan-se-chung-kien-mot-thay-doi-mang-tinh-lich-su-18826121415065186.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-14",
+      "summary": "Ngày 28/12 tới, gần 300 cổ phiếu HNX sẽ đồng loạt chuyển sang HoSE, đưa toàn bộ thị trường giao dịch tập trung về một sàn với hai bảng Prime Board và Standard Board.",
+      "highlights": [
+        "Gần 300 cổ phiếu niêm yết trên HNX chuyển sang HoSE vào ngày 28/12",
+        "Được tính vào VN-Index ngay trong phiên giao dịch đầu tiên",
+        "Thị trường niêm yết tập trung về một sàn với hai bảng Prime Board và Standard Board"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Đúng 2 tuần nữa, cụ thể vào ngày 28/12, gần 300 cổ phiếu đang niêm yết trên HNX sẽ đồng loạt chuyển sang HoSE và được tính vào VN-Index ngay trong phiên đầu tiên. Sự kiện này đánh dấu mốc thị trường cổ phiếu niêm yết tập trung về một sàn duy nhất, đi kèm hai bảng phân loại mới là Prime Board và Standard Board.",
+        "## Tác động thực tế",
+        "Việc gom toàn bộ cổ phiếu về một sàn giao dịch và đưa nhóm HNX vào VN-Index sẽ làm thay đổi đáng kể cấu trúc kỹ thuật của chỉ số đại diện, đồng thời tác động trực tiếp đến dòng vốn của các quỹ ETF sử dụng VN-Index làm benchmark. Tiêu chuẩn phân loại mới giữa Prime Board và Standard Board cũng yêu cầu các doanh nghiệp phải minh bạch hơn để giữ chân dòng tiền.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi kỹ các tiêu chí phân loại của Prime Board và Standard Board. Phản ứng tái cơ cấu của các quỹ chỉ số vào ngày 28/12 là yếu tố cần quan sát."
+      ],
+      "terms": [
+        {
+          "term": "VN-Index",
+          "meaning": "Chỉ số đo lường tổng giá trị vốn hóa của tất cả các mã niêm yết trên sàn HoSE",
+          "context": "Nhận thêm lượng lớn gần 300 mã từ sàn HNX chuyển sang tính toán từ phiên 28/12",
+          "quiz": {
+            "question": "Sự kiện ngày 28/12 sẽ tác động thế nào tới VN-Index?",
+            "options": [
+              "Đưa gần 300 mã cổ phiếu từ HNX vào tính toán trực tiếp ngay phiên đầu",
+              "Loại bỏ toàn bộ các mã có vốn hóa nhỏ ra khỏi chỉ số",
+              "Thay đổi phương pháp tính giá trị tài sản ròng của quỹ ETF",
+              "Chuyển đổi hoàn toàn phương thức khớp lệnh sang định giá liên tục"
+            ],
+            "correctIndex": 0,
+            "explanation": "Gần 300 cổ phiếu từ HNX sẽ đồng loạt chuyển sang HoSE và được tính vào VN-Index ngay trong phiên đầu tiên."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_b6c292fdd7",
+      "title": "Lãi suất huy động hạ nhiệt: Vì sao dòng tiền chưa quay lại thị trường?",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/lai-suat-da-ha-nhiet-vi-sao-dong-tien-van-chua-tro-lai-thi-truong-chung-khoan-188261214135450961.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797231275114-17972312754941983495740.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-14",
+      "summary": "Mặt bằng chi phí huy động vốn đã đảo chiều giảm từ tháng 10/2026, nhưng thanh khoản thị trường vẫn giảm hơn 60% so với tháng 1 do dòng tiền còn kẹt ở các khoản tiết kiệm lãi suất cao.",
+      "highlights": [
+        "Chi phí huy động vốn đảo chiều giảm từ tháng 10/2026",
+        "Thanh khoản giảm hơn 60% so với tháng 1, chạm mức thấp nhất kể từ đầu năm",
+        "Quá trình dịch chuyển dòng tiền cần độ trễ từ 3-6 tháng theo đánh giá của MBS"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Mặc dù mặt bằng lãi suất huy động đã đảo chiều giảm từ tháng 10/2026, thanh khoản thị trường chứng khoán vẫn tiếp tục đi xuống, ghi nhận mức sụt giảm hơn 60% so với tháng 1 và chạm đáy thấp nhất kể từ đầu năm. Theo phân tích từ Công ty CP Chứng khoán MB (MBS), một lượng lớn tiền của nhà đầu tư vẫn đang nằm trong các khoản tiết kiệm được gửi ở vùng lãi suất cao trước đó.",
+        "## Tác động thực tế",
+        "Sự chậm trễ trong việc dòng tiền quay trở lại các kênh tài sản rủi ro cho thấy tâm lý thận trọng của người gửi tiền khi các sổ tiết kiệm kỳ hạn dài chưa đến hạn đáo hạn. Điều này khiến thanh khoản chung của thị trường tiếp tục duy trì ở mức thấp, ảnh hưởng đến khả năng hấp thụ các đợt phát hành mới cũng như biên độ dao động giá của các nhóm tài sản.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát độ trễ 3-6 tháng được dự báo bởi MBS xem dòng tiền có thực sự dịch chuyển ra khỏi các khoản tiết kiệm lãi suất cao khi đáo hạn hay không. Sự hồi phục của thanh khoản sẽ phụ thuộc vào mốc thời gian này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_d0e1f649e4",
+      "title": "HDBank muốn tăng vốn điều lệ lên gần 75.000 tỷ đồng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/hdbank-muon-tang-von-dieu-le-len-gan-75000-ty-dong-188261214140526565.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797231904799-1797231905211189813161.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "HDBank dự kiến phát hành hơn 976 triệu cổ phiếu trong năm 2027 nhằm chuyển đổi trái phiếu và chào bán riêng lẻ.",
+      "highlights": [
+        "Vốn điều lệ hướng đến gần 75.000 tỷ đồng",
+        "Phát hành hơn 976 triệu cổ phiếu trong năm 2027",
+        "Tỷ lệ sở hữu nước ngoài có thể tiến sát 30%"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "HDBank dự kiến phát hành hơn 976 triệu cổ phiếu trong năm 2027 để thực hiện chuyển đổi trái phiếu và chào bán riêng lẻ cho các nhà đầu tư chứng khoán chuyên nghiệp. Nếu hoàn tất các phương án này, vốn điều lệ của ngân hàng sẽ tăng lên gần 75.000 tỷ đồng và tỷ lệ sở hữu của khối ngoại có thể tiến sát mức tối đa 30%.",
+        "## Tác động thực tế",
+        "Việc mở rộng quy mô vốn qua phương thức phát hành riêng lẻ và chuyển đổi trái phiếu giúp củng cố bộ đệm an toàn vốn, nâng cao hệ số CAR và tạo dư địa tăng trưởng tín dụng mạnh mẽ hơn trong các năm tiếp theo. Đồng thời, việc room ngoại tiến sát 30% phản ánh mức độ quan tâm lớn từ các định chế tài chính quốc tế, hỗ trợ thanh khoản và nâng cao định giá P/B của băng qua các đợt chào bán.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ phê duyệt từ các cơ quan quản lý nhà nước về phương án phát hành cũng như danh sách nhà đầu tư chiến lược tham gia mua đợt chào bán riêng lẻ năm 2027. Thời điểm chính thức triển khai chuyển đổi trái phiếu cũng là mốc thời gian quan trọng cần lưu ý."
+      ],
+      "terms": [
+        {
+          "term": "trái phiếu chuyển đổi",
+          "meaning": "Loại hình giấy tờ có thu nhập cố định cho phép chủ sở hữu quyền đổi sang cổ phần phổ thông của tổ chức phát hành theo tỷ lệ và điều kiện định sẵn.",
+          "context": "HDBank sử dụng công cụ này để chuyển đổi nghĩa vụ nợ thành vốn chủ sở hữu nhằm gia tăng quy mô vốn điều lệ.",
+          "quiz": {
+            "question": "Bản chất cốt lõi của công cụ này khi đáo hạn hoặc đạt điều kiện chuyển đổi là gì?",
+            "options": [
+              "Chuyển đổi thành cổ phần phổ thông của tổ chức phát hành",
+              "Bắt buộc thanh toán gấp đôi mệnh giá bằng tiền mặt",
+              "Hủy bỏ toàn bộ nghĩa vụ tài chính mà không hoàn trả",
+              "Chuyển đổi thành quyền sở hữu bất động sản thương mại"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đặc tính kỹ thuật chính là quyền hoặc nghĩa vụ chuyển đổi khoản nợ thành vốn chủ sở hữu theo phương án đã được phê duyệt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_c5cbefee1b",
+      "title": "Tháp tỷ USD Trump Tower được trao quyết định đầu tư, Sunshine Group tung cú hat-trick tại Tây Hồ Tây",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/nong-thap-ty-usd-trump-tower-vua-doi-trao-quyet-dinh-dau-tu-dai-gia-bds-om-quy-dat-khung-tai-tay-ho-tay-tung-cu-hat-trick-chua-tung-co-can-ho-sieu-sang-gia-100-trieu-dong-m2-188261214145032914.chn",
+      "image": "",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "Tòa tháp Trump Tower vừa nhận quyết định chấp thuận chủ trương đầu tư, kết hợp với việc Sunshine Group công bố bán hàng tại 3 dự án hạng sang ở khu vực Ciputra - Ngoại giao đoàn.",
+      "highlights": [
+        "Trump Tower nhận quyết định chấp thuận chủ trương đầu tư",
+        "Sunshine Group triển khai chương trình bán hàng tại 3 dự án hạng sang",
+        "Mức giá công bố là 100 triệu đồng/m2 tại khu vực Tây Hồ Tây"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sáng ngày 14/12, tòa tháp tỷ USD Trump Tower đã được trao quyết định chấp thuận chủ trương đầu tư. Ngay lập tức, Sunshine Group tung cú hat-trick khi công bố chương trình bán căn hộ tại 3 dự án hạng sang nằm trong khu vực Ciputra - Ngoại giao đoàn với mức giá niêm yết 100 triệu đồng/m2.",
+        "## Tác động thực tế",
+        "Sự kiện pháp lý quan trọng của dự án Trump Tower kết hợp với đợt mở bán quy mô lớn tạo hiệu ứng lan tỏa mạnh mẽ cho phân khúc căn hộ hạng sang tại khu vực Tây Hồ Tây. Mức giá 100 triệu đồng/m2 phản ánh kỳ vọng cao về biên lợi nhuận gộp của chủ đầu tư, đồng thời thúc đẩy dòng tiền quay trở lại thị trường thứ cấp và sơ cấp sau giai đoạn dài trầm lắng.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần theo dõi sát tỷ lệ hấp thụ thực tế của 3 dự án hạng sang vừa được công bố mở bán cũng như tiến độ triển khai xây dựng thực tế của tòa tháp Trump Tower. Các bước hoàn thiện pháp lý tiếp theo của chủ đầu tư sẽ quyết định tốc độ hiện thực hóa dòng tiền từ quỹ đất."
+      ],
+      "terms": [
+        {
+          "term": "tỷ lệ hấp thụ",
+          "meaning": "Đại lượng đo lường tốc độ tiêu thụ số lượng sản phẩm hoặc dịch vụ được đưa ra giao dịch thành công trên tổng lượng cung toàn phân khúc trong một khoảng thời gian.",
+          "context": "Chỉ số này dùng để đánh giá mức độ quan tâm và sức mua thực tế của khách hàng đối với các căn hộ hạng sang giá 100 triệu đồng/m2 tại Tây Hồ Tây.",
+          "quiz": {
+            "question": "Chỉ số này phản ánh điều gì rõ nhất về một dự án khu đô thị?",
+            "options": [
+              "Tốc độ tiêu thụ và sức mua thực tế của khách hàng trên tổng nguồn cung",
+              "Tổng chi phí xây dựng tính trên mỗi mét vuông sàn",
+              "Mức thuế phải nộp hàng năm cho cơ quan quản lý",
+              "Biên độ dao động giá của vật liệu xây dựng trên thị trường"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đo lường lượng hàng hóa bán được so với tổng số lượng mở bán thể hiện chính xác sức mua của thị trường."
+          }
+        }
+      ]
+    },
     {
       "id": "art_080a125d3d",
       "title": "Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ",
