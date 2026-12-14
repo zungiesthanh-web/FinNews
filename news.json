@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-13 17:14 ICT",
+  "updatedAt": "2026-12-14 07:57 ICT",
   "articles": [
+    {
+      "id": "art_641b9f113e",
+      "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/https-archive-images-prod-glob-1386-4478-1797148033.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Vxv95OGLX61HHwEVN-uuog",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "Giá vàng được dự báo phục hồi trong tuần này sau đà bán tháo trước đó nhờ lợi suất trái phiếu và giá dầu hạ nhiệt.",
+      "highlights": [
+        "Đà bán tháo diễn ra trong tuần trước",
+        "Lợi suất trái phiếu giảm và giá dầu đi xuống",
+        "Tốc độ tăng lãi suất dự kiến chậm lại"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau nhịp bán tháo mạnh trong tuần trước, kim loại quý được giới chuyên gia kỳ vọng sẽ lấy lại đà phục hồi ngay trong tuần này. Động lực chính đến từ việc lợi suất trái phiếu đi xuống, giá dầu suy giảm cùng với kỳ vọng tốc độ tăng lãi suất sẽ chậm lại.",
+        "## Tác động thực tế",
+        "Việc lợi suất trái phiếu và giá dầu hạ nhiệt trực tiếp làm giảm chi phí cơ hội của việc nắm giữ tài sản không sinh lợi tức, qua đó thu hút dòng tiền quay trở lại kênh trú ẩn an toàn này.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục quan sát diễn biến của thị trường năng lượng và các dữ liệu liên quan đến tốc độ tăng lãi suất trong thời gian tới. Những biến số này sẽ quyết định độ bền của nhịp hồi phục hiện tại."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_aa78ac39b3",
+      "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index lên 1.900 điểm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797175969123-17971759701831223839422.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "Công ty chứng khoán dự báo VN-Index có thể chạm mốc 1.900 điểm vào năm 2027 nhờ kỳ vọng chi phí vốn hạ nhiệt.",
+      "highlights": [
+        "Lãi suất kỳ vọng xác lập đỉnh nửa đầu năm và hạ nhiệt từ Quý 3/2027",
+        "P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x",
+        "Mức -2SD so với P/E trung bình lịch sử 15x"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo dự báo của công ty chứng khoán, chỉ số VN-Index có thể vươn lên mức 1.900 điểm vào năm 2027 nhờ cơ hội tái định giá. Cụ thể, chi phí vốn kỳ vọng sẽ xác lập đỉnh trong nửa đầu năm và bắt đầu hạ nhiệt từ Quý 3/2027. Cùng với đó, hệ số P/E của VNIndex loại trừ Vingroup được kỳ vọng cải thiện từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x.",
+        "## Tác động thực tế",
+        "Sự đảo chiều của mặt bằng chi phí vốn tạo động lực tái định giá mạnh mẽ cho toàn thị trường, giúp mở rộng biên độ định giá và kích thích dòng tiền tham gia các nhóm ngành có nền tảng cơ bản tốt.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo sát thời điểm chi phí vốn tạo đỉnh trong nửa đầu năm để có chiến lược phân bổ tỷ trọng hợp lý. Các mốc vận động của hệ số P/E sẽ là chỉ báo quan trọng cho tiến trình hồi phục định giá."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số đo lường tỷ số giữa giá thị trường và mức sinh lời trên mỗi phần vốn góp của doanh nghiệp.",
+          "context": "Hệ số P/E của chỉ số chung được kỳ vọng tăng từ 8,8x lên 10,3x nhờ kỳ vọng vĩ mô khởi sắc.",
+          "quiz": {
+            "question": "Hệ số P/E so sánh giữa yếu tố nào với nhau?",
+            "options": [
+              "Giá thị trường và mức sinh lời trên mỗi đơn vị vốn",
+              "Doanh thu thuần và tổng tài sản",
+              "Nợ phải trả và vốn chủ sở hữu",
+              "Lợi nhuận gộp và giá vốn hàng bán"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E (Price-to-Earnings) là tỷ số giữa giá thị trường (Price) chia cho thu nhập trên mỗi phần vốn góp (Earnings per share)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a381640987",
+      "title": "SGI Capital: Áp lực từ bất động sản lan sang chứng khoán",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/sgi-capital-khong-ban-duoc-bat-dong-san-mot-bo-phan-nha-dau-tu-pat-ban-chung-khoan-de-trang-trai-188261213223227343.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-14",
+      "summary": "SGI Capital ghi nhận một bộ phận nhà đầu tư phải bán tài sản niêm yết để trang trải do thanh khoản bất động sản tắc nghẽn.",
+      "highlights": [
+        "Thị trường bất động sản gặp khó khăn trong việc giao dịch",
+        "Tác động chéo lan từ bất động sản sang thị trường chứng khoán",
+        "Nhà đầu tư buộc phải bán tài sản tài chính để bù đắp thanh khoản"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo thông tin từ SGI Capital, sự suy giảm của thị trường bất động sản đang tạo ra những tác động chéo lên thị trường chứng khoán. Do không thể bán được các sản phẩm địa ốc, một bộ phận nhà đầu tư buộc phải bán bớt các tài sản niêm yết nhằm có nguồn lực trang trải tài chính.",
+        "## Tác động thực tế",
+        "Hiện tượng này tạo ra áp lực cung ngắn hạn lên các tài sản niêm yết, phản ánh mối liên thông chặt chẽ giữa các kênh tài sản khi thanh khoản hệ thống gặp điểm nghẽn cục bộ.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát sức mua và tốc độ hấp thụ của phân khúc địa ốc nhằm đánh giá chính xác thời điểm áp lực giải chấp chéo qua tài sản niêm yết chấm dứt."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_1ae787cfa9",
+      "title": "Tỷ giá USD/VND hạ nhiệt, thêm 3 ngân hàng giảm lãi suất huy động",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/ty-gia-usd-vnd-ha-nhiet-them-3-ngan-hang-giam-lai-suat-huy-dong-188261213183307244.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797161561576-1797161562276737559908.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-14",
+      "summary": "Tỷ giá USD/VND giảm trên các thị trường trong tuần 7-13/12/2026, NHNN tiếp tục hút ròng qua OMO và thêm 3 nhà băng giảm lãi suất tiền gửi từ kỳ hạn 6 tháng.",
+      "highlights": [
+        "Tuần từ 7 - 13/12/2026: tỷ giá USD/VND đồng loạt giảm",
+        "NHNN hút ròng tuần thứ hai liên tiếp qua nghiệp vụ thị trường mở",
+        "Thêm 3 ngân hàng thương mại giảm lãi suất huy động từ kỳ hạn 6 tháng trở lên"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong tuần từ ngày 7 - 13/12/2026, tỷ giá USD/VND đồng loạt giảm trên các thị trường, trong khi lãi suất liên ngân hàng diễn biến phân hóa giữa các kỳ hạn. Ngân hàng Nhà nước ghi nhận tuần hút ròng thứ hai liên tiếp qua OMO. Đáng chú ý, thêm 3 ngân hàng thương mại điều chỉnh giảm lãi suất huy động ở các kỳ hạn từ 6 tháng trở lên.",
+        "## Tác động thực tế",
+        "Động thái hạ lãi suất huy động của các nhà băng phản ánh chi phí đầu vào đang giảm bớt, giúp giảm áp lực lên chi phí vốn chung của toàn hệ thống. Việc tỷ giá hạ nhiệt kết hợp với các đợt hút ròng qua OMO cho thấy cơ quan quản lý đang điều tiết linh hoạt để cân đối ngoại tệ và nội tệ.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát động thái hút hoặc bơm ròng tiếp theo của Ngân hàng Nhà nước qua OMO trong tuần tới. Bên cạnh đó, xu hướng lãi suất liên ngân hàng ở các kỳ hạn ngắn sẽ là chỉ báo quan trọng về trạng thái nguồn vốn."
+      ],
+      "terms": [
+        {
+          "term": "OMO",
+          "meaning": "Công cụ điều tiết tiền tệ ngắn hạn thông qua việc mua bán giấy tờ có giá giữa ngân hàng trung ương và các tổ chức tín dụng.",
+          "context": "Việc Ngân hàng Nhà nước liên tục hút ròng qua OMO cho thấy lượng tiền gửi dôi dư được điều chỉnh phù hợp để ổn định vĩ mô.",
+          "quiz": {
+            "question": "Mục đích chính của việc Ngân hàng Trung ương thực hiện hút ròng qua OMO là gì?",
+            "options": [
+              "Điều tiết lượng tiền lưu thông và hỗ trợ ổn định vĩ mô",
+              "Tăng trưởng dư nợ cho vay bất động sản ngay lập tức",
+              "Cố định tỷ giá ngoại tệ ở mức cao nhất",
+              "Xóa bỏ hoàn toàn chi phí huy động vốn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Nghiệp vụ thị trường mở (OMO) được dùng để điều tiết lượng tiền trong hệ thống, qua đó hỗ trợ ổn định vĩ mô."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_cf75de36d1",
+      "title": "PSI bị phạt 197.5 triệu đồng vì mắc nhiều lỗi công bố thông tin",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/psi-bi-phat-1975-trieu-dong-vi-mac-nhieu-loi-cong-bo-thong-tin-830-1523145.htm",
+      "image": "https://image.vietstock.vn/2026/12/11/ubcknn-xu-phat-11-12-2026-1_1735520.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-14",
+      "summary": "Ngày 10/12/2026, UBCKNN xử phạt CTCP Chứng khoán Dầu khí (HNX: PSI) tổng số tiền 197.5 triệu đồng do vi phạm quy định công bố thông tin.",
+      "highlights": [
+        "Ngày 10/12/2026: UBCKNN ban hành quyết định xử phạt CTCP Chứng khoán Dầu khí",
+        "Mã chứng khoán: PSI trên sàn HNX",
+        "Tổng mức xử phạt: 197.5 triệu đồng do vi phạm công bố thông tin"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngày 10/12/2026, Ủy ban Chứng khoán Nhà nước ban hành quyết định xử phạt CTCP Chứng khoán Dầu khí với tổng số tiền 197.5 triệu đồng. Nguyên nhân đến từ việc đơn vị này mắc nhiều lỗi liên quan đến các quy định về công bố thông tin.",
+        "## Tác động thực tế",
+        "Khoản tiền phạt tuy không quá lớn về mặt giá trị tuyệt đối nhưng phản ánh sự thắt chặt kỷ luật minh bạch thông tin từ cơ quan quản lý. Điều này có thể ảnh hưởng ngắn hạn đến uy tín tuân thủ pháp luật của doanh nghiệp trên sàn giao dịch.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các bản giải trình tiếp theo của công ty chứng khoán này cũng như tiến độ khắc phục các thiếu sót về thủ tục công bố thông tin. Việc tuân thủ chuẩn mực minh bạch sẽ là yếu tố then chốt để lấy lại niềm tin."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_d09572282e",
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-14",
+      "summary": "Kết quả khảo sát CNBC Fed Survey chấm Chủ tịch Fed Kevin Warsh điểm C+ nhưng ghi nhận tính độc lập trong chính sách tiền tệ trước áp lực.",
+      "highlights": [
+        "Khảo sát CNBC Fed Survey gần nhất đánh giá Chủ tịch Fed Kevin Warsh điểm C+",
+        "Chủ tịch Fed đối mặt với áp lực chính sách từ ông Trump",
+        "Tính độc lập của cơ quan quản lý tiền tệ tiếp tục được củng cố"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Kết quả khảo sát mới nhất từ CNBC Fed Survey dành cho Chủ tịch Fed Kevin Warsh mức điểm C+ đối với toàn bộ chính sách tiền tệ. Mặc dù chịu áp lực tái diễn, giới quan sát nhận thấy lập trường bảo vệ tính độc lập của ông tiếp tục được duy trì.",
+        "## Tác động thực tế",
+        "Sự giằng co về định hướng điều hành giữa áp lực chính trị và quyết tâm giữ vững tính độc lập của nhà điều hành tạo ra sự bất định nhất định cho tâm lý chung. Điều này trực tiếp chi phối kỳ vọng của giới tài chính toàn cầu về đường đi của chi phí đi vay.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các phát biểu chính thức tiếp theo từ người đứng đầu cơ quan tiền tệ và các số liệu việc làm, giá cả sắp tới. Những dữ liệu này sẽ định hình quyết định thay đổi chi phí đi vay trong các kỳ họp kế tiếp."
+      ],
+      "terms": []
+    },
     {
       "id": "art_b809d8c8ed",
       "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
@@ -3842,548 +4026,6 @@
         "## Diễn biến & Số liệu chính\nChu kỳ giảm giá gần đây của Bitcoin cho thấy sự dịch chuyển đáng kể của dòng vốn lớn trên thị trường tài chính quốc tế, đặt tài sản kỹ thuật số vào thế đối đầu trực diện với lĩnh vực công nghệ trí tuệ nhân tạo.",
         "## Tác động thực tế\nSự phân hóa dòng tiền này cho thấy các quỹ lớn đang ưu tiên phân bổ nguồn lực vào các dự án công nghệ mang lại tiềm năng tạo ra dòng tiền và năng suất thực tế, làm suy yếu động lực tăng trưởng ngắn hạn của các loại tài sản phi sản xuất.",
         "## Điểm cần theo dõi tiếp\nGiới phân tích tiếp tục theo dõi các động thái phân bổ tài sản của các định chế tài chính lớn tại Mỹ giữa các kênh công nghệ đột phá và tài sản phi tập trung. Biến động thanh khoản toàn cầu sẽ là la bàn định hướng cho xu hướng này."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_408b035b87",
-      "title": "Dragon Capital đề xuất khơi thông hai nguồn vốn nội gần 100 tỷ USD",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/ong-dominic-scriven20261204232309-1796439951788468044105-137-11-923-1269-crop-179643997955089360587.webp",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "Chủ tịch Dragon Capital nhận định việc tập trung phát triển hệ thống các nhà đầu tư tổ chức trong nước với nguồn vốn gần 100 tỷ USD là giải pháp cốt lõi để nâng đỡ thị trường.",
-      "highlights": [
-        "Chỉ ra hai nguồn lực vốn nội tiềm năng trị giá gần 100 tỷ USD",
-        "Đề xuất giải pháp cốt lõi là phát triển hệ thống nhà đầu tư tổ chức trong nước",
-        "Tăng cường tính ổn định cho thị trường chứng khoán trước các biến động ngoại lực"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Lãnh đạo Dragon Capital vừa đưa ra đánh giá quan trọng về chiến lược phát triển thị trường chứng khoán Việt Nam, trong đó nhấn mạnh hai nguồn lực vốn nội tiềm năng với tổng quy mô lên tới gần 100 tỷ USD. Theo Chủ tịch Dragon Capital, giải pháp cốt lõi hiện nay là phải tập trung xây dựng và phát triển mạnh mẽ hệ thống các nhà đầu tư tổ chức trong nước nhằm tạo nền móng vững chắc cho thị trường.",
-        "## Tác động thực tế",
-        "Việc khai thác hiệu quả gần 100 tỷ USD nguồn vốn nội sẽ giúp cân bằng lực cầu, giảm bớt sự phụ thuộc quá lớn vào dòng vốn ngoại vốn thường xuyên biến động. Sự xuất hiện của các định chế tài chính nội địa mạnh cũng giúp tăng cường tính thanh khoản, ổn định định giá và hạn chế tình trạng rung lắc mạnh do tâm lý đám đông của các nhà đầu tư cá nhân.",
-        "## Điểm cần theo dõi tiếp",
-        "Theo dõi các cơ chế chính sách mới từ cơ quan quản lý trong việc tháo gỡ rào cản thu hút vốn từ quỹ hưu trí và bảo hiểm. Cần canh tiến độ nâng hạng thị trường để đánh giá mức độ sẵn sàng hấp thụ dòng vốn của các tổ chức trong nước."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_68b7ce07ab",
-      "title": "Giá vàng miếng chốt tuần ở mức 134–138 triệu đồng/lượng",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-toi-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261205235429401.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/6/avatar1796549548438-1796549548863748598611.png",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "Trong tuần từ 30/11 đến 6/12, giá vàng miếng tăng 2 triệu đồng/lượng, chốt tuần chiều 6/12 tại các thương hiệu lớn ở mức 134–138 triệu đồng/lượng.",
-      "highlights": [
-        "Giá vàng miếng tăng 2 triệu đồng/lượng trong tuần từ 30/11 đến 6/12",
-        "Mức niêm yết chốt tuần đạt 134–138 triệu đồng/lượng (mua vào – bán ra)",
-        "Khảo sát tại các thương hiệu SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Tính đến chiều tối ngày 6/12, thị trường vàng trong nước ghi nhận tuần giao dịch bứt phá từ ngày 30/11 đến 6/12 khi giá vàng miếng tăng 2 triệu đồng/lượng. Giá chốt tuần tại các đơn vị kinh doanh lớn như SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý hiện niêm yết phổ biến ở mức 134 triệu đồng/lượng mua vào và 138 triệu đồng/lượng bán ra.",
-        "## Tác động thực tế",
-        "Đà tăng mạnh của vàng miếng tiếp tục thu hút dòng tiền trú ẩn trong bối cảnh các kênh đầu tư khác còn nhiều biến động. Tuy nhiên, việc các nhà kinh doanh duy trì chênh lệch giữa giá mua và bán lên tới 4 triệu đồng/lượng khiến Bid-Ask Spread nới rộng, làm gia tăng rủi ro và chi phí giao dịch cho các giao dịch ngắn hạn.",
-        "## Điểm cần theo dõi tiếp",
-        "Theo dõi biến động của giá vàng thế giới và chỉ số đồng USD trong các phiên giao dịch tới. Cần canh áp lực chốt lời từ thị trường khi giá vàng miếng duy trì ở mốc cao kỷ lục."
-      ],
-      "terms": [
-        {
-          "term": "Bid-Ask Spread",
-          "meaning": "Mức chênh lệch giữa giá mua vào (Bid) và giá bán ra (Ask) của một tài sản tài chính.",
-          "context": "Mức chênh lệch 4 triệu đồng/lượng giữa giá mua và bán vàng phản ánh Bid-Ask Spread rộng, làm tăng rủi ro cho người mua ngắn hạn.",
-          "quiz": {
-            "question": "Bid-Ask Spread nới rộng trên thị trường vàng phản ánh điều gì?",
-            "options": [
-              "Chi phí giao dịch và rủi ro biến động giá cho người mua tăng cao",
-              "Thanh khoản thị trường đang ở mức tối ưu nhất",
-              "Giá tài sản chắc chắn sẽ giảm mạnh trong phiên kế tiếp",
-              "Rủi ro giao dịch của nhà đầu tư giảm về mức 0"
-            ],
-            "correctIndex": 0,
-            "explanation": "Bid-Ask Spread là chênh lệch giữa giá mua và giá bán. Spread càng rộng nghĩa là chi phí giao dịch và rủi ro biến động mà nhà đầu tư phải chịu càng cao."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_2f3e90450c",
-      "title": "Lãi suất tiết kiệm 9 tháng phân hóa từ 4,1% đến 6,6%/năm ngày 6/12",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/6/avatar1796532566169-17965325665391131920852.jpg",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-06",
-      "summary": "Lãi suất tiết kiệm kỳ hạn 9 tháng tại 7 ngân hàng thương mại dao động từ 4,1% đến 6,6%/năm, cho mức tiền lãi từ 2,77 triệu đến 4,46 triệu đồng với khoản gửi 90 triệu.",
-      "highlights": [
-        "Lãi suất kỳ hạn 9 tháng dao động trong khoảng 4,1% – 6,6%/năm",
-        "Khảo sát tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB",
-        "Gửi 90 triệu đồng nhận từ gần 2,77 triệu đến gần 4,46 triệu đồng tiền lãi khi đáo hạn"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Ghi nhận ngày 6/12, biểu lãi suất tiết kiệm kỳ hạn 9 tháng dành cho khoản tiền gửi dưới 100 triệu đồng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,1% đến 6,6%/năm. Cụ thể với khoản tiền gửi 90 triệu đồng, khách hàng sẽ nhận được từ gần 2,77 triệu đồng đến gần 4,46 triệu đồng tiền lãi khi đáo hạn tùy thuộc vào ngân hàng lựa chọn.",
-        "## Tác động thực tế",
-        "Khoảng chênh lệch lãi suất tới 2,5%/năm giữa các ngân hàng tạo ra sự phân hóa rõ rệt trong việc thu hút tiền gửi cá nhân. Mức lãi suất tiệm cận 6,6%/năm tại một số ngân hàng thương mại cổ phần giúp người gửi tiền tối ưu hóa dòng tiền ngắn hạn mà vẫn đảm bảo tính an toàn cao.",
-        "## Điểm cần theo dõi tiếp",
-        "Theo dõi biểu lãi suất huy động của toàn hệ thống trong đợt cao điểm cân đối thanh khoản cuối năm. Cần canh sự thay đổi mức chênh lệch lãi suất giữa kỳ hạn ngắn và trung hạn để đưa ra quyết định gửi tiền hiệu quả."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_89ac3f7725",
-      "title": "Áp dụng cơ chế định giá đất mới từ 1/7/2027: Áp lực lên chi phí đầu vào dự án",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/ap-dung-co-che-dinh-gia-dat-moi-gia-bat-dong-san-bien-dong-ra-sao-18826120614325813.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/6/avatar1796542332195-1796542334809794454951.webp",
-      "category": "realestate",
-      "impact": "neutral",
-      "publishedAt": "2026-12-06",
-      "summary": "Cơ chế định giá đất mới chính thức có hiệu lực từ ngày 1/7/2027, làm thay đổi cách tính nghĩa vụ tài chính và tác động trực tiếp lên cấu trúc chi phí phát triển bất động sản.",
-      "highlights": [
-        "Mốc thời gian áp dụng chính thức: Từ ngày 1/7/2027",
-        "Thay đổi căn bản phương pháp xác định nghĩa vụ tài chính về đất đai",
-        "Tác động trực diện tới chi phí đầu vào của các chủ đầu tư phát triển dự án"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Theo lộ trình quy định, từ ngày 1/7/2027, cơ chế định giá đất mới sẽ chính thức được áp dụng trên phạm vi toàn quốc. Thay đổi này trực tiếp điều chỉnh cách tính toán nghĩa vụ tài chính về đất đai của các dự án, đồng thời tác động trực tiếp đến cấu trúc chi phí đầu vào của các doanh nghiệp kinh doanh bất động sản.",
-        "## Tác động thực tế",
-        "Việc xác định lại giá đất theo nguyên tắc thị trường sẽ làm tăng chi phí giải phóng mặt bằng và tiền sử dụng đất nộp ngân sách. Khi chi phí cấu thành tăng, biên lợi nhuận gộp của các chủ đầu tư dự án tương lai có nguy cơ bị thu hẹp nếu không thể chuyển tiếp toàn bộ mức tăng này vào giá bán thứ cấp, đặc biệt trong bối cảnh sức mua của thị trường còn phân hóa.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát các văn bản hướng dẫn định giá đất cụ thể của từng địa phương và tiến độ giải phóng mặt bằng của các dự án mở bán trước mốc 1/7/2027. Doanh nghiệp sở hữu quỹ đất sạch sẵn có sẽ có lợi thế chi phí lớn hơn các đơn vị chưa hoàn tất nghĩa vụ tài chính."
-      ],
-      "terms": [
-        {
-          "term": "biên lợi nhuận gộp",
-          "meaning": "Tỷ lệ phần trăm chênh lệch giữa doanh thu thuần và giá vốn hàng bán so với tổng doanh thu thuần, đo lường hiệu quả sản xuất kinh doanh ban đầu.",
-          "context": "Chi phí đất đai đầu vào tăng cao theo cơ chế định giá mới đe dọa trực tiếp đến tỷ suất sinh lời của doanh nghiệp phát triển dự án.",
-          "quiz": {
-            "question": "Khi chi phí tiền sử dụng đất đầu vào tăng mà giá bán sơ cấp không thể tăng tương ứng, chỉ số tài chính nào của doanh nghiệp địa ốc bị ảnh hưởng trực tiếp nhất?",
-            "options": [
-              "Biên lợi nhuận gộp suy giảm",
-              "Hệ số thanh toán hiện hành tăng lên",
-              "Tỷ lệ nợ trên vốn chủ sở hữu tự động giảm",
-              "Doanh thu tài chính ghi nhận đột biến"
-            ],
-            "correctIndex": 0,
-            "explanation": "Tiền sử dụng đất thuộc giá vốn hàng bán của dự án; khi giá vốn tăng mà giá bán giữ nguyên, biên lợi nhuận gộp sẽ bị thu hẹp trực tiếp."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_4961a0392b",
-      "title": "Chứng khoán tuần 30/11-04/12/2026: VN-Index hồi nhẹ cuối tuần, áp lực dòng tiền chưa dứt",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/chung-khoan-tuan-3011-04122026-thanh-khoan-am-dam-1636-1520970.htm",
-      "image": "https://image.vietstock.vn/2026/12/04/avata-muoi_1640990.jpg",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-06",
-      "summary": "VN-Index khép lại tuần giao dịch 30/11-04/12/2026 trong sắc xanh nhờ lực cầu phục hồi phiên cuối, tuy nhiên dòng tiền duy trì mức thấp khiến xu hướng ngắn hạn chưa bứt phá.",
-      "highlights": [
-        "Tuần giao dịch: 30/11/2026 đến 04/12/2026",
-        "VN-Index chốt tuần với mức tăng nhẹ nhờ lực nâng trong phiên cuối tuần",
-        "Thanh khoản toàn thị trường chưa có chuyển biến đáng kể, phản ánh tâm lý thận trọng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong tuần giao dịch từ 30/11 đến 04/12/2026, thị trường chứng khoán diễn biến giằng co. Lực cầu có sự cải thiện trong phiên cuối tuần đã hỗ trợ VN-Index lấy lại sắc xanh và đóng cửa tuần với mức tăng nhẹ. Mặc dù vậy, khối lượng giao dịch bình quân vẫn ở mức ảm đạm và chưa xuất hiện tín hiệu đột phá rõ rệt.",
-        "## Tác động thực tế",
-        "Trạng thái giao dịch với giá trị thấp cho thấy dòng tiền lớn vẫn chọn giải pháp đứng ngoài quan sát thay vì giải ngân quyết liệt. Việc chỉ số tăng điểm không đi kèm sự bùng nổ của khối lượng khớp lệnh khiến thị trường thiếu đi lực đẩy bền vững để xác lập một xu hướng tăng giá dứt khoát trong ngắn hạn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần chú ý diễn biến thanh khoản trong các phiên đầu tuần tới để xác nhận liệu lực mua có lan tỏa sang các nhóm ngành dẫn dắt hay chỉ mang tính phục hồi kỹ thuật. Cần thận trọng với các nhịp tăng điểm nhưng thiếu sự đồng thuận từ khối lượng."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_4a08da13c1",
-      "title": "Donald Trump điện đàm với Kevin Warsh thảo luận kinh tế trước cuộc họp Fed",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "image": "",
-      "category": "macro",
-      "impact": "neutral",
-      "publishedAt": "2026-12-06",
-      "summary": "Donald Trump thông báo đã có cuộc trao đổi qua điện thoại với cựu Thống đốc Fed Kevin Warsh để bàn thảo về tình hình kinh tế và thị trường việc làm trước thềm cuộc họp điều hành.",
-      "highlights": [
-        "Trump tiếp nhận cuộc gọi từ Kevin Warsh trước thềm cuộc họp Fed",
-        "Nội dung trọng tâm xoay quanh diễn biến nền kinh tế và thị trường lao động Mỹ",
-        "Tín hiệu cho thấy sự quan tâm cao độ của giới chính trị tới định hướng chính sách tiền tệ"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Donald Trump cho biết ông vừa nhận được cuộc điện đàm từ cựu Thống đốc Cục Dự trữ Liên bang Mỹ (Fed) Kevin Warsh. Theo chia sẻ, nội dung cuộc thảo luận tập trung vào đánh giá sức khỏe nền kinh tế Mỹ và tình trạng hiện tại của thị trường lao động ngay trước thềm cuộc họp hoạch định chính sách sắp tới của Fed.",
-        "## Tác động thực tế",
-        "Các trao đổi giữa giới chính trị và các nhân vật có tầm ảnh hưởng tới chính sách tiền tệ thường tạo ra sự chú ý lớn từ giới đầu tư tài chính toàn cầu. Quan điểm về thị trường lao động và tăng trưởng kinh tế từ các nhân sự này có thể phản ánh những kỳ vọng hoặc áp lực đối với lộ trình điều chỉnh lãi suất quỹ liên bang trong giai đoạn tới.",
-        "## Điểm cần theo dõi tiếp",
-        "Thị trường cần theo dõi sát các thông điệp chính thức và quyết định lãi suất trong kỳ họp Fed sắp diễn ra, cũng như các dữ liệu bảng lương phi nông nghiệp để đánh giá tính xác thực của các lo ngại về thị trường lao động."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_df76d269d3",
-      "title": "Qatar mất hàng tỷ USD vì eo biển Hormuz",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/qatar-mat-hang-ty-usd-vi-eo-bien-hormuz-5152896.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/06/afpea3nk-v1-highres-qatarirani-2479-3444-1796528314.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5FQTu-YnNXWA4F4R6TMNlw",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-06",
-      "summary": "Nguồn thu của Qatar sụt giảm nghiêm trọng trong năm 2026 do sự cố gián đoạn tại eo biển Hormuz.",
-      "highlights": [
-        "Bộ trưởng Năng lượng Qatar xác định 2026 là năm tồi tệ và đáng quên",
-        "Nguồn thu sụt giảm nghiêm trọng",
-        "Nguyên nhân trực tiếp từ gián đoạn tại eo biển Hormuz"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nBộ trưởng Năng lượng Qatar chính thức công nhận năm 2026 là giai đoạn tồi tệ và đáng quên khi quốc gia này thiệt hại hàng tỷ USD. Nguyên nhân cốt lõi đến từ việc nguồn thu bị sụt giảm nghiêm trọng do các chuỗi cung ứng và vận tải chịu tình trạng gián đoạn kéo dài tại eo biển Hormuz.",
-        "## Tác động thực tế\nTình trạng đứt gãy tuyến hàng hải huyết mạch này trực tiếp bóp nghẹt các nguồn lực tài chính quốc gia của Qatar, gây áp lực lớn lên cân đối ngân sách và các kế hoạch giải ngân vốn chiến lược. Sự kiện này còn làm gia tăng rủi ro địa chính trị và tạo hiệu ứng lan truyền đẩy chi phí vận tải năng lượng toàn cầu leo thang.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao tiến độ khơi thông tuyến hàng hải tại eo biển Hormuz cũng như các số liệu cập nhật về ngân sách của Qatar trong các quý tới. Bất kỳ thay đổi nào về lưu lượng vận chuyển năng lượng qua đây sẽ là chỉ báo quan trọng định hình lại chi phí năng lượng toàn cầu."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_559c5cab1f",
-      "title": "VNDirect muốn thành lập công ty con tại VIFC",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vndirect-muon-thanh-lap-con-ty-con-tai-vifc-188261206094050119.chn",
-      "image": "",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-06",
-      "summary": "VNDirect chuẩn bị trình đại hội cổ đông kế hoạch lập công ty con để gia nhập VIFC với tư cách thành viên.",
-      "highlights": [
-        "VNDirect dự kiến trình cổ đông thông qua chủ trương mới",
-        "Thành lập công ty con chuyên biệt",
-        "Mục tiêu tham gia làm thành viên của VIFC"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nHội đồng quản trị VNDirect vừa công bố kế hoạch trình cổ đông thông qua chủ trương thành lập một công ty con mới. Mục đích trọng tâm của pháp nhân này là đăng ký tham gia làm thành viên chính thức của VIFC.",
-        "## Tác động thực tế\nĐộng thái này cho thấy chiến lược mở rộng quy mô hoạt động và hiện diện tại các trung tâm tài chính lớn của VNDirect. Việc trở thành thành viên tại VIFC giúp doanh nghiệp tối ưu hóa năng lực cung cấp dịch vụ và tiếp cận thêm các nguồn lực tài chính mới trong tương lai.",
-        "## Điểm cần theo dõi tiếp\nCần chờ đợi quyết định chính thức từ đại hội cổ đông về tờ trình thành lập công ty con này. Bên cạnh đó, tiến độ triển khai thủ tục gia nhập VIFC sẽ là mốc kiểm chứng năng lực thực hiện chiến lược của đơn vị."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_3e8db1d366",
-      "title": "Vinaconex muốn 'gom' thêm hơn 53 triệu cổ phiếu GTD của Giầy Thượng Đình",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vinaconex-muon-gom-them-hon-53-trieu-co-phieu-gtd-cua-giay-thuong-dinh-18826120609185262.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/6/avatar1796523505708-17965235059812059175539.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "Vinaconex được UBCKNN thông qua phương án chào bán riêng lẻ để mua hơn 53,1 triệu cổ phiếu GTD.",
-      "highlights": [
-        "HĐQT Vinaconex phê duyệt phương án mua vào",
-        "Khối lượng giao dịch lớn đạt hơn 53,1 triệu đơn vị mã GTD",
-        "Dựa trên phương án chào bán riêng lẻ đã được UBCKNN thông qua"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nHội đồng quản trị Vinaconex đã chính thức phê duyệt phương án mua vào hơn 53,1 triệu cổ phiếu GTD của Giầy Thượng Đình. Thương vụ này được thực hiện theo phương án chào bán riêng lẻ đã nhận được sự chấp thuận từ Ủy ban Chứng khoán Nhà nước (UBCKNN).",
-        "## Tác động thực tế\nViệc gom một lượng lớn hơn 53 triệu đơn vị phát hành riêng lẻ cho thấy bước đi M&A hoặc tái cấu trúc sở hữu quy mô lớn của Vinaconex đối với Giầy Thượng Đình. Giao dịch này sẽ tiêu tốn một khoản dòng tiền đáng kể và làm thay đổi mạnh mẽ cấu trúc quyền lực, tỷ lệ sở hữu tại doanh nghiệp mục tiêu.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi thời điểm hoàn tất đợt chào bán riêng lẻ và số tiền thực tế Vinaconex giải ngân. Các bước chuyển dịch tiếp theo trong ban lãnh đạo hoặc định hướng hoạt động sản xuất tại Giầy Thượng Đình sau khi về tay chủ mới cũng cần được cập nhật."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_8936db2b97",
-      "title": "BIDV và VietinBank xử lý tài sản bảo đảm của doanh nghiệp nợ xấu lớn",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/bidv-thong-bao-thu-giu-xe-mercedes-benz-gls-600-cua-mot-doanh-nghiep-lon-tai-thai-nguyen-vietinbank-cung-dinh-no-xau-hon-169-ty-dong-18826120609560452.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/6/2026-mercedes-maybach-gls-600-dpo-1006981-pi-30028565001-1796525646870664729447-28-0-528-800-crop-17965256527571706270417.jpeg",
-      "category": "banking",
-      "impact": "negative",
-      "publishedAt": "2026-12-06",
-      "summary": "Công ty TNHH Trung Thành Thái Nguyên phát sinh nợ quá hạn tại BIDV với xe Mercedes-Benz GLS 600 bị thu giữ và khoản nợ gần 170 tỷ đồng tại VietinBank kèm loạt tài sản bảo đảm.",
-      "highlights": [
-        "Thu giữ xe Mercedes-Benz GLS 600 của doanh nghiệp tại Thái Nguyên",
-        "Khoản nợ gần 170 tỷ đồng tại VietinBank",
-        "Tài sản bảo đảm gồm bất động sản, nhà xưởng, máy móc thiết bị và xe Mercedes-Maybach S680"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "BIDV thông báo thu giữ xe Mercedes-Benz GLS 600 của Công ty TNHH Trung Thành Thái Nguyên do phát sinh nợ quá hạn. Doanh nghiệp này đồng thời gánh khoản nợ xấu hơn 169 tỷ đồng (gần 170 tỷ đồng) tại VietinBank với danh mục tài sản bảo đảm đa dạng từ bất động sản, nhà xưởng, máy móc thiết bị cho đến xe sang Mercedes-Maybach S680.",
-        "## Tác động thực tế",
-        "Việc gia tăng nợ xấu tại các nhà băng lớn phản ánh áp lực trích lập dự phòng rủi ro và chi phí xử lý tài sản bảo đảm cuối năm. Điều này đòi hỏi các tổ chức nhận gửi tiền phải đẩy mạnh thu hồi nợ để bảo vệ tỷ lệ bao phủ nợ xấu và tối ưu hóa chất lượng tài sản.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tiến độ thanh lý các tài sản bảo đảm như xe sang và bất động sản của nhóm doanh nghiệp này. Thêm vào đó, cần quan sát diễn biến số dư nợ quá hạn trong báo cáo tài chính quý tới của các nhà băng liên quan."
-      ],
-      "terms": [
-        {
-          "term": "tỷ lệ bao phủ nợ xấu",
-          "meaning": "Thước đo mức độ dự phòng sẵn có để bù đắp các khoản nợ có khả năng mất vốn",
-          "context": "Việc gia tăng nợ xấu buộc các nhà băng phải cân đối nguồn lực trích lập cho chỉ số này.",
-          "quiz": {
-            "question": "Chỉ số tỷ lệ bao phủ nợ xấu phản ánh điều gì?",
-            "options": [
-              "Mức độ sẵn sàng của quỹ dự phòng để xử lý các khoản nợ rủi ro",
-              "Tỷ lệ sinh lời trên tổng tài sản của tổ chức nhận gửi tiền",
-              "Tốc độ tăng trưởng danh mục cho vay hàng năm",
-              "Chi phí huy động vốn bình quân của hệ thống"
-            ],
-            "correctIndex": 0,
-            "explanation": "Chỉ số này cho biết nhà băng đã trích lập bao nhiêu phần trăm dự phòng cho tổng số dư nợ xấu."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_e099a5f82e",
-      "title": "VN-Index phục hồi phiên chiều 04/12, khối ngoại quay lại mua ròng",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0412-vn-index-phuc-hoi-trong-phien-chio-khoi-ngoai-quay-lai-mua-rong-1636-1520725.htm",
-      "image": "",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "Thị trường ghi nhận sự hồi phục trong phiên chiều 04/12 với VN-Index tăng 9.81 điểm lên mức 1,659.55 điểm cùng dòng vốn ngoại quay lại mua ròng.",
-      "highlights": [
-        "VN-Index tăng 9.81 điểm (+0.59%), lên mức 1,659.55 điểm",
-        "HNX-Index tăng 0.83 điểm (+0.37%), lên mức 225.67 điểm",
-        "Độ rộng toàn thị trường ghi nhận 364 mã tăng và 325 mã giảm"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Kết thúc phiên giao dịch 04/12, VN-Index phục hồi ấn tượng trong phiên chiều để đóng cửa tăng 9.81 điểm (+0.59%), đạt mức 1,659.55 điểm. Chỉ số HNX-Index cũng tăng 0.83 điểm (+0.37%), lên mức 225.67 điểm. Độ rộng toàn thị trường nghiêng về bên mua với 364 mã tăng và 325 mã giảm, trong khi rổ VN30 có sự áp đảo của sắc xanh với 21 mã tăng, 6 mã giảm và 3 mã tham chiếu.",
-        "## Tác động thực tế",
-        "Sự đảo chiều hồi phục đi kèm tín hiệu khối ngoại quay lại mua ròng giúp củng cố tâm lý giao dịch của bên tham gia. Điều này cải thiện đáng kể dòng tiền ngắn hạn và hỗ trợ vùng hỗ trợ kỹ thuật của các chỉ số chính sau những nhịp rung lắc trước đó.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát duy trì của thanh khoản trong các phiên tới để xác nhận liệu dòng vốn ngoại có tiếp tục xu hướng mua ròng hay không. Các mốc kháng cự tiếp theo của VN-Index sẽ là thử thách quan trọng cho lực cầu hiện tại."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_f6768adbe7",
-      "title": "Các ngân hàng thương mại nâng quy mô săn vốn tỷ USD cuối năm 2026",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/nhung-dot-san-von-ty-usd-cuoi-nam-2026-830-1520685.htm",
-      "image": "https://image.vietstock.vn/2026/12/04/cpbank03122a.png",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-06",
-      "summary": "Quy mô huy động vốn quốc tế cuối năm 2026 chuyển dịch từ nhóm công ty chứng khoán sang các ngân hàng thương mại với các thương vụ lớn gấp 3-5 lần.",
-      "highlights": [
-        "Các khoản vay hợp vốn quốc tế trị giá vài trăm triệu USD là điểm nhấn của CTCK đầu năm 2026",
-        "Cuối năm, các ngân hàng thương mại tham gia với quy mô lớn gấp 3-5 lần khối CTCK",
-        "Mục tiêu săn vốn đạt quy mô tỷ USD"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong những tháng đầu năm 2026, các khoản vay hợp vốn quốc tế trị giá vài trăm triệu USD chủ yếu tập trung ở nhóm công ty chứng khoán. Tuy nhiên, bước sang giai đoạn cuối năm, cuộc chơi đã đổi chiều khi các ngân hàng thương mại chính thức nhập cuộc với các thương vụ có giá trị lớn gấp 3 đến 5 lần khối công ty chứng khoán, hướng tới quy mô tỷ USD.",
-        "## Tác động thực tế",
-        "Động thái hút vốn ngoại quy mô lớn của các nhà băng cho thấy nhu cầu củng cố nguồn vốn trung và dài hạn để đáp ứng chỉ tiêu mở rộng tín dụng. Điều này tác động trực tiếp đến cấu trúc bảng cân đối kế toán và chi phí vốn của các tổ chức tài chính lớn trong giai đoạn tới.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi chi tiết các điều khoản lãi suất và thời hạn của những gói vay hợp vốn quốc tế tỷ USD này. Biến động tỷ giá và chi phí huy động ngoại tệ cũng là các yếu tố then chốt cần đánh giá."
-      ],
-      "terms": [
-        {
-          "term": "vay hợp vốn",
-          "meaning": "Hình thức một nhóm tổ chức tài chính cùng cho một khách hàng vay một khoản tiền lớn theo các điều khoản chung",
-          "context": "Các ngân hàng thương mại đang thực hiện các thương vụ huy động quy mô lớn theo hình thức vay hợp vốn quốc tế vào cuối năm 2026.",
-          "quiz": {
-            "question": "Bản chất của hình thức vay hợp vốn là gì?",
-            "options": [
-              "Nhiều tổ chức tài chính cùng tham gia cấp vốn cho một bên vay dưới một hợp đồng thống nhất",
-              "Một tổ chức duy nhất tài trợ toàn bộ dự án có quy mô nhỏ",
-              "Phát hành công cụ nợ rộng rãi cho công chúng qua sàn giao dịch",
-              "Giao dịch mua bán giấy tờ có giá ngắn hạn giữa các nhà băng"
-            ],
-            "correctIndex": 0,
-            "explanation": "Vay hợp vốn giúp phân tán rủi ro cho nhiều chủ thể cho vay khi giá trị thương vụ quá lớn đối với một đơn vị đơn lẻ."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_3fec5c54f7",
-      "title": "Bitcoin mất gần 70% giá trị từ đỉnh lịch sử",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/05/3xw5eml6i5m2pp5ozutv66yx64-179-1752-8793-1796437241.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N8NqFNUJoEbI4fazZEjg2A",
-      "category": "finance",
-      "impact": "negative",
-      "publishedAt": "2026-12-06",
-      "summary": "Bitcoin sụt giảm mạnh, có thời điểm lùi sâu dưới mốc 42.000 USD, tương đương mức sụt giảm khoảng 67% so với đỉnh lịch sử đạt được vào tháng 10/2025.",
-      "highlights": [
-        "Bitcoin xuống dưới 42.000 USD",
-        "Mất khoảng 67% so với đỉnh tháng 10/2025",
-        "Chưa sâu bằng chu kỳ downtrend 2021-2022"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thị trường tiền mã hóa ghi nhận nhịp điều chỉnh sâu khi Bitcoin có thời điểm rơi xuống dưới 42.000 USD, đánh dấu mức sụt giảm khoảng 67% so với mức giá kỷ lục ghi nhận vào tháng 10/2025. Tuy nhiên, mức độ lao dốc này hiện vẫn chưa trầm trọng bằng chu kỳ downtrend giai đoạn 2021-2022.",
-        "## Tác động thực tế",
-        "Đợt sụt giảm mạnh này trực tiếp làm xói mòn giá trị tài sản ròng của các danh mục nắm giữ tài sản số, gia tăng áp lực giải chấp và làm suy yếu khẩu vị rủi ro của dòng tiền trên các kênh tài sản thay thế.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát phản ứng của giá tại các vùng hỗ trợ kỹ thuật quan trọng và biên độ biến động chung của toàn bộ thị trường tài sản số để đánh giá khả năng tạo đáy. Liệu áp lực bán tháo có tiếp tục gia tăng trong các phiên tới hay không là yếu tố quyết định xu hướng tiếp theo."
-      ],
-      "terms": [
-        {
-          "term": "downtrend",
-          "meaning": "Xu hướng giảm giá kéo dài trên diện rộng khi lực bán áp đảo hoàn toàn lực mua.",
-          "context": "Nhịp sụt giảm sâu của Bitcoin phản ánh một chu kỳ downtrend đang diễn ra sau khi rời xa đỉnh lịch sử.",
-          "quiz": {
-            "question": "Downtrend thể hiện trạng thái nào của tài sản?",
-            "options": [
-              "Xu hướng giảm giá kéo dài",
-              "Xu hướng tăng trưởng liên tục",
-              "Trạng thái đi ngang tích lũy",
-              "Biên độ dao động thu hẹp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Downtrend là thuật ngữ chỉ xu hướng giảm giá liên tục trong một khoảng thời gian."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_b876689c44",
-      "title": "Quỹ PYN Elite thua lỗ tháng thứ 3 liên tiếp",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/ca-map-quy-mo-22000-ty-dong-thua-lo-thang-thu-3-lien-tiep-188261204225226931.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/images-39-17964350032341073056849-0-0-435-696-crop-1796435016354231459658.jpeg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-06",
-      "summary": "Quỹ ngoại PYN Elite ghi nhận tháng thua lỗ thứ 3 liên tiếp với giá trị tài sản ròng trên mỗi chứng chỉ quỹ đạt 480 EUR tính đến ngày 30/11/2026.",
-      "highlights": [
-        "NAV trên mỗi chứng chỉ quỹ đạt 480 EUR tại 30/11/2026",
-        "Tổng tài sản quản lý AUM đạt 766 triệu EUR tương đương khoảng 22.000 tỷ đồng",
-        "Thua lỗ kéo dài trong 3 tháng liên tiếp"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Tính đến thời điểm 30/11/2026, giá trị tài sản ròng trên mỗi chứng chỉ quỹ của PYN Elite dừng lại ở mức 480 EUR, trong khi tổng tài sản quản lý AUM ghi nhận 766 triệu EUR, quy đổi khoảng 22.000 tỷ đồng. Kết quả này đánh dấu tháng thua lỗ thứ 3 liên tiếp của quỹ quy mô lớn này.",
-        "## Tác động thực tế",
-        "Việc quỹ quy mô lớn liên tục sụt giảm hiệu suất cho thấy áp lực định giá chung đang đè nặng lên các danh mục trọng điểm, phản ánh sự suy yếu của dòng vốn ngoại và tâm lý thận trọng bao trùm lên toàn bộ phân khúc tài sản.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi biến động danh mục nắm giữ của quỹ cũng như các báo cáo hiệu suất định kỳ tiếp theo để nhận diện xu hướng phân bổ vốn. Các dấu hiệu đảo chiều từ khối ngoại sẽ là mốc quan trọng để đánh giá lại sức khỏe dòng tiền lớn."
-      ],
-      "terms": [
-        {
-          "term": "AUM",
-          "meaning": "Tổng giá trị tài sản mà một quỹ đầu tư hoặc tổ chức tài chính đang quản lý tính toán dựa trên giá thị trường.",
-          "context": "Quy mô tổng tài sản quản lý AUM của quỹ đạt 766 triệu EUR tương đương khoảng 22.000 tỷ đồng.",
-          "quiz": {
-            "question": "AUM là viết tắt của thuật ngữ nào trong quản lý quỹ?",
-            "options": [
-              "Assets Under Management",
-              "Average Under Market",
-              "Assets Utility Margin",
-              "Annual Union Measure"
-            ],
-            "correctIndex": 0,
-            "explanation": "AUM (Assets Under Management) đo lường tổng quy mô tài sản mà tổ chức tài chính đang quản lý."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_8d3c921d3e",
-      "title": "Biến động giá vàng miếng và vàng nhẫn trơn ngày 6/12",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-phu-quy-188261205235429401.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/avatar1796489634597-1796489636512283922676.png",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "Giá vàng thế giới tăng gần 4% trong tuần nhờ số liệu việc làm Mỹ yếu, đẩy giá bán vàng miếng lên 138 triệu đồng/lượng và vàng nhẫn dao động 135–138 triệu đồng/lượng chốt phiên 5/12.",
-      "highlights": [
-        "Giá vàng thế giới tăng gần 4% trong tuần",
-        "Số liệu việc làm Mỹ yếu hơn dự báo",
-        "Giá bán vàng miếng phổ biến ở mức 138 triệu đồng/lượng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thị trường kim loại quý ghi nhận đà bứt phá khi giá vàng thế giới tăng gần 4% trong tuần qua, được hỗ trợ bởi số liệu việc làm của Mỹ công bố thấp hơn dự báo. Trước đó, trong phiên kết thúc ngày 5/12, giá bán vàng miếng tại các hệ thống phổ biến ở mức 138 triệu đồng/lượng, trong khi giá bán vàng nhẫn trơn giao dịch trong khoảng 135–138 triệu đồng/lượng tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Phú Quý.",
-        "## Tác động thực tế",
-        "Đà tăng của kim loại quý phản ánh dòng tiền trú ẩn đang nhanh chóng dịch chuyển khi các dữ liệu vĩ mô từ Mỹ phát tín hiệu suy yếu, qua đó làm thay đổi kỳ vọng về lộ trình chính sách tiền tệ quốc tế và tác động trực tiếp đến mặt bằng giá trong nước.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát các dữ liệu việc làm và lạm phát tiếp theo của Mỹ để dự báo hướng đi tiếp theo của giá vàng toàn cầu. Đồng thời, biên độ chênh lệch giá mua - bán trong nước tại các đơn vị kinh doanh lớn cũng cần được quan sát kỹ để quản trị rủi ro."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_4c8ac212e7",
-      "title": "Cổ phiếu ngân hàng nhỏ bứt phá mạnh mẽ",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-hon-30-trong-tuan-qua-188261206002933063.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/5/17964917218331388184061-0-0-341-546-crop-17964917284131837323123.jpg",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "Hàng loạt cổ phiếu ngân hàng quy mô nhỏ ghi nhận mức tăng giá sốc trong tuần qua với nhiều mã vượt mốc 20-30%.",
-      "highlights": [
-        "Hàng loạt cổ phiếu ngân hàng nhỏ tăng mạnh trong tuần qua",
-        "Có 2 mã tăng hơn 20%",
-        "Có 1 mã tăng hơn 30%"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thị trường ghi nhận đà tăng phi mã của nhóm cổ phiếu ngân hàng nhỏ trong tuần qua. Cụ thể, có 2 mã tăng trưởng vượt 20% và đặc biệt có 1 mã bứt phá tăng hơn 30%.",
-        "## Tác động thực tế",
-        "Sự bùng nổ của các mã vốn hóa nhỏ thu hút lượng lớn dòng tiền đầu cơ ngắn hạn tìm kiếm sinh lợi nhanh. Tuy nhiên, đà tăng tập trung cục bộ vào nhóm quy mô thấp cho thấy sự phân hóa rõ nét trong phân khúc này.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần quan sát kỹ thanh khoản khớp lệnh thực tế và áp lực chốt lời T+ khi giá đã tăng nóng. Việc theo dõi sát dòng tiền có duy trì lan tỏa hay không sẽ quyết định độ bền của nhịp tăng này."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d7251581f9",
-      "title": "Nhóm ngân hàng kéo VN-Index hồi phục",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/nhom-ngan-hang-tiep-suc-giup-vn-index-ngung-roi-830-1521125.htm",
-      "image": "https://image.vietstock.vn/2026/12/05/cp-anh-huong-05-12-2026-1_1049651.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-06",
-      "summary": "VN-Index chặn đà giảm và tăng nhẹ trở lại trong tuần qua nhờ lực đỡ chủ lực từ nhóm cổ phiếu ngành tài chính ngân hàng.",
-      "highlights": [
-        "VN-Index tăng nhẹ trong tuần qua sau chuỗi phiên giảm điểm",
-        "Nhóm ngân hàng đóng góp 7/10 vị trí mang về nhiều điểm số nhất"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Sau chuỗi phiên chịu áp lực giảm điểm liên tiếp, chỉ số VN-Index đã chặn được đà rơi và phục hồi nhẹ trong tuần qua. Động lực chính đến từ nhóm cổ phiếu ngân hàng khi áp đảo hoàn toàn trong top các mã nâng đỡ điểm số, chiếm tới 7 trên 10 vị trí dẫn đầu.",
-        "## Tác động thực tế",
-        "Vai trò trụ cột của các nhà băng lớn giúp ổn định tâm lý chung của toàn sàn giao dịch, ngăn chặn đà bán tháo diện rộng. Điều này giữ chân dòng tiền lớn ở lại và cải thiện định giá chung của toàn bộ phân khúc niêm yết.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi xem liệu lực mua từ nhóm tài chính này có đủ sức lan tỏa sang các nhóm ngành khác như vật liệu hay dịch vụ hay không. Khả năng giữ vững các mốc hỗ trợ kỹ thuật của VN-Index phụ thuộc lớn vào động thái giao dịch của khối ngoại."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_11629f5195",
-      "title": "OECD nâng dự báo tăng trưởng toàn cầu nhưng cảnh báo rủi ro",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "image": "",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-06",
-      "summary": "OECD nâng dự báo phát triển toàn cầu nhưng cảnh báo các bộ đệm tài chính đang suy yếu do áp lực từ nợ cao và biến động thị trường.",
-      "highlights": [
-        "OECD nâng dự báo toàn cầu vào thứ Sáu",
-        "Cảnh báo lạm phát, nợ cao và rủi ro tài chính thử thách đệm kinh tế mỏng dần",
-        "Cảnh báo đợt bán tháo AI có thể cản trở sự bứt phá"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Tổ chức Hợp tác và Phát triển Kinh tế (OECD) vừa công bố nâng dự báo phát triển toàn cầu vào ngày thứ Sáu. Dù vậy, cơ quan này đồng thời đưa ra cảnh báo nghiêm túc rằng các bộ đệm đang mỏng đi, khi áp lực vật giá leo thang, khối lượng nợ cao cùng rủi ro bán tháo liên quan đến công nghệ trí tuệ nhân tạo (AI) có thể đe dọa sự ổn định chung.",
-        "## Tác động thực tế",
-        "Những rủi ro vĩ mô này tạo tâm lý thận trọng cho các dòng vốn ngoại quốc trên các hàn biểu đồ toàn cầu. Biến động từ các tài sản rủi ro cao có thể lan truyền áp lực tỷ giá và chi phí huy động vốn trên bình diện quốc tế.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi các chỉ số vật giá tiêu dùng cập nhật từ các nền kinh tế lớn và diễn biến giao dịch của các tài sản công nghệ. Phản ứng của các cơ quan quản lý tiền tệ quốc tế trước các cú sốc tiềm tàng sẽ là định hướng then chốt."
       ],
       "terms": []
     }
