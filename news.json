@@ -1,6 +1,241 @@
 {
-  "updatedAt": "2026-12-15 13:39 ICT",
+  "updatedAt": "2026-12-15 17:32 ICT",
   "articles": [
+    {
+      "id": "art_34fce5d5c1",
+      "title": "Bộ Tài chính đề nghị Citigroup tư vấn phát hành trái phiếu quốc tế",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/wm1-wm1-dsc1886-1797314405-1417-1797314882.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-TPpDIep2POURmyvQ6fuag",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-15",
+      "summary": "Bộ Tài chính đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế nhằm đáp ứng nhu cầu vốn đầu tư 1.480 tỷ USD giai đoạn 2026-2030.",
+      "highlights": [
+        "Nhu cầu vốn đầu tư phát triển giai đoạn 2026-2030 ước tính 1.480 tỷ USD.",
+        "Bộ Tài chính chủ động tìm kiếm tư vấn từ Citigroup về phát hành nợ quốc tế.",
+        "Đa dạng hóa kênh huy động ngoại tệ cho các dự án hạ tầng quy mô lớn."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Bộ Tài chính vừa làm việc với Citigroup để đề nghị tư vấn khả năng huy động vốn thông qua việc phát hành trái phiếu quốc tế. Theo tính toán, nhu cầu vốn đầu tư cho phát triển kinh tế - xã hội của Việt Nam giai đoạn 2026-2030 dự kiến đạt khoảng 1.480 tỷ USD, đặt ra bài toán lớn về cân đối nguồn lực tài chính công và tư.",
+        "## Tác động thực tế",
+        "Việc tham vấn một tập đoàn tài chính toàn cầu như Citigroup giúp Việt Nam tiếp cận nguồn vốn ngoại tệ quy mô lớn với kỳ hạn dài, giảm bớt áp lực huy động vốn từ hệ thống ngân hàng nội địa. Nếu đợt phát hành diễn ra thành công, điều này sẽ củng cố dự trữ ngoại hối và gia tăng niềm tin của các nhà đầu tư nước ngoài vào môi trường tài chính vĩ mô.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các khuyến nghị kỹ thuật từ Citigroup về thời điểm phát hành cũng như mức lãi suất coupon dự kiến. Bên cạnh đó, biến động của đường cong lợi suất trái phiếu chính phủ Mỹ sẽ là yếu tố then chốt quyết định chi phí đi vay nợ quốc tế của Việt Nam."
+      ],
+      "terms": [
+        {
+          "term": "đường cong lợi suất",
+          "meaning": "Đồ thị biểu diễn mối quan hệ giữa mức lãi suất và các kỳ hạn thanh toán khác nhau của cùng một chủ thể phát hành nợ.",
+          "context": "Được dùng làm cơ sở tham chiếu để xác định chi phí vay nợ ngoại tệ của Việt Nam so với thị trường quốc tế.",
+          "quiz": {
+            "question": "Đường cong lợi suất chuẩn (dốc lên) phản ánh điều gì?",
+            "options": [
+              "Lãi suất kỳ hạn dài cao hơn lãi suất kỳ hạn ngắn.",
+              "Lãi suất kỳ hạn ngắn cao hơn lãi suất kỳ hạn dài.",
+              "Lãi suất của mọi kỳ hạn bằng nhau.",
+              "Thị trường đang rơi vào khủng hoảng suy thoái trầm trọng."
+            ],
+            "correctIndex": 0,
+            "explanation": "Đường cong lợi suất chuẩn dốc lên vì nhà đầu tư yêu cầu mức lợi suất cao hơn để bù đắp rủi ro khi nắm giữ công cụ nợ trong thời gian dài hơn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_581d596277",
+      "title": "Việt - Mỹ hoàn tất đàm phán Hiệp định thương mại đối ứng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/viet-my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-5156158.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/wm30-wm30-wm30-ky-tuyen-bo-chung-17-9001-4276-1797299268.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NcaVPOwnapaI-6SkF9UBJQ",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-15",
+      "summary": "Việt Nam và Mỹ ký tuyên bố chung kết thúc hơn 20 tháng đàm phán Hiệp định thương mại đối ứng, chuẩn bị chính thức thực thi.",
+      "highlights": [
+        "Kết thúc chuỗi đàm phán kéo dài hơn 20 tháng giữa Việt Nam và Mỹ.",
+        "Ký kết tuyên bố chung thống nhất toàn bộ nội dung hiệp định.",
+        "Tạo hành lang pháp lý ổn định cho dòng chảy thương mại song phương."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau hơn 20 tháng đàm phán liên tục, Việt Nam và Mỹ đã chính thức ký tuyên bố chung ghi nhận việc kết thúc đàm phán Hiệp định thương mại đối ứng. Hai bên hiện đang gấp rút hoàn thiện các khâu thủ tục pháp lý còn lại để sớm tiến tới ký kết chính thức và đưa thỏa thuận vào thực thi.",
+        "## Tác động thực tế",
+        "Thỏa thuận này giúp giảm thiểu rủi ro tranh chấp thương mại và thuế đền bù, tạo tính ổn định cao cho các doanh nghiệp gia công và chế biến xuất khẩu sang Mỹ. Đồng thời, khung khổ pháp lý mới cũng khuyến khích dòng vốn FDI chất lượng cao từ Mỹ đổ vào Việt Nam trong các lĩnh vực năng lượng và công nghệ.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi nội dung chi tiết của bản hiệp định khi được công bố chính thức để nắm rõ các cam kết mở cửa thị trường và tiêu chuẩn nguồn gốc xuất xứ. Ngoài ra, tiến độ phê duyệt tại cơ quan lập pháp hai nước sẽ quyết định thời điểm có hiệu lực thi hành."
+      ],
+      "terms": [
+        {
+          "term": "thương mại đối ứng",
+          "meaning": "Hình thức giao dịch thương mại quốc tế trong đó hoạt động nhập khẩu hàng hóa được gắn liền với cam kết xuất khẩu hoặc đầu tư tương ứng.",
+          "context": "Cơ chế giúp cân bằng cán cân giao thương giữa Việt Nam và Mỹ, hạn chế tối đa các biện pháp trừng phạt thương mại đơn phương.",
+          "quiz": {
+            "question": "Mục tiêu cốt lõi của việc áp dụng cơ chế thương mại đối ứng là gì?",
+            "options": [
+              "Đảm bảo sự cân bằng về giá trị giao thương và giảm thâm hụt thương mại song phương.",
+              "Triệt tiêu hoàn toàn hoạt động nhập khẩu từ đối tác.",
+              "Tăng tối đa mức thuế quan áp đặt lên hàng hóa nước ngoài.",
+              "Tự do hóa hoàn toàn mà không cần bất kỳ điều kiện ràng buộc nào."
+            ],
+            "correctIndex": 0,
+            "explanation": "Thương mại đối ứng buộc các bên phải hài hòa lợi ích xuất nhập khẩu để duy trì cán cân thương mại cân bằng và bền vững."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_17b821daff",
+      "title": "Sang tay hơn 6.500 tỷ đồng cổ phiếu ngân hàng trong phiên 15/12",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797324267060-17973242674381967377975.png",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-15",
+      "summary": "Thị trường ghi nhận đợt tái cơ cấu lớn với gần 288 triệu cổ phiếu ngân hàng được sang tay qua giao dịch thỏa thuận, tổng giá trị hơn 6.500 tỷ đồng.",
+      "highlights": [
+        "Gần 288 triệu cổ phiếu ngân hàng được sang tay trong phiên 15/12.",
+        "Giá trị giao dịch thỏa thuận đạt hơn 6.500 tỷ đồng.",
+        "Diễn ra đột biến trong bối cảnh thanh khoản khớp lệnh chung trầm lắng."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Phiên giao dịch ngày 15/12 ghi nhận diễn biến bất ngờ khi gần 288 triệu cổ phiếu thuộc nhóm ngành ngân hàng được chuyển nhượng thành công. Tổng giá trị của các lệnh sang tay này đạt hơn 6.500 tỷ đồng, toàn bộ đều được thực hiện thông qua phương thức giao dịch thỏa thuận.",
+        "## Tác động thực tế",
+        "Quy mô sang tay khổng lồ qua thỏa thuận giúp thị trường tránh được áp lực chốt lời hoặc đè giá trực tiếp lên bảng điện tử khớp lệnh. Sự xuất hiện của dòng tiền lớn này cho thấy có sự thay đổi quyền sở hữu giữa các tổ chức lớn hoặc sự xuất hiện của cổ đông chiến lược mới tại các ngân hàng.",
+        "## Điểm cần theo dõi tiếp",
+        "Theo dõi thông tin công bố thông tin sở hữu cổ đông lớn từ Ủy ban Chứng khoán trong 3-5 ngày tới để xác định rõ bên mua - bên bán. Đồng thời, quan sát liệu dòng tiền từ bên bán có quay trở lại tái đầu tư vào các nhóm ngành khác trên sàn hay không."
+      ],
+      "terms": [
+        {
+          "term": "giao dịch thỏa thuận",
+          "meaning": "Phương thức giao dịch mà trong đó người mua và người bán tự thỏa thuận với nhau về giá và khối lượng trước khi báo cáo lên hệ thống sở giao dịch.",
+          "context": "Cho phép các nhà đầu tư lớn chuyển nhượng gần 288 triệu cổ phiếu ngân hàng mà không biến động giá khớp lệnh trên bảng điện.",
+          "quiz": {
+            "question": "Ưu điểm lớn nhất của giao dịch thỏa thuận đối với các lệnh sang tay quy mô lớn là gì?",
+            "options": [
+              "Tránh gây biến động giá mạnh trên bảng điện tử khớp lệnh liên tục.",
+              "Được miễn hoàn toàn các loại thuế và phí giao dịch.",
+              "Không cần phải báo cáo sở hữu cho cơ quan quản lý.",
+              "Đảm bảo chắc chắn cổ phiếu sẽ tăng giá ngay sau đó."
+            ],
+            "correctIndex": 0,
+            "explanation": "Giao dịch thỏa thuận giúp bên mua và bán trao tay khối lượng lớn ở một mức giá chốt trước mà không tác động trực tiếp lên tâm lý và giá khớp lệnh của thị trường chung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_8ae8224fab",
+      "title": "Đồng USD chạm đỉnh hơn một năm trước thềm loạt cuộc họp ngân hàng trung ương",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/dong-usd-len-muc-cao-nhat-trong-hon-mot-nam-188261215150505362.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797321872139-17973218729501939674796.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-15",
+      "summary": "Đồng USD duy trì đà tăng ở mức cao nhất trong hơn một năm qua khi giới đầu tư toàn cầu giữ tâm lý thận trọng chờ đợi các quyết định điều hành từ các ngân hàng trung ương lớn.",
+      "highlights": [
+        "Đồng USD tiếp tục duy trì ở mức cao nhất trong hơn một năm qua",
+        "Giới đầu tư thận trọng nghe ngóng quyết định điều hành từ hàng loạt ngân hàng trung ương lớn",
+        "Sức ép tỷ giá duy trì lên các thị trường tài chính toàn cầu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Đồng USD tiếp tục duy trì đà tăng mạnh và chạm mức cao nhất trong hơn một năm trở lại đây. Diễn biến này xuất hiện trong bối cảnh dòng tiền toàn cầu chọn giải pháp an toàn, chờ đợi các quyết định điều hành lãi suất quan trọng đến từ hàng loạt ngân hàng trung ương lớn trên thế giới.",
+        "## Tác động thực tế",
+        "Sức mạnh của đồng bạc xanh thể hiện qua chỉ số DXY tăng cao đang gây áp lực không nhỏ lên tỷ giá tại các thị trường mới nổi và đang phát triển. Chi phí nhập khẩu nguyên liệu gia tăng cùng nguy cơ rút vốn ngoại đòi hỏi chính sách tiền tệ nội địa phải duy trì sự linh hoạt để ổn định vĩ mô.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao kết quả họp chính sách tiền tệ của các ngân hàng trung ương lớn trong tuần này. Bên cạnh đó, diễn biến tỷ giá trung tâm và các động thái điều tiết qua kênh thị trường mở nội địa sẽ là thước đo áp lực dòng tiền ngắn hạn."
+      ],
+      "terms": [
+        {
+          "term": "DXY",
+          "meaning": "Chỉ số đo lường sức mạnh của đồng USD so với một giỏ 6 đồng tiền tệ mạnh khác trên thế giới.",
+          "context": "Chỉ số DXY tăng cao phản ánh vị thế trú ẩn của đồng USD trước thềm các kỳ họp ngân hàng trung ương.",
+          "quiz": {
+            "question": "Chỉ số DXY được dùng để đo lường yếu tố nào sau đây?",
+            "options": [
+              "Giá trị đồng USD tương quan với giỏ 6 đồng tiền tệ lớn",
+              "Tỷ lệ lạm phát mục tiêu của Mỹ",
+              "Lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm",
+              "Tỷ lệ thất nghiệp trong nền kinh tế Mỹ"
+            ],
+            "correctIndex": 0,
+            "explanation": "DXY (US Dollar Index) đo lường biến động sức mạnh của đồng USD so với giỏ 6 đồng tiền đối ứng gồm EUR, JPY, GBP, CAD, SEK và CHF."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_7b007e8084",
+      "title": "HOSE dự kiến phân bảng 412 cổ phiếu: 131 mã đủ điều kiện vào Prime Board",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/danh-sach-du-kien-phan-bang-hose-131-ma-vao-prime-board-nhieu-doanh-nghiep-lon-van-o-standard-board-830-1523904.htm",
+      "image": "https://image.vietstock.vn/2026/12/15/HOSE-prime-standard_1038349.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-15",
+      "summary": "VNX ban hành quy chế phân loại cổ phiếu niêm yết tại HOSE thành Prime Board và Standard Board từ 28/12, dự kiến có 131/412 mã lọt vào bảng Prime Board.",
+      "highlights": [
+        "Quy chế Phân loại cổ phiếu niêm yết tại HOSE có hiệu lực từ ngày 28/12",
+        "131/412 cổ phiếu niêm yết dự kiến đủ điều kiện vào bảng Prime Board",
+        "Nhiều doanh nghiệp quy mô lớn vẫn nằm trong danh sách bảng Standard Board"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngày 14/12, Sở Giao dịch Chứng khoán Việt Nam (VNX) ban hành Quy chế Phân loại cổ phiếu niêm yết tại HOSE thành 2 bảng Prime Board và Standard Board, áp dụng từ ngày 28/12. Trong danh sách dự kiến phân loại cho 412 cổ phiếu niêm yết, chỉ có 131 mã đáp ứng đủ điều kiện vào bảng Prime Board, trong khi nhiều doanh nghiệp lớn vẫn xếp ở bảng Standard Board.",
+        "## Tác động thực tế",
+        "Quy định phân bảng giúp phân hóa rõ nét chất lượng quản trị và sức khỏe tài chính của các niêm yết, tạo bộ lọc chuẩn hóa cho dòng vốn ngoại và các quỹ đầu tư tổ chức. Các doanh nghiệp lọt vào Prime Board có lợi thế về thu hút dòng vốn lớn, trong khi nhóm Standard Board đòi hỏi nỗ lực cải thiện các tiêu chuẩn minh bạch để nâng hạng.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường sẽ chờ đón danh sách phân bảng chính thức công bố trước mốc hiệu lực 28/12. Sự chuyển dịch dòng vốn giữa hai nhóm bảng cổ phiếu trong các phiên giao dịch cận ngày áp dụng cũng là biến số quan trọng cần quan sát."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_d213d44e53",
+      "title": "Chủ tịch Fed St. Louis Alberto Musalem ủng hộ tiếp tục tăng lãi suất",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-15",
+      "summary": "Chủ tịch Fed St. Louis Alberto Musalem bày tỏ quan điểm cứng rắn khi cho rằng cần thêm một vài đợt tăng lãi suất để kiểm soát lạm phát.",
+      "highlights": [
+        "Chủ tịch Fed St. Louis Alberto Musalem trả lời phỏng vấn CNBC ngày 14/12",
+        "Dự báo cần thực hiện thêm 'một vài' đợt tăng lãi suất tiếp theo",
+        "Bày tỏ lập trường cứng rắn nhằm đưa lạm phát về mục tiêu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trả lời phỏng vấn CNBC vào thứ Hai (14/12), Chủ tịch Ngân hàng Dự trữ Liênbang Mỹ (Fed) chi nhánh St. Louis, ông Alberto Musalem, đã thể hiện lập trường Hawkish rõ nét. Ông nhận định cơ quan quản lý tiền tệ vẫn cần thực hiện thêm một vài đợt tăng lãi suất nữa nhằm đảm bảo kiểm soát hoàn toàn áp lực lạm phát.",
+        "## Tác động thực tế",
+        "Quan điểm cứng rắn của lãnh đạo Fed làm giảm kỳ vọng của thị trường về việc sớm đảo chiều chính sách tiền tệ. Tuyên bố này thúc đẩy lợi suất trái phiếu chính phủ Mỹ neo ở mức cao, tạo sức ép điều chỉnh lên thị trường chứng khoán và các tài sản rủi ro.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới đầu tư cần theo dõi sát báo cáo chỉ số giá tiêu dùng CPI và dữ liệu việc làm Mỹ công bố tới đây để xác định mức độ ủng hộ quan điểm này trong nội bộ Fed. Các phát biểu tiếp theo từ các thành viên Hội đồng Thống đốc cũng sẽ là căn cứ dự báo lộ trình lãi suất."
+      ],
+      "terms": [
+        {
+          "term": "Hawkish",
+          "meaning": "Lập trường điều hành chính sách tiền tệ thắt chặt, ưu tiên kiểm soát lạm phát bằng cách duy trì hoặc tăng lãi suất.",
+          "context": "Lập trường Hawkish của ông Musalem làm dấy lên lo ngại về chu kỳ thắt chặt tiền tệ kéo dài.",
+          "quiz": {
+            "question": "Thuật ngữ Hawkish trong điều hành chính sách tiền tệ đại diện cho quan điểm nào?",
+            "options": [
+              "Ủng hộ thắt chặt tiền tệ và duy trì lãi suất cao để kiềm chế lạm phát",
+              "Ủng hộ nới lỏng tiền tệ và cắt giảm lãi suất để kích thích kinh tế",
+              "Duy trì chính sách tiền tệ trung tính không thay đổi",
+              "Ưu tiên mua vào tài sản để bơm thanh khoản ra thị trường"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hawkish (diều hâu) miêu tả lập trường thắt chặt chính sách tiền tệ, ưu tiên kiểm soát lạm phát thông qua việc nâng hoặc giữ lãi suất ở mức cao."
+          }
+        }
+      ]
+    },
     {
       "id": "art_36dd872450",
       "title": "Việt Nam và Mỹ hoàn tất đàm phán, chuẩn bị ký Hiệp định thương mại đối ứng",
