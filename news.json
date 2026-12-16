@@ -1,6 +1,249 @@
 {
-  "updatedAt": "2026-12-16 07:48 ICT",
+  "updatedAt": "2026-12-16 12:29 ICT",
   "articles": [
+    {
+      "id": "art_5c55f1561e",
+      "title": "Đề xuất siết trần nắm giữ trái phiếu doanh nghiệp của công ty chứng khoán",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797392190147-1797392191824578870568.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-16",
+      "summary": "Bộ Tài chính dự thảo quy định tổng giá trị đầu tư trái phiếu doanh nghiệp của một tổ chức phát hành không vượt quá 15% vốn chủ sở hữu công ty chứng khoán.",
+      "highlights": [
+        "Bộ Tài chính dự thảo quy định mới về trần nắm giữ",
+        "Mức giới hạn đề xuất là 15% vốn chủ sở hữu",
+        "Áp dụng cho một tổ chức phát hành tại công ty chứng khoán"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nBộ Tài chính đang đưa ra dự thảo quy định mới yêu cầu tổng giá trị đầu tư vào trái phiếu doanh nghiệp của một tổ chức phát hành không được vượt quá 15% vốn chủ sở hữu của công ty chứng khoán. Động thái này nhằm kiểm soát mức độ tập trung rủi ro trong hoạt động tự doanh và phân phối giấy tờ có giá của các định định chế tài chính trung gian.",
+        "## Tác động thực tế\nQuy định này nếu được thông qua sẽ trực tiếp thu hẹp dư địa ôm hàng của các công ty chứng khoán đang có tỷ trọng sở hữu tập trung lớn vào một số nhóm phát hành riêng lẻ. Các đơn vị này buộc phải cơ cấu lại danh mục tài sản và tìm kiếm nguồn lực thay thế để tuân thủ hạn mức an toàn vốn chủ sở hữu.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần tiếp tục theo dõi các ý kiến đóng góp trong quá trình hoàn thiện dự thảo chính thức từ cơ quan quản lý. Bên cạnh đó, lộ trình áp dụng và các phương án chuyển tiếp cũng là yếu tố then chốt để đánh giá mức độ sốc thanh khoản ngắn hạn đối với từng đơn vị."
+      ],
+      "terms": [
+        {
+          "term": "Vốn chủ sở hữu",
+          "meaning": "Tổng giá trị tài sản ròng thuộc sở hữu thực tế của cổ đông sau khi đã trừ đi toàn bộ các khoản nợ phải trả.",
+          "context": "Được dùng làm mốc tính toán hạn mức tỷ lệ 15% cho phép một công ty chứng khoán nắm giữ giấy tờ có giá từ một tổ chức phát hành.",
+          "quiz": {
+            "question": "Trong bối cảnh quản trị rủi ro công ty chứng khoán, vốn chủ sở hữu dùng để làm gì?",
+            "options": [
+              "Làm cơ sở tính toán tỷ lệ an toàn và hạn mức nắm giữ tài sản",
+              "Đo lường toàn bộ dòng tiền mặt đi vay ngắn hạn",
+              "Xác định doanh thu thuần từ dịch vụ môi giới",
+              "Tính tổng số thuế thu nhập doanh nghiệp phải nộp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Vốn chủ sở hữu đóng vai trò là chiếc đệm an toàn và là căn cứ để cơ quan quản lý thiết lập các tỷ lệ giới hạn rủi ro."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_e4c7523fb4",
+      "title": "Vietcombank ghi nhận tăng trưởng tổng thu nhập hoạt động lớn nhất trong thập kỷ",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/dien-bien-chua-tung-thay-tai-vietcombank-trong-hon-mot-thap-ky-nguoi-khong-lo-da-thuc-giac-188261216083023673.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/20260812vietcombankcsspbbchuongtrinhtindunghuongdentangtruongsme01-17973843667241230373339-0-0-1173-1877-crop-1797384453241535248244.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-16",
+      "summary": "Vietcombank ghi nhận tốc độ tăng trưởng tổng thu nhập hoạt động mạnh nhất trong hơn 10 năm qua, vượt cả VietinBank và BIDV về tốc độ mở rộng tổng tài sản.",
+      "highlights": [
+        "Tăng trưởng tổng thu nhập hoạt động mạnh nhất trong hơn một thập kỷ",
+        "Kết quả 9 tháng đầu năm 2026 vượt cả năm trước",
+        "Vượt VietinBank và BIDV về tốc độ mở rộng tổng tài sản"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nVietcombank vừa trải qua diễn biến chưa từng thấy trong hơn một thập kỷ khi ghi nhận tốc độ tăng trưởng tổng thu nhập hoạt động mạnh mẽ. Chỉ tính riêng 9 tháng đầu năm 2026, quy mô nguồn thu tạo ra đã vượt toàn bộ kết quả của cả năm trước đó, đồng thời bứt phá vượt qua cả VietinBank và BIDV về tốc độ mở rộng tổng tài sản.",
+        "## Tác động thực tế\nSự bứt phá của định chế quy mô lớn này cho thấy năng lực khai thác nền tảng khách hàng và tối ưu hóa bảng cân đối kế toán đang duy trì hiệu suất vượt trội. Điều này tạo sức ép cạnh tranh mạnh mẽ lên các ngân hàng thương mại còn lại trong hệ thống về hiệu quả sinh lời và tốc độ bành trướng quy mô.",
+        "## Điểm cần theo dõi tiếp\nGiới phân tích sẽ tiếp tục quan sát chất lượng tài sản đi kèm với đà mở rộng tổng tài sản này trong báo cáo quý IV. Khả năng duy trì động lực tạo thu nhập trong các chu kỳ tiếp theo cũng là điểm tựa quan trọng cho định giá."
+      ],
+      "terms": [
+        {
+          "term": "Tổng tài sản",
+          "meaning": "Tổng giá trị toàn bộ các nguồn lực kinh tế mà một tổ chức đang kiểm soát và nắm giữ tại một thời điểm nhất định.",
+          "context": "Thể hiện quy mô bành trướng của Vietcombank khi vượt qua các đối thủ lớn cùng nhóm.",
+          "quiz": {
+            "question": "Chỉ tiêu tổng tài sản của một ngân hàng phản ánh điều gì?",
+            "options": [
+              "Quy mô và năng lực nắm giữ nguồn lực kinh tế của tổ chức",
+              "Mức thuế phải nộp nhà nước hàng năm",
+              "Tổng số cổ phiếu đang lưu hành trên sàn",
+              "Biến động giá của các loại ngoại tệ mạnh"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tổng tài sản là thước đo quy mô lớn nhỏ của một định chế tài chính."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_28781a01b9",
+      "title": "Lãi suất tiết kiệm giữa tháng 12 tại các ngân hàng lớn và NHTM cổ phần",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/giua-thang-12-gui-100-trieu-tai-bidv-vietinbank-vietcombank-agribank-shb-lpbank-to-2027-lai-bao-nhiêu-188261216065642539.chn",
+      "image": "",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-16",
+      "summary": "Thị trường ghi nhận lãi suất tiết kiệm tại các nhà băng như BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank duy trì ổn định vào thời điểm giữa tháng 12.",
+      "highlights": [
+        "Khảo sát gửi 100 triệu đồng kỳ hạn tới năm 2027",
+        "Mặt bằng lãi suất duy trì ổn định cuối năm",
+        "Bao gồm các nhà băng lớn và các ngân hàng cổ phần"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nBước vào giai đoạn giữa tháng 12, khi người gửi tiền tiến hành bỏ ra 100 triệu đồng gửi tiết kiệm tại các tổ chức như BIDV, VietinBank, Vietcombank, Agribank, SHB hay LPBank kỳ hạn kéo dài tới năm 2027, mặt bằng biểu giá vẫn đang được duy trì ở mức ổn định. Các nhà băng không ghi nhận các được điều chỉnh đột biến trong giai đoạn cận kề thời điểm chuyển giao năm mới.",
+        "## Tác động thực tế\nSự ổn định này giúp dòng tiền nhàn rỗi trong dân cư tiếp tục phân bổ đều vào kênh tiền gửi truyền thống thay vì chịu áp lực dịch chuyển mạnh sang các kênh rủi ro hơn. Các ngân hàng thương mại giữ được sự cân đối chi phí huy động vốn ở mức an toàn trước mùa cao điểm thanh khoản cuối năm.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư và người gửi tiền cần quan sát sát sao động thái điều chỉnh kỳ hạn hoặc các gói quà tặng kèm theo từ các nhà băng trong những tuần cuối cùng của năm. Biến động thanh khoản hệ thống trong tuần cận Tết sẽ là nguyên nhân chính quyết định xu hướng biểu giá tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "Tiền gửi tiết kiệm",
+          "meaning": "Khoản tiền của khách hàng gửi tại các tổ chức nhận tiền gửi theo nguyên tắc hoàn trả đầy đủ gốc và lãi.",
+          "context": "Là phương án phân bổ 100 triệu đồng của người dân tại các ngân hàng thương mại.",
+          "quiz": {
+            "question": "Bản chất của sản phẩm tiền gửi tiết kiệm tại ngân hàng là gì?",
+            "options": [
+              "Khoản tiền gửi có hoàn trả gốc và lãi theo thỏa thuận",
+              "Vốn góp sở hữu cổ phần để hưởng cổ tức",
+              "Khoản đầu tư mạo hiểm vào các quỹ hoán đổi danh mục",
+              "Tài sản ký quỹ để thực hiện các giao dịch phái sinh"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tiền gửi tiết kiệm mang tính an toàn cao với cam kết hoàn trả gốc và lãi từ phía tổ chức nhận tiền."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_7c07b77cf6",
+      "title": "VN-Index vượt 1,661 điểm nhờ VIC đảo chiều",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-vic-dao-chieu-keo-vn-index-vuot-1661-diem-thanh-khoan-tang-toc-1636-1524270.htm",
+      "image": "https://image.vietstock.vn/2026/12/16/bo-ga-tung-qua-lai_947715.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-16",
+      "summary": "Thị trường chứng khoán Việt Nam ghi nhận sự phục hồi mạnh mẽ trong phiên 16/12/2026 với sự dẫn dắt của VIC, giúp VN-Index vượt mốc 1,661 điểm.",
+      "highlights": [
+        "VN-Index tăng 2.68 điểm lên mốc 1,661.86 điểm vào lúc 10h30 ngày 16/12/2026",
+        "Mức phục hồi đạt 10.77 điểm so với thời điểm 9h30 cùng ngày",
+        "Biên độ dao động mở rộng lên vùng 1,648.19 - 1,662.21 điểm nhờ thanh khoản tăng tốc"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau áp lực giảm đầu phiên khiến chỉ số thụt lùi, thị trường chứng khoán trong nước đã đảo chiều hồi phục mạnh mẽ về sát mốc tham chiếu khi bước sang khung 10h30 ngày 16/12/2026. Cụ thể, VN-Index chính thức lấy lại sắc xanh, tăng 2.68 điểm so với tham chiếu để lên mốc 1,661.86 điểm, tương ứng mức phục hồi ấn tượng 10.77 điểm tính từ mốc 9h30, đồng thời biên độ dao động cũng được nới rộng lên vùng 1,648.19 - 1,662.21 điểm nhờ lực kéo từ nhóm vốn hóa lớn.",
+        "## Tác động thực tế",
+        "Sự xoay trục dòng tiền kịp thời vào các cổ phiếu trụ cột như VIC đóng vai trò là điểm tựa tâm lý quan trọng, giúp xốc lại tinh thần cho bên mua sau nhịp rũ bỏ đầu phiên. Diễn biến này kích hoạt thanh khoản tăng tốc trở lại, phản ánh sự nhạy bén của dòng tiền ngắn hạn sẵn sàng nhập cuộc khi vùng hỗ trợ thấp hơn được thiết lập thành công.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát kỹ khả năng duy trì độ rộng của lực cầu trong phiên chiều cùng động thái giao dịch của khối ngoại. Liệu vùng điểm 1,661 có được bảo vệ vững chắc để tạo đà bứt phá tiếp theo hay sẽ xuất hiện áp lực chốt lời T+ khi VN-Index tiếp cận cận trên của biên độ mới là yếu tố quyết định."
+      ],
+      "terms": [
+        {
+          "term": "Biên độ dao động",
+          "meaning": "Khoảng cách tính bằng điểm số giữa mức giá cao nhất và thấp nhất của chỉ số trong một phiên giao dịch.",
+          "context": "Biên độ dao động trong bài báo được mở rộng lên vùng 1,648.19 - 1,662.21 điểm, phản ánh sự giằng co và biến động mạnh của bên mua lẫn bên bán.",
+          "quiz": {
+            "question": "Biên độ dao động của chỉ số thể hiện điều gì?",
+            "options": [
+              "Khoảng cách giữa mức cao nhất và thấp nhất trong phiên",
+              "Tỷ lệ thay đổi so với cùng kỳ năm trước",
+              "Mức chênh lệch giá giữa các sàn giao dịch",
+              "Tổng giá trị giao dịch khớp lệnh trong ngày"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên độ dao động đo lường độ biến động giá cao nhất và thấp nhất mà chỉ số đạt được trong một khoảng thời gian giao dịch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_087731a6c5",
+      "title": "Giá bán buôn Mỹ giảm 0.1% trong tháng 11 nhưng lõi tăng 0.4%",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-16",
+      "summary": "Áp lực giá bán buôn tại Mỹ có xu hướng hạ nhiệt trong tháng 11/2026 với mức giảm 0.1%, tuy nhiên nhóm lõi loại trừ thực phẩm và năng lượng vẫn ghi nhận đà tăng 0.4%.",
+      "highlights": [
+        "Giá bán buôn chung giảm 0.1% trong tháng 11",
+        "Chỉ số lõi (không tính thực phẩm và năng lượng) tăng 0.4%",
+        "Sự phân hóa giữa chỉ số toàn phần và chỉ số lõi cho thấy áp lực cấu trúc vẫn hiện hữu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Số liệu công bố cho thấy chỉ số giá bán buôn tại nền kinh tế lớn nhất thế giới đã suy giảm nhẹ 0.1% trong tháng 11, mang lại phần nào sự xoa dịu cho áp lực chi tiêu của người tiêu dùng. Tuy nhiên, chiều ngược lại, bộ phận giá bán buôn lõi (đã loại trừ hai mặt hàng biến động mạnh là thực phẩm và năng lượng) lại đảo chiều đi lên với mức tăng khá cao là 0.4%.",
+        "## Tác động thực tế",
+        "Sự vênh pha giữa mức giảm của chỉ số toàn phần và mức tăng của chỉ số lõi làm nổi bật những rủi ro dai dẳng từ chi phí cốt lõi cấu thành sản phẩm. Điều này khiến bức tranh về xu hướng chi phí đầu vào trở nên phức tạp hơn, đòi hỏi các cơ quan hoạch định chính sách phải thận trọng trong việc đánh giá nhịp độ hạ nhiệt thực sự của chuỗi cung ứng.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần tiếp tục theo dõi các báo cáo chỉ số giá tiêu dùng và các dữ liệu sản xuất tiếp theo để xác định xem mức tăng 0.4% của nhóm lõi chỉ là nhiễu động ngắn hạn hay xu hướng tăng chi phí đầu vào đang ngấm ngầm lan rộng vào hệ thống phân phối."
+      ],
+      "terms": [
+        {
+          "term": "Core",
+          "meaning": "Chỉ số bóc tách các mặt hàng dễ biến động mạnh như thực phẩm và năng lượng để phản ánh sát hơn xu hướng giá cả cốt lõi.",
+          "context": "Việc giá bán buôn lõi tăng 0.4% cho thấy áp lực chi phí ngầm vẫn tồn tại dù số liệu chung giảm 0.1%.",
+          "quiz": {
+            "question": "Vì sao cơ quan thống kê thường theo dõi sát chỉ số giá lõi (core)?",
+            "options": [
+              "Vì nhóm này loại bỏ các yếu tố dễ biến động mạnh như thực phẩm và năng lượng",
+              "Vì đây là tổng chi phí của tất cả các mặt hàng nhập khẩu",
+              "Vì nhóm này phản ánh chính xác nhất biến động tỷ giá hối đoái",
+              "Vì đây là thước đo duy nhất dùng để tính toán quy mô tổng sản phẩm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chỉ số lõi loại trừ thực phẩm và năng lượng để giúp người phân tích nhìn thấy rõ hơn xu hướng biến động giá cơ bản, tránh bị nhiễu bởi cú sốc ngắn hạn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_dc9b801554",
+      "title": "Chi tiêu hạ tầng AI có thể chạm đỉnh vào năm tới theo JPMorgan",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-16",
+      "summary": "JPMorgan Chase dự báo dòng tiền chi cho hạ tầng trí tuệ nhân tạo sẽ đạt tốc độ tối đa vào năm 2027 trước khi chững lại do vướng phải các giới hạn về năng lực.",
+      "highlights": [
+        "Giám đốc M&A toàn cầu của JPMorgan Chase là Charlie Bouckaert đưa ra dự báo",
+        "Chi tiêu hạ tầng trí tuệ nhân tạo dự kiến đạt tốc độ tối đa vào năm 2027",
+        "Sự chững lại diễn ra sau đó do các nút thắt và giới hạn vận hành bắt đầu xuất hiện"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo chia sẻ từ Charlie Bouckaert - giám đốc M&A toàn cầu của JPMorgan Chase, làn sóng rót tiền xây dựng hạ tầng phục vụ công nghệ trí tuệ nhân tạo sẽ đạt đỉnh giới hạn mang tên 'maximum velocity' trong năm 2027. Sau mốc thời gian này, hoạt động giải ngân cho phần cứng và cơ sở vật chất cấu thành sẽ đối mặt với xu hướng đi ngang hoặc giảm tốc khi vướng phải các rào cản mang tính hệ thống.",
+        "## Tác động thực tế",
+        "Nhận định này gửi đi tín hiệu cảnh báo về chu kỳ tăng trưởng nóng của nhóm công nghệ liên quan, cho thấy quy mô phân bổ dòng vốn vào lĩnh vực này không thể duy trì đà leo dốc vô hạn. Các nhà cung cấp linh kiện, chip xử lý và trung tâm dữ liệu sẽ cần chuẩn bị chiến lược chuyển dịch khi chu kỳ mở rộng quy mô bước vào giai đoạn bão hòa.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư nên quan sát các chỉ số về công suất trung tâm dữ liệu, nguồn cung năng lượng điện phục vụ hệ thống máy chủ và tốc độ tăng trưởng doanh thu thực tế của các hãng công nghệ lớn trong các quý tới để kiểm chứng thời điểm xuất hiện điểm gãy của chu kỳ."
+      ],
+      "terms": [
+        {
+          "term": "Maximum velocity",
+          "meaning": "Tốc độ hoặc nhịp độ tăng trưởng đạt mức cực đại trước khi chuyển sang giai đoạn bão hòa hoặc suy giảm.",
+          "context": "JPMorgan dự báo chi tiêu hạ tầng AI sẽ đạt maximum velocity vào năm 2027 trước khi chững lại.",
+          "quiz": {
+            "question": "Thuật ngữ tốc độ tối đa phản ánh điều gì trong một chu kỳ phát triển?",
+            "options": [
+              "Mức độ tăng trưởng đạt đỉnh giới hạn trước khi bước vào giai đoạn chững lại",
+              "Tỷ lệ phần trăm lợi nhuận tối thiểu mà doanh nghiệp bắt buộc phải đạt được",
+              "Chi phí tối đa để vận hành hệ thống trong một quý tài chính",
+              "Mức giá trần do cơ quan quản lý quy định đối với một loại tài sản"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tốc độ tối đa biểu thị thời điểm hoạt động mở rộng đạt đỉnh, sau đó xu hướng sẽ đi ngang hoặc suy yếu do chạm các giới hạn chịu đựng."
+          }
+        }
+      ]
+    },
     {
       "id": "art_d757bbefc9",
       "title": "Làn sóng tăng lãi suất trên toàn cầu",
