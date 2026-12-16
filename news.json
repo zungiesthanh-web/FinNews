@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-12-15 17:32 ICT",
+  "updatedAt": "2026-12-16 07:48 ICT",
   "articles": [
+    {
+      "id": "art_d757bbefc9",
+      "title": "Làn sóng tăng lãi suất trên toàn cầu",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/Screenshot20261215122717-17973-6866-2443-1797312630.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fH4avbWxFoRBJSoRPs_aJg",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-16",
+      "summary": "4 năm sau giai đoạn thắt chặt hậu Covid-19, nhiều quốc gia bước vào chu kỳ nâng lãi suất mới nhằm kiểm soát vật giá.",
+      "highlights": [
+        "4 năm sau đợt thắt chặt hậu Covid-19",
+        "Hàng loạt quốc gia bước vào chu kỳ nâng lãi mới"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tính đến mốc 4 năm sau đợt thắt chặt hậu Covid-19, nhiều quốc gia trên phạm vi toàn cầu năm nay tiếp tục quay trở lại chu kỳ nâng lãi suất mới với mục tiêu chính là ghìm bớt áp lực tăng giá.",
+        "## Tác động thực tế",
+        "Động thái điều chỉnh chi phí vay mượn này trực tiếp làm gia tăng gánh nặng tài chính lên các tổ chức và hộ gia đình, đồng thời tạo sức ép lớn lên định giá tài sản rủi ro và các dòng vốn quốc tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới phân tích cần theo dõi sát sao phản ứng của các ngân hàng trung ương lớn cũng như diễn biến của đường cong lợi suất trong thời gian tới. Liệu động thái này có lan rộng và tạo ra rủi ro suy thoái cục bộ hay không là câu hỏi lớn."
+      ],
+      "terms": [
+        {
+          "term": "đường cong lợi suất",
+          "meaning": "Đồ thị biểu diễn mối quan hệ giữa lợi tức và thời gian đáo hạn của các công cụ nợ.",
+          "context": "Phản ánh kỳ vọng của dòng tiền toàn cầu về chi phí vay và triển vọng vĩ mô sắp tới.",
+          "quiz": {
+            "question": "Đường cong lợi suất dốc lên phản ánh điều gì?",
+            "options": [
+              "Kỳ vọng tăng trưởng và chi phí vay cao hơn trong dài hạn",
+              "Kinh tế chắc chắn suy thoái ngay lập tức",
+              "Mặt bằng chi phí vay ngắn hạn cao hơn dài hạn",
+              "Vật giá toàn cầu về mức 0"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đường cong dốc lên thể hiện kỳ vọng thông thường rằng các khoản vay kỳ hạn dài đòi hỏi mức bù đắp rủi ro cao hơn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_69194756b2",
+      "title": "Cổ phiếu PNJ đón dòng tiền bắt đáy",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/co-phieu-pnj-don-dong-tien-bat-day-5156337.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/233A7967-7237-1797311083.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JHlMxMhhfiXuQVHJ_VzNCQ",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-16",
+      "summary": "Cổ phiếu PNJ đảo chiều tăng trần liên tiếp 3 phiên sau khi chạm vùng đáy 10 năm nhờ lực cầu nội địa.",
+      "highlights": [
+        "Chạm đáy 10 năm",
+        "Tăng trần 3 phiên liên tiếp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau khoảng thời gian suy giảm chạm mốc đáy 10 năm, cổ phiếu PNJ bất ngờ ghi nhận lực mua mạnh từ nhóm nhà đầu tư trong nước, giúp mã này quay đầu tăng trần 3 phiên liên tiếp.",
+        "## Tác động thực tế",
+        "Sự bùng nổ của lực cầu bắt đáy giúp giải tỏa phần nào áp lực bán tháo trước đó, cải thiện đáng kể thanh khoản ngắn hạn và củng cố tâm lý giao dịch tại mã này.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát khả năng hấp thụ lượng hàng T+ về tài khoản tại các phiên giao dịch kế tiếp. Sự duy trì của lực mua nội địa sẽ quyết định xu hướng hồi phục kỹ thuật này có bền vững hay không."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_d818a1d3c6",
+      "title": "Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/15/avatar1797349083504-17973490838321909300248.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-16",
+      "summary": "Dòng vốn từ khối ngoại đẩy mạnh mua ròng nghìn tỷ trong 10 phiên liên tiếp, kéo cổ phiếu FPT lên mức đỉnh 1 tháng.",
+      "highlights": [
+        "Khối ngoại tung nghìn tỷ mua ròng",
+        "Chuỗi 10 phiên liên tiếp",
+        "Mức cao nhất trong vòng 1 tháng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Động lực từ sự trở lại của khối ngoại với giá trị mua ròng đạt quy mô nghìn tỷ đồng kéo dài xuyên suốt 10 phiên liên tiếp đã đẩy cổ phiếu FPT hồi phục mạnh mẽ, thiết lập mức giá cao nhất trong vòng 1 tháng qua.",
+        "## Tác động thực tế",
+        "Động thái giải ngân quy mô lớn từ dòng vốn ngoại đóng vai trò bệ đỡ quan trọng, trực tiếp cải thiện định giá và tạo hiệu ứng lan tỏa tích cực cho xu hướng giao dịch của toàn bộ nhóm công nghệ.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần tiếp tục theo dõi biến động trạng thái giao dịch của nhóm nhà đầu tư nước ngoài trong các phiên tới xem chuỗi giải ngân này có tiếp tục được duy trì hay không. Quyết định phân bổ tỷ trọng của các quỹ lớn sẽ chi phối đà bứt phá của FPT."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_ccde14b098",
+      "title": "Cổ phiếu DCL giảm sàn 19 phiên liên tiếp, xuyên thủng đáy 7 năm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phiên-lien-tiep-thung-day-7-nam-188261215220748294.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-16",
+      "summary": "Cổ phiếu DCL lao dốc không phanh với 19 phiên giảm sàn liên tiếp, bốc hơi 74% giá trị chỉ trong khoảng một tháng.",
+      "highlights": [
+        "Đóng cửa phiên 17/11 ở mức 44.000 đồng/cổ phiếu",
+        "Mất 74% thị giá chỉ sau khoảng 1 tháng giao dịch",
+        "Ghi nhận chuỗi 19 phiên giảm sàn liên tiếp trên sàn HoSE"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nThị trường ghi nhận một mã niêm phong ở mức giá sàn suốt 19 phiên liên tiếp là DCL, đẩy thị giá lao dốc không phanh từ mốc 44.000 đồng/cổ phiếu lập ngày 17/11 xuống mức đáy 7 năm. Chỉ trong vòng khoảng một tháng, mã này đã mất tới 74% giá trị thị trường.",
+        "## Tác động thực tế\nTình trạng nằm sàn kéo dài và xuyên thủng đáy nhiều năm cho thấy áp lực bán tháo cực lớn hoặc hiện tượng giải chấp chéo, gây tổn hại nặng nề đến tài sản của những cổ đông nắm giữ mã này. Đồng thời, thanh khoản và niềm tin vào khả năng hấp thụ của bên mua tại mã này gần như tê liệt hoàn toàn.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao liệu có lực cầu bắt đáy xuất hiện để chặn đứng chuỗi giảm sàn hay áp lực Force Sell tiếp tục đè nặng. Các thông báo giải trình chính thức từ doanh nghiệp về nguyên nhân biến động giá cũng là yếu tố quan trọng cần quan sát."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty chứng khoán tự động bán giải chấp tài sản của khách hàng để thu hồi tiền vay ký quỹ khi giá trị tài sản rớt xuống dưới tỷ lệ an toàn.",
+          "context": "Tình trạng chuỗi giảm sàn dài ngày như ở DCL thường làm gia tăng rủi ro kích hoạt làn sóng bán giải chấp tài sản liên hoàn.",
+          "quiz": {
+            "question": "Bản chất của hoạt động Force Sell là gì?",
+            "options": [
+              "Công ty chứng khoán tự động bán tài sản ký quỹ khi rớt tỷ lệ an toàn",
+              "Doanh nghiệp tự mua lại cổ phiếu quỹ trên sàn giao dịch",
+              "Cổ đông lớn đăng ký bán thỏa thuận để cơ cấu danh mục",
+              "Nhà đầu tư chủ động đặt lệnh bán tháo vào cuối phiên"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell là biện pháp kỹ thuật của công ty chứng khoán nhằm thu hồi vốn vay margin khi tài khoản của khách hàng vi phạm tỷ lệ duy trì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_3e29092015",
+      "title": "Hơn 6.351 tỷ đồng cổ phiếu ngân hàng giao dịch thỏa thuận, tập trung tại LPB, STB, MSB",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm",
+      "image": "https://image.vietstock.vn/2026/12/15/cp-bank-2_1629481.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-16",
+      "summary": "Phiên 15/12 ghi nhận dòng tiền thỏa thuận sôi động với gần 274 triệu cổ phiếu ngành ngân hàng được trao tay, đạt giá trị hơn 6.351 tỷ đồng.",
+      "highlights": [
+        "Tổng giá trị thỏa thuận toàn nhóm đạt hơn 6.351 tỷ đồng với gần 274 triệu cổ phiếu",
+        "Riêng ba mã LPB, STB và MSB đóng góp hơn 4.785 tỷ đồng",
+        "Nhóm ba mã dẫn đầu chiếm trên 75% tổng giá trị thỏa thuận của toàn ngành ngân hàng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTrong phiên giao dịch ngày 15/12, nhóm băng đảng tài chính ghi nhận giao dịch thỏa thuận bùng nổ với tổng khối lượng đạt gần 274 triệu đơn vị, tương ứng giá trị hơn 6.351 tỷ đồng. Sức hút tập trung mạnh mẽ vào ba mã gồm LPB, STB và MSB với tổng mức sang tay đạt hơn 4.785 tỷ đồng, chiếm tỷ trọng áp đảo trên 75%.",
+        "## Tác động thực tế\nKhối lượng giao dịch thỏa thuận khổng lồ hàng nghìn tỷ đồng phản ánh hoạt động cơ cấu danh mục quy mô lớn giữa các tổ chức hoặc quỹ đầu tư lớn. Việc dòng tiền tập trung cao độ vào một số ít mã cho thấy sự phân hóa dòng vốn tay to nhưng chưa tạo ra xu hướng biến động giá chung cho toàn bộ ngành.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư nên quan sát thêm các báo cáo sở hữu từ cổ đông lớn hoặc khối ngoại để xác định danh tính bên mua và bên bán trong các thương vụ thỏa thuận nghìn tỷ này. Biến động giá khớp lệnh tiếp theo của LPB, STB và MSB sẽ phản ánh rõ hơn liệu dòng tiền lớn này mang tính chất tích lũy hay phân phối."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_a9d17d6ae2",
+      "title": "Chủ tịch Fed New York Williams đề cập khả năng tiếp tục nâng lãi suất và tác động của AI",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-16",
+      "summary": "Chủ tịch Fed New York John Williams dự báo ngân hàng trung ương có thể phải tiếp tục nâng chi phí đi vay dù tin tưởng lạm phát sẽ hạ nhiệt.",
+      "highlights": [
+        "Williams bày tỏ sự tự tin lạm phát sẽ tiếp tục xu hướng trượt giảm",
+        "Ngân hàng trung ương được nhìn nhận là cần phải tiếp tục thực hiện các đợt nâng chi phí đi vay",
+        "Trí tuệ nhân tạo (AI) được viện dẫn là một trong những yếu tố tác động đến triển vọng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nPhát biểu mới đây, Chủ tịch Fed chi nhánh New York - Williams cho biết ông tin tưởng áp lực tăng giá cả sẽ tiếp tục hạ nhiệt trong thời gian tới. Tuy nhiên, quan chức này đồng thời đưa ra quan điểm rằng cơ quan điều hành tiền tệ vẫn cần phải tiến hành thêm các đợt nâng chi phí đi vay.",
+        "## Tác động thực tế\nTuyên bố mang tính diều hâu về việc tiếp tục thắt chặt đi ngược lại với kỳ vọng nới lỏng sớm của một bộ phận thành viên tham gia thị trường tài chính toàn cầu. Định giá tài sản rủi ro và các dòng vốn quốc tế có thể chịu áp lực điều chỉnh khi triển vọng chi phí vốn duy trì ở mức cao hơn dự kiến kèm theo yếu tố công nghệ AI làm thay đổi cấu trúc năng suất.",
+        "## Điểm cần theo dõi tiếp\nGiới quan sát cần theo dõi sát sao các số liệu về tốc độ tăng giá tiêu dùng và việc làm tiếp theo tại Mỹ để đánh giá xác suất thực tế của các bước đi chính sách sắp tới. Những phát biểu bổ sung từ các quan chức thành viên khác cũng sẽ định hình rõ hơn đường đi của chính sách tiền tệ."
+      ],
+      "terms": []
+    },
     {
       "id": "art_34fce5d5c1",
       "title": "Bộ Tài chính đề nghị Citigroup tư vấn phát hành trái phiếu quốc tế",
@@ -3934,580 +4107,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "art_775d6e7371",
-      "title": "Khối ngoại bán ròng mạnh phiên VN-Index giảm",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/mot-ma-bluechip-bat-ngo-bi-khoi-ngoai-xa-1900-ty-dong-phien-vn-index-giam-manh-188261208145803081.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/8/avatar1796716676257-17967166768712093825222.jpeg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Khối ngoại tạo áp lực lớn khi bán ròng đột biến 1.975 tỷ đồng toàn thị trường, trong đó một mã bluechip bị xả mạnh 1.900 tỷ đồng trong phiên VN-Index giảm sâu.",
-      "highlights": [
-        "Khối ngoại bán ròng 1.975 tỷ đồng toàn thị trường",
-        "Một mã bluechip bị xả 1.900 tỷ đồng",
-        "Phiên VN-Index giảm mạnh"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nTrong phiên VN-Index giảm mạnh, giao dịch của khối ngoại trở thành điểm trừ lớn khi áp lực bán ròng ghi nhận mức đột biến 1.975 tỷ đồng trên toàn thị trường. Đáng chú ý, tâm điểm xả hàng tập trung vào một mã bluechip bị khối ngoại bán ra tới 1.900 tỷ đồng.",
-        "## Tác động thực tế\nÁp lực bán ròng quy mô lớn từ khối ngoại trực tiếp đè nặng lên tâm lý chung và gây tổn hại nghiêm trọng đến định giá của nhóm cổ phiếu vốn hóa lớn đầu ngành. Dòng tiền ngoại rút mạnh tạo thêm sức ép giảm giá sâu cho chỉ số chính.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao liệu động thái bán ròng này có tiếp diễn trong các phiên tới hay chỉ là hiện tượng cơ cấu danh mục ngắn hạn. Cần quan sát phản ứng hỗ trợ của dòng tiền nội tại vùng giá thấp."
-      ],
-      "terms": [
-        {
-          "term": "Bluechip",
-          "meaning": "Cổ phiếu của các doanh nghiệp lớn, có uy tín và tình hình tài chính vững vàng trên sàn giao dịch.",
-          "context": "Mã bluechip chịu áp lực xả hàng lớn nhất từ khối ngoại trong phiên giao dịch này.",
-          "quiz": {
-            "question": "Thuật ngữ bluechip dùng để chỉ nhóm doanh nghiệp nào?",
-            "options": [
-              "Doanh nghiệp vốn hóa lớn và uy tín đầu ngành",
-              "Doanh nghiệp mới thành lập quy mô nhỏ",
-              "Doanh nghiệp đang đứng trước nguy cơ phá sản",
-              "Doanh nghiệp chuyên kinh doanh bất động sản"
-            ],
-            "correctIndex": 0,
-            "explanation": "Bluechip là từ chỉ các cổ phiếu hàng đầu, có quy mô vốn hóa lớn và vị thế vững chắc."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_36b0b97eff",
-      "title": "Hà Nội sáp nhập Udic và Handico",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/hai-ong-lon-bat-dong-san-udic-va-handico-sap-ve-mot-nha-dang-nam-giu-nhung-du-an-nao-188261208142118883.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/8/avatar1796714464403-1796714465170313124596.png",
-      "category": "realestate",
-      "impact": "neutral",
-      "publishedAt": "2026-12-08",
-      "summary": "Hà Nội dự kiến sáp nhập hai tổng công ty Udic và Handico vào quý I/2027 để hình thành đơn vị 100% vốn Nhà nước tập trung phát triển hạ tầng và nhà ở.",
-      "highlights": [
-        "Sáp nhập Udic và Handico",
-        "Thời điểm dự kiến quý I/2027",
-        "Mô hình tổng công ty 100% vốn Nhà nước"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nHà Nội lên kế hoạch sáp nhập hai doanh nghiệp lớn là Udic và Handico trong quý I/2027. Động thái này nhằm hình thành một tổng công ty sở hữu 100% vốn Nhà nước với quy mô lớn hơn, tập trung toàn lực vào việc phát triển hạ tầng đô thị, các khu đô thị và phân khúc nhà ở.",
-        "## Tác động thực tế\nViệc hợp nhất hai tên tuổi lớn giúp tinh gọn bộ máy quản lý nhà nước và tập trung nguồn lực tài chính cho các dự án quy mô lớn tại thủ đô. Điều này tạo tiền đề củng cố năng lực triển khai các quỹ đất trọng điểm của các doanh nghiệp này.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi lộ trình chi tiết bàn giao dự án và danh mục tài sản sau sáp nhập khi chính thức bước sang quý I/2027. Các bước chuyển giao pháp lý sẽ là yếu tố quyết định hiệu quả hoạt động."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_7757cbb299",
-      "title": "Giá vàng miếng SJC giảm mạnh chiều 8/12",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261208055613764.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/8/avatar1796713117918-17967131182041175561835.jpg",
-      "category": "finance",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Chiều 8/12, giá vàng miếng SJC tại các hệ thống giảm thêm 500.000 đồng/lượng so với đầu ngày, đưa giá bán lùi xuống mức 136,5 triệu đồng/lượng.",
-      "highlights": [
-        "Giảm 500.000 đồng/lượng so với đầu ngày",
-        "Giá bán xuống mức 136,5 triệu đồng/lượng",
-        "Cập nhật chiều 8/12 tại các thương hiệu lớn"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nTrong phiên giao dịch chiều ngày 8/12, thị trường kim loại quý ghi nhận nhịp điều chỉnh giảm. Cụ thể, giá vàng miếng SJC tại các đơn vị như SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý đã giảm thêm 500.000 đồng/lượng so với thời điểm đầu ngày, kéo giá bán xuống mốc 136,5 triệu đồng/lượng.",
-        "## Tác động thực tế\nNhịp giảm sâu trong phiên chiều phản ánh sự biến động nhanh của cung cầu và xu hướng điều chỉnh của thị trường vàng miếng. Mức giá bán hạ nhiệt làm thay đổi đáng kể biên độ sinh lời ngắn hạn của người nắm giữ tài sản này.",
-        "## Điểm cần theo dõi tiếp\nCần theo dõi sát diễn biến giá thế giới và động thái điều chỉnh giá mua - bán của các nhà vàng lớn để đánh giá xu hướng giao dịch. Rủi ro biến động giá ngắn hạn vẫn là yếu tố cần lưu ý đối với người mua."
-      ],
-      "terms": [
-        {
-          "term": "Bid-Ask Spread",
-          "meaning": "Khoảng chênh lệch giữa mức giá mà người mua sẵn sàng trả và mức giá mà người bán muốn nhận.",
-          "context": "Khoảng cách giá mua và bán vàng miếng tại các nhà vàng cần được quan sát để đo lường rủi ro thanh khoản ngắn hạn.",
-          "quiz": {
-            "question": "Bid-Ask Spread phản ánh yếu tố nào trên thị trường?",
-            "options": [
-              "Chênh lệch giữa giá mua vào và giá bán ra",
-              "Mức sinh lời ròng của doanh nghiệp",
-              "Tỷ lệ nợ xấu của ngân hàng",
-              "Biên độ dao động của tỷ giá hối đoái"
-            ],
-            "correctIndex": 0,
-            "explanation": "Bid-Ask Spread là chênh lệch giá mua và giá bán, phản ánh chi phí giao dịch và độ thanh khoản."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_298b5af2e0",
-      "title": "Kế hoạch phát hành riêng lẻ tại nhóm ngân hàng lớn và tư nhân",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/sau-vietcombank-mb-bidv-shb-nhung-ngan-hang-nao-co-ke-hoach-phat-hanh-rieng-le-188261208110745225.chn",
-      "image": "",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-08",
-      "summary": "Nhiều tổ chức tín dụng tiếp tục thúc đẩy kế hoạch chào bán cổ phần riêng lẻ để gia tăng quy mô vốn, tiêu biểu là VPBank, HDBank và Techcombank.",
-      "highlights": [
-        "VPBank và HDBank chào bán riêng lẻ tổng cộng hơn 1,3 tỷ cổ phiếu",
-        "Techcombank từng đề cập khả năng bán tới 15% phần vốn cho đối tác chiến lược nước ngoài",
-        "Nối tiếp các đơn vị đã triển khai gồm Vietcombank, MB, BIDV và SHB"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Hàng loạt tổ chức tín dụng đang đẩy mạnh phương án tăng cường năng lực tài chính thông qua hình thức chào bán riêng lẻ. Cụ thể, VPBank và HDBank chuẩn bị phát hành tổng cộng hơn 1,3 tỷ cổ phần, trong khi Techcombank từng cân nhắc phương án bán tới 15% phần sở hữu cho khối ngoại chiến lược, tiếp nối các thương vụ đã thực hiện từ Vietcombank, MB, BIDV và SHB.",
-        "## Tác động thực tế",
-        "Hoạt động này giúp các nhà băng củng cố bộ đệm an toàn vốn, nâng cao hệ số CAR và tạo dư địa mở rộng quy mô hoạt động cốt lõi. Tuy nhiên, việc phát hành khối lượng lớn giấy tờ có thể gây áp lực pha loãng EPS ngắn hạn và đòi hỏi năng lực hấp thụ lớn từ dòng tiền tham gia.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tiến độ phê duyệt từ các cơ quan quản lý và danh tính nhà đầu tư chiến lược tham gia mua vào. Thời điểm chốt danh sách thực hiện và tỷ lệ chào bán cụ thể sẽ là yếu tố quyết định phản ứng của giá."
-      ],
-      "terms": [
-        {
-          "term": "Phát hành riêng lẻ",
-          "meaning": "Hình thức chào bán chứng khoán cho dưới 100 nhà đầu tư không kể nhà đầu tư chứng khoán chuyên nghiệp, không sử dụng phương tiện thông tin đại chúng.",
-          "context": "Các tổ chức tín dụng như VPBank và HDBank áp dụng phương thức này để chào bán hơn 1,3 tỷ cổ phần nhằm tăng cường quy mô tài chính.",
-          "quiz": {
-            "question": "Hình thức phát hành riêng lẻ thường nhắm đến đối tượng nào?",
-            "options": [
-              "Dưới 100 nhà đầu tư cụ thể",
-              "Toàn bộ công chúng qua phương tiện đại chúng",
-              "Chỉ các cổ đông hiện hữu qua quyền mua",
-              "Chỉ phát hành miễn phí cho cán bộ nhân viên"
-            ],
-            "correctIndex": 0,
-            "explanation": "Theo quy định, phát hành riêng lẻ là việc bán cho dưới 100 nhà đầu tư và không dùng phương tiện thông tin đại chúng."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_64450c9862",
-      "title": "Tiền gửi thanh toán cá nhân tại hệ thống ngân hàng giảm sút trong quý III/2026",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/ngan-hang-nhan-nuoc-cong-bo-so-tien-nguoi-dan-de-trong-tai-khoan-ngan-hang-da-giam-hon-300000-dong-sau-3-thang-188261208111341775.chn",
-      "image": "",
-      "category": "banking",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Số dư tiền gửi thanh toán của cá nhân tại các tổ chức tín dụng ghi nhận mức sụt giảm đáng kể trong quý III/2026 theo số liệu công bố từ Ngân hàng Nhà nước.",
-      "highlights": [
-        "Tiền gửi thanh toán cá nhân đến cuối quý III/2026 đạt hơn 1,176 triệu tỷ đồng",
-        "Sụt giảm khoảng 44.000 tỷ đồng so với số liệu ghi nhận tại thời điểm cuối quý trước"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Báo cáo mới nhất từ Ngân hàng Nhà nước cho thấy quy mô tiền gửi không kỳ hạn và thanh toán của tầng lớp cá nhân tại hệ thống tổ chức tín dụng đã hạ xuống mức hơn 1,176 triệu tỷ đồng tính đến hết quý III/2026. Con số này thụt lùi khoảng 44.000 tỷ đồng khi đối chiếu với số dư thời điểm kết thúc quý II trước đó.",
-        "## Tác động thực tế",
-        "Sự sụt giảm của khoản tiền gửi thanh toán phản ánh xu hướng dịch chuyển dòng tiền nhàn rỗi của người dân sang các kênh sinh lời khác hoặc nhu cầu chi tiêu, rút vốn gia tăng. Diễn biến này trực tiếp làm thu hẹp nguồn vốn giá rẻ của các nhà băng, qua đó có thể tạo áp lực đẩy chi phí huy động đầu vào lên cao hơn trong các kỳ kế tiếp.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát liệu xu hướng rút ròng tiền gửi thanh toán này có tiếp diễn trong quý IV hay không và tác động cụ thể đến chỉ số CASA của các ngân hàng thương mại lớn. Phản ứng của các nhà băng qua việc điều chỉnh biểu phí hoặc suất sinh lợi tiền gửi là biến số cần kiểm chứng."
-      ],
-      "terms": [
-        {
-          "term": "Tiền gửi thanh toán",
-          "meaning": "Khoản tiền của khách hàng gửi tại tổ chức tín dụng để sử dụng các dịch vụ thanh toán không dùng tiền mặt và có thể rút ra bất cứ lúc nào.",
-          "context": "Số liệu của loại tiền gửi này giảm 44.000 tỷ đồng trong quý III/2026 xuống còn hơn 1,176 triệu tỷ đồng.",
-          "quiz": {
-            "question": "Đặc điểm chính của tiền gửi thanh toán là gì?",
-            "options": [
-              "Hưởng lãi suất cao nhất và kỳ hạn cố định",
-              "Dùng cho thanh toán linh hoạt và rút bất cứ lúc nào",
-              "Bắt buộc khóa tối thiểu 12 tháng",
-              "Không được phép chuyển khoản đi nơi khác"
-            ],
-            "correctIndex": 1,
-            "explanation": "Tiền gửi thanh toán phục vụ nhu cầu giao dịch linh hoạt hàng ngày với lãi suất không kỳ hạn rất thấp."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_c9e03d01df",
-      "title": "Vietstock Daily 08/12/2026: Giao dịch ảm đạm và xu hướng giằng co",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/vietstock-daily-08122026-am-dam-ke-dai-1636-1521465.htm",
-      "image": "",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Thị trường tiếp tục duy trì trạng thái ảm đạm, với chỉ số chính giằng co quanh vùng đáy cũ kèm theo thanh khoản thấp hơn mức trung bình nhiều phiên.",
-      "highlights": [
-        "VN-Index giằng co quanh vùng đáy cũ tháng 07/2026 tương đương 1,650-1,680 điểm",
-        "Khối lượng giao dịch sụt giảm, duy trì dưới mức trung bình 20 phiên",
-        "Chỉ số nằm dưới đường Middle của Bollinger Bands và MACD dưới đường signal cùng ngưỡng 0"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Phiên giao dịch ngày 08/12/2026 ghi nhận diễn biến ảm đạm kéo dài khi chỉ số VN-Index tiếp tục dao động giằng co sát vùng đáy cũ từ tháng 07/2026, ứng với biên độ 1,650-1,680 điểm. Điểm đáng chú ý là khối lượng giao dịch tiếp tục teo tóp, nằm dưới mức bình quân 20 ngày gần nhất.",
-        "## Tác động thực tế",
-        "Thanh khoản cạn kiệt cùng việc chỉ số vận động dưới đường Middle của Bollinger Bands xác nhận xu hướng ngắn hạn kém khả quan, dòng tiền lớn chưa mặn mà quay lại. Thêm vào đó, việc đường MACD nằm dưới ngưỡng 0 phản ánh động lượng tăng giá yếu ớt, khiến rủi ro kiểm định lại các vùng hỗ trợ thấp hơn vẫn hiện hữu.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần quan sát phản ứng của giá khi VN-Index tiếp cận sát cận dưới của vùng đáy 1,650-1,680 điểm. Sự kiện xuất hiện dòng tiền lớn nhập cuộc hoặc khối lượng khớp lệnh đột biến vượt trung bình 20 ngày sẽ là tín hiệu kỹ thuật quan trọng để nhận biết thời điểm đảo chiều."
-      ],
-      "terms": [
-        {
-          "term": "Bollinger Bands",
-          "meaning": "Công cụ phân tích kỹ thuật gồm một đường trung động ở giữa và hai dải biên độ bao quanh dựa trên độ lệch chuẩn.",
-          "context": "Việc chỉ số vận động nằm dưới đường Middle của chỉ báo này phản ánh xu thế ngắn hạn chưa có dấu hiệu cải thiện.",
-          "quiz": {
-            "question": "Đường Middle trong công cụ Bollinger Bands thường đại diện cho yếu tố gì?",
-            "options": [
-              "Đường trung bình động đơn giản (SMA) trong một chu kỳ nhất định",
-              "Mức đỉnh lịch sử của giá trong năm",
-              "Khối lượng khớp lệnh trung bình phiên",
-              "Tỷ suất sinh lợi kỳ vọng của tài sản"
-            ],
-            "correctIndex": 0,
-            "explanation": "Đường Middle của Bollinger Bands thường là đường SMA (thường là 20 chu kỳ) dùng làm trục cơ sở để tính hai dải biên."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_2fae0cb7fa",
-      "title": "Elon Musk mất 36 tỷ USD vì thương vụ Tesla - SpaceX đổ bể",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/elon-musk-mat-36-ty-usd-vi-thuong-vu-tesla-spacex-do-be-5153515.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/2026t162337z-rc26znau7izn-rtrm-5713-6329-1796690485.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SbGVE8xhGO8p9vUHs8m2sA",
-      "category": "finance",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Tài sản cá nhân của Elon Musk sụt giảm 36 tỷ USD trong phiên đầu tuần do kế hoạch sáp nhập giữa Tesla và SpaceX không thành công.",
-      "highlights": [
-        "Elon Musk mất 36 tỷ USD tài sản",
-        "Cổ phiếu Tesla và SpaceX cùng giảm giá",
-        "Đàm phán sáp nhập thất bại"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Tài sản của Elon Musk đã bị kéo tụt mất 36 tỷ USD sau phiên giao dịch đầu tuần. Nguyên nhân trực tiếp là do cổ phiếu Tesla và SpaceX cùng đồng loạt mất giá trên thị trường khi các cuộc đàm phán sáp nhập giữa hai doanh nghiệp này chính thức đổ bể.",
-        "## Tác động thực tế",
-        "Sự sụt giảm định giá của cả hai công ty chủ chốt phản ánh phản ứng tiêu cực từ dòng tiền khi kỳ vọng hợp nhất hệ sinh thái không thành hiện thực. Biên độ giảm mạnh của tài sản cá nhân cho thấy mức độ nhạy cảm của giá trị tài sản ròng gắn liền với biến động giao dịch ngắn hạn của các tài sản rủi ro cao.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao động thái tiếp theo từ ban lãnh đạo các công ty liên quan sau thương vụ bất thành này. Liệu có chiến lược tái cơ cấu nào khác được công bố để trấn an dòng tiền hay áp lực điều chỉnh giá vẫn tiếp diễn trong các phiên tới?"
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_3a22f0e475",
-      "title": "Thương mại điện tử Việt Nam dự kiến vượt 37 tỷ USD năm nay",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/thuong-mai-dien-tu-viet-nam-du-kien-vuot-37-ty-usd-nam-nay-5153422.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-hinhjpeg179577953219811795-7303-3107-1796645610.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=BQMR1OZbwOQSSg3hb-CkrA",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-08",
-      "summary": "Bộ Công Thương dự báo quy mô thị trường thương mại điện tử Việt Nam năm nay tăng trưởng gần 21%, vượt mốc 37 tỷ USD.",
-      "highlights": [
-        "Quy mô thị trường vượt 37 tỷ USD",
-        "Tăng trưởng dự kiến gần 21% năm nay",
-        "Số liệu công bố bởi Bộ Công Thương"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Theo số liệu từ Bộ Công Thương, quy mô thị trường thương mại điện tử Việt Nam dự kiến sẽ tăng trưởng gần 21% trong năm nay. Tổng giá trị giao dịch toàn thị trường được ghi nhận vượt mốc 37 tỷ USD.",
-        "## Tác động thực tế",
-        "Mức tăng trưởng hai chữ số này mang lại tác động hỗ trợ tích cực cho các doanh nghiệp hoạt động trong lĩnh vực bán lẻ trực tuyến, logistics và thanh toán số. Dòng tiền tiếp tục duy trì đà phân bổ mạnh vào hạ tầng kỹ thuật số và các nền tảng công nghệ phục vụ tiêu dùng.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi tốc độ giải ngân thực tế của các đơn vị logistics và các chỉ số tiêu dùng bán lẻ trong quý tới. Liệu đà tăng trưởng này có duy trì được sức bật tương tự trong chu kỳ năm tiếp theo hay không?"
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_2cf3799c29",
-      "title": "Quỹ ngoại hơn 400 triệu USD có thể bán sạch 3 cổ phiếu Việt Nam",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/chi-it-ngay-nua-quy-ngoai-hon-400-trieu-usd-co-the-ban-sach-3-co-phieu-viet-nam-18826120716393334.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1764127319832-1764127320285877231772-17966363364252046714001.png",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-08",
-      "summary": "Một quỹ ngoại quy mô hơn 400 triệu USD chuẩn bị thoái toàn bộ 3 mã trong nước, trong khi NVL, VHM và SSI nằm trong danh sách được mua vào mạnh.",
-      "highlights": [
-        "Quỹ ngoại quy mô hơn 400 triệu USD",
-        "NVL dẫn đầu khối lượng mua với gần 4,5 triệu đơn vị",
-        "VHM dẫn đầu giá trị mua với gần 82 tỷ đồng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Chỉ trong vài ngày tới, một quỹ ngoại có quy mô hơn 400 triệu USD có thể hoàn tất việc bán sạch 3 mã nội địa. Ở chiều ngược lại, dòng vốn ghi nhận phân bổ vào các mã khác với NVL dẫn đầu về khối lượng mua vào gần 4,5 triệu đơn vị (tương ứng hơn 44 tỷ đồng), VHM dẫn đầu về giá trị với gần 82 tỷ đồng và SSI theo sau với hơn 59 tỷ đồng.",
-        "## Tác động thực tế",
-        "Việc cơ cấu danh mục của quỹ ngoại quy mô lớn tạo ra áp lực biến động ngắn hạn đối với các mã bị thoái vốn hoàn toàn. Đồng thời, dòng tiền mua ròng tập trung vào các mã lớn như VHM, SSI hay NVL giúp cân bằng cung cầu và hỗ trợ thanh khoản tại các nhóm ngành trọng điểm.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao ngày giao dịch cuối cùng trong lịch cơ cấu của quỹ ngoại này để đánh giá mức độ hấp thụ của lực cầu nội. Biến động giá tại các mã được mua vào mạnh sẽ là chỉ báo quan trọng cho xu hướng dòng tiền ngắn hạn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_daa944a59a",
-      "title": "Vietcap dự báo lợi nhuận 'ông lớn' tăng mạnh trong quý 4 và cả năm",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vietcap-du-bao-mot-ong-lon-lai-gap-25-lan-trong-quy-4-ca-nam-gan-10000-ty-dong-188261207110540699.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/img6838-1790493181893370277144-0-0-438-700-crop-17904931877211844868846-17966162914271569319568.webp",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-08",
-      "summary": "Vietcap đưa ra dự phóng lợi nhuận năm 2026 của một doanh nghiệp lớn đạt gần 10.000 tỷ đồng, tăng trưởng cao so với năm trước.",
-      "highlights": [
-        "Lợi nhuận quý 4 dự kiến gấp 2,5 lần",
-        "Lợi nhuận cả năm 2026 đạt 9.500 tỷ đồng",
-        "Mức tăng trưởng cả năm đạt 79% so với 2025"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nTheo báo cáo dự phóng từ Vietcap, một doanh nghiệp quy mô lớn đang đứng trước kỳ vọng bứt phá mạnh mẽ về kết quả kinh doanh giai đoạn cuối năm. Cụ thể, số liệu ước tính cho thấy mức P/E dự phóng sẽ phản ánh trực tiếp đà tăng trưởng lợi nhuận gấp 2,5 lần riêng trong quý 4, kéo tổng số dư lợi nhuận cả năm 2026 tiến sát mốc 10.000 tỷ đồng, chính xác là đạt 9.500 tỷ đồng, tương ứng tỷ lệ tăng 79% so với mặt bằng năm 2025.",
-        "## Tác động thực tế\nThông tin dự báo tích cực này trực tiếp tạo đà hỗ trợ tâm lý hưng phấn cho dòng tiền nội địa khi định giá P/E của doanh nghiệp được co lại nhờ nền tảng kết quả kinh doanh thực tế cải thiện. Sức hút từ các con số tăng trưởng ba chữ số trong quý cuối năm giúp nhóm cổ phiếu này lọt vào tầm ngắm của các dòng tiền lớn đang tìm kiếm cơ hội cơ cấu danh mục đón đầu mùa báo cáo tài chính.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao tiến độ giải ngân thực tế của doanh nghiệp so với bản kế hoạch đã công bố. Ngoài ra, việc bám sát báo cáo kiểm toán hoặc số liệu chính thức sẽ xác thực liệu mức tăng trưởng này có đến từ hoạt động cốt lõi hay các khoản thu nhập bất thường."
-      ],
-      "terms": [
-        {
-          "term": "P/E",
-          "meaning": "Hệ số đo lường mối quan hệ giữa thị giá hiện tại và số thu nhập quy đổi trên mỗi phần vốn góp.",
-          "context": "Mức P/E của doanh nghiệp dự kiến sẽ hấp dẫn hơn khi lợi nhuận cả năm tăng trưởng mạnh mẽ 79%.",
-          "quiz": {
-            "question": "Hệ số P/E thấp trong điều kiện thu nhập tăng trưởng mạnh thường hàm ý điều gì?",
-            "options": [
-              "Mức định giá đang trở nên hấp dẫn hơn",
-              "Công ty chuẩn bị phá sản",
-              "Thu nhập năm sau chắc chắn sụt giảm",
-              "Vốn điều lệ bị pha loãng hoàn toàn"
-            ],
-            "correctIndex": 0,
-            "explanation": "Khi thu nhập tăng mạnh mà thị giá chưa phản ánh tương ứng, hệ số định giá P/E sẽ co lại, làm cho mức giá trở nên hấp dẫn hơn đối với người mua."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_5c3962325e",
-      "title": "Nhiều nhà băng đẩy mạnh kế hoạch phát hành riêng lẻ",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/sau-vietcombank-mb-bidv-shb-nhung-ngan-hang-nao-co-ke-hoach-phat-hanh-rieng-le-188261208110745225.chn",
-      "image": "",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-08",
-      "summary": "Loạt ngân hàng tiếp tục kế hoạch chào bán cổ phần riêng lẻ cho đối tác và nhà đầu tư nhằm củng cố năng lực tài chính.",
-      "highlights": [
-        "VPBank và HDBank chào bán tổng cộng hơn 1,3 tỷ cổ phiếu",
-        "Techcombank cân nhắc bán tới 15% cổ phần cho đối tác chiến lược nước ngoài",
-        "Nhiều tên tuổi lớn khác đã và đang triển khai kế hoạch tương tự"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nSau các bước đi tương tự từ Vietcombank, MB, BIDV và SHB, nhóm các tổ chức tín dụng tiếp tục ghi nhận làn sóng tăng cường tiềm lực. Cụ thể, VPBank và HDBank đang xúc tiến kế hoạch chào bán riêng lẻ với quy mô tổng cộng hơn 1,3 tỷ cổ phiếu, trong khi Techcombank cũng từng để ngỏ khả năng chuyển nhượng tới 15% phần vốn sở hữu cho khối ngoại.",
-        "## Tác động thực tế\nCác đợt chào bán quy mô lớn này làm gia tăng đáng kể nguồn cung trên thị trường thứ cấp trong thời gian tới, đồng thời tạo áp lực pha loãng tỷ lệ sở hữu của cổ đông hiện hữu. Tuy nhiên, việc hút thêm nguồn vốn chiến lược giúp các nhà băng củng cố bộ đệm an toàn vốn, nâng cao năng lực cấp tín dụng và mở rộng quy mô tài sản trong chu kỳ hoạt động tiếp theo.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát thời gian chốt danh mục, mức giá phát hành thực tế so với giá thị trường và danh tính cụ thể của các đối tác chiến lược nước ngoài tham gia đợt mua. Biên độ biến động giá có thể xuất hiện khi lượng cổ phiếu mới chính thức được niêm yết và bổ sung vào thanh khoản chung."
-      ],
-      "terms": [
-        {
-          "term": "Phát hành riêng lẻ",
-          "meaning": "Hình thức chào bán phần vốn góp hoặc giấy tờ có giá cho một số lượng nhà đầu tư hạn chế.",
-          "context": "VPBank và HDBank đang triển khai kế hoạch chào bán riêng lẻ hơn 1,3 tỷ cổ phiếu.",
-          "quiz": {
-            "question": "Đặc điểm cốt lõi của hình thức phát hành riêng lẻ là gì?",
-            "options": [
-              "Chỉ chào bán cho một nhóm hạn chế nhà đầu tư",
-              "Bắt buộc phải đấu giá công khai trên sàn",
-              "Chỉ dành riêng cho cổ đông hiện hữu nắm giữ từ 50% trở lên",
-              "Không làm thay đổi quy mô vốn chủ sở hữu"
-            ],
-            "correctIndex": 0,
-            "explanation": "Phát hành riêng lẻ nhắm đến một nhóm nhà đầu tư xác định (thường là nhà đầu tư chiến lược hoặc chuyên nghiệp) thay vì chào bán rộng rãi cho công chúng."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_7d4024f9dd",
-      "title": "Dòng tiền cá mập 07/12: Khối ngoại mua ròng nhẹ, tự doanh bán ròng mạnh KBC và BWE",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0712-khoi-ngoai-mua-rong-o-muc-thap-tu-doanh-ban-rong-dot-bien-kbc-va-bwe-830-1521525.htm",
-      "image": "https://image.vietstock.vn/2026/12/07/dong-tien-ca-map-1_1710841.jpg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Phiên giao dịch 07/12 chứng kiến trạng thái đối lập rõ rệt khi khối ngoại duy trì mua ròng nhẹ còn khối tự doanh xả hàng mạnh tại hai mã KBC và BWE.",
-      "highlights": [
-        "Khối ngoại ghi nhận phiên mua ròng thứ hai liên tiếp nhưng giá trị ở mức thấp",
-        "Khối tự doanh có ngày bán ròng mạnh đột biến",
-        "Lực xả của tự doanh tập trung dồn vào KBC và BWE"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nPhiên ngày 07/12 phác họa bức tranh giao dịch mang tính phân hóa cao giữa các nhóm lực lượng lớn trên sàn. Trong khi khối ngoại có phiên mua ròng thứ hai liên tiếp nhưng quy mô dòng vốn rót vào còn khá khiêm tốn, thì chiều ngược lại ghi nhận hoạt động xả hàng mạnh bất thường từ khối tự doanh, với tâm điểm lực bán dồn dập trút xuống hai mã KBC và BWE.",
-        "## Tác động thực tế\nĐộng thái bán ròng đột biến của tự doanh tại các cổ phiếu trọng điểm như KBC và BWE tạo áp lực ngắn hạn lên diễn biến giá của hai mã này, đồng thời gửi đi tín hiệu thận trọng từ các tổ chức quản lý quỹ nội bộ. Dù khối ngoại vẫn duy trì chiều mua, quy mô nhỏ cho thấy họ chưa sẵn sàng giải ngân mạnh tay, khiến xu hướng chung của toàn sàn thiếu đi một động lực bứt phá rõ rệt.",
-        "## Điểm cần theo dõi tiếp\nGiới đầu tư cần quan sát xem liệu khối tự doanh có duy trì đà xả hàng này trong các phiên tiếp theo hay không và phản ứng của giá tại các vùng hỗ trợ kỹ thuật của KBC và BWE. Biến động dòng tiền khối ngoại cũng cần được kiểm chứng xem có quay lại trạng thái bán ròng hay tiếp tục duy trì chuỗi mua ròng khiêm tốn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d0fa938843",
-      "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/wm1-wm1-huy-1796665089-4128-1796665133.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LnDbK3UYy_KvYD7iVH9ePg",
-      "category": "banking",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Nhiều nhà băng phải hạ mục tiêu lợi nhuận sau gần hai tháng giảm chi phí vay theo chỉ đạo điều hành.",
-      "highlights": [
-        "VietABank, Vietbank và SeABank hạ mục tiêu",
-        "Mức giảm từ vài trăm đến nghìn tỷ đồng",
-        "Nguyên nhân từ việc giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "VietABank, Vietbank và SeABank đồng loạt điều chỉnh mục tiêu năm nay giảm từ vài trăm đến nghìn tỷ đồng sau khi đã thực hiện việc hạ chi phí vay theo chỉ đạo từ cơ quan quản lý tiền tệ trong gần hai tháng qua.",
-        "## Tác động thực tế",
-        "Việc thu hẹp biên lãi thuần trực tiếp làm giảm khả năng sinh lời của các nhà băng khi chi phí đầu vào không giảm tương ứng với tốc độ hạ đầu ra. Biên độ NIM chịu áp lực lớn khi nhà băng phải ưu tiên hỗ trợ khách hàng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao báo cáo tài chính quý cuối năm để đo lường mức độ ảnh hưởng thực tế lên các chỉ tiêu sinh lời. Các động thái điều chỉnh kế hoạch tiếp theo của toàn hệ thống cũng là yếu tố quan trọng cần canh."
-      ],
-      "terms": [
-        {
-          "term": "NIM",
-          "meaning": "Chỉ số đo lường chênh lệch giữa tiền thu từ hoạt động cho vay và chi phí trả cho tiền gửi.",
-          "context": "Chỉ số này chịu áp lực thu hẹp khi các nhà băng hạ chi phí vay theo chỉ đạo điều hành.",
-          "quiz": {
-            "question": "Chỉ số NIM phản ánh điều gì trong hoạt động của nhà băng?",
-            "options": [
-              "Hiệu quả sinh lời từ hoạt động vay và gửi",
-              "Tỷ lệ nợ khó đòi trong danh mục",
-              "Tỷ lệ an toàn vốn tối thiểu",
-              "Quy mô tài sản ngắn hạn"
-            ],
-            "correctIndex": 0,
-            "explanation": "NIM là thước đo chênh lệch lãi suất giữa đầu ra và đầu vào."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_794175a7a1",
-      "title": "Người dân bớt để tiền trong tài khoản thanh toán",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796656154-9761-1796656194.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Gzn5cpglSITf92r1XPAQ9g",
-      "category": "finance",
-      "impact": "neutral",
-      "publishedAt": "2026-12-08",
-      "summary": "Số dư không kỳ hạn của khách hàng cá nhân tiếp tục suy giảm trong bối cảnh biểu phí huy động đi lên.",
-      "highlights": [
-        "Lượng tiền gửi thanh toán giảm xuống 1,176 triệu tỷ",
-        "Bối cảnh lãi suất tiết kiệm lên cao"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Lượng tiền gửi thanh toán của người dân tại ngân hàng tiếp tục giảm xuống mức 1,176 triệu tỷ đồng. Sự dịch chuyển này diễn ra trong bối cảnh biểu lãi suất tiết kiệm có xu hướng tăng cao.",
-        "## Tác động thực tế",
-        "Dòng tiền nhàn rỗi đang rút khỏi tài khoản không kỳ hạn để chuyển dịch sang các kỳ hạn gửi dài hơn nhằm tối ưu hóa suất sinh lời. Điều này khiến nguồn vốn giá rẻ của hệ thống bị thu hẹp đáng kể.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi sự dịch chuyển của tỷ trọng nguồn vốn không kỳ hạn trong tổng huy động của toàn hệ thống. Xu hướng này sẽ quyết định áp lực chi phí đầu vào đối với các nhà băng trong thời gian tới."
-      ],
-      "terms": [
-        {
-          "term": "CASA",
-          "meaning": "Tỷ trọng tiền gửi không kỳ hạn của khách hàng tại các tổ chức nhận gửi tiền.",
-          "context": "Chỉ số này suy giảm khi người dân rút bớt tiền khỏi tài khoản thanh toán để tìm kiếm mức sinh lời cao hơn.",
-          "quiz": {
-            "question": "Thuật ngữ CASA đại diện cho nguồn vốn nào?",
-            "options": [
-              "Tiền gửi không kỳ hạn chi phí thấp",
-              "Trái phiếu phát hành dài hạn",
-              "Khoản vay liên ngân hàng",
-              "Vốn chủ sở hữu bổ sung"
-            ],
-            "correctIndex": 0,
-            "explanation": "CASA là nguồn vốn không kỳ hạn giúp nhà băng tối ưu hóa chi phí huy động."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_61470d3a13",
-      "title": "Diễn biến đáng chú ý về lợi nhuận ngân hàng",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/dien-bien-dang-chu-y-ve-loi-nhuan-ngan-hang-18826120722243632.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/bank-cropped-1765077254111-17966569624712082665383-0-0-697-1116-crop-179665696556422042318.jpg",
-      "category": "banking",
-      "impact": "negative",
-      "publishedAt": "2026-12-08",
-      "summary": "Một số tổ chức tín dụng cắt giảm mạnh kế hoạch tài chính năm 2026 trước thời điểm khóa sổ.",
-      "highlights": [
-        "Còn chưa đầy một tháng kết thúc năm tài chính 2026",
-        "Điều chỉnh giảm mục tiêu trước thuế từ 10% đến gần 20%",
-        "So với kế hoạch đại hội đồng cổ đông thông qua hồi đầu năm"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Chỉ còn chưa đầy một tháng nữa là kết thúc năm tài chính 2026, một số ngân hàng đã điều chỉnh giảm mục tiêu lợi nhuận trước thuế từ 10% đến gần 20% so với kế hoạch được đại hội đồng cổ đông thông qua hồi đầu năm.",
-        "## Tác động thực tế",
-        "Việc hạ thấp chỉ tiêu tài chính ngay trước thời điểm khóa sổ cho thấy áp lực từ việc thực thi các chính sách hỗ trợ chi phí vay đã phản ánh rõ nét vào kết quả kinh doanh cuối năm của các nhà băng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư nên quan sát kỹ lưỡng các nghị quyết điều chỉnh kế hoạch từ ban điều hành cũng như phương án phân phối quỹ cuối năm. Các dữ liệu này sẽ là cơ sở quan trọng để đánh giá chính xác sức khỏe tài chính của từng tổ chức."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_4ed1cdc49a",
-      "title": "Tín dụng tiến sát mục tiêu tăng trưởng 15%",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/tin-dung-tien-sat-muc-tieu-tang-truong-15-188261205153825285.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796645088324-1796645088693943292564.png",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-08",
-      "summary": "Đến cuối tháng 11/2026, tín dụng toàn hệ thống đạt 21,2 triệu tỷ đồng, tăng 14,4%, hướng đến mốc 15% cả năm.",
-      "highlights": [
-        "Dư nợ tín dụng toàn hệ thống đạt 21,2 triệu tỷ đồng",
-        "Tốc độ tăng trưởng tín dụng đạt 14,4% tính đến cuối tháng 11/2026",
-        "Mục tiêu tăng trưởng toàn năm đặt ra ở mức 15%"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nTính đến cuối tháng 11/2026, dư nợ tín dụng toàn hệ thống đã đạt 21,2 triệu tỷ đồng, tương ứng mức tăng trưởng 14,4% so với đầu năm và chỉ còn cách mục tiêu 15% một khoảng cách rất ngắn.",
-        "## Tác động thực tế\nViệc tăng trưởng tín dụng đạt 14,4% cho thấy khả năng hấp thụ vốn của nền kinh tế đang hồi phục mạnh mẽ vào giai đoạn cuối năm, trực tiếp hỗ trợ kết quả kinh doanh của nhóm ngân hàng thông qua việc mở rộng quy mô tài sản sinh lãi.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao liệu toàn hệ thống có chính thức chạm mốc 15% trong tháng 12 hay không và chất lượng tài sản đi kèm sau đợt tăng tốc giải ngân này."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_8103374366",
-      "title": "Chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-188261207205152535.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796651484348-17966514857932054648528.webp",
-      "category": "realestate",
-      "impact": "positive",
-      "publishedAt": "2026-12-08",
-      "summary": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành, TP Đồng Nai gắn liền với Cảng hàng không quốc tế Long Thành.",
-      "highlights": [
-        "Bộ Chính trị đồng ý chủ trương thành lập",
-        "Khu kinh tế đặc biệt Long Thành đặt tại TP Đồng Nai",
-        "Gắn liền với Cảng hàng không quốc tế Long Thành"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nBộ Chính trị vừa chính thức đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành tại TP Đồng Nai, với định hướng phát triển gắn liền trực tiếp cùng Cảng hàng không quốc tế Long Thành.",
-        "## Tác động thực tế\nThông tin này tạo động lực tăng trưởng mạnh mẽ cho phân khúc bất động sản khu công nghiệp và hạ tầng vùng phụ cận, thu hút dòng vốn đầu tư công và tư nhân vào khu vực kinh tế trọng điểm phía Nam.",
-        "## Điểm cần theo dõi tiếp\nCác bước triển khai cụ thể về khung pháp lý, quy hoạch chi tiết và tiến độ xây dựng hạ tầng tiếp theo của dự án là những yếu tố cốt lõi cần quan sát."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_474e49aaab",
-      "title": "Dòng tiền dịch chuyển sang nhóm ngân hàng, rút khỏi bất động sản và chứng khoán",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/dong-tien-tap-trung-o-nhom-ngan-hang-rut-khoi-bat-dong-san-chung-khoan-830-1521460.htm",
-      "image": "https://image.vietstock.vn/2026/12/07/vsg-Untitled_1647577.png",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-08",
-      "summary": "Thanh khoản chung suy yếu khi dòng tiền rút khỏi bất động sản và chứng khoán, tập trung hoàn toàn vào nhóm ngân hàng.",
-      "highlights": [
-        "Thanh khoản toàn thị trường tiếp tục suy yếu",
-        "Nhóm bất động sản và chứng khoán là tâm điểm bị rút tiền",
-        "Nhóm ngân hàng trở thành điểm sáng thu hút dòng tiền"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nThanh khoản trên toàn thị trường tiếp tục ghi nhận sự suy yếu trong bối cảnh dòng tiền có sự phân hóa mạnh, rút khỏi nhóm bất động sản và chứng khoán để tập trung trú ẩn tại nhóm ngân hàng.",
-        "## Tác động thực tế\nSự dịch chuyển dòng tiền này khiến các nhóm ngành bị rút vốn gặp áp lực điều chỉnh thanh khoản ngắn hạn, trong khi nhóm ngân hàng hưởng lợi nhờ lực cầu tập trung và duy trì vị thế dẫn dắt.",
-        "## Điểm cần theo dõi tiếp\nCần quan sát độ bền của dòng tiền tại nhóm ngân hàng và thời điểm dòng tiền lớn quay trở lại các phân khúc chịu áp lực rút vốn gần đây."
-      ],
-      "terms": []
     }
   ]
 }
