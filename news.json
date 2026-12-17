@@ -1,6 +1,239 @@
 {
-  "updatedAt": "2026-12-17 12:37 ICT",
+  "updatedAt": "2026-12-17 16:35 ICT",
   "articles": [
+    {
+      "id": "art_124ff28ca3",
+      "title": "Tỷ giá trung tâm lập đỉnh lịch sử 25.717 đồng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/wm1-wm1-vpb-jpg-1797481160-6111-1797481216.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=v7oU-gv8tiJuA9ZCG3Elzg",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-17",
+      "summary": "Ngân hàng Nhà nước tăng tỷ giá trung tâm thêm 10 đồng lên mức kỷ lục 25.717 đồng, kéo giá USD ngân hàng và chợ đen đồng loạt leo thang.",
+      "highlights": [
+        "Tỷ giá trung tâm tăng 10 đồng lên 25.717 đồng/USD, mức cao nhất từ trước tới nay.",
+        "Giá USD tại các ngân hàng thương mại và thị trường tự do đồng loạt tăng mạnh theo mốc điều chỉnh mới."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sáng nay, Ngân hàng Nhà nước công bố tỷ giá trung tâm ở mức 25.717 đồng, tăng 10 đồng so với phiên liền trước và thiết lập mức đỉnh kỷ lục mới. Mức nâng này ngay lập tức kích hoạt đà tăng giá USD tại hệ thống các ngân hàng thương mại cũng như thị trường 'chợ đen'.",
+        "## Tác động thực tế",
+        "Việc tỷ giá xác lập kỷ lục mới làm gia tăng sức ép chi phí trực tiếp lên nhóm doanh nghiệp nhập khẩu nguyên phụ liệu và các đơn vị gánh nợ vay ngoại tệ lớn. Đồng thời, diễn biến này buộc cơ quan quản lý phải tính toán các giải pháp cân bằng dòng tiền, bao gồm việc hút bớt tiền đồng qua kênh OMO để giảm áp lực đầu cơ tỷ giá.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần theo dõi sát khoảng cách giữa giá USD ngân hàng và thị trường tự do trong các phiên tới. Ngoài ra, cần chú ý động thái can thiệp của cơ quan điều hành thông qua kênh OMO hoặc nghiệp vụ bán ngoại tệ can thiệp."
+      ],
+      "terms": [
+        {
+          "term": "OMO",
+          "meaning": "Nghiệp vụ thị trường mở, nơi ngân hàng trung ương mua bán giấy tờ có giá với các tổ chức tín dụng để điều tiết lượng tiền cung ứng.",
+          "context": "Công cụ được cân nhắc sử dụng nhằm điều tiết cung tiền đồng và kiểm soát áp lực biến động trên thị trường ngoại hối.",
+          "quiz": {
+            "question": "Mục đích chính của nghiệp vụ OMO khi ngân hàng trung ương bán tín phiếu/giấy tờ có giá ra thị trường là gì?",
+            "options": [
+              "Hút bớt tiền đồng về để giảm áp lực tỷ giá và lạm phát",
+              "Bơm thêm tiền mặt để hạ lãi suất liên ngân hàng",
+              "Tài trợ trực tiếp vốn đầu tư công cho chính phủ",
+              "Mua đứt ngoại tệ từ các ngân hàng thương mại"
+            ],
+            "correctIndex": 0,
+            "explanation": "Khi bán giấy tờ có giá qua OMO, ngân hàng trung ương thu tiền đồng về, làm giảm cung tiền và hạn chế áp lực đầu cơ tỷ giá."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_3932326bce",
+      "title": "Bitcoin sụt 26% từ đầu tháng 12, giảm sâu hơn các altcoin",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/bitcoin-giam-manh-hon-tien-so-khac-5157078.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/t2ezx43ggzndjekeajdd26fqwi-179-5076-8430-1797475152.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jb7jLsAMQ-meBVmR9Ecarw",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-17",
+      "summary": "Bitcoin mất 26% giá trị từ đầu tháng 12, lần đầu tiên sau 3 năm ghi nhận mức sụt giảm mạnh hơn cả Ether và Cardano.",
+      "highlights": [
+        "Bitcoin bốc hơi 26% giá trị chỉ trong nửa đầu tháng 12.",
+        "Lần đầu sau 3 năm, mức giảm của Bitcoin vượt qua các đồng tiền số có tính biến động cao như Ether và Cardano."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Từ đầu tháng 12 đến nay, Bitcoin đã đánh mất 26% giá trị. Đáng chú ý, đây là lần đầu tiên sau 3 năm đồng tiền số lớn nhất thị trường lại ghi nhận mức sụt giảm sâu hơn Ether, Cardano cùng nhiều loại tiền mã hóa khác vốn thường chịu biến động lớn hơn trong các nhịp điều chỉnh.",
+        "## Tác động thực tế",
+        "Tốc độ giảm giá vượt trội của Bitcoin phản ánh sự thoái vốn mạnh từ các tổ chức tài chính lớn, nhóm vốn nắm giữ tỷ trọng tài sản này cao nhất. Áp lực bán tháo ồ ạt làm dấy lên rủi ro Call Margin diện rộng đối với các vị thế hợp đồng phái sinh đòn bẩy cao, làm trầm trọng thêm áp lực thanh lý cưỡng bức trên toàn thị trường.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi dòng vốn ra/vào ròng tại các quỹ ETF tiền số giao ngay để đánh giá độ bền của lực cầu tổ chức. Bên cạnh đó, diễn biến thanh lý lệnh phái sinh sẽ là chỉ báo then chốt quyết định vùng giá cân bằng tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Thông báo yêu cầu nhà đầu tư nộp thêm tiền hoặc tài sản bảo đảm khi giá trị danh mục giảm xuống dưới mức ký quỹ duy trì tối thiểu.",
+          "context": "Xuất hiện trên thị trường phái sinh khi giá Bitcoin giảm sâu 26%, đe dọa thanh lý cưỡng bức các tài khoản đòn bẩy.",
+          "quiz": {
+            "question": "Điều gì sẽ xảy ra nếu nhà đầu tư nhận được Call Margin nhưng không bổ sung thêm tài sản đảm bảo kịp thời?",
+            "options": [
+              "Tài khoản bị công ty chứng khoán/sàn giao dịch cưỡng bức bán giải chấp tài sản",
+              "Vị thế đầu tư tự động chuyển đổi thành hợp đồng không thời hạn",
+              "Nhà đầu tư được miễn lãi vay cho tới khi giá tài sản phục hồi",
+              "Hệ thống tự động gia hạn thời gian ký quỹ thêm 30 ngày"
+            ],
+            "correctIndex": 0,
+            "explanation": "Khi không đáp ứng tỷ lệ ký quỹ sau lệnh Call Margin, bên cho vay sẽ tiến hành bán giải chấp (Force Sell) tài sản để thu hồi nợ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_d6257e73ae",
+      "title": "Vàng miếng duy trì mốc 135,5 triệu đồng/lượng, vàng nhẫn phân hóa",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797479177189-17974791782141815228242.jpg",
+      "category": "finance",
+      "impact": "neutral",
+      "publishedAt": "2026-12-17",
+      "summary": "Giá vàng miếng có phiên thứ 7 liên tiếp bất động ở mức 131,5 - 135,5 triệu đồng/lượng, trong khi vàng nhẫn biến động tăng giảm trái chiều.",
+      "highlights": [
+        "Vàng miếng đứng im lần thứ 7 tại mức 131,5 triệu đồng/lượng (mua vào) và 135,5 triệu đồng/lượng (bán ra).",
+        "Chênh lệch giá mua - bán vàng miếng duy trì ở mức cao 4 triệu đồng/lượng.",
+        "Vàng nhẫn tại các thương hiệu như SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng biến động phân hóa, tăng giảm trái chiều."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sáng ngày 17/12, giá vàng miếng tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng ghi nhận lần thứ 7 liên tiếp duy trì ở mốc 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra. Trái ngược với trạng thái bất động của vàng miếng, thị trường vàng nhẫn lại ghi nhận xu hướng tăng giảm trái chiều giữa các doanh nghiệp kinh doanh.",
+        "## Tác động thực tế",
+        "Mức Bid-Ask Spread cố định lên tới 4 triệu đồng/lượng đối với vàng miếng tiếp tục đẩy toàn bộ rủi ro biến động ngắn hạn sang người nắm giữ, triệt tiêu cơ hội lướt sóng. Trong khi đó, việc vàng nhẫn biến động phân hóa cho thấy yếu tố cung cầu cục bộ tại từng doanh nghiệp đang chi phối giá bán lẻ hơn là biến động đồng pha từ thị trường chung.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi liệu chuỗi đi ngang 7 phiên của vàng miếng có bị phá vỡ nếu giá vàng thế giới xuất hiện các bước nhảy giá lớn. Ngoài ra, diễn biến cung ứng vàng nhẫn tại các nhà vàng lớn sẽ quyết định xu hướng chênh lệch giá giữa hai phân khúc."
+      ],
+      "terms": [
+        {
+          "term": "Bid-Ask Spread",
+          "meaning": "Khoảng cách chênh lệch giữa giá chào mua (Bid) và giá chào bán (Ask) của một tài sản tại cùng một thời điểm.",
+          "context": "Khoảng cách 4 triệu đồng/lượng giữa giá mua vào và bán ra của vàng miếng tạo chi phí giao dịch lớn cho nhà đầu tư.",
+          "quiz": {
+            "question": "Bid-Ask Spread ở mức rất rộng thường phản ánh điều gì trên thị trường?",
+            "options": [
+              "Chi phí giao dịch cao hoặc rủi ro biến động lớn khiến đơn vị kinh doanh phải phòng thủ",
+              "Thị trường đang có thanh khoản cực kỳ dồi dào và ổn định tuyệt đối",
+              "Doanh nghiệp kinh doanh muốn khuyến khích nhà đầu tư lướt sóng trong ngày",
+              "Mức giá tài sản chuẩn bị giảm mạnh về mức 0"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chênh lệch giá mua - bán càng lớn chứng tỏ chi phí giao dịch cho người mua càng cao, đồng thời phản ánh việc đơn vị yết giá mở rộng biên an toàn để phòng ngừa rủi ro biến động."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a0bd102852",
+      "title": "NHNN đề xuất nới trần vay tiêu dùng qua công ty tài chính lên 400 triệu đồng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/vay-tieu-dung-qua-cong-ty-tai-chinh-de-xuat-cho-vay-len-den-400-trieu-dong-188261217141801665.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797491848434-17974918492131177494486.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-17",
+      "summary": "NHNN dự thảo nâng tổng hạn mức cho vay tiêu dùng đối với một khách hàng tại tổ chức tín dụng phi ngân hàng lên tối đa 400 triệu đồng, gấp 4 lần trần hiện hành.",
+      "highlights": [
+        "Đề xuất nâng tổng dư nợ cho vay tiêu dùng tối đa lên 400 triệu đồng/khách hàng, gấp 4 lần mức hiện hành.",
+        "Sửa đổi các quy định về nhu cầu vay vốn, giải ngân trực tiếp và cho vay bằng phương tiện điện tử.",
+        "Bổ sung cơ chế giải quyết khiếu nại nhằm chuẩn hóa kênh tín dụng tiêu dùng chính thức."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng Nhà nước (NHNN) đang lấy ý kiến về dự thảo sửa đổi quy định cho vay tiêu dùng của tổ chức tín dụng phi ngân hàng. Điểm mấu chốt là đề xuất nâng tổng dư nợ cho vay tiêu dùng tối đa đối với một khách hàng lên mức 400 triệu đồng, gấp 4 lần so với mức quy định hiện hành. Bên cạnh đó, các quy định liên quan đến chứng minh nhu cầu vay vốn, giải ngân trực tiếp, phương thức cấp vốn điện tử và quy trình xử lý khiếu nại cũng được sửa đổi, bổ sung.",
+        "## Tác động thực tế",
+        "Việc mở rộng hạn mức lên 400 triệu đồng mở đường cho các công ty tài chính tiếp cận phân khúc khách hàng có nhu cầu mua sắm lớn hơn (như sửa nhà, mua xe máy phân khối lớn hoặc đồ gia dụng cao cấp). Động thái này giúp kích cầu tiêu dùng nội địa và đẩy lùi tín dụng đen. Tuy nhiên, việc nới trần dư nợ không tài sản bảo đảm cũng đòi hỏi các tổ chức tín dụng phi ngân hàng phải nâng cao năng lực trích lập dự phòng và kiểm soát tỷ lệ nợ xấu nhằm bảo vệ biên lợi nhuận.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi tiến độ ban hành thông tư chính thức và thời điểm có hiệu lực. Ngoài ra, giới phân tích cần quan sát tốc độ tăng trưởng dư nợ và diễn biến chất lượng tài sản của các công ty tài chính lớn sau khi chính sách đi vào thực tế."
+      ],
+      "terms": [
+        {
+          "term": "tỷ lệ nợ xấu",
+          "meaning": "Tỷ số phần trăm giữa tổng các khoản nợ khó đòi hoặc quá hạn từ nhóm 3 đến nhóm 5 so với tổng dư nợ cấp tín dụng.",
+          "context": "Chỉ số trọng yếu phản ánh mức độ rủi ro tín dụng của các công ty tài chính khi nâng trần hạn mức cho vay cá nhân.",
+          "quiz": {
+            "question": "Chỉ số tỷ lệ nợ xấu tăng cao phản ánh điều gì đối với một tổ chức tín dụng?",
+            "options": [
+              "Chất lượng tài sản suy giảm, chi phí trích lập dự phòng rủi ro có xu hướng tăng",
+              "Biên lãi ròng mở rộng và dòng tiền thu hồi nợ dồi dào hơn",
+              "Khả năng mở rộng cho vay không tài sản bảo đảm được nới lỏng tối đa",
+              "Chi phí huy động vốn đầu vào giảm xuống mức thấp nhất"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tỷ lệ nợ xấu tăng thể hiện rủi ro thu hồi vốn gia tăng, buộc tổ chức tín dụng phải trích lập dự phòng nhiều hơn, làm bào mòn lợi nhuận."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_d602ccd710",
+      "title": "VietinBank chuẩn bị chia cổ tức bằng cổ phiếu 18,2%, nâng vốn lên gần 92.000 tỷ đồng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/vietinbank-chuan-bi-chia-co-tuc-bang-co-phieu-tang-von-dieu-le-len-gan-92000-ty-dong-188261217145643377.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797494189249-17974941895032061409606.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-17",
+      "summary": "VietinBank chuẩn bị phương án phát hành cổ phiếu để chi trả cổ tức với tỷ lệ ước tính 18,2%, dự kiến nâng quy mô vốn điều lệ lên gần 92.000 tỷ đồng.",
+      "highlights": [
+        "Ước tính tỷ lệ chia cổ tức bằng cổ phiếu đạt khoảng 18,2%.",
+        "Vốn điều lệ dự kiến tăng mạnh lên mốc gần 92.000 tỷ đồng sau phát hành.",
+        "Củng cố bộ đệm vốn tự có để mở rộng dư địa tăng trưởng tín dụng dài hạn."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng TMCP Công Thương Việt Nam (VietinBank) chuẩn bị thực hiện kế hoạch chi trả cổ tức bằng cổ phiếu với tỷ lệ ước tính khoảng 18,2%. Sau khi hoàn tất đợt phát hành tăng vốn từ nguồn lợi nhuận giữ lại, vốn điều lệ của ngân hàng dự kiến sẽ được nâng lên mức gần 92.000 tỷ đồng.",
+        "## Tác động thực tế",
+        "Việc bổ sung nguồn vốn lớn giúp VietinBank củng cố hệ số an toàn vốn, tạo tiền đề để nới trần tăng trưởng tín dụng và nâng cao năng lực tài trợ cho các dự án quy mô lớn. Đối với cổ đông, hành động này làm tăng lượng cổ phiếu nắm giữ nhưng sẽ dẫn đến sự điều chỉnh kỹ thuật của thị giá trong ngày giao dịch không hưởng quyền. Tổng quy mô vốn điều lệ gần 92.000 tỷ đồng cũng giúp ngân hàng củng cố vững chắc vị thế trong nhóm Big 4 ngân hàng thương mại.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi ngày đăng ký cuối cùng để chốt danh sách cổ đông nhận cổ tức. Bên cạnh đó, mức độ pha loãng EPS sau khi phát hành thêm lượng lớn cổ phiếu mới là chỉ số cần được đánh giá lại trong các kỳ báo cáo kế tiếp."
+      ],
+      "terms": [
+        {
+          "term": "hệ số an toàn vốn",
+          "meaning": "Tỷ lệ đo lường giữa quy mô vốn tự có của ngân hàng so với tổng tài sản có rủi ro, dùng để đánh giá năng lực chịu đựng tổn thất tài chính.",
+          "context": "Việc tăng vốn điều lệ lên gần 92.000 tỷ đồng giúp VietinBank trực tiếp củng cố thước đo an toàn vốn này.",
+          "quiz": {
+            "question": "Mục đích chính của việc duy trì hệ số an toàn vốn ở mức cao là gì?",
+            "options": [
+              "Đảm bảo ngân hàng có đủ năng lực tài chính chống chịu trước các cú sốc phá sản hoặc mất khả năng thanh toán",
+              "Tự động làm giảm tỷ lệ trích lập dự phòng nợ xấu về mức 0%",
+              "Tối ưu hóa việc tăng giá cổ phiếu trong ngắn hạn trên thị trường thứ cấp",
+              "Loại bỏ hoàn toàn chi phí vốn huy động từ dân cư"
+            ],
+            "correctIndex": 0,
+            "explanation": "Hệ số an toàn vốn (CAR) phản ánh tấm đệm vốn tự có nhằm hấp thụ các khoản lỗ phát sinh từ rủi ro tín dụng và rủi ro hoạt động."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_1ff93b4e02",
+      "title": "NVB và BVB ngược dòng tăng trần, ghi nhận mức tăng vượt trội hơn 20% trong tuần",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/hai-co-phieu-ngan-hang-tang-tran-phien-17-12-mot-ma-tang-hon-20-tu-dau-tuan-188261217135954281.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797490734324-1797490734930898939389-0-80-630-1088-crop-1797490743763503215185.jpeg",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-17",
+      "summary": "Trái ngược với đà giảm của nhóm ngân hàng vốn hóa lớn, hai cổ phiếu NVB và BVB bất ngờ tăng kịch trần trong phiên 17/12 với thanh khoản đột biến, có mã tăng hơn 20% từ đầu tuần.",
+      "highlights": [
+        "NVB và BVB tăng hết biên độ trong phiên 17/12 với khối lượng khớp lệnh hàng triệu đơn vị.",
+        "Một mã ghi nhận mức tăng giá lũy kế hơn 20% chỉ tính từ đầu tuần giao dịch.",
+        "Diễn biến phân hóa mạnh khi phần lớn cổ phiếu ngân hàng lớn chìm dưới giá tham chiếu."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 17/12, nhóm cổ phiếu ngân hàng ghi nhận sự phân hóa rõ nét. Trong khi hàng loạt mã ngân hàng vốn hóa lớn chịu áp lực điều chỉnh và giao dịch dưới mốc tham chiếu, hai mã ngân hàng tầm nhỏ là NVB và BVB bất ngờ tăng hết biên độ. Cả hai cổ phiếu đều khớp lệnh hàng triệu đơn vị kèm dư mua giá trần lớn; trong đó có mã đã ghi nhận mức tăng hơn 20% tính từ đầu tuần.",
+        "## Tác động thực tế",
+        "Đà tăng đột biến của NVB và BVB cho thấy dòng tiền đầu cơ đang có xu hướng dịch chuyển sang nhóm cổ phiếu ngân hàng vốn hóa nhỏ có tính cơ động cao, thay vì tập trung vào các mã trụ đang bị chốt lời. Hiện tượng này thường xuất phát từ các kỳ vọng riêng lẻ về tái cơ cấu hoặc tăng vốn, tạo cơ hội lướt sóng ngắn hạn nhưng cũng tiềm ẩn rủi ro biến động giá rất lớn cho các vị thế mua đuổi.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi liệu dòng tiền tại NVB và BVB có được duy trì khi gặp các vùng kháng cự cũ hay không. Ngoài ra, cần lưu ý áp lực chốt lời ngắn hạn từ những nhà đầu tư đã có mức sinh lời hơn 20% chỉ sau vài phiên."
+      ],
+      "terms": []
+    },
     {
       "id": "art_077f746814",
       "title": "FPT đạt 11.019 tỷ đồng LNTT sau 11 tháng năm 2026, hoàn thành 94,4% kế hoạch năm",
