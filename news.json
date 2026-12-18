@@ -1,6 +1,196 @@
 {
-  "updatedAt": "2026-12-18 07:23 ICT",
+  "updatedAt": "2026-12-18 12:28 ICT",
   "articles": [
+    {
+      "id": "art_e48edcbca7",
+      "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/Screenshot20261218103836-17975-8560-2976-1797565181.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=4WSbOAi_PH3JpJVKj9I2_Q",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-18",
+      "summary": "Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%, đánh dấu mức cao nhất trong 31 năm qua.",
+      "highlights": [
+        "BOJ nâng lãi suất tham chiếu từ 1,25% lên 1,5%",
+        "Mức lãi suất cao nhất trong 31 năm",
+        "Thời điểm áp dụng ngày 18/12"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Vào ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) chính thức nâng lãi suất tham chiếu từ 1,25% lên 1,5%, đánh dấu mức cao nhất trong 31 năm qua.",
+        "## Tác động thực tế",
+        "Động thái thắt chặt từ BOJ làm gia tăng chi phí đi vay, qua đó tác động mạnh đến định giá tài sản và xu hướng dòng vốn toàn cầu khi chi phí duy trì các chiến lược giao dịch chênh lệch lãi suất (Carry Trade) trở nên đắt đỏ hơn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các phát biểu tiếp theo từ giới chức BOJ để định hình lộ trình điều chỉnh chi phí vay trong thời gian tới. Đồng thời, phản ứng của đồng Yên và các kênh phân bổ dòng vốn quốc tế cũng là yếu tố quan trọng."
+      ],
+      "terms": [
+        {
+          "term": "Carry Trade",
+          "meaning": "Chiến lược vay đồng tiền có chi phí sử dụng thấp để đầu tư vào tài sản sinh lời cao hơn ở khu vực khác.",
+          "context": "Việc BOJ nâng lãi suất làm suy yếu sức hấp dẫn của chiến lược vay đồng Yên giá rẻ.",
+          "quiz": {
+            "question": "Bản chất của giao dịch Carry Trade là gì?",
+            "options": [
+              "Vay đồng tiền lãi suất thấp để đầu tư tài sản sinh lời cao",
+              "Mua bán ngoại tệ giao ngay trên thị trường liên ngân hàng",
+              "Phát hành giấy tờ có giá ngắn hạn bù đắp thiếu hụt dự trữ",
+              "Hoán đổi dòng tiền giữa hai đồng tiền có cùng mệnh giá"
+            ],
+            "correctIndex": 0,
+            "explanation": "Carry Trade tận dụng chênh lệch chi phí đi vay giữa các khu vực tiền tệ khác nhau."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_cbf4abf348",
+      "title": "Ông Trump có thể hoãn áp thuế 50% với ôtô Canada",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/2019t183105z-rc1ee6ddade0-rtrm-7796-3198-1797561020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iPfzPFMXjFec7RfcdWw1nA",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-18",
+      "summary": "Mỹ có thể lùi thời hạn nâng mức thuế đối với ôtô Canada lên 50%, dự kiến áp dụng vào ngày 1/1, nếu các vòng đàm phán ghi nhận tiến triển.",
+      "highlights": [
+        "Xem xét lùi thời hạn nâng thuế 50% với ôtô Canada",
+        "Mốc thời gian dự kiến ban đầu là ngày 1/1",
+        "Điều kiện hoãn phụ thuộc vào tiến triển đàm phán"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chính quyền Mỹ cân nhắc lùi thời hạn nâng mức thuế với ôtô Canada lên 50%, mốc ban đầu được dự kiến áp dụng vào ngày 1/1, trong trường hợp các cuộc đàm phán song phương đạt tiến triển.",
+        "## Tác động thực tế",
+        "Thông tin hoãn áp thuế giúp xoa dịu rủi ro đứt gãy chuỗi cung ứng và giảm bớt áp lực chi phí khổng lồ cho các nhà sản xuất xe hơi, từ đó hỗ trợ biên lợi nhuận của các doanh nghiệp trong ngành trước thềm năm mới.",
+        "## Điểm cần theo dõi tiếp",
+        "Diễn biến tiếp theo của các vòng đàm phán giữa hai bên từ nay đến hạn chót là yếu tố quyết định. Bất kỳ thay đổi nào trong cam kết song phương cũng sẽ chi phối trực tiếp chiến lược dự trữ và chi phí của các hãng xe."
+      ],
+      "terms": [
+        {
+          "term": "Biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và doanh thu thuần, đo lường khả năng sinh lời từ hoạt động bán hàng trực tiếp.",
+          "context": "Việc tránh được mức thuế 50% giúp các hãng xe bảo vệ tốt hơn biên lợi nhuận gộp trước các cú sốc chi phí.",
+          "quiz": {
+            "question": "Biên lợi nhuận gộp phản ánh điều gì?",
+            "options": [
+              "Khả năng sinh lời từ giá vốn hàng bán so với doanh thu",
+              "Hiệu quả quản lý toàn bộ chi phí vận hành và tài chính",
+              "Tỷ lệ sử dụng nợ vay để tài trợ tài sản ngắn hạn",
+              "Mức độ thâm hụt ngân sách của một pháp nhân"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp cho biết doanh nghiệp giữ lại bao nhiêu phần trăm từ doanh thu sau khi trừ giá vốn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_59a92165c4",
+      "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/image1775694812623-1797555283-3860-1797555298.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h_JtYuMmZ5Br_wZZLOzS6A",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-18",
+      "summary": "Giá dầu thô tăng hơn 4% sau vụ tấn công tàu dầu từ Iran, trong khi nhóm cổ phiếu công nghệ đóng vai trò lực đẩy giúp nâng đỡ toàn bộ Phố Wall.",
+      "highlights": [
+        "Dầu thô tăng hơn 4% do Iran tấn công tàu dầu",
+        "Nhóm công nghệ giúp vực dậy Wall Street",
+        "Sự đồng pha tăng mạnh giữa dầu và chứng khoán Mỹ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Giá mỗi thùng dầu thô ghi nhận mức tăng hơn 4% do thông tin lực lượng Iran tấn công tàu dầu trong khu vực. Cùng lúc đó, các cổ phiếu thuộc nhóm công nghệ đã dẫn dắt đà hồi phục, giúp vực dậy toàn bộ chỉ số tại Phố Wall.",
+        "## Tác động thực tế",
+        "Sự leo thang của giá dầu trực tiếp đẩy chi phí năng lượng tăng cao, gây áp lực lên các ngành vận tải và sản xuất tiêu thụ nhiều nhiên liệu. Trong khi đó, sự bứt phá của nhóm công nghệ thu hút dòng tiền hướng vào các tài sản rủi ro, cải thiện tâm lý chung trên diện rộng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao tình hình an ninh tại khu vực Trung Đông để đánh giá rủi ro nguồn cung năng lượng. Đồng thời, độ bền vững của lực cầu ở nhóm công nghệ tại Phố Wall sẽ là điểm tựa cho xu hướng ngắn hạn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_629f22e811",
+      "title": "Tỷ giá trung tâm tăng 8 đồng, giá USD ngân hàng biến động trái chiều",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/usd-ngan-hang-bien-dong-trai-chieu-ty-gia-trung-tam-tang-8-dong-188261218094936936.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797562127685-17975621282701657461966.jpg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-18",
+      "summary": "Ngân hàng Nhà nước nâng tỷ giá trung tâm lên 25.725 đồng/USD, trong khi giá bán tại các ngân hàng thương mại diễn biến trái chiều với VietinBank dẫn đầu nhóm khảo sát ở mức 26.312 đồng/USD.",
+      "highlights": [
+        "Tỷ giá trung tâm công bố ở mức 25.725 đồng/USD, tăng 8 đồng",
+        "VietinBank ghi nhận giá bán cao nhất nhóm khảo sát ở mức 26.312 đồng/USD",
+        "Giá USD tại các ngân hàng thương mại biến động trái chiều"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sáng 18-12, Ngân hàng Nhà nước công bố tỷ giá trung tâm ở mức 25.725 đồng/USD, ghi nhận mức tăng 8 đồng so với phiên liền trước. Tại hệ thống các ngân hàng thương mại, giá mua bán USD diễn biến trái chiều, trong đó VietinBank ghi nhận giá bán cao nhất trong nhóm khảo sát với 26.312 đồng/USD.",
+        "## Tác động thực tế",
+        "Biến động tăng của tỷ giá trung tâm trực tiếp tạo áp lực lên chi phí nhập khẩu nguyên vật liệu và nghĩa vụ trả nợ bằng ngoại tệ của các doanh nghiệp trong nước. Việc giá bán tại các nhà băng phân hóa cho thấy sự lệch pha về trạng thái ngoại tệ ngắn hạn giữa các tổ chức tín dụng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao động thái can thiệp hoặc điều tiết cung cầu ngoại tệ tiếp theo từ Ngân hàng Nhà nước. Biên độ biến động của tỷ giá giao ngay tại các ngân hàng thương mại cũng là yếu tố quan trọng cần quan sát.",
+        "## Thuật ngữ chuyên ngành",
+        "Tỷ giá trung tâm là mức giá do Ngân hàng Nhà nước công bố hàng ngày làm cơ sở để các ngân hàng thương mại ấn định biên độ giao dịch ngoại tệ."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_7e9fa4b260",
+      "title": "Tự doanh gom GEX, xả mạnh MWG và FRT trong phiên 17/12",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm",
+      "image": "https://image.vietstock.vn/2026/12/17/20261214_camap_ava_1718207.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-18",
+      "summary": "Khối tự doanh mua ròng hơn 305 tỷ đồng mã GEX nhưng vẫn chịu áp lực bán ròng chung, đồng thời khối ngoại rút mạnh gần 760 tỷ đồng trong phiên 17/12.",
+      "highlights": [
+        "Tự doanh mua ròng hơn 305 tỷ đồng GEX",
+        "Tự doanh đẩy mạnh bán ra bộ đôi MWG và FRT",
+        "Khối ngoại rút ròng gần 760 tỷ đồng trong phiên"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch 17/12, khối tự doanh đã rót khoản mua ròng hơn 305 tỷ đồng vào mã GEX. Tuy nhiên, lượng mua này không đủ để cân bằng toàn bộ áp lực bán ra đối với các mã khác trong danh mục, đặc biệt là bộ đôi MWG và FRT. Song song đó, khối ngoại cũng ghi nhận động thái rút ròng gần 760 tỷ đồng.",
+        "## Tác động thực tế",
+        "Động thái xả mạnh các tài sản của cả khối tự doanh lẫn dòng vốn ngoại tạo sức ép lớn lên định giá và xu hướng giao dịch ngắn hạn của các mã trọng điểm. Điều này phản ánh chiến lược cơ cấu danh mục thận trọng hoặc chốt lời của các quỹ lớn trước thềm cuối năm.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát liệu lực cầu nội có đủ sức hấp thụ lượng cung lớn do khối ngoại và tự doanh xả ra hay không. Biến động thanh khoản tại các cổ phiếu bị bán mạnh như MWG và FRT sẽ là thước đo rõ nét cho tâm lý dòng tiền lớn.",
+        "## Thuật ngữ chuyên ngành",
+        "Khối tự doanh là bộ phận giao dịch trực tiếp bằng nguồn vốn tự có của các công ty chứng khoán trên thị trường."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_976dc25a8a",
+      "title": "Tăng trưởng xuất khẩu Nhật Bản tháng 11 hụt mạnh so với dự báo",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-18",
+      "summary": "Hoạt động xuất khẩu của Nhật Bản trong tháng 11 chỉ tăng 11.5%, ghi nhận tốc độ chậm nhất kể từ tháng 2 và thấp hơn đáng kể kỳ vọng của thị trường.",
+      "highlights": [
+        "Xuất khẩu tháng 11 của Nhật Bản tăng trưởng 11.5%",
+        "Ghi nhận tốc độ chậm nhất kể từ tháng 2 năm nay",
+        "Số liệu thực tế bỏ xa kỳ vọng thấp hơn dự báo của thị trường"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong tháng 11, kim ngạch xuất khẩu của Nhật Bản ghi nhận mức tăng trưởng 11.5%, chính thức đánh dấu tốc độ chậm nhất kể từ tháng 2. Kết quả này đã hụt xa so với các dự báo và kỳ vọng trước đó của thị trường, trong khi chiều ngược lại ghi nhận số liệu nhập khẩu vượt mức dự kiến.",
+        "## Tác động thực tế",
+        "Sự sụt giảm bất ngờ trong đà tăng trưởng xuất khẩu làm dấy lên lo ngại về sức khỏe của nền kinh tế Nhật Bản cũng như nhu cầu toàn cầu suy yếu. Tình trạng này có thể gây áp lực lên biên lợi nhuận của các tập đoàn sản xuất lớn vốn phụ thuộc vào thương mại quốc tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các số liệu chỉ số quản lý thu mua (PMI) và các gói chính sách tiền tệ tiếp theo từ Ngân hàng Trung ương Nhật Bản. Diễn biến thương mại quốc tế trong tháng cuối năm sẽ quyết định xu hướng phục hồi của nền kinh tế lớn thứ tư thế giới.",
+        "## Thuật ngữ chuyên ngành",
+        "PMI là chỉ số đo lường mức độ hoạt động của các Giám đốc Mua hàng trong lĩnh vực sản xuất hoặc dịch vụ."
+      ],
+      "terms": []
+    },
     {
       "id": "art_f637d8215f",
       "title": "Giá xăng E10 về sát 18.000 đồng một lít theo thị trường thế giới",
