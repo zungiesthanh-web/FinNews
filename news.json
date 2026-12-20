@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026-12-20 07:15 ICT",
+  "updatedAt": "2026-12-20 12:22 ICT",
   "articles": [
+    {
+      "id": "art_459675d99e",
+      "title": "Thép Pomina đối mặt thủ tục phá sản từ chủ nợ",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/pomina-bi-chu-no-nop-don-yeu-cau-mo-thu-tuc-pha-san-5158107.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/20/c5e0f15ff2e8-b224e741-17977357-7546-3225-1797735909.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fSW1FJmcrU0gltZqf1n4xQ",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-20",
+      "summary": "Tòa án thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina do nợ quá hạn, trong khi doanh nghiệp khẳng định vẫn duy trì sản xuất.",
+      "highlights": [
+        "Tòa án đã thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina",
+        "Đơn yêu cầu xuất phát từ một chủ nợ do quá hạn thanh toán",
+        "Doanh nghiệp cho biết vẫn duy trì sản xuất để trả nợ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tòa án đã chính thức thụ lý đơn yêu cầu mở thủ tục phá sản đối với Thép Pomina do một chủ nợ đệ trình xuất phát từ tình trạng quá hạn thanh toán nghĩa vụ tài chính.",
+        "## Tác động thực tế",
+        "Thông tin này tạo áp lực lớn lên khả năng thanh khoản và uy tín của Thép Pomina trước các chủ nợ khác, đồng thời phản ánh rủi ro tài chính tiềm ẩn trong ngành vật liệu xây dựng khi nghĩa vụ nợ ngắn hạn vượt quá dòng tiền thu hồi.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi phán quyết tiếp theo của tòa án về việc có mở thủ tục phá sản hay không và phương án xử lý nợ thực tế từ phía ban lãnh đạo Thép Pomina. Liệu doanh nghiệp có đạt được thỏa thuận tái cấu trúc nợ với các chủ nợ để tránh bước phá sản chính thức hay không là yếu tố quyết định."
+      ],
+      "terms": [
+        {
+          "term": "Thủ tục phá sản",
+          "meaning": "Quy trình pháp lý áp dụng đối với pháp nhân mất khả năng thanh toán nhằm giải quyết tài sản và các khoản nợ.",
+          "context": "Việc chủ nợ nộp đơn yêu cầu mở thủ tục phá sản đối với Thép Pomina cho thấy áp lực trả nợ quá hạn đã đẩy doanh nghiệp vào tình thế pháp lý nghiêm trọng.",
+          "quiz": {
+            "question": "Thủ tục phá sản được tòa án xem xét áp dụng khi nào?",
+            "options": [
+              "Khi doanh nghiệp mất khả năng thanh toán và có đơn yêu cầu hợp pháp",
+              "Khi doanh nghiệp có kế hoạch chia cổ tức bằng tiền mặt",
+              "Khi doanh nghiệp tăng vốn điều lệ thành công",
+              "Khi biên lợi nhuận gộp suy giảm trong hai quý liên tiếp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thủ tục phá sản là công cụ pháp lý giải quyết khi pháp nhân không còn khả năng thanh toán các khoản nợ đến hạn theo yêu cầu của chủ nợ hoặc chính doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_b11539a829",
+      "title": "Thiệt hại tiền số do tấn công mạng đạt hơn 10 tỷ USD",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/hon-10-ty-usd-tien-so-bi-hack-trong-nam-nay-5158078.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/20/httpsaffarchive-images-prod-gl-5073-9961-1797729887.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=22lEe4yoqUNVENftnD5Hmg",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-20",
+      "summary": "Thiệt hại tiền số lập kỷ lục hơn 10 tỷ USD trong năm nay do các vụ tấn công, riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD.",
+      "highlights": [
+        "Tổng thiệt hại tiền số bị hack đạt hơn 10 tỷ USD trong năm nay",
+        "Riêng vụ hack Binance chiếm khoảng 6,4 tỷ USD",
+        "Các vụ tấn công nhắm vào sàn giao dịch và ví cá nhân"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Các vụ tấn công mạng nhằm vào sàn giao dịch và ví cá nhân đã khiến tổng thiệt hại tiền số lập kỷ lục hơn 10 tỷ USD trong năm nay, trong đó sự cố tại Binance đóng góp khoảng 6,4 tỷ USD.",
+        "## Tác động thực tế",
+        "Quy mô thiệt hại khổng lồ này làm gia tăng rủi ro hệ thống đối với tài sản số, thúc đẩy các cơ quan quản lý toàn cầu đẩy mạnh siết chặt khung pháp lý kiểm soát anش ninh mạng và bảo mật tài sản của các tổ chức trung gian.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các biện pháp khắc phục và hoàn trả tài sản từ các nền tảng bị ảnh hưởng, cũng như phản ứng chính sách từ cơ quan quản lý quốc tế đối với các tiêu chuẩn bảo mật tài sản số. Mức độ siết chặt quy định kiểm toán bảo mật sẽ định hình lại chi phí vận hành của các sàn giao dịch."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_baa485393b",
+      "title": "Vốn hóa Anthropic vượt mốc 2.000 tỷ USD",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/19/2026t220550z-rc21roah5bkl-rtrm-8055-1865-1797649157.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=80jMoKTMPz-Bsz004I0Fkg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-20",
+      "summary": "Cổ phiếu công ty mẹ Claude tăng gần gấp đôi sau một tháng niêm yết, đẩy vốn hóa Anthropic vượt 2.000 tỷ USD.",
+      "highlights": [
+        "Vốn hóa Anthropic lần đầu vượt mốc 2.000 tỷ USD",
+        "Cổ phiếu công ty mẹ Claude tăng gần gấp đôi sau 1 tháng niêm yết",
+        "Đà tăng trưởng mạnh mẽ phản ánh sức hút từ lĩnh vực công nghệ trí tuệ nhân tạo"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau đúng một tháng niêm yết, cổ phiếu công ty mẹ Claude đã ghi nhận mức tăng gần gấp đôi, kéo theo tổng vốn hóa của Anthropic vượt ngưỡng 2.000 tỷ USD lần đầu tiên trong lịch sử hoạt động.",
+        "## Tác động thực tế",
+        "Mức định giá khổng lồ này khẳng định dòng tiền đầu tư toàn cầu vẫn đang tập trung mạnh vào các kỳ lân trí tuệ nhân tạo (AI), tạo hiệu ứng lan tỏa tích cực cho nhóm cổ phiếu công nghệ lớn và kỳ vọng về triển vọng kinh doanh dài hạn của ngành.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các báo cáo tài chính tiếp theo để kiểm chứng tốc độ tăng trưởng doanh thu thực tế của Claude so với mức định giá cao ngất ngưởng. Khả năng duy trì biên lợi nhuận và tốc độ thương mại hóa sản phẩm AI sẽ là yếu tố quyết định tính bền vững của mức vốn hóa này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4b4a3da792",
+      "title": "Nam Tân Uyên (NTC): Lượng doanh thu chờ ghi nhận lớn, kỳ vọng tăng trưởng 2027",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/nam-tan-uyen-ntc-co-hon-5200-ty-dong-doanh-thu-cho-ghinhan-loi-nhuan-nam-2027-du-bao-tang-23-188261219104744082.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-20",
+      "summary": "CTCP Khu công nghiệp Nam Tân Uyên sở hữu nền tảng tài chính không nợ vay với hơn 5.263 tỷ đồng doanh thu chưa thực hiện và dự báo lợi nhuận năm 2027 tăng 23%.",
+      "highlights": [
+        "Hơn 5.200 tỷ đồng doanh thu chờ ghi nhận",
+        "Nền tảng tài chính không nợ vay, gần 1.460 tỷ đồng tiền và tiền gửi",
+        "Dự án Nam Tân Uyên 3 còn gần 150 ha đất thương phẩm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nCTCP Khu công nghiệp Nam Tân Uyên (NTC) ghi nhận bức tranh tài chính vững chắc khi sở hữu cấu trúc không nợ vay, nắm giữ gần 1.460 tỷ đồng tiền và tiền gửi cùng hơn 5.263 tỷ đồng doanh thu chưa thực hiện. Đồng thời, dự án Nam Tân Uyên 3 hiện vẫn còn gần 150 ha đất thương phẩm sẵn sàng khai thác trong giai đoạn sắp tới.",
+        "## Tác động thực tế\nVới lượng nguồn thu chưa ghi nhận lớn cùng quỹ đất thương phẩm dồi dào, doanh nghiệp được kỳ vọng sẽ duy trì dòng tiền ổn định và bứt phá về chỉ số P/B trong trung hạn khi các hợp đồng cho thuê được hạch toán. Định giá của đơn vị này nhận được sự hỗ trợ mạnh mẽ từ lượng tiền mặt lớn và việc không chịu áp lực chi phí tài chính.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát tiến độ bồi thường, giải phóng mặt bằng và tốc độ bàn giao đất thực tế tại dự án Nam Tân Uyên 3. Khả năng hiện thực hóa lượng diện tích đất thương phẩm còn lại sẽ quyết định nhịp độ tăng trưởng thực tế của kết quả kinh doanh."
+      ],
+      "terms": [
+        {
+          "term": "P/B",
+          "meaning": "Hệ số so sánh giữa giá thị trường của một phần vốn chủ sở hữu với giá trị sổ sách của đơn vị đó.",
+          "context": "Chỉ số này phản ánh mức định giá của Nam Tân Uyên khi doanh nghiệp sở hữu nền tảng tài chính không nợ vay và lượng tiền mặt dồi dào.",
+          "quiz": {
+            "question": "Hệ số P/B so sánh giá trị nào của doanh nghiệp?",
+            "options": [
+              "Giá thị trường và giá trị sổ sách",
+              "Doanh thu và chi phí",
+              "Lợi nhuận và vốn chủ sở hữu",
+              "Tiền mặt và tổng tài sản"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/B (Price-to-Book Ratio) so sánh giá thị trường của vốn chủ sở hữu với giá trị sổ sách ghi trên báo cáo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_d20f1fc755",
+      "title": "Giá vàng miếng và vàng nhẫn trong nước hạ nhiệt, mất mốc đỉnh tuần",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/gia-vang-hom-nay-19-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-mat-moc-dinh-tuan-188261219105420495.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797652449608-17976524499391553958814.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-20",
+      "summary": "Thị trường vàng trong nước ghi nhận đợt điều chỉnh giảm từ 500.000 đồng đến 1 triệu đồng mỗi lượng tại các hệ thống lớn so với phiên liền trước.",
+      "highlights": [
+        "Giá vàng miếng và vàng nhẫn đồng loạt giảm",
+        "Mức giảm dao động từ 500.000 đồng đến 1 triệu đồng mỗi lượng",
+        "Giao dịch tại các nhà băng và tiệm vàng lớn như SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng mất mốc đỉnh tuần"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nGiá vàng miếng và vàng nhẫn tại các đơn vị kinh doanh lớn như SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng đồng loạt hạ bậc trong phiên 19/12. Mức sụt giảm ghi nhận dao động từ 500.000 đồng đến 1 triệu đồng mỗi lượng so với ngày hôm trước, khiến mặt hàng này chính thức đánh mất các mốc đỉnh thiết lập trong tuần.",
+        "## Tác động thực tế\nNhịp điều chỉnh mạnh này làm thay đổi nhanh chóng tâm lý của bộ phận người mua ngắn hạn, đồng thời nới rộng biên độ biến động giá trong ngắn hạn. Dòng tiền trú ẩn có xu hướng thận trọng hơn trước áp lực chốt lời khi giá lùi xa các vùng đỉnh kỹ thuật.",
+        "## Điểm cần theo dõi tiếp\nCần quan sát diễn biến giao dịch tại các điểm kinh doanh vàng và xu hướng giá quốc tế để xác định liệu đây là nhịp điều chỉnh kỹ thuật ngắn hạn hay xu hướng giảm sâu hơn. Phản ứng của lực cầu bắt đáy tại các ngưỡng hỗ trợ quan trọng sẽ là chìa khóa."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_e74d9fa1b6",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-20",
+      "summary": "A Federal Reserve policymaker warns about potential price pressures driven by technological infrastructure demand, despite fading energy and tariff pressures.",
+      "highlights": [
+        "Chicago Fed president Goolsbee flags technological infrastructure price risks",
+        "Growing signs of energy and tariff price increases beginning to wane",
+        "Policymaker highlights a potentially dangerous price acceleration vector"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nA Federal Reserve policymaker highlighted emerging risks from technological infrastructure expansion, noting it as a significant price pressure vector. At the same time, the official pointed out growing signs that upward price pressures originating from energy and tariffs are beginning to wane.",
+        "## Tác động thực tế\nThis warning introduces a new variable into central bank policy formulation, complicating future rate-cut trajectories if technological demand drives structural resource scarcity. Markets must re-evaluate how technological capital expenditures might sustain elevated pricing pressures across broader supply chains.",
+        "## Điểm cần theo dõi tiếp\nInvestors should monitor upcoming central bank communications regarding technological capital expenditures and compute infrastructure costs. Future official statements will clarify how policymakers plan to weigh these novel technological cost pressures against traditional metrics."
+      ],
+      "terms": [
+        {
+          "term": "Core PCE",
+          "meaning": "Thước đo lược bỏ các mặt hàng biến động mạnh như thực phẩm và năng lượng để đánh giá xu hướng giá cả lõi.",
+          "context": "Chỉ báo này được quan sát chặt chẽ để xác định liệu các áp lực chi phí từ hạ tầng công nghệ có lan sang các cấu phần tiêu dùng cốt lõi hay không.",
+          "quiz": {
+            "question": "Chỉ số Core PCE loại trừ hai nhóm hàng hóa nào?",
+            "options": [
+              "Thực phẩm và năng lượng",
+              "Nhà ở và giao thông",
+              "Công nghệ và năng lượng",
+              "Vật liệu và thiết bị"
+            ],
+            "correctIndex": 0,
+            "explanation": "Core PCE (Personal Consumption Expenditures Price Index) loại bỏ thực phẩm và năng lượng nhằm phản ánh chính xác hơn xu hướng lạm phát cơ bản."
+          }
+        }
+      ]
+    },
     {
       "id": "art_39753c2bb9",
       "title": "Chứng khoán Việt Nam đang rẻ đến mức nào?",
