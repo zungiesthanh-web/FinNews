@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026-12-21 07:35 ICT",
+  "updatedAt": "2026-12-21 12:48 ICT",
   "articles": [
+    {
+      "id": "art_32c664cbb8",
+      "title": "Chứng khoán Việt Nam trước nguy cơ giảm 4 tháng liên tiếp chưa từng có trong 20 năm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/chung-khoan-viet-nam-dung-truoc-phep-thu-chua-tung-co-trong-20-nam-18826122110235631.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797823391798-1797823392065821369853.jpeg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-21",
+      "summary": "Thị trường đứng trước mốc lịch sử chưa từng xảy ra trong 20 năm qua nếu kết thúc tháng 12 trong sắc đỏ, ghi nhận chuỗi giảm bốn tháng liên tiếp từ tháng 9.",
+      "highlights": [
+        "Chuỗi giảm bốn tháng liên tiếp từ tháng 9",
+        "Chưa từng xảy ra trong 20 năm qua",
+        "Kết thúc tháng 12 trong sắc đỏ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Nếu khép lại tháng 12 trong sắc đỏ, thị trường sẽ chính thức ghi nhận chuỗi giảm điểm kéo dài bốn tháng liên tiếp tính từ tháng 9. Đây là một hiện tượng chưa từng xảy ra trong lịch sử giao dịch suốt 20 năm qua của Việt Nam.",
+        "## Tác động thực tế",
+        "Chuỗi giảm kéo dài này tạo ra áp lực tâm lý cực kỳ nặng nề lên cộng đồng người mua bán, làm suy yếu diện rộng niềm tin vào xu hướng trung hạn. Hiện tượng Force Sell có thể xuất hiện dày đặc hơn khi tài khoản của nhiều đơn vị tham gia chạm ngưỡng an toàn, đẩy áp lực xả hàng lên cao trào.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao diễn biến của các chỉ số kỹ thuật chủ chốt trong những phiên cuối tháng để xác định liệu ngưỡng hỗ trợ dài hạn có được bảo vệ hay không. Phản ứng của dòng tiền lớn tại các vùng giá thấp sẽ là thước đo quan trọng cho khả năng đảo chiều."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty môi giới tự động bán giải chấp tài sản của khách hàng khi tỷ lệ vay ký quỹ vi phạm mức an toàn.",
+          "context": "Áp lực giảm giá liên tiếp trong bốn tháng có thể kích hoạt làn sóng bán giải diện rộng trên toàn bộ các nhóm ngành.",
+          "quiz": {
+            "question": "Khi nào công ty môi giới tiến hành Force Sell?",
+            "options": [
+              "Khi tài khoản vay ký quỹ vi phạm tỷ lệ duy trì an toàn",
+              "Khi khách hàng có nhu cầu chốt lời ngắn hạn",
+              "Khi toàn cầu quyết định tăng lãi suất",
+              "Khi doanh nghiệp hoàn thành kế hoạch năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đơn vị môi giới buộc phải bán tài sản để thu hồi khoản cho vay khi giá trị tài sản đảm bảo sụt giảm mạnh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_f7e3c25a52",
+      "title": "Siêu dự án đường sắt 290.000 tỷ và hợp đồng khủng gấp 6 lần doanh thu 9 tháng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797823197392-1797823197622194106364.jpeg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-21",
+      "summary": "Một doanh nghiệp niêm yết cùng đối tác vừa ký hợp đồng thi công hạ tầng kết nối 12 nhà ga thuộc tuyến Lào Cai – Hà Nội – Hải Phòng với giá trị gấp 6 lần doanh thu 9 tháng.",
+      "highlights": [
+        "Tổng quy mô siêu dự án: 290.000 tỷ",
+        "Thi công hạ tầng kết nối 12 nhà ga tuyến Lào Cai – Hà Nội – Hải Phòng",
+        "Giá trị hợp đồng ký kết gấp 6 lần doanh thu 9 tháng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong khuôn khổ siêu dự án đường sắt 290.000 tỷ đồng, một liên danh nhà thầu có sự góp mặt của doanh nghiệp trên sàn chứng khoán vừa chính thức ký hợp đồng khủng. Giá trị gói thầu này cao gấp 6 lần tổng số thu về trong 9 tháng của đơn vị này, với tiến độ thực hiện được rút ngắn hơn 30 ngày so với kế hoạch ban đầu.",
+        "## Tác động thực tế",
+        "Hợp đồng quy mô lớn này tạo ra nguồn việc làm khổng lồ, đảm bảo dòng tiền và triển vọng kết quả kinh doanh cho doanh nghiệp trong nhiều năm tới. Biên lợi nhuận gộp từ các dự án hạ tầng trọng điểm quốc gia thường mang lại bệ phóng vững chắc cho giá trị định giá P/E của đơn vị trúng thầu.",
+        "## Điểm cần theo dõi tiếp",
+        "Tiến độ giải ngân vốn đầu tư công và năng lực triển khai thực tế của liên danh nhà thầu tại 12 nhà ga dọc tuyến Lào Cai – Hà Nội – Hải Phòng là yếu tố then chốt. Cần quan sát cách doanh nghiệp ghi nhận khoản công việc khổng lồ này vào báo cáo tài chính các quý tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số so sánh giữa giá hiện tại của tài sản với mức thu về trên mỗi phần sở hữu.",
+          "context": "Hợp đồng lớn giúp cải thiện triển vọng kết quả kinh doanh, từ đó tác động tích cực đến mức định giá của doanh nghiệp.",
+          "quiz": {
+            "question": "Hệ số P/E đo lường điều gì?",
+            "options": [
+              "Mối quan hệ giữa giá hiện tại và kết quả thu về trên mỗi phần sở hữu",
+              "Tỷ lệ vay nợ trên tổng tài sản của tổ chức",
+              "Biên lệch giữa giá mua và giá bán trên sàn",
+              "Mức chi trả cổ tức hàng năm bằng tiền mặt"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E (Price-to-Earnings ratio) thể hiện mức giá mà người mua sẵn sàng trả cho mỗi đồng thu về từ hoạt động kinh doanh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2cbc8c32c6",
+      "title": "Lãi suất qua đêm giảm còn 1,5%, kỳ hạn cao vượt 8% để chốt năm mới",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/ngan-hang-nha-nuoc-sap-xep-63-chi-nhanh-tinh-xuong-con-15-chi-nhanh-khu-vuc-5581-7089-179782550227023136304-0-0-492-787-crop-1797825505559602033688.jpg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-21",
+      "summary": "Lãi suất VND liên ngân hàng kỳ hạn qua đêm hạ nhiệt sâu về 1,5%/năm, nhưng các kỳ hạn hai tuần và một tháng lại đồng loạt vượt ngưỡng 8%/năm do nhu cầu vốn cuối năm.",
+      "highlights": [
+        "Kỳ hạn qua đêm giảm mạnh về 1,5%/năm",
+        "Kỳ hạn hai tuần và một tháng vượt 8%/năm",
+        "Áp lực huy động vốn qua năm mới"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tiền tệ ghi nhận sự phân hóa mạnh khi lãi suất VND liên ngân hàng kỳ hạn qua đêm giảm sâu xuống mức 1,5%/năm. Trái lại, các kỳ hạn kéo dài hơn như hai tuần và một tháng lại đồng loạt tăng cao, vượt mốc 8%/năm trong bối cảnh các nhà băng chạy đua tìm kiếm nguồn vốn để duy trì qua giai đoạn chuyển giao năm mới.",
+        "## Tác động thực tế",
+        "Sự chênh lệch lớn giữa kỳ hạn siêu ngắn và các kỳ hạn dài hơn phản ánh nhu cầu thanh khoản mang tính thời điểm để đáp ứng các chỉ số an toàn cuối năm. Chi phí huy động vốn đắt đỏ ở các kỳ hạn qua năm mới sẽ gây áp lực lên NIM của hệ thống tổ chức nhận tiền gửi trong ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Các quyết định điều tiết thông qua nghiệp vụ thị trường mở OMO của cơ quan quản lý tiền tệ sẽ là chìa khóa định hình xu hướng chi phí vốn trong thời gian tới. Cần theo dõi sát sao liệu các kỳ hạn dài có tiếp tục neo ở mức trên 8% sau dịp chuyển giao năm mới hay không."
+      ],
+      "terms": [
+        {
+          "term": "OMO",
+          "meaning": "Công cụ điều tiết tiền tệ thông qua việc mua bán giấy tờ có giá giữa Ngân hàng Trung ương và các tổ chức tín dụng.",
+          "context": "Nhà điều hành sử dụng các công cụ thị trường mở để can thiệp nhằm ổn định chi phí vốn liên ngân hàng.",
+          "quiz": {
+            "question": "OMO là tên viết tắt của nghiệp vụ nào trong hệ thống tiền tệ?",
+            "options": [
+              "Nghiệp vụ thị trường mở",
+              "Tỷ lệ dự trữ bắt buộc",
+              "Hạn mức cho vay tối đa",
+              "Hợp đồng kỳ hạn ngoại tệ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Open Market Operations (OMO) là kênh quan trọng để cơ quan quản lý bơm hoặc hút tiền nhằm điều tiết lãi suất."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_0d8b2cc9d4",
+      "title": "Tổng Giám đốc Vietcombank lần đầu mua cổ phiếu",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/ong-le-quang-vinh-lan-dau-tien-dang-ky-mua-co-phieu-vietcombank-ke-tu-khi-lem-lam-tong-giam-doc-188261221102318531.chn",
+      "image": "",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-21",
+      "summary": "Tổng Giám đốc Lê Quang Vinh lần đầu đăng ký mua vào VCB trong bối cảnh giá giao dịch đang ở vùng thấp sau nhiều tháng điều chỉnh.",
+      "highlights": [
+        "Ông Lê Quang Vinh lần đầu tiên đăng ký mua VCB từ khi làm Tổng Giám đốc",
+        "Giao dịch diễn ra khi giá VCB ở vùng thấp sau nhiều tháng điều chỉnh",
+        "Phó Tổng Giám đốc Nguyễn Thị Hồng Vân trước đó cũng đăng ký mua lượng lớn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ông Lê Quang Vinh vừa lần đầu tiên đăng ký mua vào cổ phiếu VCB kể từ khi đảm nhận vị trí Tổng Giám đốc. Giao dịch này diễn ra trong bối cảnh thị giá VCB đang nằm ở vùng thấp sau chuỗi nhiều tháng điều chỉnh liên tiếp. Trước đó, Phó Tổng Giám đốc Nguyễn Thị Hồng Vân cũng đã đăng ký mua một lượng lớn mã này.",
+        "## Tác động thực tế",
+        "Động thái mua gom từ các lãnh đạo cấp cao chủ chốt phản ánh tín hiệu cam kết mạnh mẽ vào triển vọng dài hạn của nhà băng khi định giá P/B đã về vùng hấp dẫn. Điều này giúp củng cố niềm tin cho cổ đông, tạo tâm lý hỗ trợ tích cực cho thanh khoản và dòng tiền nội bộ đổ vào nhóm ngành tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao kết quả báo cáo thực hiện giao dịch của ban lãnh đạo để xác nhận tỷ lệ thành công. Bên cạnh đó, diễn biến biến động giá tại vùng hỗ trợ kỹ thuật này sẽ quyết định xu hướng dòng tiền lớn tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "P/B",
+          "meaning": "Hệ số so sánh giữa thị giá với giá trị sổ sách của một doanh nghiệp.",
+          "context": "Hệ số P/B được nhắc đến ngầm hiểu qua việc định giá ở vùng thấp sau nhiều tháng điều chỉnh.",
+          "quiz": {
+            "question": "Hệ số P/B dùng để đánh giá điều gì của doanh nghiệp?",
+            "options": [
+              "So sánh giá thị trường với giá trị sổ sách",
+              "Đo lường biên lợi nhuận ròng",
+              "Đánh giá khả năng thanh toán ngắn hạn",
+              "Tỷ lệ đòn bẩy tài chính"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/B (Price-to-Book Ratio) so sánh giá thị giá của tài sản với giá trị ghi sổ của nó."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_38cda97547",
+      "title": "Doanh nghiệp trúng đấu giá Thủ Thiêm còn nợ hơn 14.600 tỷ đồng",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tỷ-dien-188261219102529476.chn",
+      "image": "",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-21",
+      "summary": "Sau khi trừ tiền đặt trước, doanh nghiệp Solistia còn phải hoàn tất nộp hơn 14.600 tỷ đồng cho 3.790 căn hộ trúng đấu giá tại Thủ Thiêm.",
+      "highlights": [
+        "Solistia trúng đấu giá 3.790 căn hộ tại Thủ Thiêm",
+        "Số tiền còn phải nộp là hơn 14.600 tỷ đồng sau khi trừ tiền đặt trước"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Liên quan đến thương vụ đấu giá tài sản quy mô lớn, doanh nghiệp Solistia sau khi trừ đi phần tiền đặt trước sẽ phải tiếp tục nộp số tiền trúng đấu giá cho 3.790 căn hộ tại Thủ Thiêm là hơn 14.600 tỷ đồng. Đây là nghĩa vụ tài chính cốt lõi để hoàn tất quy trình sở hữu.",
+        "## Tác động thực tế",
+        "Nghĩa vụ nộp khoản tiền quy mô lớn hàng chục nghìn tỷ đồng đòi hỏi năng lực cân đối nguồn vốn và cấu trúc dòng tiền cực kỳ mạnh mẽ từ phía doanh nghiệp. Sự kiện này cũng tác động trực tiếp đến tiến độ ghi nhận nguồn thu ngân sách địa phương và phản ánh mức độ hấp thụ thực tế của phân khúc căn hộ giá trị cao.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới quan sát cần theo dõi tiến độ nộp tiền theo các mốc hạn chót do cơ quan nhà nước quy định để đánh giá đúng năng lực tài chính thực tế của chủ đầu tư. Bất kỳ sự chậm trễ nào cũng có thể dẫn đến rủi ro pháp lý cho hợp đồng trúng đấu giá."
+      ],
+      "terms": []
+    },
     {
       "id": "art_0498934f81",
       "title": "Đề xuất giới hạn đầu tư trái phiếu tác động đến công ty chứng khoán",
