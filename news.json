@@ -1,6 +1,224 @@
 {
-  "updatedAt": "2026-12-21 12:48 ICT",
+  "updatedAt": "2026-12-21 16:52 ICT",
   "articles": [
+    {
+      "id": "art_0cebf0f4c8",
+      "title": "Khối ngoại bán ròng 761 tỷ đồng trong phiên VN-Index giảm 25 điểm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797843106694-17978431071701464894251.jpeg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-21",
+      "summary": "Thị trường chịu áp lực bán tháo mạnh khi khối ngoại xả ròng hơn 761 tỷ đồng, trong đó một mã bluechip bị bán hơn 500 tỷ đồng.",
+      "highlights": [
+        "VN-Index giảm 25 điểm",
+        "Khối ngoại bán ròng 761 tỷ đồng",
+        "Một mã bluechip bị bán hơn 500 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 21/12/2026, VN-Index ghi nhận mức giảm mạnh 25 điểm. Đáng chú ý, áp lực bán từ khối ngoại đạt 761 tỷ đồng, tập trung cao độ vào một mã bluechip với giá trị bán ròng vượt ngưỡng 500 tỷ đồng.",
+        "## Tác động thực tế",
+        "Việc khối ngoại đẩy mạnh Force Sell tại các mã vốn hóa lớn gây áp lực tâm lý tiêu cực lên toàn bộ chỉ số chung. Dòng tiền nội có dấu hiệu suy yếu trước áp lực cung lớn, làm gia tăng rủi ro điều chỉnh sâu hơn trong ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát diễn biến tại các vùng hỗ trợ kỹ thuật tiếp theo và động thái mua/bán của khối ngoại trong phiên kế tiếp. Cần theo dõi liệu có hiện tượng giải chấp chéo xảy ra khi các mã bluechip bị bán tháo mạnh hay không."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty chứng khoán buộc bán tài sản của khách hàng để thu hồi nợ khi tỷ lệ ký quỹ xuống dưới mức an toàn.",
+          "context": "Áp lực bán mạnh từ khối ngoại có thể kích hoạt Force Sell tại các mã bluechip, tạo hiệu ứng domino giảm giá.",
+          "quiz": {
+            "question": "Khi nào Force Sell thường xảy ra?",
+            "options": [
+              "Khi tài khoản đạt lợi nhuận tối đa",
+              "Khi tỷ lệ ký quỹ thấp hơn ngưỡng an toàn",
+              "Khi thị trường tăng điểm mạnh",
+              "Khi nhà đầu tư muốn chốt lời"
+            ],
+            "correctIndex": 1,
+            "explanation": "Force Sell là cơ chế quản trị rủi ro khi tài sản đảm bảo của nhà đầu tư không còn đủ đáp ứng yêu cầu ký quỹ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_562f6ce24f",
+      "title": "PNJ bất ngờ nằm sàn sau chuỗi tăng giá",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797841409509-1797841410464843017077.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-21",
+      "summary": "Cổ phiếu PNJ đảo chiều giảm sàn với khối lượng chờ bán lớn sau khi đã tăng hơn 30% trong chưa đầy 2 tuần.",
+      "highlights": [
+        "PNJ giảm sàn",
+        "Đã tăng hơn 30% trong chưa đầy 2 tuần",
+        "Hàng triệu đơn vị chờ bán"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau giai đoạn tăng trưởng nóng hơn 30% trong chưa đầy 2 tuần, PNJ bất ngờ đảo chiều giảm sàn. Hiện tại, dư bán tại mã này lên tới hàng triệu đơn vị, cho thấy áp lực chốt lời đột ngột.",
+        "## Tác động thực tế",
+        "Sự đảo chiều nhanh chóng của PNJ phản ánh tâm lý chốt lời quyết liệt của nhà đầu tư sau nhịp tăng ngắn hạn. Điều này có thể làm thay đổi P/E của doanh nghiệp và gây áp lực lên nhóm bán lẻ trong ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi khối lượng khớp lệnh tại vùng giá sàn để xác định lực cầu bắt đáy. Sự ổn định của PNJ trong các phiên tới sẽ là chỉ báo cho tâm lý nhóm ngành bán lẻ."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Chỉ số đo lường mối quan hệ giữa giá hiện tại và thu nhập trên mỗi đơn vị cổ phần.",
+          "context": "Nhịp tăng giá 30% của PNJ đã làm thay đổi đáng kể P/E, khiến định giá trở nên đắt đỏ hơn trước khi xảy ra phiên giảm sàn.",
+          "quiz": {
+            "question": "Chỉ số P/E cao thường hàm ý điều gì?",
+            "options": [
+              "Doanh nghiệp đang thua lỗ",
+              "Nhà đầu tư kỳ vọng tăng trưởng cao",
+              "Giá đang rẻ hơn giá trị thực",
+              "Cổ tức luôn cao"
+            ],
+            "correctIndex": 1,
+            "explanation": "P/E cao phản ánh kỳ vọng của nhà đầu tư vào khả năng tăng trưởng thu nhập trong tương lai của doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_0f2e570d46",
+      "title": "Kienlongbank tăng giá 133% trong hai tháng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/dieu-it-ai-ngo-toi-gia-co-phieu-kienlongbank-vuot-bidv-techcombank-acb-vpbank-dat-gan-gap-ruoi-mb-va-gap-doi-shb-188261221152646623.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/logo-kienlongbank-klb-giao-dich-all-in-one-9-2-1797841419150168069009-0-0-937-1500-crop-1797841423661957001115.jpg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-21",
+      "summary": "Kienlongbank ghi nhận mức tăng 133% trong hai tháng, vượt thị giá của nhiều ngân hàng lớn hơn về quy mô tài sản.",
+      "highlights": [
+        "Tăng hơn 133% trong chưa đầy hai tháng",
+        "Vượt thị giá BIDV, Techcombank, ACB, VPBank",
+        "Đắt gần gấp rưỡi MB và gấp đôi SHB"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong chưa đầy hai tháng, Kienlongbank đã tăng hơn 133%. Mức tăng này đưa thị giá của ngân hàng vượt qua nhiều tên tuổi lớn như BIDV, Techcombank, ACB, VPBank, đồng thời đắt gần gấp rưỡi MB và gấp đôi SHB.",
+        "## Tác động thực tế",
+        "Sự chênh lệch giữa thị giá và quy mô tài sản/vốn chủ sở hữu đặt ra câu hỏi về định giá P/B của Kienlongbank so với các ngân hàng cùng ngành. Dòng tiền đang có sự phân hóa mạnh mẽ, ưu tiên các mã có biến động giá cao thay vì các ngân hàng có quy mô lớn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các báo cáo tài chính sắp tới để kiểm chứng liệu sự tăng giá này có được hỗ trợ bởi các chỉ số cơ bản hay chỉ là biến động kỹ thuật. Cần thận trọng với rủi ro điều chỉnh khi thị giá đã tách rời đáng kể so với các ngân hàng có quy mô tương đương hoặc lớn hơn."
+      ],
+      "terms": [
+        {
+          "term": "P/B",
+          "meaning": "Tỷ lệ so sánh giá hiện tại với giá trị sổ sách của doanh nghiệp.",
+          "context": "Việc Kienlongbank tăng giá mạnh khiến P/B của ngân hàng này trở nên cao hơn đáng kể so với các ngân hàng lớn khác, gây ra sự bất hợp lý về định giá.",
+          "quiz": {
+            "question": "Tỷ lệ P/B thấp hơn 1 có ý nghĩa gì?",
+            "options": [
+              "Giá đang cao hơn giá trị sổ sách",
+              "Giá đang thấp hơn giá trị sổ sách",
+              "Doanh nghiệp không có nợ",
+              "Doanh nghiệp tăng trưởng nhanh"
+            ],
+            "correctIndex": 1,
+            "explanation": "P/B < 1 cho thấy giá cổ phiếu đang giao dịch thấp hơn giá trị tài sản ròng trên sổ sách của doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_1a43fe75e0",
+      "title": "SHB chốt ngày thanh toán gần 3.200 tỷ đồng cổ tức tiền mặt, tỷ lệ 6%",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/shb-chot-ngay-thanh-toan-gan-3200-ty-dong-co-tuc-tien-mat-ty-le-6-188261221152323487.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797841339533-1797841341625740694592.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-21",
+      "summary": "SHB chuẩn bị chi gần 3.200 tỷ đồng để trả cổ tức năm 2025 bằng tiền mặt với tỷ lệ 6% trên tổng số hơn 5,3 tỷ đơn vị lưu hành.",
+      "highlights": [
+        "Hơn 5,3 tỷ đơn vị lưu hành",
+        "Gần 3.200 tỷ đồng chi trả",
+        "Tỷ lệ 6% năm 2025"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng SHB vừa chốt phương án chi trả cổ tức năm 2025 bằng tiền mặt với tỷ lệ 6%. Với hơn 5,3 tỷ đơn vị đang lưu hành trên sàn, tổng số tiền dự kiến được nhà băng này rót ra để hoàn tất đợt thanh toán lên tới gần 3.200 tỷ đồng.",
+        "## Tác động thực tế",
+        "Việc bơm một lượng tiền mặt lớn trực tiếp về tài khoản người sở hữu giúp gia tăng dòng tiền thu về cho cổ đông. Đây là tín hiệu phản ánh nền tảng tài chính ổn định và năng lực cân đối nguồn vốn của nhà băng này trong giai đoạn vừa qua.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao lịch trình chốt quyền cụ thể và thời điểm tiền mặt chính thức về tài khoản giao dịch. Cùng với đó, hiệu suất phân bổ nguồn lực của nhà băng này trong các quý tiếp theo cũng là yếu tố đáng quan tâm."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_162cb619fc",
+      "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/lai-suat-lien-ngan-hang-giam-manh-them-nhieu-ngan-hang-ha-lai-suat-huy-dong-188261221091716596.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797819397882-1797819398175319841222.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-21",
+      "summary": "Lãi suất liên ngân hàng giảm ở hầu hết kỳ hạn từ 14 - 20/12/2026, trong đó kỳ hạn qua đêm lùi về 2,16%/năm, thấp nhất từ đầu tháng 10/2026.",
+      "highlights": [
+        "Kỳ hạn qua đêm còn 2,16%/năm",
+        "Tuần từ 14 - 20/12/2026",
+        "Nhiều nhà băng hạ lãi suất huy động trung và dài hạn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong tuần từ 14 - 20/12/2026, lãi suất trên thị trường liên ngân hàng ghi nhận mức sụt giảm mạnh ở phần lớn các kỳ hạn. Đáng chú ý, lãi suất qua đêm đã lùi sâu xuống mức 2,16%/năm, đánh dấu mức thấp nhất kể từ đầu tháng 10/2026. Song song với đó, một số ngân hàng thương mại tiếp tục điều chỉnh giảm lãi suất huy động, tập trung chủ yếu ở các kỳ hạn trung và dài hạn.",
+        "## Tác động thực tế",
+        "Sự thu hẹp của chi phí vay mượn giữa các nhà băng phản ánh trạng thái dồi dào về thanh khoản ngắn hạn hệ thống. Điều này tạo áp lực giảm nhẹ lên chi phí vốn đầu vào, hỗ trợ các tổ chức tín dụng có thêm dư địa duy trì mặt bằng chi phí cho vay hợp lý nhằm kích thích hấp thụ nguồn vốn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát liệu xu hướng giảm này có tiếp tục duy trì qua giai đoạn cao điểm cuối năm hay không khi nhu cầu thanh toán thường có xu hướng biến động. Phản ứng điều chỉnh tiếp theo của các nhà băng quy mô vừa và nhỏ cũng là chỉ báo quan trọng."
+      ],
+      "terms": [
+        {
+          "term": "lãi suất liên ngân hàng",
+          "meaning": "Chi phí vay mượn vốn ngắn hạn lẫn nhau giữa các tổ chức tín dụng với nhau.",
+          "context": "Việc chỉ báo này hạ sâu phản ánh nguồn tiền ngắn hạn trong hệ thống đang rất dư dả.",
+          "quiz": {
+            "question": "Lãi suất liên ngân hàng phản ánh điều gì trong hệ thống tài chính?",
+            "options": [
+              "Chi phí vay mượn vốn ngắn hạn giữa các tổ chức tín dụng",
+              "Mức chi trả cổ tức hàng năm của các nhà băng",
+              "Biên độ lợi nhuận ròng của các doanh nghiệp phi tài chính",
+              "Tỷ lệ trích lập dự phòng rủi ro nợ xấu"
+            ],
+            "correctIndex": 0,
+            "explanation": "Đây là chi phí mà các nhà băng vay mượn lẫn nhau trên thị trường bán buôn ngắn hạn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_fa30f8f3fa",
+      "title": "Việt Nam sắp có cây cầu lập kỷ lục Đông Nam Á: Nhịp chính dài 250m, hai trụ tháp cao tương đương tòa nhà 40 tầng, vốn gần 5.000 tỷ đồng",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/viet-nam-sap-co-cay-cau-lap-ky-luc-dong-nam-a-nhip-chinh-dai-250m-hai-tru-thap-cao-tuong-duong-toa-nha-40-tang-von-gan-5000-ty-dong-noi-dong-nai-voi-tp-giau-nhat-viet-nam-188261221142328345.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797837755973-1797837756350867364630.jpg",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-21",
+      "summary": "Cầu Phước An với tổng vốn gần 5.000 tỷ đồng nối Đồng Nai và cảng Cái Mép – Thị Vải đã hoàn thành 97% phần cầu chính, sở hữu nhịp Extradosed dài 250m kỷ lục Đông Nam Á.",
+      "highlights": [
+        "Tổng vốn gần 5.000 tỷ đồng",
+        "Hoàn thành 97% phần cầu chính",
+        "Nhịp Extradosed dài 250m kỷ lục Đông Nam Á"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Dự án giao thông trọng điểm cầu Phước An với tổng mức đầu tư gần 5.000 tỷ đồng kết nối Đồng Nai với khu vực cảng Cái Mép – Thị Vải đã hoàn thành được 97% phần cầu chính. Công trình nổi bật với nhịp Extradosed dài 250m, ghi nhận mức kỷ lục tại khu vực Đông Nam Á đối với loại kết cấu này, đi kèm hai trụ tháp cao tương đương tòa nhà 40 tầng.",
+        "## Tác động thực tế",
+        "Việc tiến sát mốc hoàn thiện toàn diện giúp khơi thông tuyến huyết mạch hạ tầng giao thông liên vùng, thúc đẩy hoạt động logistics và vận tải hàng hóa qua các cảng biển lớn. Tác động lan tỏa này sẽ tạo động lực phát triển cho bất động sản công nghiệp và dân cư khu vực xung quanh khi khả năng kết nối được rút ngắn đáng kể.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ thi công 3% hạng mục còn lại để xác định thời điểm chính thức thông xe dự án. Hiệu quả khai thác thực tế của tuyến đường kết nối khi đi vào vận hành toàn tuyến cũng cần được đánh giá."
+      ],
+      "terms": []
+    },
     {
       "id": "art_32c664cbb8",
       "title": "Chứng khoán Việt Nam trước nguy cơ giảm 4 tháng liên tiếp chưa từng có trong 20 năm",
