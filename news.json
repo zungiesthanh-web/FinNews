@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-12-21 16:52 ICT",
+  "updatedAt": "2026-12-22 07:26 ICT",
   "articles": [
+    {
+      "id": "art_6f5cb4b97e",
+      "title": "VN-Index mất gần 25 điểm phiên đầu tuần do áp lực bán tháo diện rộng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/nha-dau-tu-ban-thao-tren-dien-rong-vn-index-mat-gan-25-diem-phien-dau-tuan-188261221185257686.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797853938122-17978539391781362233873.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-22",
+      "summary": "Thị trường chứng khoán ghi nhận phiên lao dốc mạnh đầu tuần 21/12 khi VN-Index mất gần 25 điểm dưới áp lực bán tháo diện rộng tại các nhóm ngành chủ chốt.",
+      "highlights": [
+        "VN-Index giảm gần 25 điểm trong phiên giao dịch ngày 21/12",
+        "Áp lực bán tập trung mạnh vào nhóm ngân hàng, bất động sản và chứng khoán",
+        "Khối ngoại quay lại bán ròng hơn 761 tỷ đồng với thanh khoản duy trì ở mức thấp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTrong phiên giao dịch đầu tuần 21/12, áp lực bán tháo đã diễn ra trên diện rộng và tập trung chủ yếu ở các nhóm ngành trọng điểm như ngân hàng, bất động sản và chứng khoán. Hậu quả là chỉ số VN-Index đã sụt giảm gần 25 điểm, đi kèm với thanh khoản toàn sàn tiếp tục duy trì ở mức thấp và khối ngoại ghi nhận giá trị bán ròng lên tới hơn 761 tỷ đồng.",
+        "## Tác động thực tế\nĐợt sụt giảm mạnh này trực tiếp làm suy yếu tâm lý giao dịch chung, đẩy rủi ro xuất hiện lệnh gọi ký quỹ (Call Margin) lên cao tại các tài khoản sử dụng đòn bẩy tài chính lớn. Việc thanh khoản teo tóp trong khi khối ngoại duy trì xả hàng mạnh cho thấy dòng tiền nội chưa sẵn sàng bắt đáy, tạo áp lực điều chỉnh ngắn hạn lên định giá chung của toàn bộ sàn.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao diễn biến thanh khoản tại các vùng hỗ trợ kỹ thuật mạnh trong những phiên tới để xác định lực cầu có quay trở lại hay không. Ngoài ra, động thái giao dịch của khối ngoại và diễn biến giải chấp tài khoản tại các công ty trung gian cũng là các biến số cốt lõi cần quản trị rủi ro chặt chẽ."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Thông báo yêu cầu nhà đầu tư bổ sung tài sản đảm bảo khi tỷ lệ đòn bẩy tài chính vượt ngưỡng an toàn do giá trị tài sản sụt giảm.",
+          "context": "Nhịp giảm gần 25 điểm của chỉ số có thể kích hoạt làn sóng Call Margin tại các tài khoản vay nợ lớn.",
+          "quiz": {
+            "question": "Call Margin xảy ra khi nào đối với tài khoản giao dịch sử dụng đòn bẩy?",
+            "options": [
+              "Khi giá trị tài sản ròng giảm xuống dưới tỷ lệ ký quỹ duy trì tối thiểu",
+              "Khi các lệnh mua khớp lệnh liên tục ở mức giá trần",
+              "Khi nhà đầu tư muốn nộp thêm tiền mặt vào tài khoản",
+              "Khi khối ngoại thực hiện mua ròng trên toàn thị trường"
+            ],
+            "correctIndex": 0,
+            "explanation": "Call Margin là yêu cầu bổ sung tài sản khi tài khoản chạm ngưỡng rủi ro do giá giảm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_78c0a5537e",
+      "title": "KBSV dự báo lợi nhuận Vietcombank năm 2027 vượt 58.500 tỷ đồng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797865676308-17978656766091036975609.jpeg",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-22",
+      "summary": "Công ty chứng khoán KBSV đưa ra dự báo Vietcombank đạt hơn 58.500 tỷ đồng lợi nhuận trước thuế vào năm 2027, tuy nhiên thu nhập trên mỗi cổ phần lại được phóng dự giảm hơn 7%.",
+      "highlights": [
+        "KBSV dự báo lợi nhuận trước thuế năm 2027 đạt hơn 58.500 tỷ đồng",
+        "Chỉ số EPS (thu nhập trên mỗi cổ phiếu) được dự phóng giảm hơn 7%",
+        "Mâu thuẫn giữa quy mô tổng số lãi và chỉ tiêu phân bổ trên từng đơn vị vốn góp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTheo báo cáo phân tích mới đây từ KBSV, Vietcombank được kỳ vọng sẽ thiết lập mức lợi nhuận trước thuế vượt mốc 58.500 tỷ đồng trong năm 2027. Tuy nhiên, điểm nghịch lý là dù tổng số lãi tăng trưởng, chỉ tiêu thu nhập trên mỗi cổ phiếu (EPS) của nhà băng này lại được dự phóng suy giảm hơn 7% so với giai đoạn trước.",
+        "## Tác động thực tế\nSự phân kỳ giữa tổng mức lãi gia tăng nhưng chỉ số EPS lại giảm cho thấy quy mô pha loãng hoặc sự gia tăng số lượng giấy tờ có giá đang vượt tốc độ tăng trưởng của phần trăm lãi ròng. Điều này ảnh hưởng trực tiếp đến cách nhìn nhận của dòng tiền dài hạn về khả năng tối ưu hóa hiệu quả sinh lời trên từng đơn vị vốn góp thực tế của nhà băng.",
+        "## Điểm cần theo dõi tiếp\nGiới phân tích sẽ tiếp tục theo dõi các báo cáo chi tiết về chiến lược tăng vốn hoặc các kế hoạch phát hành giấy tờ tài chính sắp tới của nhà băng này. Các biến số về tốc độ tăng trưởng tín dụng cốt lõi và chi phí trích lập dự phòng trong các kỳ tới cũng sẽ quyết định độ chính xác của các mô hình dự phóng dài hạn."
+      ],
+      "terms": [
+        {
+          "term": "EPS",
+          "meaning": "Phần lợi nhuận ròng phân bổ cho mỗi cổ phần phổ thông đang lưu hành trên thị trường.",
+          "context": "Dù tổng số lãi tăng trưởng, chỉ số EPS của nhà băng này vẫn được dự phóng giảm hơn 7% do yếu tố pha loãng.",
+          "quiz": {
+            "question": "Chỉ số EPS phản ánh điều gì đối với một tổ chức niêm yết?",
+            "options": [
+              "Mức lợi nhuận phân bổ cho mỗi đơn vị cổ phần phổ thông",
+              "Tỷ lệ đòn bẩy tài chính tối đa được vay",
+              "Biên độ dao động giá giao dịch trong phiên",
+              "Tỷ lệ cổ tức tiền mặt chi trả hàng năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "EPS đo lường khả năng tạo ra phần lời trên mỗi cổ phần."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_5893c12686",
+      "title": "Thuế Quảng Trị công khai 134 đơn vị nợ thuế hơn 2.065 tỷ đồng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797839139949-17978391404511009402572.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-22",
+      "summary": "Cơ quan thuế tỉnh Quảng Trị chính thức công khai danh sách 134 đơn vị nợ ngân sách Nhà nước tổng số tiền hơn 2.065 tỷ đồng, trong đó hai cái tên lớn chiếm hơn một nửa.",
+      "highlights": [
+        "Tổng số tiền nợ ngân sách Nhà nước của 134 đơn vị là hơn 2.065 tỷ đồng",
+        "Tập đoàn FLC đứng đầu danh sách với khoản nợ gần 693,1 tỷ đồng",
+        "Sơn Hải Riverside xếp tiếp theo với số tiền nợ hơn 368,5 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nCơ quan thuế tỉnh Quảng Trị vừa chính thức công bố danh sách gồm 134 người nộp thuế còn nợ đọng các khoản nghĩa vụ với ngân sách Nhà nước với tổng số tiền lên đến hơn 2.065 tỷ đồng. Trong đó, Tập đoàn FLC dẫn đầu danh sách nợ với khoản tiền gần 693,1 tỷ đồng, theo sau là Sơn Hải Riverside với hơn 368,5 tỷ đồng, khiến hai đơn vị này chiếm hơn một nửa tổng số nợ công bố.",
+        "## Tác động thực tế\nViệc cưỡng chế và công khai danh sách nợ thuế lớn phản ánh nỗ lực siết chặt kỷ luật tài ngân sách của cơ quan quản lý nhà nước địa phương. Đối với các đơn vị liên quan, việc bị bêu tên và vướng các khoản nợ nghìn tỷ tiếp tục làm suy giảm nghiêm trọng uy tín pháp lý, ảnh hưởng trực tiếp đến khả năng triển khai các dự án mới cũng như tái cấu trúc tài chính.",
+        "## Điểm cần theo dõi tiếp\nGiới quan sát sẽ theo dõi các bước xử lý tiếp theo của cơ quan thuế như phong tỏa hóa đơn hay các biện pháp cưỡng chế tài sản đối với các tổ chức đứng đầu danh sách nợ. Phản hồi và kế hoạch xử lý dòng tiền trả nợ từ phía các đơn vị bị điểm tên cũng là yếu tố quan trọng cần ghi nhận."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_eb309ab936",
+      "title": "Cảng Đoạn Xá niêm yết bổ sung cổ phiếu thưởng mở đường huy động 200 tỷ",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
+      "image": "https://image.vietstock.vn/2026/12/21/DXP_1015395.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-22",
+      "summary": "Sở Giao dịch Chứng khoán Hà Nội chấp thuận cho CTCP Cảng Đoạn Xá niêm yết bổ sung gần 8.99 triệu đơn vị từ nguồn vốn chủ sở hữu.",
+      "highlights": [
+        "HNX chấp thuận niêm yết bổ sung gần 8.99 triệu đơn vị",
+        "Nguồn phát hành từ vốn chủ sở hữu dưới dạng thưởng",
+        "Hiệu lực triển khai từ ngày 23/12"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sở Giao dịch Chứng khoán Hà Nội (HNX) vừa chính thức chấp thuận cho CTCP Cảng Đoạn Xá (HNX: DXP) niêm yết bổ sung gần 8.99 triệu đơn vị phát hành từ nguồn vốn chủ sở hữu, có hiệu lực từ ngày 23/12.",
+        "## Tác động thực tế",
+        "Động thái bổ sung khối lượng lưu hành này là bước chuẩn bị kỹ thuật quan trọng nhằm mở đường cho phương án huy động 200 tỷ đồng sắp tới của doanh nghiệp, giúp cải thiện quy mô giao dịch.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao tiến độ triển khai phương án huy động 200 tỷ đồng và phản ứng cung cầu của dòng tiền trên sàn HNX kể từ ngày hiệu lực 23/12."
+      ],
+      "terms": [
+        {
+          "term": "Vốn chủ sở hữu",
+          "meaning": "Phần tài sản thuần của doanh nghiệp thuộc quyền sở hữu của các cổ đông, hình thành từ đóng góp ban đầu và lợi nhuận giữ lại.",
+          "context": "Cảng Đoạn Xá sử dụng nguồn lực nội bộ này để phát hành thêm cho hiện hữu.",
+          "quiz": {
+            "question": "Bản chất của nguồn phát hành từ vốn chủ sở hữu là gì?",
+            "options": [
+              "Sử dụng nguồn lực nội tại của doanh nghiệp để tăng quy mô",
+              "Vay nợ trực tiếp từ các tổ chức tín dụng",
+              "Phát hành giấy tờ có thu tiền mặt ngay lập tức",
+              "Bán tài sản cố định lấy tiền mặt"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phát hành từ vốn chủ sở hữu tận dụng thặng dư hoặc quỹ tích lũy nội bộ để phân bổ thêm cho hiện hữu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_0e587f45e7",
+      "title": "Capital One thâu tóm Cars.com trị giá khoảng 993 triệu USD",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "image": "",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-22",
+      "summary": "Capital One tiến hành thâu tóm Cars.com với định giá khoảng 993 triệu USD nhằm mở rộng danh mục hoạt động mảng ô tô.",
+      "highlights": [
+        "Giá trị thương vụ đạt khoảng 993 triệu USD",
+        "Mở rộng hệ sinh thái ngoài Auto Navigator và Dealer Navigator",
+        "Tăng cường năng lực phân khúc phương tiện di chuyển"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tập đoàn tài chính Capital One tiến hành thâu tóm Cars.com với giá trị giao dịch ước tính khoảng 993 triệu USD, đánh dấu một thương vụ M&A đáng chú ý trong lĩnh vực dịch vụ phương tiện.",
+        "## Tác động thực tế",
+        "Thương vụ này trực tiếp giúp mở rộng danh mục hoạt động của Capital One Auto vươn xa hơn các nền tảng hiện tại như Auto Navigator và Dealer Navigator, gia tăng thị phần trong chuỗi giá trị.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới phân tích sẽ theo dõi các bước tích hợp hệ thống tiếp theo và tác động của khoản chi gần một tỷ đô la này lên các chỉ tiêu cân đối tài chính hợp nhất của tập đoàn."
+      ],
+      "terms": []
+    },
     {
       "id": "art_0cebf0f4c8",
       "title": "Khối ngoại bán ròng 761 tỷ đồng trong phiên VN-Index giảm 25 điểm",
@@ -4272,583 +4439,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "art_c462924982",
-      "title": "'Siết' giới hạn đầu tư trái phiếu: Thách thức lớn cho danh mục công ty chứng khoán",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/siet-gioi-han-dau-tu-trai-phieu-cac-cong-ty-chung-khoan-dang-rot-von-ra-sao-188261214170105024.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797242436064-17972424363721421188473.webp",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-14",
-      "summary": "Bộ Tài chính đề xuất giới hạn tổng giá trị đầu tư giấy tờ nợ của một tổ chức phát hành tại định chế môi giới không vượt quá 15% vốn chủ sở hữu, đặt áp lực lớn lên lượng tài sản nắm giữ hàng trăm nghìn tỷ đồng.",
-      "highlights": [
-        "Đề xuất giới hạn đầu tư giấy tờ nợ của một tổ chức phát hành không quá 15% vốn chủ sở hữu",
-        "Các định chế môi giới đang nắm giữ lượng lớn giấy tờ nợ lên tới hàng trăm nghìn tỷ đồng",
-        "Quy định do Bộ Tài chính đề xuất nhằm kiểm soát rủi ro hệ thống"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Bộ Tài chính vừa đưa ra đề xuất quan trọng về việc giới hạn tổng giá trị đầu tư trái phiếu doanh nghiệp của một tổ chức phát hành tại công ty chứng khoán không vượt quá 15% vốn chủ sở hữu. Hiện tại, các công ty chứng khoán đang nắm giữ lượng lớn trái phiếu lên tới hàng trăm nghìn tỷ đồng, tạo ra sự quan tâm lớn về cách thức các đơn vị này đang rót vốn.",
-        "## Tác động thực tế",
-        "Quy định mới này nếu áp dụng sẽ trực tiếp buộc các công ty chứng khoán phải cơ cấu lại danh mục tự doanh, giảm tỷ trọng nắm giữ giấy tờ nợ của từng tổ chức phát hành đơn lẻ để tuân thủ ngưỡng 15% vốn chủ sở hữu. Điều này ảnh hưởng mạnh đến chiến lược phân bổ nguồn vốn và hiệu suất sinh lời từ mảng tự doanh của các định chế này.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát phản ứng chính sách từ cơ quan quản lý và lộ trình áp dụng quy định. Đồng thời, việc các công ty chứng khoán xử lý lượng giấy tờ nợ vượt hạn mức như thế nào là biến số cốt lõi."
-      ],
-      "terms": [
-        {
-          "term": "Vốn chủ sở hữu",
-          "meaning": "Tổng nguồn vốn ròng thuộc quyền sở hữu của các cổ đông trong một tổ chức",
-          "context": "Làm căn cứ để tính toán và giới hạn tỷ lệ đầu tư giấy tờ nợ tối đa theo đề xuất mới",
-          "quiz": {
-            "question": "Vốn chủ sở hữu trong bối cảnh giới hạn đầu tư đóng vai trò gì?",
-            "options": [
-              "Làm mốc tham chiếu để tính tỷ lệ 15% giá trị đầu tư tối đa",
-              "Xác định tổng số lượng cổ phiếu niêm yết",
-              "Quyết định mức chi trả cổ tức hàng năm",
-              "Đo lường năng lực thanh khoản ngắn hạn"
-            ],
-            "correctIndex": 0,
-            "explanation": "Đề xuất mới dùng vốn chủ sở hữu làm tỷ trọng mẫu để giới hạn mức đầu tư vào một tổ chức phát hành."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_0880922eb7",
-      "title": "Thống nhất một sàn giao dịch: Thay đổi lịch sử cho VN-Index và nhóm cổ phiếu HNX",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/dung-2-tuần-nua-hang-trieu-nha-dau-tu-chung-khoan-se-chung-kien-mot-thay-doi-mang-tinh-lich-su-18826121415065186.chn",
-      "image": "",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-14",
-      "summary": "Ngày 28/12 tới, gần 300 cổ phiếu HNX sẽ đồng loạt chuyển sang HoSE, đưa toàn bộ thị trường giao dịch tập trung về một sàn với hai bảng Prime Board và Standard Board.",
-      "highlights": [
-        "Gần 300 cổ phiếu niêm yết trên HNX chuyển sang HoSE vào ngày 28/12",
-        "Được tính vào VN-Index ngay trong phiên giao dịch đầu tiên",
-        "Thị trường niêm yết tập trung về một sàn với hai bảng Prime Board và Standard Board"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Đúng 2 tuần nữa, cụ thể vào ngày 28/12, gần 300 cổ phiếu đang niêm yết trên HNX sẽ đồng loạt chuyển sang HoSE và được tính vào VN-Index ngay trong phiên đầu tiên. Sự kiện này đánh dấu mốc thị trường cổ phiếu niêm yết tập trung về một sàn duy nhất, đi kèm hai bảng phân loại mới là Prime Board và Standard Board.",
-        "## Tác động thực tế",
-        "Việc gom toàn bộ cổ phiếu về một sàn giao dịch và đưa nhóm HNX vào VN-Index sẽ làm thay đổi đáng kể cấu trúc kỹ thuật của chỉ số đại diện, đồng thời tác động trực tiếp đến dòng vốn của các quỹ ETF sử dụng VN-Index làm benchmark. Tiêu chuẩn phân loại mới giữa Prime Board và Standard Board cũng yêu cầu các doanh nghiệp phải minh bạch hơn để giữ chân dòng tiền.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi kỹ các tiêu chí phân loại của Prime Board và Standard Board. Phản ứng tái cơ cấu của các quỹ chỉ số vào ngày 28/12 là yếu tố cần quan sát."
-      ],
-      "terms": [
-        {
-          "term": "VN-Index",
-          "meaning": "Chỉ số đo lường tổng giá trị vốn hóa của tất cả các mã niêm yết trên sàn HoSE",
-          "context": "Nhận thêm lượng lớn gần 300 mã từ sàn HNX chuyển sang tính toán từ phiên 28/12",
-          "quiz": {
-            "question": "Sự kiện ngày 28/12 sẽ tác động thế nào tới VN-Index?",
-            "options": [
-              "Đưa gần 300 mã cổ phiếu từ HNX vào tính toán trực tiếp ngay phiên đầu",
-              "Loại bỏ toàn bộ các mã có vốn hóa nhỏ ra khỏi chỉ số",
-              "Thay đổi phương pháp tính giá trị tài sản ròng của quỹ ETF",
-              "Chuyển đổi hoàn toàn phương thức khớp lệnh sang định giá liên tục"
-            ],
-            "correctIndex": 0,
-            "explanation": "Gần 300 cổ phiếu từ HNX sẽ đồng loạt chuyển sang HoSE và được tính vào VN-Index ngay trong phiên đầu tiên."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_b6c292fdd7",
-      "title": "Lãi suất huy động hạ nhiệt: Vì sao dòng tiền chưa quay lại thị trường?",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/lai-suat-da-ha-nhiet-vi-sao-dong-tien-van-chua-tro-lai-thi-truong-chung-khoan-188261214135450961.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797231275114-17972312754941983495740.png",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-14",
-      "summary": "Mặt bằng chi phí huy động vốn đã đảo chiều giảm từ tháng 10/2026, nhưng thanh khoản thị trường vẫn giảm hơn 60% so với tháng 1 do dòng tiền còn kẹt ở các khoản tiết kiệm lãi suất cao.",
-      "highlights": [
-        "Chi phí huy động vốn đảo chiều giảm từ tháng 10/2026",
-        "Thanh khoản giảm hơn 60% so với tháng 1, chạm mức thấp nhất kể từ đầu năm",
-        "Quá trình dịch chuyển dòng tiền cần độ trễ từ 3-6 tháng theo đánh giá của MBS"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Mặc dù mặt bằng lãi suất huy động đã đảo chiều giảm từ tháng 10/2026, thanh khoản thị trường chứng khoán vẫn tiếp tục đi xuống, ghi nhận mức sụt giảm hơn 60% so với tháng 1 và chạm đáy thấp nhất kể từ đầu năm. Theo phân tích từ Công ty CP Chứng khoán MB (MBS), một lượng lớn tiền của nhà đầu tư vẫn đang nằm trong các khoản tiết kiệm được gửi ở vùng lãi suất cao trước đó.",
-        "## Tác động thực tế",
-        "Sự chậm trễ trong việc dòng tiền quay trở lại các kênh tài sản rủi ro cho thấy tâm lý thận trọng của người gửi tiền khi các sổ tiết kiệm kỳ hạn dài chưa đến hạn đáo hạn. Điều này khiến thanh khoản chung của thị trường tiếp tục duy trì ở mức thấp, ảnh hưởng đến khả năng hấp thụ các đợt phát hành mới cũng như biên độ dao động giá của các nhóm tài sản.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát độ trễ 3-6 tháng được dự báo bởi MBS xem dòng tiền có thực sự dịch chuyển ra khỏi các khoản tiết kiệm lãi suất cao khi đáo hạn hay không. Sự hồi phục của thanh khoản sẽ phụ thuộc vào mốc thời gian này."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d0e1f649e4",
-      "title": "HDBank muốn tăng vốn điều lệ lên gần 75.000 tỷ đồng",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/hdbank-muon-tang-von-dieu-le-len-gan-75000-ty-dong-188261214140526565.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797231904799-1797231905211189813161.jpg",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "HDBank dự kiến phát hành hơn 976 triệu cổ phiếu trong năm 2027 nhằm chuyển đổi trái phiếu và chào bán riêng lẻ.",
-      "highlights": [
-        "Vốn điều lệ hướng đến gần 75.000 tỷ đồng",
-        "Phát hành hơn 976 triệu cổ phiếu trong năm 2027",
-        "Tỷ lệ sở hữu nước ngoài có thể tiến sát 30%"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "HDBank dự kiến phát hành hơn 976 triệu cổ phiếu trong năm 2027 để thực hiện chuyển đổi trái phiếu và chào bán riêng lẻ cho các nhà đầu tư chứng khoán chuyên nghiệp. Nếu hoàn tất các phương án này, vốn điều lệ của ngân hàng sẽ tăng lên gần 75.000 tỷ đồng và tỷ lệ sở hữu của khối ngoại có thể tiến sát mức tối đa 30%.",
-        "## Tác động thực tế",
-        "Việc mở rộng quy mô vốn qua phương thức phát hành riêng lẻ và chuyển đổi trái phiếu giúp củng cố bộ đệm an toàn vốn, nâng cao hệ số CAR và tạo dư địa tăng trưởng tín dụng mạnh mẽ hơn trong các năm tiếp theo. Đồng thời, việc room ngoại tiến sát 30% phản ánh mức độ quan tâm lớn từ các định chế tài chính quốc tế, hỗ trợ thanh khoản và nâng cao định giá P/B của băng qua các đợt chào bán.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tiến độ phê duyệt từ các cơ quan quản lý nhà nước về phương án phát hành cũng như danh sách nhà đầu tư chiến lược tham gia mua đợt chào bán riêng lẻ năm 2027. Thời điểm chính thức triển khai chuyển đổi trái phiếu cũng là mốc thời gian quan trọng cần lưu ý."
-      ],
-      "terms": [
-        {
-          "term": "trái phiếu chuyển đổi",
-          "meaning": "Loại hình giấy tờ có thu nhập cố định cho phép chủ sở hữu quyền đổi sang cổ phần phổ thông của tổ chức phát hành theo tỷ lệ và điều kiện định sẵn.",
-          "context": "HDBank sử dụng công cụ này để chuyển đổi nghĩa vụ nợ thành vốn chủ sở hữu nhằm gia tăng quy mô vốn điều lệ.",
-          "quiz": {
-            "question": "Bản chất cốt lõi của công cụ này khi đáo hạn hoặc đạt điều kiện chuyển đổi là gì?",
-            "options": [
-              "Chuyển đổi thành cổ phần phổ thông của tổ chức phát hành",
-              "Bắt buộc thanh toán gấp đôi mệnh giá bằng tiền mặt",
-              "Hủy bỏ toàn bộ nghĩa vụ tài chính mà không hoàn trả",
-              "Chuyển đổi thành quyền sở hữu bất động sản thương mại"
-            ],
-            "correctIndex": 0,
-            "explanation": "Đặc tính kỹ thuật chính là quyền hoặc nghĩa vụ chuyển đổi khoản nợ thành vốn chủ sở hữu theo phương án đã được phê duyệt."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_c5cbefee1b",
-      "title": "Tháp tỷ USD Trump Tower được trao quyết định đầu tư, Sunshine Group tung cú hat-trick tại Tây Hồ Tây",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/nong-thap-ty-usd-trump-tower-vua-doi-trao-quyet-dinh-dau-tu-dai-gia-bds-om-quy-dat-khung-tai-tay-ho-tay-tung-cu-hat-trick-chua-tung-co-can-ho-sieu-sang-gia-100-trieu-dong-m2-188261214145032914.chn",
-      "image": "",
-      "category": "realestate",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "Tòa tháp Trump Tower vừa nhận quyết định chấp thuận chủ trương đầu tư, kết hợp với việc Sunshine Group công bố bán hàng tại 3 dự án hạng sang ở khu vực Ciputra - Ngoại giao đoàn.",
-      "highlights": [
-        "Trump Tower nhận quyết định chấp thuận chủ trương đầu tư",
-        "Sunshine Group triển khai chương trình bán hàng tại 3 dự án hạng sang",
-        "Mức giá công bố là 100 triệu đồng/m2 tại khu vực Tây Hồ Tây"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Sáng ngày 14/12, tòa tháp tỷ USD Trump Tower đã được trao quyết định chấp thuận chủ trương đầu tư. Ngay lập tức, Sunshine Group tung cú hat-trick khi công bố chương trình bán căn hộ tại 3 dự án hạng sang nằm trong khu vực Ciputra - Ngoại giao đoàn với mức giá niêm yết 100 triệu đồng/m2.",
-        "## Tác động thực tế",
-        "Sự kiện pháp lý quan trọng của dự án Trump Tower kết hợp với đợt mở bán quy mô lớn tạo hiệu ứng lan tỏa mạnh mẽ cho phân khúc căn hộ hạng sang tại khu vực Tây Hồ Tây. Mức giá 100 triệu đồng/m2 phản ánh kỳ vọng cao về biên lợi nhuận gộp của chủ đầu tư, đồng thời thúc đẩy dòng tiền quay trở lại thị trường thứ cấp và sơ cấp sau giai đoạn dài trầm lắng.",
-        "## Điểm cần theo dõi tiếp",
-        "Thị trường cần theo dõi sát tỷ lệ hấp thụ thực tế của 3 dự án hạng sang vừa được công bố mở bán cũng như tiến độ triển khai xây dựng thực tế của tòa tháp Trump Tower. Các bước hoàn thiện pháp lý tiếp theo của chủ đầu tư sẽ quyết định tốc độ hiện thực hóa dòng tiền từ quỹ đất."
-      ],
-      "terms": [
-        {
-          "term": "tỷ lệ hấp thụ",
-          "meaning": "Đại lượng đo lường tốc độ tiêu thụ số lượng sản phẩm hoặc dịch vụ được đưa ra giao dịch thành công trên tổng lượng cung toàn phân khúc trong một khoảng thời gian.",
-          "context": "Chỉ số này dùng để đánh giá mức độ quan tâm và sức mua thực tế của khách hàng đối với các căn hộ hạng sang giá 100 triệu đồng/m2 tại Tây Hồ Tây.",
-          "quiz": {
-            "question": "Chỉ số này phản ánh điều gì rõ nhất về một dự án khu đô thị?",
-            "options": [
-              "Tốc độ tiêu thụ và sức mua thực tế của khách hàng trên tổng nguồn cung",
-              "Tổng chi phí xây dựng tính trên mỗi mét vuông sàn",
-              "Mức thuế phải nộp hàng năm cho cơ quan quản lý",
-              "Biên độ dao động giá của vật liệu xây dựng trên thị trường"
-            ],
-            "correctIndex": 0,
-            "explanation": "Đo lường lượng hàng hóa bán được so với tổng số lượng mở bán thể hiện chính xác sức mua của thị trường."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_080a125d3d",
-      "title": "Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/2024-03-19T230332Z-1447834591-3249-1711-1797227522.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PDCoOahJU2GKbwgu7hONjw",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "Vietnam Airlines thuê 19 máy bay hơn 3 tỷ USD và Sun PhuQuoc Airways mua tối đa 20 máy bay từ Boeing.",
-      "highlights": [
-        "Vietnam Airlines thuê 19 chiếc 737-8 hơn 3 tỷ USD",
-        "Thỏa thuận hợp tác về động cơ",
-        "Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Vietnam Airlines đã ký hợp đồng thuê 19 chiếc 737-8 với tổng trị giá hơn 3 tỷ USD, đồng thời ký kết thỏa thuận hợp tác về động cơ. Song song đó, Sun PhuQuoc Airways cũng đạt thỏa thuận mua tối đa 20 máy bay Boeing 777X.",
-        "## Tác động thực tế",
-        "Thỏa thuận quy mô lớn này tạo áp lực ngoại tệ ngắn hạn nhưng mở rộng năng lực khai thác đội bay cho các hãng hàng không, đồng thời cải thiện quan hệ thương mại hàng không giữa hai nước.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tiến độ bàn giao phương tiện vận tải và các điều khoản tài chính đi kèm. Liệu chi phí thuê tài chính có làm gia tăng áp lực đòn bẩy ngắn hạn cho doanh nghiệp hay không là yếu tố cần quan sát thêm."
-      ],
-      "terms": [
-        {
-          "term": "Thuê tài chính",
-          "meaning": "Hình thức thuê tài sản dài hạn trong đó bên thuê chịu gần như toàn bộ rủi ro và lợi ích gắn liền với tài sản.",
-          "context": "Vietnam Airlines áp dụng hình thức này cho 19 chiếc 737-8 trị giá hơn 3 tỷ USD.",
-          "quiz": {
-            "question": "Bản chất của hợp đồng thuê tài chính đối với tài sản dài hạn là gì?",
-            "options": [
-              "Bên thuê chịu hầu hết rủi ro và lợi ích gắn liền với tài sản",
-              "Bên cho thuê chịu toàn bộ chi phí bảo dưỡng",
-              "Chỉ mang tính chất thuê ngắn hạn vài tháng",
-              "Không được ghi nhận vào tài sản cố định"
-            ],
-            "correctIndex": 0,
-            "explanation": "Thuê tài chính chuyển giao phần lớn rủi ro và lợi ích gắn liền với quyền sở hữu tài sản cho bên thuê."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_b73e3135e7",
-      "title": "Cổ phiếu ngân hàng tăng đột biến 100% sau 3 tuần, vượt đỉnh lịch sử",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-dot-bien-100-sau-3-tuan-vuot-dinh-lich-su-18826121413432928.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797230579375-1797230579871455788856.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "Một mã băng qua đỉnh lịch sử với mức tăng 100% chỉ trong chưa đầy một tháng, gia tăng 7.500 tỷ đồng vốn hóa.",
-      "highlights": [
-        "Tăng đột biến 100% sau 3 tuần",
-        "Vượt đỉnh lịch sử",
-        "Vốn hóa tăng thêm khoảng 7.500 tỷ đồng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Chỉ trong chưa đầy một tháng, một mã ngành tài chính đã ghi nhận mức tăng trưởng giá 100%, chính thức vượt qua đỉnh lịch sử. Sự bứt phá này giúp quy mô vốn hóa của nhà băng tăng thêm khoảng 7.500 tỷ đồng.",
-        "## Tác động thực tế",
-        "Đà tăng phi mã phản ánh kỳ vọng tích cực của dòng tiền đầu cơ vào nhóm tài chính, qua đó cải thiện đáng kể định giá P/B của tổ chức phát hành nhưng đồng thời kéo theo rủi ro điều chỉnh kỹ thuật khi biên độ biến động quá lớn.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát thanh khoản khớp lệnh tại vùng giá đỉnh và phản ứng của dòng tiền lớn. Liệu áp lực chốt lời ngắn hạn có xuất hiện khi nhiều tài khoản đạt mức sinh lời kỷ lục?"
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_c672a5f667",
-      "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797217413955-17972174143031765512878.jpg",
-      "category": "realestate",
-      "impact": "neutral",
-      "publishedAt": "2026-12-14",
-      "summary": "Vinhomes tăng vốn dự án Hạ Long Xanh thêm 13.000 tỷ đồng và lên kế hoạch phát hành giấy tờ có giá trị lớn.",
-      "highlights": [
-        "Tăng vốn đầu tư dự án Hạ Long Xanh thêm 13.000 tỷ đồng",
-        "Kế hoạch huy động 9.000 tỷ đồng giấy tờ nợ"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Công ty cổ phần Vinhomes vừa quyết định tăng vốn đầu tư cho đại dự án Hạ Long Xanh thêm 13.000 tỷ đồng. Để phục vụ nhu cầu tài chính, doanh nghiệp đồng thời lên kế hoạch huy động 9.000 tỷ đồng thông qua kênh phát hành trái phiếu.",
-        "## Tác động thực tế",
-        "Động thái này cho thấy quyết tâm đẩy nhanh tiến độ triển khai quỹ đất lớn nhưng cũng làm gia tăng nghĩa vụ nợ vay của nhà phát triển. Áp lực dòng tiền trả gốc và lãi trong tương lai sẽ đè nặng lên hiệu quả hoạt động kinh doanh.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi tỷ lệ hấp thụ của đợt phát hành 9.000 tỷ đồng giấy tờ nợ sắp tới cùng mức lãi suất chào bán thực tế. Tiến độ xây dựng thực tế tại đại dự án Hạ Long Xanh là bản lề quyết định dòng tiền dài hạn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_35500f7e6e",
-      "title": "Bắt tạm giam ông Trần Văn Phương, Bí thư đặc khu Cát Hải",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/bat-tam-giam-ong-tran-van-phuong-bi-thu-dac-cat-hai-nguyen-giam-doc-so-tnmt-hai-phong-18826121412295133.chn",
-      "image": "",
-      "category": "realestate",
-      "impact": "negative",
-      "publishedAt": "2026-12-14",
-      "summary": "Ban Thường vụ Thành ủy Hải Phòng khai trừ ra khỏi Đảng đối với ông Trần Văn Phương do bị Cơ quan CSĐT - Bộ Công an khởi tố, bắt tạm giam về tội Nhận hối lộ.",
-      "highlights": [
-        "Ông Trần Văn Phương giữ chức Bí thư Đảng ủy, Chủ tịch HĐND đặc khu Cát Hải và nguyên Giám đốc Sở TN&MT Hải Phòng",
-        "Bị khởi tố, bắt tạm giam về tội Nhận hối lộ",
-        "Bị kỷ luật bằng hình thức khai trừ ra khỏi Đảng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Ban Thường vụ Thành ủy Hải Phòng vừa quyết định thi hành kỷ luật bằng hình thức khai trừ ra khỏi Đảng đối với ông Trần Văn Phương, Bí thư Đảng ủy kiêm Chủ tịch HĐND đặc khu Cát Hải. Nguyên nhân là do ông Phương đã bị Cơ quan Cảnh sát điều tra Bộ Công an khởi tố và bắt tạm giam với tội danh Nhận hối lộ trong thời gian giữ chức vụ Giám đốc Sở Tài nguyên và Môi trường Hải Phòng.",
-        "## Tác động thực tế",
-        "Việc các lãnh đạo cấp cao quản lý đất đai và địa phương vướng vòng lao lý cho thấy công tác thanh tra, kiểm tra pháp lý đang được siết chặt mạnh mẽ. Điều này có thể gây tâm lý thận trọng, làm chậm các quyết định phê duyệt dự án đất đai tại khu vực này trong ngắn hạn, đồng thời tạo áp lực rà soát pháp lý toàn diện đối với các chủ đầu tư liên quan.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi các thông báo tiếp theo từ cơ quan điều tra về phạm vi mở rộng vụ án. Các quyết định thay thế nhân sự chủ chốt tại đặc khu Cát Hải sẽ là yếu tố quyết định tốc độ hồi phục của các thủ tục hành chính tại đây."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_ce34bc0e4e",
-      "title": "Dược Cửu Long giảm sàn 19 phiên liên tiếp",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/duoc-cuu-long-giam-san-19-phien-lien-tiep-830-1523518.htm",
-      "image": "https://image.vietstock.vn/2026/12/14/DCL-san-thumb_1120588.jpg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-14",
-      "summary": "Cổ phiếu DCL của CTCP Dược phẩm Cửu Long tiếp tục ghi nhận phiên giảm sàn thứ 19 liên tiếp trong phiên sáng 14/12 dù doanh nghiệp đã có 3 lần đưa giải trình.",
-      "highlights": [
-        "Mã chứng khoán DCL giao dịch ở mức giá sàn",
-        "Chuỗi giảm sàn kéo dài 19 phiên liên tiếp",
-        "Doanh nghiệp đã 3 lần đưa giải trình với cùng nội dung"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong phiên giao dịch sáng 14/12, mã DCL của CTCP Dược phẩm Cửu Long tiếp tục rơi xuống mức giá sàn. Đây là phiên thứ 19 liên tiếp cổ phiếu này chịu áp lực bán tháo và giảm sàn, trong bối cảnh doanh nghiệp đã có tổng cộng 3 lần phải đưa văn bản giải trình với cùng một nội dung.",
-        "## Tác động thực tế",
-        "Hiện tượng giảm sàn trắng bên mua kéo dài liên tiếp tạo áp lực giải chấp tài sản cực lớn đối với các tài khoản ký quỹ đang ôm mã này. Thanh khoản bị đóng băng hoàn toàn khiến tài sản của cổ đông nhỏ lẻ bị bào mòn nghiêm trọng và gây tâm lý hoang mang lan rộng sang các mã cùng ngành dược phẩm.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi sát các thông tin giải trình chính thức tiếp theo từ ban lãnh đạo CTCP Dược phẩm Cửu Long để làm rõ nguyên nhân gốc rễ. Đồng thời, các công ty môi giới sẽ phải tiến hành các biện pháp quản trị rủi ro liên quan đến tài khoản ký quỹ của cổ đông."
-      ],
-      "terms": [
-        {
-          "term": "Force Sell",
-          "meaning": "Hành động công ty chứng khoán tự động bán giải chấp tài sản của khách hàng khi tỷ lệ tài sản sụt giảm dưới ngưỡng an toàn.",
-          "context": "Chuỗi giảm sàn 19 phiên liên tiếp của DCL khả năng cao kích hoạt lệnh Force Sell trên diện rộng đối với các tài khoản sử dụng đòn bẩy.",
-          "quiz": {
-            "question": "Bản chất của Force Sell là gì?",
-            "options": [
-              "Công ty chứng khoán tự động bán tài sản khi tài khoản vi phạm tỷ lệ ký quỹ an toàn",
-              "Nhà đầu tư chủ động mua thêm lượng lớn tài sản giá rẻ",
-              "Doanh nghiệp phát hành thêm cổ phần để gọi vốn",
-              "Ngân hàng trung ương hạ hạn mức cấp tín dụng"
-            ],
-            "correctIndex": 0,
-            "explanation": "Force Sell là cơ chế tự động bán bớt tài sản của công ty chứng khoán nhằm thu hồi nợ vay ký quỹ khi giá trị tài sản đảm bảo giảm sâu."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_2318da8387",
-      "title": "Gỡ nút thắt giá điện cho Data center và tác động đến nhóm công nghệ",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/go-nut-that-gia-dien-cho-data-center-nhom-co-phieu-cong-nghe-co-lay-lai-xu-huong-tang-830-1523439.htm",
-      "image": "https://image.vietstock.vn/2026/12/14/cpcongnghe1312.png",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-14",
-      "summary": "Sự thiếu nhất quán trong cơ chế tính giá điện đang bào mòn biên lợi nhuận của các doanh nghiệp vận hành hệ thống 24/7 như Viettel, FPT, CMC.",
-      "highlights": [
-        "Các doanh nghiệp chịu ảnh hưởng gồm Viettel, FPT, CMC",
-        "Hệ thống trung tâm dữ liệu phải vận hành liên tục 24/7",
-        "Thiếu nhất quán trong cơ chế tính giá điện gây áp lực lên chi phí vận hành"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Các tập đoàn công nghệ lớn như Viettel, FPT và CMC đang phải đối mặt với bài toán chi phí khi vận hành hệ thống trung tâm dữ liệu 24/7. Vấn đề cốt lõi nằm ở sự thiếu nhất quán trong cơ chế tính giá điện, trực tiếp bào mòn hiệu quả hoạt động và đặt dấu hỏi về sức hấp dẫn của hạ tầng số Việt Nam.",
-        "## Tác động thực tế",
-        "Chi phí năng lượng chiếm tỷ trọng lớn trong cơ cấu chi phí vận hành của hạ tầng máy chủ quy mô lớn. Việc thiếu một khung chính sách giá điện ổn định, đồng bộ sẽ làm suy giảm sức hút của nhóm ngành này đối với các dòng vốn trung và dài hạn chuyên biệt về hạ tầng số.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi các động thái chính sách từ cơ quan quản lý năng lượng trong việc ban hành quy định giá điện chuyên biệt cho các trung tâm dữ liệu. Phản ứng của các doanh nghiệp công nghệ lớn về giải pháp tối ưu hóa năng lượng cũng là yếu tố quan trọng."
-      ],
-      "terms": [
-        {
-          "term": "EBITDA",
-          "meaning": "Lợi nhuận trước lãi vay, thuế và khấu hao, phản ánh khả năng sinh lời từ hoạt động cốt lõi.",
-          "context": "Chi phí năng lượng tăng cao do cơ chế giá điện bất hợp lý sẽ trực tiếp làm xói mòn chỉ số EBITDA của các doanh nghiệp vận hành trung tâm dữ liệu.",
-          "quiz": {
-            "question": "Chỉ số EBITDA loại bỏ những yếu tố tài chính nào?",
-            "options": [
-              "Chi phí lãi vay, thuế thu nhập và chi phí khấu hao tài sản",
-              "Chỉ chi phí nguyên vật liệu đầu vào và nhân công",
-              "Thu nhập từ hoạt động tài chính và bất động sản",
-              "Toàn bộ chi phí quản lý và bán hàng"
-            ],
-            "correctIndex": 0,
-            "explanation": "EBITDA viết tắt từ Earnings Before Interest, Taxes, Depreciation, and Amortization, dùng để đánh giá năng lực tạo ra tiền từ hoạt động kinh doanh thuần túy."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_641b9f113e",
-      "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/https-archive-images-prod-glob-1386-4478-1797148033.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Vxv95OGLX61HHwEVN-uuog",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "Giá vàng được dự báo phục hồi trong tuần này sau đà bán tháo trước đó nhờ lợi suất trái phiếu và giá dầu hạ nhiệt.",
-      "highlights": [
-        "Đà bán tháo diễn ra trong tuần trước",
-        "Lợi suất trái phiếu giảm và giá dầu đi xuống",
-        "Tốc độ tăng lãi suất dự kiến chậm lại"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Sau nhịp bán tháo mạnh trong tuần trước, kim loại quý được giới chuyên gia kỳ vọng sẽ lấy lại đà phục hồi ngay trong tuần này. Động lực chính đến từ việc lợi suất trái phiếu đi xuống, giá dầu suy giảm cùng với kỳ vọng tốc độ tăng lãi suất sẽ chậm lại.",
-        "## Tác động thực tế",
-        "Việc lợi suất trái phiếu và giá dầu hạ nhiệt trực tiếp làm giảm chi phí cơ hội của việc nắm giữ tài sản không sinh lợi tức, qua đó thu hút dòng tiền quay trở lại kênh trú ẩn an toàn này.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần tiếp tục quan sát diễn biến của thị trường năng lượng và các dữ liệu liên quan đến tốc độ tăng lãi suất trong thời gian tới. Những biến số này sẽ quyết định độ bền của nhịp hồi phục hiện tại."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_aa78ac39b3",
-      "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index lên 1.900 điểm",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797175969123-17971759701831223839422.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "Công ty chứng khoán dự báo VN-Index có thể chạm mốc 1.900 điểm vào năm 2027 nhờ kỳ vọng chi phí vốn hạ nhiệt.",
-      "highlights": [
-        "Lãi suất kỳ vọng xác lập đỉnh nửa đầu năm và hạ nhiệt từ Quý 3/2027",
-        "P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x",
-        "Mức -2SD so với P/E trung bình lịch sử 15x"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Theo dự báo của công ty chứng khoán, chỉ số VN-Index có thể vươn lên mức 1.900 điểm vào năm 2027 nhờ cơ hội tái định giá. Cụ thể, chi phí vốn kỳ vọng sẽ xác lập đỉnh trong nửa đầu năm và bắt đầu hạ nhiệt từ Quý 3/2027. Cùng với đó, hệ số P/E của VNIndex loại trừ Vingroup được kỳ vọng cải thiện từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x.",
-        "## Tác động thực tế",
-        "Sự đảo chiều của mặt bằng chi phí vốn tạo động lực tái định giá mạnh mẽ cho toàn thị trường, giúp mở rộng biên độ định giá và kích thích dòng tiền tham gia các nhóm ngành có nền tảng cơ bản tốt.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo sát thời điểm chi phí vốn tạo đỉnh trong nửa đầu năm để có chiến lược phân bổ tỷ trọng hợp lý. Các mốc vận động của hệ số P/E sẽ là chỉ báo quan trọng cho tiến trình hồi phục định giá."
-      ],
-      "terms": [
-        {
-          "term": "P/E",
-          "meaning": "Hệ số đo lường tỷ số giữa giá thị trường và mức sinh lời trên mỗi phần vốn góp của doanh nghiệp.",
-          "context": "Hệ số P/E của chỉ số chung được kỳ vọng tăng từ 8,8x lên 10,3x nhờ kỳ vọng vĩ mô khởi sắc.",
-          "quiz": {
-            "question": "Hệ số P/E so sánh giữa yếu tố nào với nhau?",
-            "options": [
-              "Giá thị trường và mức sinh lời trên mỗi đơn vị vốn",
-              "Doanh thu thuần và tổng tài sản",
-              "Nợ phải trả và vốn chủ sở hữu",
-              "Lợi nhuận gộp và giá vốn hàng bán"
-            ],
-            "correctIndex": 0,
-            "explanation": "P/E (Price-to-Earnings) là tỷ số giữa giá thị trường (Price) chia cho thu nhập trên mỗi phần vốn góp (Earnings per share)."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_a381640987",
-      "title": "SGI Capital: Áp lực từ bất động sản lan sang chứng khoán",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/sgi-capital-khong-ban-duoc-bat-dong-san-mot-bo-phan-nha-dau-tu-pat-ban-chung-khoan-de-trang-trai-188261213223227343.chn",
-      "image": "",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-14",
-      "summary": "SGI Capital ghi nhận một bộ phận nhà đầu tư phải bán tài sản niêm yết để trang trải do thanh khoản bất động sản tắc nghẽn.",
-      "highlights": [
-        "Thị trường bất động sản gặp khó khăn trong việc giao dịch",
-        "Tác động chéo lan từ bất động sản sang thị trường chứng khoán",
-        "Nhà đầu tư buộc phải bán tài sản tài chính để bù đắp thanh khoản"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Theo thông tin từ SGI Capital, sự suy giảm của thị trường bất động sản đang tạo ra những tác động chéo lên thị trường chứng khoán. Do không thể bán được các sản phẩm địa ốc, một bộ phận nhà đầu tư buộc phải bán bớt các tài sản niêm yết nhằm có nguồn lực trang trải tài chính.",
-        "## Tác động thực tế",
-        "Hiện tượng này tạo ra áp lực cung ngắn hạn lên các tài sản niêm yết, phản ánh mối liên thông chặt chẽ giữa các kênh tài sản khi thanh khoản hệ thống gặp điểm nghẽn cục bộ.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi sát sức mua và tốc độ hấp thụ của phân khúc địa ốc nhằm đánh giá chính xác thời điểm áp lực giải chấp chéo qua tài sản niêm yết chấm dứt."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_1ae787cfa9",
-      "title": "Tỷ giá USD/VND hạ nhiệt, thêm 3 ngân hàng giảm lãi suất huy động",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/ty-gia-usd-vnd-ha-nhiet-them-3-ngan-hang-giam-lai-suat-huy-dong-188261213183307244.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797161561576-1797161562276737559908.jpg",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-14",
-      "summary": "Tỷ giá USD/VND giảm trên các thị trường trong tuần 7-13/12/2026, NHNN tiếp tục hút ròng qua OMO và thêm 3 nhà băng giảm lãi suất tiền gửi từ kỳ hạn 6 tháng.",
-      "highlights": [
-        "Tuần từ 7 - 13/12/2026: tỷ giá USD/VND đồng loạt giảm",
-        "NHNN hút ròng tuần thứ hai liên tiếp qua nghiệp vụ thị trường mở",
-        "Thêm 3 ngân hàng thương mại giảm lãi suất huy động từ kỳ hạn 6 tháng trở lên"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong tuần từ ngày 7 - 13/12/2026, tỷ giá USD/VND đồng loạt giảm trên các thị trường, trong khi lãi suất liên ngân hàng diễn biến phân hóa giữa các kỳ hạn. Ngân hàng Nhà nước ghi nhận tuần hút ròng thứ hai liên tiếp qua OMO. Đáng chú ý, thêm 3 ngân hàng thương mại điều chỉnh giảm lãi suất huy động ở các kỳ hạn từ 6 tháng trở lên.",
-        "## Tác động thực tế",
-        "Động thái hạ lãi suất huy động của các nhà băng phản ánh chi phí đầu vào đang giảm bớt, giúp giảm áp lực lên chi phí vốn chung của toàn hệ thống. Việc tỷ giá hạ nhiệt kết hợp với các đợt hút ròng qua OMO cho thấy cơ quan quản lý đang điều tiết linh hoạt để cân đối ngoại tệ và nội tệ.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát động thái hút hoặc bơm ròng tiếp theo của Ngân hàng Nhà nước qua OMO trong tuần tới. Bên cạnh đó, xu hướng lãi suất liên ngân hàng ở các kỳ hạn ngắn sẽ là chỉ báo quan trọng về trạng thái nguồn vốn."
-      ],
-      "terms": [
-        {
-          "term": "OMO",
-          "meaning": "Công cụ điều tiết tiền tệ ngắn hạn thông qua việc mua bán giấy tờ có giá giữa ngân hàng trung ương và các tổ chức tín dụng.",
-          "context": "Việc Ngân hàng Nhà nước liên tục hút ròng qua OMO cho thấy lượng tiền gửi dôi dư được điều chỉnh phù hợp để ổn định vĩ mô.",
-          "quiz": {
-            "question": "Mục đích chính của việc Ngân hàng Trung ương thực hiện hút ròng qua OMO là gì?",
-            "options": [
-              "Điều tiết lượng tiền lưu thông và hỗ trợ ổn định vĩ mô",
-              "Tăng trưởng dư nợ cho vay bất động sản ngay lập tức",
-              "Cố định tỷ giá ngoại tệ ở mức cao nhất",
-              "Xóa bỏ hoàn toàn chi phí huy động vốn"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nghiệp vụ thị trường mở (OMO) được dùng để điều tiết lượng tiền trong hệ thống, qua đó hỗ trợ ổn định vĩ mô."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_cf75de36d1",
-      "title": "PSI bị phạt 197.5 triệu đồng vì mắc nhiều lỗi công bố thông tin",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/psi-bi-phat-1975-trieu-dong-vi-mac-nhieu-loi-cong-bo-thong-tin-830-1523145.htm",
-      "image": "https://image.vietstock.vn/2026/12/11/ubcknn-xu-phat-11-12-2026-1_1735520.png",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-14",
-      "summary": "Ngày 10/12/2026, UBCKNN xử phạt CTCP Chứng khoán Dầu khí (HNX: PSI) tổng số tiền 197.5 triệu đồng do vi phạm quy định công bố thông tin.",
-      "highlights": [
-        "Ngày 10/12/2026: UBCKNN ban hành quyết định xử phạt CTCP Chứng khoán Dầu khí",
-        "Mã chứng khoán: PSI trên sàn HNX",
-        "Tổng mức xử phạt: 197.5 triệu đồng do vi phạm công bố thông tin"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Ngày 10/12/2026, Ủy ban Chứng khoán Nhà nước ban hành quyết định xử phạt CTCP Chứng khoán Dầu khí với tổng số tiền 197.5 triệu đồng. Nguyên nhân đến từ việc đơn vị này mắc nhiều lỗi liên quan đến các quy định về công bố thông tin.",
-        "## Tác động thực tế",
-        "Khoản tiền phạt tuy không quá lớn về mặt giá trị tuyệt đối nhưng phản ánh sự thắt chặt kỷ luật minh bạch thông tin từ cơ quan quản lý. Điều này có thể ảnh hưởng ngắn hạn đến uy tín tuân thủ pháp luật của doanh nghiệp trên sàn giao dịch.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi các bản giải trình tiếp theo của công ty chứng khoán này cũng như tiến độ khắc phục các thiếu sót về thủ tục công bố thông tin. Việc tuân thủ chuẩn mực minh bạch sẽ là yếu tố then chốt để lấy lại niềm tin."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d09572282e",
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "image": "",
-      "category": "macro",
-      "impact": "neutral",
-      "publishedAt": "2026-12-14",
-      "summary": "Kết quả khảo sát CNBC Fed Survey chấm Chủ tịch Fed Kevin Warsh điểm C+ nhưng ghi nhận tính độc lập trong chính sách tiền tệ trước áp lực.",
-      "highlights": [
-        "Khảo sát CNBC Fed Survey gần nhất đánh giá Chủ tịch Fed Kevin Warsh điểm C+",
-        "Chủ tịch Fed đối mặt với áp lực chính sách từ ông Trump",
-        "Tính độc lập của cơ quan quản lý tiền tệ tiếp tục được củng cố"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Kết quả khảo sát mới nhất từ CNBC Fed Survey dành cho Chủ tịch Fed Kevin Warsh mức điểm C+ đối với toàn bộ chính sách tiền tệ. Mặc dù chịu áp lực tái diễn, giới quan sát nhận thấy lập trường bảo vệ tính độc lập của ông tiếp tục được duy trì.",
-        "## Tác động thực tế",
-        "Sự giằng co về định hướng điều hành giữa áp lực chính trị và quyết tâm giữ vững tính độc lập của nhà điều hành tạo ra sự bất định nhất định cho tâm lý chung. Điều này trực tiếp chi phối kỳ vọng của giới tài chính toàn cầu về đường đi của chi phí đi vay.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi các phát biểu chính thức tiếp theo từ người đứng đầu cơ quan tiền tệ và các số liệu việc làm, giá cả sắp tới. Những dữ liệu này sẽ định hình quyết định thay đổi chi phí đi vay trong các kỳ họp kế tiếp."
-      ],
-      "terms": []
     }
   ]
 }
