@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-12-23 07:32 ICT",
+  "updatedAt": "2026-12-23 12:36 ICT",
   "articles": [
+    {
+      "id": "art_14a6ec6862",
+      "title": "Ông Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu DXG",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/23/ltt-1797963244-8557-1797963341.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=L-W3Xl3BHEt1WXA-4_q2yQ",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-23",
+      "summary": "Nhà sáng lập Bluemarq Group đăng ký gom 20 triệu đơn vị sau khi thị giá lùi về dưới mệnh giá.",
+      "highlights": [
+        "20 triệu đơn vị đăng ký mua",
+        "Thị giá lùi về dưới mệnh giá",
+        "Giao dịch bởi ông Lương Trí Thìn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ông Lương Trí Thìn, nhà sáng lập kiêm Thành viên HĐQT Bluemarq Group, chính thức đăng ký mua vào 20 triệu cổ phiếu DXG. Động thái này diễn ra ngay sau giai đoạn mã này trượt giảm và giao dịch về dưới mệnh giá.",
+        "## Tác động thực tế",
+        "Giao dịch quy mô lớn từ người nội bộ phát đi tín hiệu cam kết mạnh mẽ và trấn an tâm lý cho cổ đông khi định giá doanh nghiệp đã lùi về vùng chiết khấu sâu. Điều này có thể hỗ trợ cải thiện thanh khoản khớp lệnh và tạo vùng đỡ tâm lý cho mã này trên sàn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao tỷ lệ thực hiện thành công của thương vụ trong thời gian tới. Biến động khối lượng khớp lệnh và diễn biến giá quanh vùng mệnh giá sẽ là chỉ báo quan trọng về lực cầu thực tế."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c0b9ee22c0",
+      "title": "NHNN họp báo thông tin điều hành vĩ mô sáng 23/12",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/sang-23-12-nhnn-hop-bao-thong-tin-ve-dieu-hanh-lai-suat-ty-gas-tang-truong-tin-dung-18826122310192903.chn",
+      "image": "",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-23",
+      "summary": "Giữ nguyên lãi suất điều hành suốt năm 2026, tín dụng toàn hệ thống đến ngày 21/12 tăng 15,5%.",
+      "highlights": [
+        "Giữ nguyên lãi suất điều hành suốt năm 2026",
+        "Tín dụng hệ thống tăng 15,5% tính đến 21/12",
+        "Điều hành tỷ giá linh hoạt hấp thụ cú sốc"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong buổi họp báo sáng 23/12, Ngân hàng Nhà nước cho biết đã giữ nguyên các mức điều hành lãi suất xuyên suốt năm 2026. Đồng thời, nhà điều hành thực hiện cơ chế linh hoạt nhằm hấp thụ các cú sốc bên ngoài, ghi nhận quy mô tín dụng toàn hệ thống tính đến ngày 21/12 tăng 15,5% nhằm hỗ trợ tăng trưởng kinh tế.",
+        "## Tác động thực tế",
+        "Việc duy trì ổn định chi phí vốn đầu vào giúp các tổ chức tín dụng giữ vững biên độ sinh lời và hỗ trợ doanh nghiệp tiếp cận nguồn lực tài chính chi phí thấp. Tốc độ tăng trưởng đạt 15,5% cho thấy dòng vốn đã và đang thẩm thấu mạnh mẽ vào các lĩnh vực ưu tiên của nền kinh tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần tiếp tục theo dõi nhịp độ giải ngân của những ngày cuối cùng trong năm để đánh giá chính xác con số toàn năm. Phản ứng của các nhà băng trước áp lực huy động vốn để đáp ứng chỉ tiêu mở rộng cũng là yếu tố cần quan sát."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_2eef629766",
+      "title": "Chủ động điều tiết thanh khoản hệ thống ngân hàng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/chu-dong-dieu-tiet-thanh-khoan-ngan-hang-bao-dam-dong-von-tin-dung-188261223071319681.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797984751639-17979847518351232274505.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-23",
+      "summary": "NHNN linh hoạt sử dụng OMO và FX Swap để bổ sung nguồn lực, hạ nhiệt chi phí vay liên ngân hàng.",
+      "highlights": [
+        "Tín dụng tăng nhanh hơn huy động",
+        "CASA suy giảm và nhu cầu thanh toán tăng",
+        "Sử dụng linh hoạt OMO và FX Swap"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Áp lực lên thanh khoản hệ thống gia tăng khi chỉ số này đối diện với việc tín dụng tăng nhanh hơn huy động, số dư CASA suy giảm và nhu cầu thanh toán dâng cao vào cuối năm. Trước bối cảnh này, nhà điều hành đã chủ động sử dụng nghiệp vụ thị trường mở và hoán đổi ngoại tệ để bổ sung nguồn lực kịp thời.",
+        "## Tác động thực tế",
+        "Can thiệp kịp thời từ cơ quan quản lý giúp hạ nhiệt ngay lập tức chi phí vay mượn trên thị trường liên ngân hàng, ngăn chặn rủi ro căng thẳng chi phí vốn diện rộng. Nhờ đó, các tổ chức trung gian tài chính duy trì được sự chủ động trong việc cung ứng vốn cho nền kinh tế.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát diễn biến lãi suất trên thị trường liên ngân hàng trong các phiên giao dịch tới. Hiệu quả điều tiết từ các công cụ điều hành tiền tệ sẽ quyết định độ ổn định của mặt bằng chi phí vốn dịp cuối năm."
+      ],
+      "terms": [
+        {
+          "term": "CASA",
+          "meaning": "Tỷ lệ tiền gửi không kỳ hạn của khách hàng tại các tổ chức tài chính.",
+          "context": "Sự suy giảm chỉ số này tạo thêm áp lực lên cân đối nguồn vốn huy động cuối năm.",
+          "quiz": {
+            "question": "Yếu tố nào sau đây góp phần gây áp lực lên thanh khoản hệ thống ngoài CASA?",
+            "options": [
+              "Tín dụng tăng nhanh hơn huy động",
+              "Lãi suất điều hành giảm mạnh",
+              "DXY tăng phi mã",
+              "Xuất khẩu sụt giảm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tin gốc nêu rõ tín dụng tăng nhanh hơn huy động và CASA suy giảm tạo sức ép lên thanh khoản."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_61e70c6717",
+      "title": "Vingroup đẩy nhanh tiến độ siêu dự án đường sắt tốc độ cao Hà Nội - Quảng Ninh",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/ty-phu-pham-nhat-vuong-dang-trien-khai-sieu-duong-sat-56-ty-usd-di-qua-4-tinh-thanh-phien-dam-750-tan-dau-tien-da-thanh-hinh-chuan-bi-lao-lap-tu-dau-nam-2027-188261223123312446.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798003969871-1798003970818281609097.png",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-23",
+      "summary": "Tuyến đường sắt tốc độ cao Hà Nội - Quảng Ninh do VinSpeed đầu tư ghi nhận phiến dầm 750 tấn đầu tiên đã thành hình sau hơn 8 tháng thi công.",
+      "highlights": [
+        "Tổng vốn đầu tư 5,6 tỷ USD đi qua 4 tỉnh, thành phố",
+        "Phiến dầm 750 tấn đầu tiên đã thành hình",
+        "Chuẩn bị lao lắp từ đầu năm 2027"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau hơn 8 tháng kể từ ngày khởi công, tuyến đường sắt tốc độ cao Hà Nội - Quảng Ninh do VinSpeed thuộc Tập đoàn Vingroup làm chủ đầu tư đang ghi nhận những cột mốc thi công mới với phiến dầm 750 tấn đầu tiên đã thành hình.",
+        "## Tác động thực tế",
+        "Dự án quy mô 5,6 tỷ USD đi qua 4 tỉnh, thành này tạo động lực lớn cho nhóm hạ tầng và xây dựng, đồng thời thúc đẩy giá trị bất động sản dọc hành lang tuyến khi tiến độ thi công liên tục được đẩy nhanh.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát mốc thời gian bắt đầu lao lắp từ đầu năm 2027 và kế hoạch giải ngân nguồn vốn lớn cho toàn dự án hạ tầng trọng điểm này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_65b4d759f9",
+      "title": "Áp lực đáo hạn trái phiếu doanh nghiệp và triển vọng thị trường M&A năm 2027",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/ap-luc-nguon-von-co-the-tai-dinh-hinh-thi-truong-ma-trong-nam-2027-18826122310583512.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797998277421-17979982776531106089923.jpeg",
+      "category": "realestate",
+      "impact": "negative",
+      "publishedAt": "2026-12-23",
+      "summary": "Theo S&I Ratings, khoảng 93.000 tỷ đồng trái phiếu doanh nghiệp dự kiến đáo hạn trong quý IV/2026, trong đó lĩnh vực bất động sản chiếm 46.900 tỷ đồng.",
+      "highlights": [
+        "Khoảng 93.000 tỷ đồng đáo hạn trong quý IV/2026",
+        "Lĩnh vực bất động sản chiếm 46.900 tỷ đồng",
+        "Áp lực nguồn vốn có thể tái định hình M&A năm 2027"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo S&I Ratings, áp lực nguồn vốn đang đè nặng khi có khoảng 93.000 tỷ đồng giấy nợ doanh nghiệp dự kiến đáo hạn trong quý IV/2026, riêng mảng bất động sản chiếm tới 46.900 tỷ đồng.",
+        "## Tác động thực tế",
+        "Áp lực trả nợ lớn có thể ép các chủ đầu tư thiếu hụt thanh khoản phải tái cấu trúc tài sản hoặc bán rẻ dự án, qua đó làm thay đổi mạnh mẽ cục diện mua bán và sáp nhập trong năm 2027.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi khả năng thanh toán gốc và lãi của các tổ chức phát hành trong quý IV/2026 cũng như các thương vụ M&A tài sản lớn có được kích hoạt hay không."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_20df9d6d73",
+      "title": "VN-Index lội ngược dòng giữ mốc 1.600 điểm sau phiên giao dịch ngày 22/12",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2212-loi-nguoc-dong-trong-phien-chieu-vn-index-giu-lai-moc-1600-1636-1526169.htm",
+      "image": "https://image.vietstock.vn/2026/12/22/bo-gau-buoc-chan_100516.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-23",
+      "summary": "VN-Index lội ngược dòng thành công cuối phiên 22/12, vượt qua nhịp giảm sâu gần 25 điểm để đóng cửa ở mức 1.619,59 điểm.",
+      "highlights": [
+        "VN-Index giảm sâu gần 25 điểm đầu phiên chiều",
+        "Lực đỡ mạnh giúp VN-Index đóng cửa ở mức 1.619,59 điểm",
+        "HNX-Index tăng mạnh 5.5 điểm lên 244.24 điểm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Phiên chiều mở đầu với nhịp giảm sâu gần 25 điểm của VN-Index và thủng mốc 1.600 điểm, nhưng nhờ lực đỡ mạnh về cuối phiên, chỉ số đảo chiều tăng gần 1 điểm để dừng ở mức 1.619,59 điểm, trong khi HNX-Index tăng mạnh 5,5 điểm lên 244,24 điểm.",
+        "## Tác động thực tế",
+        "Sự phục hồi ngoạn mục phút chót củng cố tâm lý người mua, ngăn chặn hiện tượng hoảng loạn diện rộng và bảo vệ các ngưỡng hỗ trợ kỹ thuật quan trọng của các tài sản niêm yết.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát xem dòng tiền bắt đáy có duy trì sức mua ổn định trong các phiên tiếp theo hay không để xác nhận độ bền của vùng điểm số hiện tại."
+      ],
+      "terms": []
+    },
     {
       "id": "art_86789269cd",
       "title": "VN-Index thủng mốc 1.600 điểm sau 9 tháng, xuất hiện lực cầu bắt đáy",
