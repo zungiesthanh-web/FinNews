@@ -1,0 +1,3109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FinMacro Daily — Tin Tài Chính & Sổ Tay Thuật Ngữ</title>
+  <meta name="description" content="Briefing tin tức tài chính, chứng khoán, ngân hàng, bất động sản, vĩ mô cập nhật tự động kèm trợ lý AI và sổ tay học thuật ngữ." />
+  <meta name="theme-color" content="#C97A63" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="FinMacro" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --surface: #FFFFFF;
+      --surface-soft: #F4EDE4;
+      --border: #EAE0D5;
+      --text: #3A322C;
+      --text-muted: #7A6E65;
+      --accent: #C97A63;
+      --accent-soft: #F7E5DF;
+      --accent-hover: #B5654E;
+      --honey-bg: #FDF2D0;
+      --honey-border: #E8C76A;
+      --honey-text: #7A5808;
+      --pos-bg: #E6F2EA;
+      --pos-text: #2F6F47;
+      --neg-bg: #F9E6E6;
+      --neg-text: #A53F3F;
+      --neu-bg: #EFEAE4;
+      --neu-text: #6B5E54;
+      --shadow: 0 4px 18px rgba(74, 56, 42, 0.06);
+      --radius: 16px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #1C1816;
+      --surface: #26211E;
+      --surface-soft: #302A26;
+      --border: #3D3530;
+      --text: #F3ECE6;
+      --text-muted: #B2A59B;
+      --accent: #D98B74;
+      --accent-soft: #3F2B25;
+      --accent-hover: #E69C87;
+      --honey-bg: #453719;
+      --honey-border: #A8842B;
+      --honey-text: #F8DF95;
+      --pos-bg: #1F3628;
+      --pos-text: #86CFA0;
+      --neg-bg: #3D2222;
+      --neg-text: #F09898;
+      --neu-bg: #332D29;
+      --neu-text: #C4B7AD;
+      --shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: calc(84px + env(safe-area-inset-bottom, 16px));
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: calc(10px + env(safe-area-inset-top, 0px)) 16px 10px;
+      backdrop-filter: blur(10px);
+    }
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .brand h1 { font-size: 17px; font-weight: 800; letter-spacing: -0.3px; line-height: 1.2; }
+    .brand small { font-size: 11px; color: var(--text-muted); display: block; }
+
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    .btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--accent-hover); color: #fff; }
+    .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 10px; }
+    .btn-icon {
+      padding: 5px 8px;
+      font-size: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .btn-icon:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-icon.danger:hover { border-color: var(--neg-text); color: var(--neg-text); background: var(--neg-bg); }
+
+    /* Topic Menu */
+    .menu-bar {
+      max-width: 1180px;
+      margin: 14px auto 0;
+      padding: 0 16px;
+    }
+    .menu-grid {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .menu-grid::-webkit-scrollbar { display: none; }
+    .topic-pill {
+      flex: 0 0 auto;
+      padding: 9px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .topic-pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      box-shadow: 0 4px 12px rgba(201, 122, 99, 0.25);
+    }
+    .topic-pill.notebook-pill {
+      border-color: var(--honey-border);
+      background: var(--honey-bg);
+      color: var(--honey-text);
+    }
+    .topic-pill.notebook-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .badge-count {
+      background: rgba(0, 0, 0, 0.12);
+      padding: 1px 7px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .topic-pill.active .badge-count { background: rgba(255, 255, 255, 0.25); color: #fff; }
+
+    /* Main Container */
+    main {
+      max-width: 1180px;
+      margin: 12px auto 40px;
+      padding: 0 16px;
+    }
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .status-strip strong { color: var(--text); }
+    .search-box {
+      display: flex;
+      gap: 8px;
+      flex: 1;
+      max-width: 340px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--accent); }
+
+    /* Article Grid */
+    .article-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+    }
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .article-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .tag {
+      padding: 3px 9px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-block;
+    }
+    .tag-pos { background: var(--pos-bg); color: var(--pos-text); }
+    .tag-neg { background: var(--neg-bg); color: var(--neg-text); }
+    .tag-neu { background: var(--neu-bg); color: var(--neu-text); }
+    .tag-cat { background: var(--accent-soft); color: var(--accent); }
+    .article-card h2 {
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--text);
+    }
+    .article-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .term-count-chip {
+      background: var(--honey-bg);
+      color: var(--honey-text);
+      border: 1px solid var(--honey-border);
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .brief-chip {
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    /* Article Reader View */
+    .reader-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .reader-toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .reader-layout {
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      gap: 18px;
+      align-items: start;
+    }
+    .reader-layout.glossary-collapsed {
+      grid-template-columns: 1fr;
+    }
+    .reader-layout.glossary-collapsed .glossary-panel {
+      display: none;
+    }
+    .article-body-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .article-body-card h1 {
+      font-size: 22px;
+      line-height: 1.35;
+      margin: 10px 0 12px;
+    }
+    .source-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin: 12px 0 16px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .article-cover {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin: 8px 0 16px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .highlights-box {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+    }
+    .highlights-box h4 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .highlights-box ul { padding-left: 18px; font-size: 14px; }
+    .highlights-box li { margin-bottom: 6px; }
+    .article-content h3 {
+      font-size: 17px;
+      margin: 20px 0 8px;
+      color: var(--accent);
+    }
+    .article-content p {
+      font-size: 15.5px;
+      margin-bottom: 14px;
+      line-height: 1.78;
+    }
+    .term-mark {
+      background: var(--honey-bg);
+      color: var(--honey-text);
+      border-bottom: 2px solid var(--honey-border);
+      padding: 1px 5px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: filter 0.15s;
+    }
+    .term-mark:hover { filter: brightness(0.95); }
+
+    /* Right Glossary Panel */
+    .glossary-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 74px;
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+    }
+    .glossary-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .glossary-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 12px;
+      transition: all 0.25s;
+    }
+    .glossary-item.highlight-pulse {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .glossary-item-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .glossary-term-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--honey-text);
+      background: var(--honey-bg);
+      padding: 2px 8px;
+      border-radius: 8px;
+    }
+    .glossary-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .glossary-item p { font-size: 13px; margin-bottom: 6px; }
+    .glossary-context {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      background: var(--surface);
+      padding: 8px 10px;
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+    }
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--pos-text);
+      cursor: pointer;
+      user-select: none;
+    }
+    .check-label input { width: 15px; height: 15px; accent-color: var(--pos-text); cursor: pointer; }
+
+    /* Notebook Page */
+    .notebook-header {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .notebook-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .notebook-utility {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .notebook-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .notebook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .nb-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* 3D Flip Card */
+    .flip-stage {
+      max-width: 540px;
+      margin: 10px auto;
+      perspective: 1100px;
+    }
+    .flip-card {
+      width: 100%;
+      min-height: 290px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .flip-card.flipped { transform: rotateY(180deg); }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+      align-items: flex-start;
+      text-align: left;
+      justify-content: space-between;
+      background: var(--surface-soft);
+    }
+    .flip-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Term Match Game */
+    .match-wrap { max-width: 780px; margin: 0 auto; }
+    .match-status {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+    .match-board {
+      display: grid;
+      grid-template-columns: 0.88fr 1.32fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      height: 100%;
+    }
+    .match-tile {
+      width: 100%;
+      flex: 1;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13.5px;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: all 0.18s;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      word-break: break-word;
+    }
+    .match-tile.term-tile {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--accent);
+      justify-content: center;
+      text-align: center;
+    }
+    .match-tile:hover:not(:disabled) { border-color: var(--accent); }
+    .match-tile.selected { border-color: var(--accent); background: var(--accent-soft); transform: scale(1.01); }
+    .match-tile.matched { border-color: var(--pos-text); background: var(--pos-bg); color: var(--pos-text); opacity: 0.72; cursor: default; }
+    .match-tile.wrong { border-color: var(--neg-text); background: var(--neg-bg); color: var(--neg-text); }
+    .match-win-box {
+      margin-top: 16px;
+      background: var(--pos-bg);
+      color: var(--pos-text);
+      border: 1px solid var(--pos-text);
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    /* Floating AI Button & Chat Drawer */
+    .ai-fab {
+      position: fixed;
+      right: 18px;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      z-index: 65;
+      height: 52px;
+      padding: 0 16px;
+      border-radius: 99px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 8px 24px rgba(181, 101, 78, 0.38);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .ai-fab.visible { display: inline-flex; }
+    .ai-fab:hover { background: var(--accent-hover); transform: translateY(-2px); }
+
+    .ai-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 14, 10, 0.48);
+      z-index: 90;
+      display: none;
+      align-items: flex-end;
+      justify-content: flex-end;
+    }
+    .ai-drawer-backdrop.open { display: flex; }
+    .ai-drawer {
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      width: min(100vw, 430px);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -8px 0 30px rgba(0, 0, 0, 0.2);
+    }
+    .ai-drawer-header {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ai-drawer-title { display: flex; flex-direction: column; min-width: 0; }
+    .ai-drawer-title strong { font-size: 15px; }
+    .ai-drawer-title small {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .ai-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--bg);
+    }
+    .ai-msg {
+      max-width: 90%;
+      padding: 11px 13px;
+      border-radius: 14px;
+      font-size: 13.8px;
+      line-height: 1.6;
+      word-break: break-word;
+    }
+    .ai-msg-user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+    .ai-msg-bot {
+      align-self: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-bottom-left-radius: 4px;
+    }
+    .ai-msg-bot ul { padding-left: 18px; margin: 6px 0; }
+    .ai-msg-bot li { margin-bottom: 4px; }
+    .ai-msg-actions {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ai-chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 14px 4px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .ai-chips::-webkit-scrollbar { display: none; }
+    .ai-chip {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .ai-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .ai-input-bar {
+      display: flex;
+      gap: 8px;
+      padding: 10px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+      background: var(--surface);
+    }
+    .ai-input-bar input {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+    }
+    .ai-input-bar input:focus { border-color: var(--accent); }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 14, 10, 0.55);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    #aiAuthModal { z-index: 120; }
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      max-width: 520px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    .quiz-option {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .quiz-option:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+    .quiz-option.correct { background: var(--pos-bg); border-color: var(--pos-text); color: var(--pos-text); font-weight: 700; }
+    .quiz-option.wrong { background: var(--neg-bg); border-color: var(--neg-text); color: var(--neg-text); }
+
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 4px; color: var(--text-muted); }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+    }
+    .input-with-btn {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .input-with-btn input { flex: 1; }
+    .inline-status {
+      font-size: 12.5px;
+      margin: 8px 0 10px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      display: none;
+    }
+    .inline-status.info { display: block; background: var(--surface-soft); color: var(--text); }
+    .inline-status.error { display: block; background: var(--neg-bg); color: var(--neg-text); }
+    .inline-status.ok { display: block; background: var(--pos-bg); color: var(--pos-text); }
+
+    details.manual-fallback {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+    details.manual-fallback summary {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    details.manual-fallback[open] summary { margin-bottom: 12px; }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s, transform 0.22s;
+      max-width: 90vw;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .empty-state {
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+    }
+    .section-divider {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin: 22px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .glossary-backdrop { display: none; }
+
+    /* Mobile Responsive */
+    @media (max-width: 860px) {
+      .glossary-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(20, 14, 10, 0.45);
+        z-index: 75;
+      }
+      .reader-layout.glossary-collapsed .glossary-backdrop { display: none; }
+      .reader-layout { grid-template-columns: 1fr; }
+      .glossary-panel {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: min(88vw, 370px);
+        max-height: 100vh;
+        z-index: 80;
+        border-radius: 20px 0 0 20px;
+        padding-top: calc(16px + env(safe-area-inset-top, 0px));
+      }
+      .ai-drawer {
+        width: 100vw;
+        height: 82vh;
+        border-left: none;
+        border-top: 1px solid var(--border);
+        border-radius: 20px 20px 0 0;
+      }
+      .article-body-card { padding: 18px; }
+      .article-body-card h1 { font-size: 19px; }
+      .brand small { display: none; }
+      .match-board { grid-template-columns: 0.82fr 1.38fr; gap: 8px; }
+      .match-tile { padding: 10px 11px; font-size: 12.8px; line-height: 1.48; min-height: 58px; }
+      .match-tile.term-tile { font-size: 13.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand" onclick="setView('all')">
+        <div class="brand-logo">FM</div>
+        <div>
+          <h1>FinMacro Daily</h1>
+          <small>Briefing tài chính & Sổ tay thuật ngữ</small>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn" id="refreshBtn" onclick="manualRefresh()" title="Tải tin mới nhất">🔄</button>
+        <button class="btn" id="themeBtn" onclick="toggleTheme()">🌙 Tối</button>
+        <button class="btn btn-primary" onclick="openAddModal()">+ Thêm bài</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="menu-bar">
+    <div class="menu-grid" id="topicMenu"></div>
+  </nav>
+
+  <main id="appMain"></main>
+
+  <!-- Floating AI Button (only in Reader & Notebook) -->
+  <button class="ai-fab" id="aiFab" onclick="openAiDrawer()">
+    <span>🤖</span>
+    <span id="aiFabLabel">Hỏi AI</span>
+  </button>
+
+  <!-- AI Chat Drawer -->
+  <div class="ai-drawer-backdrop" id="aiDrawerBackdrop" onclick="if(event.target===this)closeAiDrawer()">
+    <div class="ai-drawer">
+      <div class="ai-drawer-header">
+        <div class="ai-drawer-title">
+          <strong>🤖 Trợ lý FinMacro AI</strong>
+          <small id="aiContextLabel">Đang hỏi theo bài báo</small>
+        </div>
+        <div style="display:flex;gap:6px;flex-shrink:0;">
+          <button class="btn-icon" title="Đổi mật khẩu AI" onclick="openAiAuthModal('')">🔑</button>
+          <button class="btn-icon" title="Làm mới hội thoại" onclick="clearCurrentAiChat()">🗑️</button>
+          <button class="btn btn-sm" onclick="closeAiDrawer()">Đóng ✕</button>
+        </div>
+      </div>
+      <div class="ai-messages" id="aiMessages"></div>
+      <div class="ai-chips" id="aiChips"></div>
+      <div class="ai-input-bar">
+        <input id="aiInput" maxlength="500" placeholder="Hỏi về thuật ngữ hoặc nội dung bài..." onkeydown="if(event.key==='Enter')sendAiQuestion()" />
+        <button class="btn btn-primary" id="aiSendBtn" onclick="sendAiQuestion()">Gửi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Save AI Answer to Notebook Modal -->
+  <div class="modal-backdrop" id="aiSaveTermModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3>📥 Lưu vào Sổ tay Thuật ngữ</h3>
+        <button class="btn btn-sm" onclick="closeAiSaveTermModal()">Đóng</button>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">
+        Nhập tên thuật ngữ/khái niệm bạn muốn lưu. AI sẽ tự đóng gói thành thẻ chuẩn kèm giải thích, ngữ cảnh và câu Quiz 4 đáp án.
+      </p>
+      <div id="aiSaveTermStatus" class="inline-status"></div>
+      <div class="form-group">
+        <label>Tên thuật ngữ cần lưu</label>
+        <input id="aiSaveTermName" placeholder="Ví dụ: Tỷ lệ bao phủ nợ xấu, OMO, Call Margin..." onkeydown="if(event.key==='Enter')confirmSaveAiTerm()" />
+      </div>
+      <button class="btn btn-primary" id="aiSaveTermBtn" style="width:100%;justify-content:center;" onclick="confirmSaveAiTerm()">✨ Đóng gói & Lưu vào Sổ tay</button>
+    </div>
+  </div>
+
+  <!-- Quick Quiz Modal -->
+  <div class="modal-backdrop" id="quizModal">
+    <div class="modal-box" id="quizModalBody"></div>
+  </div>
+
+  <!-- Add Custom Article Modal (Streamlined for AI processing) -->
+  <div class="modal-backdrop" id="addModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3>+ Thêm bài báo (AI xử lý trọn gói)</h3>
+        <button class="btn btn-sm" onclick="closeAddModal()">Đóng</button>
+      </div>
+      <p style="font-size:12.8px;color:var(--text-muted);margin-bottom:12px;">
+        Dán nguyên nội dung bài báo bạn vừa copy (không cần lọc chữ rác). AI sẽ tự đặt tiêu đề, phân loại, đánh giá tác động, viết Briefing và lọc thuật ngữ.
+      </p>
+      <div id="addArticleStatus" class="inline-status"></div>
+      <div class="form-group">
+        <label>Link bài gốc (không bắt buộc — dùng để gắn nút đọc gốc & nhận diện nguồn)</label>
+        <input id="addUrl" placeholder="https://cafef.vn/..." />
+      </div>
+      <div class="form-group">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+          <label style="margin:0;">Nội dung bài báo</label>
+          <small id="addCharCount" style="font-size:11.5px;color:var(--text-muted);">0 / 15.000 ký tự</small>
+        </div>
+        <textarea id="addContent" rows="7" placeholder="Dán toàn bộ nội dung bài báo tại đây..." oninput="updateAddCharCount()"></textarea>
+      </div>
+      <button class="btn btn-primary" id="aiProcessArticleBtn" style="width:100%;justify-content:center;" onclick="analyzeAndSaveArticle()">✨ AI phân tích & Lưu</button>
+
+      <details class="manual-fallback">
+        <summary>⚙️ Hoặc lưu thủ công (khi offline / không dùng AI)</summary>
+        <div class="form-group">
+          <label>Tiêu đề bài báo</label>
+          <input id="addTitle" placeholder="Nhập tiêu đề bài viết..." />
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div class="form-group">
+            <label>Chuyên mục</label>
+            <select id="addCat">
+              <option value="finance">Tài chính</option>
+              <option value="banking">Ngân hàng</option>
+              <option value="stocks">Chứng khoán</option>
+              <option value="realestate">Bất động sản</option>
+              <option value="macro">Vĩ mô Thế giới</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Nguồn tin</label>
+            <input id="addSource" value="Tự thêm" />
+          </div>
+        </div>
+        <button class="btn" style="width:100%;justify-content:center;" onclick="saveManualArticle()">Lưu thủ công & Quét từ sẵn có</button>
+      </details>
+    </div>
+  </div>
+
+  <!-- Add / Edit Term Modal (with AI Auto-fill) -->
+  <div class="modal-backdrop" id="termModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 id="termModalTitle">+ Thêm thuật ngữ mới</h3>
+        <button class="btn btn-sm" onclick="closeTermModal()">Đóng</button>
+      </div>
+      <input type="hidden" id="editTermKey" value="" />
+      <div id="termAiStatus" class="inline-status"></div>
+      <div class="form-group">
+        <label>Tên thuật ngữ</label>
+        <div class="input-with-btn">
+          <input id="termInputName" placeholder="Ví dụ: OMO, EBITDA, Duration..." />
+          <button class="btn btn-primary btn-sm" id="termAiFillBtn" onclick="aiAutoFillTerm()">✨ AI tự điền</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Chuyên mục</label>
+        <select id="termInputCat">
+          <option value="finance">Tài chính</option>
+          <option value="banking">Ngân hàng</option>
+          <option value="stocks">Chứng khoán</option>
+          <option value="realestate">Bất động sản</option>
+          <option value="macro">Vĩ mô Thế giới</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Ý nghĩa cốt lõi</label>
+        <textarea id="termInputMeaning" rows="3" placeholder="Bấm '✨ AI tự điền' ở trên hoặc tự nhập giải thích..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>Ghi chú cá nhân / Ngữ cảnh ứng dụng (không bắt buộc)</label>
+        <textarea id="termInputContext" rows="2" placeholder="Ví dụ thực tế hoặc điểm cần lưu ý khi phân tích..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="saveTermModal()">Lưu vào Sổ tay</button>
+    </div>
+  </div>
+
+  <!-- AI Password Auth Modal (1-time setup for friends) -->
+  <div class="modal-backdrop" id="aiAuthModal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3>🔑 Kích hoạt Trợ lý AI</h3>
+        <button class="btn btn-sm" onclick="closeAiAuthModal()">Đóng</button>
+      </div>
+      <p style="font-size:13.5px;color:var(--text-muted);margin-bottom:12px;">
+        Nhập mật khẩu nhóm FinMacro <strong>1 lần duy nhất</strong> để dùng toàn bộ tính năng Hỏi AI, AI tự điền Sổ tay và AI xử lý bài báo.
+      </p>
+      <div id="aiAuthStatus" class="inline-status"></div>
+      <div class="form-group">
+        <label>Mật khẩu truy cập AI</label>
+        <input id="aiPasswordInput" type="password" placeholder="Nhập mật khẩu nhóm..." onkeydown="if(event.key==='Enter')verifyAndSaveAiPassword()" />
+      </div>
+      <button class="btn btn-primary" id="aiAuthSubmitBtn" style="width:100%;justify-content:center;" onclick="verifyAndSaveAiPassword()">Xác nhận & Lưu trên máy</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toastEl"></div>
+
+  <!-- Hidden file input for Backup Restore -->
+  <input type="file" id="restoreFileInput" accept=".json,application/json" style="display:none" onchange="handleRestoreFile(event)" />
+
+  <script>
+    const CATEGORIES = [
+      { id: 'all', label: 'Tổng hợp', icon: '📰' },
+      { id: 'finance', label: 'Tài chính', icon: '💼' },
+      { id: 'banking', label: 'Ngân hàng', icon: '🏦' },
+      { id: 'stocks', label: 'Chứng khoán', icon: '📈' },
+      { id: 'realestate', label: 'Bất động sản', icon: '🏡' },
+      { id: 'macro', label: 'Vĩ mô Thế giới', icon: '🌍' },
+      { id: 'notebook', label: 'Sổ tay Thuật ngữ', icon: '📒', isNotebook: true }
+    ];
+
+    const FALLBACK_GLOSSARY = [
+      {
+        term: 'NIM',
+        meaning: 'Biên lãi ròng (Net Interest Margin) — chênh lệch giữa thu nhập lãi và chi phí lãi trên tổng tài sản sinh lời của ngân hàng.',
+        context: 'Chỉ số cốt lõi đánh giá khả năng sinh lời từ hoạt động cho vay của ngân hàng.',
+        quiz: {
+          question: 'NIM đo lường điều gì của ngân hàng?',
+          options: ['Biên độ chênh lệch giữa thu nhập lãi và chi phí huy động vốn', 'Tốc độ tăng giá cổ phiếu', 'Tổng số chi nhánh', 'Thuế thu nhập doanh nghiệp'],
+          correctIndex: 0,
+          explanation: 'NIM phản ánh hiệu quả sinh lời từ hoạt động tín dụng và đầu tư sinh lãi.'
+        }
+      },
+      {
+        term: 'CASA',
+        meaning: 'Tỷ lệ tiền gửi không kỳ hạn trên tổng tiền gửi — nguồn vốn giá rất rẻ của ngân hàng.',
+        context: 'CASA càng cao, ngân hàng càng tiết kiệm được chi phí huy động vốn.',
+        quiz: {
+          question: 'Nguồn vốn CASA có đặc điểm gì nổi bật?',
+          options: ['Lãi suất rất thấp, giúp giảm chi phí vốn cho ngân hàng', 'Lãi suất cao nhất thị trường', 'Chỉ dành cho doanh nghiệp nước ngoài', 'Không thể rút bất cứ lúc nào'],
+          correctIndex: 0,
+          explanation: 'Tiền gửi không kỳ hạn có lãi suất rất thấp nên là nguồn vốn giá rẻ.'
+        }
+      },
+      {
+        term: 'P/E',
+        meaning: 'Hệ số giá trên thu nhập mỗi cổ phiếu (Price to Earnings) — cho biết nhà đầu tư trả bao nhiêu đồng cho 1 đồng lợi nhuận.',
+        context: 'Thước đo định giá phổ biến nhất trên thị trường chứng khoán.',
+        quiz: {
+          question: 'Công thức tính P/E là gì?',
+          options: ['Giá cổ phiếu chia cho EPS', 'Doanh thu chia cho lợi nhuận', 'Tổng tài sản chia cho nợ vay', 'Vốn hóa chia cho cổ tức'],
+          correctIndex: 0,
+          explanation: 'P/E = Price / Earnings Per Share (EPS).'
+        }
+      },
+      {
+        term: 'Call Margin',
+        meaning: 'Lệnh gọi nộp thêm tiền ký quỹ khi giá cổ phiếu giảm mạnh làm tài khoản vay margin chạm ngưỡng cảnh báo.',
+        context: 'Áp lực Call Margin thường tạo lực bán mạnh trên thị trường chứng khoán.',
+        quiz: {
+          question: 'Khi bị Call Margin mà không bổ sung tài sản đảm bảo, điều gì xảy ra?',
+          options: ['Công ty chứng khoán sẽ bán giải chấp cổ phiếu', 'Được xóa nợ vay', 'Cổ phiếu tự tăng giá', 'Lãi suất vay giảm về 0%'],
+          correctIndex: 0,
+          explanation: 'Công ty chứng khoán sẽ bán giải chấp (Force Sell) để thu hồi vốn vay.'
+        }
+      },
+      {
+        term: 'WACC',
+        meaning: 'Chi phí sử dụng vốn bình quân gia quyền của cả nợ vay và vốn chủ sở hữu.',
+        context: 'Mức sinh lời tối thiểu doanh nghiệp cần đạt được để tạo giá trị cho cổ đông.',
+        quiz: {
+          question: 'WACC được dùng làm gì trong tài chính doanh nghiệp?',
+          options: ['Ngưỡng chi phí vốn tối thiểu để đánh giá hiệu quả dự án đầu tư', 'Tính thuế giá trị gia tăng', 'Đo lường lạm phát quốc gia', 'Tính phí giao dịch cổ phiếu'],
+          correctIndex: 0,
+          explanation: 'Dự án chỉ tạo ra giá trị khi tỷ suất sinh lời cao hơn WACC.'
+        }
+      },
+      {
+        term: 'Core PCE',
+        meaning: 'Chỉ số giá chi tiêu tiêu dùng cá nhân lõi của Mỹ (loại trừ thực phẩm và năng lượng), thước đo lạm phát ưa thích của Fed.',
+        context: 'Dữ liệu quyết định lộ trình lãi suất của Fed và ảnh hưởng tới tỷ giá toàn cầu.',
+        quiz: {
+          question: 'Core PCE loại trừ hai nhóm hàng hóa nào?',
+          options: ['Thực phẩm và năng lượng', 'Công nghệ và bất động sản', 'Vàng và dầu khí', 'Quần áo và giáo dục'],
+          correctIndex: 0,
+          explanation: 'Core PCE loại bỏ thực phẩm và năng lượng do giá biến động mạnh theo mùa vụ.'
+        }
+      }
+    ];
+
+    const STORAGE_KEYS = {
+      theme: 'finmacro_theme_v2',
+      mastered: 'finmacro_mastered_v2',
+      dismissed: 'finmacro_dismissed_v1',
+      customArticles: 'finmacro_custom_articles_v2',
+      savedTerms: 'finmacro_saved_terms_v2',
+      aiPassword: 'finmacro_ai_pass_v1'
+    };
+
+    const state = {
+      updatedAt: '',
+      articles: [],
+      customArticles: JSON.parse(localStorage.getItem(STORAGE_KEYS.customArticles) || '[]'),
+      masteredTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.mastered) || '{}'),
+      dismissedTerms: JSON.parse(localStorage.getItem(STORAGE_KEYS.dismissed) || '{}'),
+      savedTermsBank: JSON.parse(localStorage.getItem(STORAGE_KEYS.savedTerms) || '{}'),
+      aiWorkerUrl: '',
+      aiPassword: localStorage.getItem(STORAGE_KEYS.aiPassword) || '',
+      aiDrawerOpen: false,
+      aiSending: false,
+      aiChatByContext: {}, // { [contextKey]: [{ role: 'user'|'model', text: string }] }
+      pendingAiAction: null,
+      pendingSaveContext: null,
+      pendingTermQuiz: null,
+      activeView: 'all',
+      selectedArticleId: null,
+      glossaryOpen: window.innerWidth > 860,
+      searchQuery: '',
+      lastFeedScrollY: 0,
+      lastHistoryOverlay: null,
+      pendingPopView: null,
+      notebookMode: 'list',
+      flipIndex: 0,
+      flipFlipped: false,
+      flipOrder: [],
+      matchGame: {
+        pairs: [],
+        leftItems: [],
+        rightItems: [],
+        selectedLeft: null,
+        selectedRight: null,
+        matchedKeys: [],
+        wrongPair: null,
+        mistakes: 0,
+        sourceLabel: ''
+      }
+    };
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toastEl');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+    }
+
+    function setInlineStatus(id, type, msg) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.className = 'inline-status' + (type ? ' ' + type : '');
+      el.textContent = msg || '';
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem(STORAGE_KEYS.theme) || 'light';
+      document.documentElement.setAttribute('data-theme', saved);
+      updateThemeBtn(saved);
+    }
+
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute('data-theme') || 'light';
+      const next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem(STORAGE_KEYS.theme, next);
+      updateThemeBtn(next);
+    }
+
+    function updateThemeBtn(theme) {
+      const btn = document.getElementById('themeBtn');
+      if (btn) btn.textContent = theme === 'dark' ? '☀️ Sáng' : '🌙 Tối';
+    }
+
+    function daysAgo(dateStr) {
+      if (!dateStr) return 0;
+      const d = new Date(dateStr + 'T00:00:00');
+      const now = new Date();
+      now.setHours(0, 0, 0, 0);
+      return Math.floor((now - d) / (1000 * 60 * 60 * 24));
+    }
+
+    function formatRelativeDate(dateStr) {
+      const diff = daysAgo(dateStr);
+      if (diff <= 0) return 'Hôm nay';
+      if (diff === 1) return 'Hôm qua';
+      return `${diff} ngày trước`;
+    }
+
+    function estimateReadMinutes(paragraphs) {
+      const words = (paragraphs || []).join(' ').trim().split(/\s+/).filter(Boolean).length;
+      return Math.max(1, Math.round(words / 200));
+    }
+
+    function getAllArticlesRaw() {
+      return [...state.customArticles, ...state.articles];
+    }
+
+    function getRecentArticles() {
+      return getAllArticlesRaw().filter((a) => daysAgo(a.publishedAt) <= 7);
+    }
+
+    function syncTermsToBank() {
+      getAllArticlesRaw().forEach((art) => {
+        (art.terms || []).forEach((t) => {
+          if (!t || !t.term) return;
+          const key = t.term.trim().toLowerCase();
+          if (!state.savedTermsBank[key]) {
+            state.savedTermsBank[key] = {
+              ...t,
+              key,
+              fromArticle: art.title,
+              category: art.category
+            };
+          }
+        });
+      });
+      localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+    }
+
+    function isTermHidden(termKey) {
+      return !!state.masteredTerms[termKey] || !!state.dismissedTerms[termKey];
+    }
+
+    function getActiveNotebookTerms() {
+      return Object.values(state.savedTermsBank).filter((t) => !isTermHidden(t.key));
+    }
+
+    function getMasteredTermsList() {
+      return Object.values(state.savedTermsBank).filter((t) => !!state.masteredTerms[t.key]);
+    }
+
+    function getDismissedTermsList() {
+      return Object.values(state.savedTermsBank).filter((t) => !!state.dismissedTerms[t.key] && !state.masteredTerms[t.key]);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function jsStr(str) {
+      return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    function formatAiText(raw) {
+      const escaped = escapeHtml(raw);
+      const lines = escaped.split('\n');
+      let html = '';
+      let inList = false;
+      for (const line of lines) {
+        const trimmed = line.trim();
+        const bulletMatch = trimmed.match(/^[-*•]\s+(.*)$/);
+        if (bulletMatch) {
+          if (!inList) { html += '<ul>'; inList = true; }
+          const item = bulletMatch[1].replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+          html += `<li>${item}</li>`;
+        } else {
+          if (inList) { html += '</ul>'; inList = false; }
+          if (trimmed) {
+            const formatted = trimmed.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+            html += `<p style="margin-bottom:6px;">${formatted}</p>`;
+          }
+        }
+      }
+      if (inList) html += '</ul>';
+      return html || escaped;
+    }
+
+    // Chỉ highlight LẦN XUẤT HIỆN ĐẦU TIÊN trong toàn bài và TỰ ẨN với từ đã thuộc / đã bỏ qua
+    function highlightTermsInText(text, terms, highlightedKeys) {
+      let safe = escapeHtml(text);
+      if (!terms || !terms.length) return safe;
+
+      const activeTerms = terms
+        .map((t) => (t && t.term ? t.term.trim() : ''))
+        .filter((term) => {
+          if (!term) return false;
+          const k = term.toLowerCase();
+          return !isTermHidden(k) && !highlightedKeys.has(k);
+        });
+
+      if (!activeTerms.length) return safe;
+
+      const uniqueSorted = [...new Set(activeTerms)].sort((a, b) => b.length - a.length);
+      const pattern = uniqueSorted
+        .map((t) => escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+        .join('|');
+      const regex = new RegExp(`(?<![A-Za-zÀ-ỹ0-9_])(${pattern})(?![A-Za-zÀ-ỹ0-9_])`, 'gi');
+
+      return safe.replace(regex, (match) => {
+        const key = match.trim().toLowerCase();
+        if (highlightedKeys.has(key) || isTermHidden(key)) {
+          return match;
+        }
+        highlightedKeys.add(key);
+        return `<span class="term-mark" onclick="focusGlossaryTerm('${jsStr(key)}')">*${match}</span>`;
+      });
+    }
+
+    function getImpactBadge(impact) {
+      if (impact === 'positive') return '<span class="tag tag-pos">Tích cực</span>';
+      if (impact === 'negative') return '<span class="tag tag-neg">Thận trọng</span>';
+      return '<span class="tag tag-neu">Trung lập</span>';
+    }
+
+    function getCatLabel(catId) {
+      const c = CATEGORIES.find((x) => x.id === catId);
+      return c ? c.label : 'Tài chính';
+    }
+
+    // ==========================================
+    // BROWSER HISTORY / PHONE BACK BUTTON SYNC
+    // ==========================================
+    function isMobileViewport() {
+      return window.innerWidth <= 860;
+    }
+
+    function getCurrentNavDepth() {
+      return (history.state && history.state.finmacro && typeof history.state.depth === 'number')
+        ? history.state.depth
+        : 0;
+    }
+
+    function pushNavState(next) {
+      const payload = {
+        finmacro: true,
+        depth: getCurrentNavDepth() + 1,
+        view: state.activeView,
+        articleId: state.selectedArticleId,
+        overlay: null,
+        ...next
+      };
+      state.lastHistoryOverlay = payload.overlay || null;
+      history.pushState(payload, '');
+    }
+
+    function replaceNavState(next) {
+      const payload = {
+        finmacro: true,
+        depth: getCurrentNavDepth(),
+        view: state.activeView,
+        articleId: state.selectedArticleId,
+        overlay: null,
+        ...next
+      };
+      state.lastHistoryOverlay = payload.overlay || null;
+      history.replaceState(payload, '');
+    }
+
+    function popOverlayThen(expectedOverlay, callback) {
+      if (history.state && history.state.finmacro && history.state.overlay === expectedOverlay) {
+        let done = false;
+        const finish = () => {
+          if (done) return;
+          done = true;
+          window.removeEventListener('popstate', onPop);
+          if (typeof callback === 'function') callback();
+        };
+        const onPop = () => finish();
+        window.addEventListener('popstate', onPop);
+        history.back();
+        setTimeout(finish, 300);
+      } else if (typeof callback === 'function') {
+        callback();
+      }
+    }
+
+    function syncGlossaryDomOrRender() {
+      const layoutEl = document.getElementById('readerLayout');
+      const btnEl = document.getElementById('glossaryToggleBtn');
+      if (layoutEl && state.selectedArticleId) {
+        layoutEl.classList.toggle('glossary-collapsed', !state.glossaryOpen);
+        if (btnEl) {
+          const art = getAllArticlesRaw().find((a) => a.id === state.selectedArticleId);
+          const terms = (art && art.terms) || [];
+          const activeCount = terms.filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase())).length;
+          btnEl.textContent = state.glossaryOpen
+            ? 'Thu gọn chú thích →'
+            : `📖 Chú thích (${activeCount}/${terms.length})`;
+        }
+        return;
+      }
+      render();
+    }
+
+    function initHistory() {
+      replaceNavState({ depth: 0, view: 'all', articleId: null, overlay: null });
+      window.addEventListener('popstate', (event) => {
+        const s = event.state;
+        if (!s || !s.finmacro) return;
+
+        const prevOverlay = state.lastHistoryOverlay;
+        const wasView = state.activeView;
+        const wasArticleId = state.selectedArticleId;
+        const wasGlossaryOpen = state.glossaryOpen;
+
+        let targetOverlay = s.overlay || null;
+        let targetView = s.view || 'all';
+        let targetArticleId = s.articleId || null;
+
+        // Xử lý chuyển trực tiếp sang tab chuyên mục khác khi đang ở độ sâu > 1 (tránh lặp lịch sử)
+        const fromPendingPopView = !!state.pendingPopView;
+        if (fromPendingPopView) {
+          targetView = state.pendingPopView;
+          targetArticleId = null;
+          targetOverlay = null;
+          state.pendingPopView = null;
+          replaceNavState({ depth: s.depth, view: targetView, articleId: null, overlay: null });
+        } else {
+          state.lastHistoryOverlay = targetOverlay;
+        }
+
+        // 1. Đóng các modal không còn nằm ở trạng thái lịch sử hiện tại
+        if (targetOverlay !== 'aiSaveTerm') {
+          document.getElementById('aiSaveTermModal')?.classList.remove('open');
+          state.pendingSaveContext = null;
+        }
+        if (targetOverlay !== 'aiAuth') {
+          document.getElementById('aiAuthModal')?.classList.remove('open');
+          state.pendingAiAction = null;
+        }
+        if (targetOverlay !== 'addModal') {
+          document.getElementById('addModal')?.classList.remove('open');
+        }
+        if (targetOverlay !== 'termModal') {
+          document.getElementById('termModal')?.classList.remove('open');
+          state.pendingTermQuiz = null;
+        }
+        if (targetOverlay !== 'quizModal') {
+          const quizEl = document.getElementById('quizModal');
+          if (quizEl && quizEl.classList.contains('open')) {
+            quizEl.classList.remove('open');
+            if (pendingQuizCheckbox) {
+              pendingQuizCheckbox.checked = false;
+              pendingQuizCheckbox = null;
+            }
+          }
+        }
+
+        // Khung chat AI vẫn mở khi quay từ hộp thoại Lưu từ hoặc Đổi mật khẩu về lại khung chat
+        const keepAiDrawer = targetOverlay === 'aiDrawer' || targetOverlay === 'aiSaveTerm';
+        if (!keepAiDrawer && state.aiDrawerOpen) {
+          state.aiDrawerOpen = false;
+          document.getElementById('aiDrawerBackdrop')?.classList.remove('open');
+        } else if (targetOverlay === 'aiDrawer' && !state.aiDrawerOpen) {
+          state.aiDrawerOpen = true;
+          renderAiDrawerContent();
+          document.getElementById('aiDrawerBackdrop')?.classList.add('open');
+        }
+
+        // Đồng bộ bảng chú thích thuật ngữ (kể cả khi xoay ngang màn hình sau khi mở ở chế độ dọc)
+        if (targetOverlay === 'glossary') {
+          state.glossaryOpen = true;
+        } else if (prevOverlay === 'glossary' || (isMobileViewport() && state.glossaryOpen)) {
+          state.glossaryOpen = false;
+        }
+
+        state.activeView = targetView;
+        state.selectedArticleId = targetArticleId;
+
+        const viewChanged = wasView !== targetView;
+        const articleChanged = wasArticleId !== targetArticleId;
+        const glossaryChanged = wasGlossaryOpen !== state.glossaryOpen;
+
+        // Chỉ khởi tạo Sổ tay khi chuyển từ màn hình khác vào (KHÔNG reset khi đóng modal/AI drawer)
+        const enteredNotebook = targetView === 'notebook' && !targetArticleId && (wasView !== 'notebook' || !!wasArticleId);
+        if (enteredNotebook) {
+          if (fromPendingPopView || !state.flipOrder.length) {
+            state.flipOrder = getActiveNotebookTerms().map((t) => t.key);
+            state.flipIndex = 0;
+            state.flipFlipped = false;
+          }
+          if (state.notebookMode === 'match' && (fromPendingPopView || !state.matchGame.pairs.length)) {
+            initMatchGame();
+          }
+        }
+
+        // Chỉ render lại DOM khi trang/bài viết thực sự đổi (không vẽ lại toàn bài khi chỉ đóng Hỏi AI / modal)
+        if (viewChanged || articleChanged || fromPendingPopView) {
+          render();
+          if (fromPendingPopView) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else if (wasArticleId && !targetArticleId) {
+            setTimeout(() => window.scrollTo(0, state.lastFeedScrollY || 0), 0);
+          }
+        } else if (glossaryChanged) {
+          syncGlossaryDomOrRender();
+        }
+      });
+    }
+    // ==========================================
+    // AI WORKER CLIENT & AUTH
+    // ==========================================
+    function isWorkerConfigured() {
+      return (
+        state.aiWorkerUrl &&
+        /^https?:\/\//i.test(state.aiWorkerUrl) &&
+        !state.aiWorkerUrl.includes('DAN_LINK_CLOUDFLARE_WORKER')
+      );
+    }
+
+    async function loadAiConfig() {
+      try {
+        const resp = await fetch('./ai-config.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!resp.ok) return;
+        const cfg = await resp.json();
+        if (cfg && typeof cfg.workerUrl === 'string') {
+          state.aiWorkerUrl = cfg.workerUrl.trim().replace(/\/+$/, '');
+        }
+      } catch (_) {}
+    }
+
+    function openAiAuthModal(errorMsg) {
+      document.getElementById('aiPasswordInput').value = state.aiPassword || '';
+      if (!isWorkerConfigured()) {
+        setInlineStatus('aiAuthStatus', 'error', 'Chưa gắn đường link Cloudflare Worker trong file ai-config.json trên kho GitHub.');
+      } else if (errorMsg) {
+        setInlineStatus('aiAuthStatus', 'error', errorMsg);
+      } else {
+        setInlineStatus('aiAuthStatus', '', '');
+      }
+      document.getElementById('aiAuthModal').classList.add('open');
+      if (!history.state || history.state.overlay !== 'aiAuth') {
+        pushNavState({ overlay: 'aiAuth' });
+      }
+      setTimeout(() => document.getElementById('aiPasswordInput').focus(), 60);
+    }
+
+    function closeAiAuthModal() {
+      state.pendingAiAction = null;
+      if (history.state && history.state.finmacro && history.state.overlay === 'aiAuth') {
+        history.back();
+        return;
+      }
+      document.getElementById('aiAuthModal').classList.remove('open');
+    }
+
+    function ensureAiReady(actionFn) {
+      if (!isWorkerConfigured()) {
+        openAiAuthModal('');
+        return;
+      }
+      if (!state.aiPassword) {
+        state.pendingAiAction = actionFn;
+        openAiAuthModal('');
+        return;
+      }
+      actionFn();
+    }
+
+    async function verifyAndSaveAiPassword() {
+      if (!isWorkerConfigured()) {
+        setInlineStatus('aiAuthStatus', 'error', 'Hãy cập nhật link Worker vào file ai-config.json trên GitHub trước khi kích hoạt.');
+        return;
+      }
+      const pass = document.getElementById('aiPasswordInput').value.trim();
+      if (!pass) {
+        setInlineStatus('aiAuthStatus', 'error', 'Vui lòng nhập mật khẩu nhóm.');
+        return;
+      }
+      const btn = document.getElementById('aiAuthSubmitBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Đang kiểm tra...';
+      setInlineStatus('aiAuthStatus', 'info', 'Đang xác thực mật khẩu với máy chủ AI...');
+
+      try {
+        const resp = await fetch(`${state.aiWorkerUrl}/ping`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-App-Password': pass
+          },
+          body: '{}'
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok) {
+          throw new Error(data.error || `Lỗi xác thực (HTTP ${resp.status}).`);
+        }
+        state.aiPassword = pass;
+        localStorage.setItem(STORAGE_KEYS.aiPassword, pass);
+        const nextAction = state.pendingAiAction;
+        state.pendingAiAction = null;
+        document.getElementById('aiAuthModal').classList.remove('open');
+        showToast('✅ Đã kích hoạt Trợ lý AI trên máy!');
+        popOverlayThen('aiAuth', () => {
+          if (typeof nextAction === 'function') nextAction();
+        });
+      } catch (err) {
+        setInlineStatus('aiAuthStatus', 'error', err.message || 'Không thể kết nối tới Cloudflare Worker.');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Xác nhận & Lưu trên máy';
+      }
+    }
+
+    async function callAiWorker(endpoint, payload) {
+      if (!isWorkerConfigured()) {
+        throw new Error('Chưa cấu hình link Cloudflare Worker trong file ai-config.json.');
+      }
+      const resp = await fetch(`${state.aiWorkerUrl}${endpoint}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-App-Password': state.aiPassword
+        },
+        body: JSON.stringify(payload)
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (resp.status === 401) {
+        state.aiPassword = '';
+        localStorage.removeItem(STORAGE_KEYS.aiPassword);
+        const e = new Error(data.error || 'Sai mật khẩu truy cập AI.');
+        e.code = 401;
+        throw e;
+      }
+      if (!resp.ok) {
+        throw new Error(data.error || `Lỗi máy chủ AI (HTTP ${resp.status}).`);
+      }
+      return data;
+    }
+
+    // ==========================================
+    // AI CHAT DRAWER (IN READER & NOTEBOOK)
+    // ==========================================
+    function getAiContextInfo() {
+      if (state.selectedArticleId) {
+        const art = getAllArticlesRaw().find((a) => a.id === state.selectedArticleId);
+        if (art) {
+          return {
+            key: 'art_' + art.id,
+            mode: 'article',
+            label: `Theo bài: ${art.title}`,
+            article: art
+          };
+        }
+      }
+      return {
+        key: 'notebook',
+        mode: 'notebook',
+        label: 'Hỏi tự do về thuật ngữ & tài chính',
+        article: null
+      };
+    }
+
+    function updateAiFabVisibility() {
+      const fab = document.getElementById('aiFab');
+      const fabLabel = document.getElementById('aiFabLabel');
+      if (!fab) return;
+      const shouldShow = !!state.selectedArticleId || state.activeView === 'notebook';
+      fab.classList.toggle('visible', shouldShow);
+      if (fabLabel) {
+        fabLabel.textContent = state.selectedArticleId ? 'Hỏi AI về bài này' : 'Hỏi AI thuật ngữ';
+      }
+    }
+
+    function openAiDrawer() {
+      ensureAiReady(() => {
+        state.aiDrawerOpen = true;
+        renderAiDrawerContent();
+        document.getElementById('aiDrawerBackdrop').classList.add('open');
+        if (!history.state || history.state.overlay !== 'aiDrawer') {
+          pushNavState({ overlay: 'aiDrawer' });
+        }
+        setTimeout(() => {
+          const inp = document.getElementById('aiInput');
+          if (inp) inp.focus();
+        }, 80);
+      });
+    }
+
+    function closeAiDrawer(skipHistory) {
+      if (!skipHistory && history.state && history.state.finmacro && history.state.overlay === 'aiDrawer') {
+        history.back();
+        return;
+      }
+      state.aiDrawerOpen = false;
+      document.getElementById('aiDrawerBackdrop').classList.remove('open');
+    }
+
+    function clearCurrentAiChat() {
+      const ctx = getAiContextInfo();
+      state.aiChatByContext[ctx.key] = [];
+      renderAiDrawerContent();
+    }
+
+    function renderAiDrawerContent() {
+      const ctx = getAiContextInfo();
+      document.getElementById('aiContextLabel').textContent = ctx.label;
+
+      const chips = ctx.mode === 'article'
+        ? [
+            'Giải thích dễ hiểu hơn',
+            'Tác động đến nhóm ngành nào?',
+            'Rủi ro chính cần lưu ý?'
+          ]
+        : [
+            'Giải thích OMO và tác động lên thanh khoản',
+            'Phân biệt P/E và P/B khi định giá',
+            'NIM tăng hay giảm thì ngân hàng có lợi?'
+          ];
+
+      document.getElementById('aiChips').innerHTML = chips
+        .map((c) => `<button class="ai-chip" onclick="sendAiQuestion('${jsStr(c)}')">${escapeHtml(c)}</button>`)
+        .join('');
+
+      const list = state.aiChatByContext[ctx.key] || [];
+      const wrap = document.getElementById('aiMessages');
+
+      if (!list.length) {
+        wrap.innerHTML = `
+          <div class="ai-msg ai-msg-bot">
+            <p>${ctx.mode === 'article'
+              ? 'Bạn có thể hỏi nhanh về bất kỳ số liệu, thuật ngữ hoặc tác động nào trong bài này. Câu trả lời hay có thể bấm <strong>📥 Lưu vào Sổ tay</strong> ngay bên dưới.'
+              : 'Gõ tên bất kỳ thuật ngữ hay khái niệm tài chính nào bạn muốn hiểu rõ bản chất. Sau khi AI giải thích, bạn có thể lưu thẳng vào Sổ tay.'}</p>
+          </div>
+        `;
+      } else {
+        wrap.innerHTML = list.map((msg, idx) => {
+          if (msg.role === 'user') {
+            return `<div class="ai-msg ai-msg-user">${escapeHtml(msg.text)}</div>`;
+          }
+          return `
+            <div class="ai-msg ai-msg-bot">
+              <div>${formatAiText(msg.text)}</div>
+              <div class="ai-msg-actions">
+                <button class="btn btn-sm" onclick="openAiSaveTermModal(${idx})">📥 Lưu vào Sổ tay</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      if (state.aiSending) {
+        wrap.innerHTML += `<div class="ai-msg ai-msg-bot" style="color:var(--text-muted);">⏳ AI đang suy nghĩ...</div>`;
+      }
+
+      wrap.scrollTop = wrap.scrollHeight;
+    }
+
+    async function sendAiQuestion(presetText) {
+      if (state.aiSending) return;
+      const inputEl = document.getElementById('aiInput');
+      const question = (typeof presetText === 'string' ? presetText : inputEl.value).trim();
+      if (!question) return;
+
+      ensureAiReady(async () => {
+        const ctx = getAiContextInfo();
+        if (!state.aiChatByContext[ctx.key]) state.aiChatByContext[ctx.key] = [];
+        const historyBefore = state.aiChatByContext[ctx.key].slice(-6);
+
+        state.aiChatByContext[ctx.key].push({ role: 'user', text: question });
+        if (typeof presetText !== 'string') inputEl.value = '';
+        state.aiSending = true;
+        document.getElementById('aiSendBtn').disabled = true;
+        renderAiDrawerContent();
+
+        try {
+          const payload = {
+            question,
+            history: historyBefore,
+            article: ctx.article ? {
+              title: ctx.article.title,
+              source: ctx.article.source,
+              summary: ctx.article.summary,
+              highlights: ctx.article.highlights,
+              paragraphs: ctx.article.paragraphs
+            } : null
+          };
+          const data = await callAiWorker('/ask', payload);
+          state.aiChatByContext[ctx.key].push({ role: 'model', text: data.answer });
+        } catch (err) {
+          if (err.code === 401) {
+            state.aiChatByContext[ctx.key].pop();
+            state.pendingAiAction = () => sendAiQuestion(question);
+            openAiAuthModal(err.message);
+          } else {
+            state.aiChatByContext[ctx.key].push({
+              role: 'model',
+              text: `⚠️ ${err.message || 'Không thể lấy câu trả lời lúc này.'}`
+            });
+          }
+        } finally {
+          state.aiSending = false;
+          document.getElementById('aiSendBtn').disabled = false;
+          renderAiDrawerContent();
+        }
+      });
+    }
+
+    // ==========================================
+    // SAVE AI ANSWER TO NOTEBOOK
+    // ==========================================
+    function guessTermFromQuestion(q) {
+      if (!q) return '';
+      let s = q.trim()
+        .replace(/[?!.]+$/g, '')
+        .replace(/^(giải thích|cho hỏi|hỏi về|thuật ngữ|khái niệm|từ)\s+/i, '')
+        .replace(/\s+(là gì|nghĩa là gì|có nghĩa là gì|hoạt động thế nào|là sao)$/i, '')
+        .trim();
+      return s.length >= 2 && s.length <= 45 ? s : '';
+    }
+
+    function openAiSaveTermModal(msgIndex) {
+      const ctx = getAiContextInfo();
+      const list = state.aiChatByContext[ctx.key] || [];
+      const botMsg = list[msgIndex];
+      const prevUserMsg = msgIndex > 0 && list[msgIndex - 1]?.role === 'user' ? list[msgIndex - 1].text : '';
+      if (!botMsg) return;
+
+      state.pendingSaveContext = {
+        contextText: botMsg.text,
+        article: ctx.article
+      };
+
+      const nameInput = document.getElementById('aiSaveTermName');
+      nameInput.value = guessTermFromQuestion(prevUserMsg);
+      setInlineStatus('aiSaveTermStatus', '', '');
+      document.getElementById('aiSaveTermModal').classList.add('open');
+      if (!history.state || history.state.overlay !== 'aiSaveTerm') {
+        pushNavState({ overlay: 'aiSaveTerm' });
+      }
+      setTimeout(() => nameInput.focus(), 60);
+    }
+
+    function closeAiSaveTermModal() {
+      state.pendingSaveContext = null;
+      if (history.state && history.state.finmacro && history.state.overlay === 'aiSaveTerm') {
+        history.back();
+        return;
+      }
+      document.getElementById('aiSaveTermModal').classList.remove('open');
+    }
+
+    async function confirmSaveAiTerm() {
+      const termName = document.getElementById('aiSaveTermName').value.trim();
+      if (!termName) {
+        setInlineStatus('aiSaveTermStatus', 'error', 'Vui lòng nhập tên thuật ngữ cần lưu.');
+        return;
+      }
+
+      const btn = document.getElementById('aiSaveTermBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Đang đóng gói thẻ chuẩn...';
+      setInlineStatus('aiSaveTermStatus', 'info', 'AI đang chuẩn hóa ý nghĩa, ngữ cảnh và tạo câu Quiz...');
+
+      try {
+        const saveCtx = state.pendingSaveContext || {};
+        const art = saveCtx.article || null;
+        const data = await callAiWorker('/term', {
+          term: termName,
+          contextText: saveCtx.contextText || '',
+          articleTitle: art ? art.title : '',
+          category: art ? art.category : 'finance'
+        });
+
+        const termObj = data.term;
+        const key = termObj.term.trim().toLowerCase();
+        state.savedTermsBank[key] = {
+          ...termObj,
+          key,
+          fromArticle: art ? art.title : 'Hỏi AI trong Sổ tay'
+        };
+
+        delete state.dismissedTerms[key];
+        delete state.masteredTerms[key];
+        localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+        localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+        localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+
+        // Gắn ngay vào danh sách thuật ngữ của bài đang đọc (nếu chưa có)
+        if (art) {
+          if (!Array.isArray(art.terms)) art.terms = [];
+          const exists = art.terms.some((t) => t && t.term && t.term.trim().toLowerCase() === key);
+          if (!exists) {
+            art.terms.push(termObj);
+            if (art.id && art.id.startsWith('custom_')) {
+              localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+            }
+          }
+        }
+
+        closeAiSaveTermModal();
+        render();
+        showToast(`✅ Đã lưu "*${termObj.term}" vào Sổ tay (kèm Quiz)!`);
+      } catch (err) {
+        if (err.code === 401) {
+          state.pendingAiAction = () => confirmSaveAiTerm();
+          openAiAuthModal(err.message);
+        } else {
+          setInlineStatus('aiSaveTermStatus', 'error', err.message || 'Không thể lưu thuật ngữ lúc này.');
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '✨ Đóng gói & Lưu vào Sổ tay';
+      }
+    }
+
+    // ==========================================
+    // RENDER MENU, FEED, READER
+    // ==========================================
+    function renderMenu() {
+      const activeTermsCount = getActiveNotebookTerms().length;
+      const container = document.getElementById('topicMenu');
+      container.innerHTML = CATEGORIES.map((c) => {
+        const isActive = !state.selectedArticleId && state.activeView === c.id;
+        const badge = c.isNotebook ? `<span class="badge-count">${activeTermsCount}</span>` : '';
+        return `
+          <button class="topic-pill ${c.isNotebook ? 'notebook-pill' : ''} ${isActive ? 'active' : ''}"
+                  onclick="setView('${c.id}')">
+            <span>${c.icon}</span>
+            <span>${c.label}</span>
+            ${badge}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function setView(viewId) {
+      const depth = getCurrentNavDepth();
+      if (viewId === 'all' && depth > 0) {
+        state.pendingPopView = null;
+        history.go(-depth);
+        return;
+      }
+
+      // Nếu đang ở sâu hơn tầng 1 (ví dụ đang đọc bài trong 1 chuyên mục hoặc đang mở overlay),
+      // lùi về đúng tầng 1 rồi ghi đè tab đích để không bao giờ bị lặp lịch sử
+      if (viewId !== 'all' && depth > 1) {
+        state.pendingPopView = viewId;
+        history.go(-(depth - 1));
+        return;
+      }
+
+      const prevView = state.activeView;
+      const wasArticle = !!state.selectedArticleId;
+      state.activeView = viewId;
+      state.selectedArticleId = null;
+      if (state.aiDrawerOpen) closeAiDrawer(true);
+
+      if (viewId === 'notebook') {
+        state.flipOrder = getActiveNotebookTerms().map((t) => t.key);
+        state.flipIndex = 0;
+        state.flipFlipped = false;
+        if (state.notebookMode === 'match') initMatchGame();
+      }
+
+      if (viewId !== 'all') {
+        if (depth === 0) {
+          pushNavState({ view: viewId, articleId: null, overlay: null });
+        } else if (wasArticle || prevView !== viewId || (history.state && history.state.overlay)) {
+          replaceNavState({ view: viewId, articleId: null, overlay: null });
+        }
+      }
+
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openArticle(articleId, opts = {}) {
+      if (!state.selectedArticleId) {
+        state.lastFeedScrollY = window.scrollY;
+      }
+      state.selectedArticleId = articleId;
+      if (state.aiDrawerOpen) closeAiDrawer(true);
+      const art = getAllArticlesRaw().find((a) => a.id === articleId);
+      const visibleTermsCount = ((art && art.terms) || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase())).length;
+      state.glossaryOpen = !isMobileViewport() && visibleTermsCount > 0;
+
+      if (opts.replaceHistory) {
+        replaceNavState({ view: state.activeView, articleId, overlay: null });
+      } else {
+        pushNavState({ view: state.activeView, articleId, overlay: null });
+      }
+
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goBackFromReader() {
+      if (history.state && history.state.finmacro && history.state.articleId === state.selectedArticleId && getCurrentNavDepth() > 0) {
+        history.back();
+        return;
+      }
+      setView(state.activeView === 'notebook' ? 'all' : state.activeView);
+    }
+
+    function deleteCustomArticle(articleId) {
+      if (!confirm('Bạn có chắc muốn xóa bài báo tự thêm này khỏi máy không?')) return;
+      state.customArticles = state.customArticles.filter((a) => a.id !== articleId);
+      localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+      goBackFromReader();
+      showToast('Đã xóa bài báo tự thêm.');
+    }
+
+    function toggleGlossaryPanel() {
+      if (state.glossaryOpen) {
+        if (history.state && history.state.finmacro && history.state.overlay === 'glossary') {
+          history.back();
+          return;
+        }
+        state.glossaryOpen = false;
+        syncGlossaryDomOrRender();
+        return;
+      }
+      state.glossaryOpen = true;
+      if (isMobileViewport() && (!history.state || history.state.overlay !== 'glossary')) {
+        pushNavState({ overlay: 'glossary' });
+      }
+      syncGlossaryDomOrRender();
+    }
+
+    function focusGlossaryTerm(termKey) {
+      if (!state.glossaryOpen) {
+        state.glossaryOpen = true;
+        if (isMobileViewport() && (!history.state || history.state.overlay !== 'glossary')) {
+          pushNavState({ overlay: 'glossary' });
+        }
+        syncGlossaryDomOrRender();
+      }
+      setTimeout(() => {
+        const el = document.getElementById('gloss-' + termKey.replace(/[^a-z0-9]/gi, '_'));
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.add('highlight-pulse');
+          setTimeout(() => el.classList.remove('highlight-pulse'), 1600);
+        }
+      }, 60);
+    }
+
+    function renderArticleCard(a) {
+      const activeArtTerms = (a.terms || []).filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
+      const rightChip = activeArtTerms.length > 0
+        ? `<span class="term-count-chip">* ${activeArtTerms.length} thuật ngữ</span>`
+        : `<span class="brief-chip">Briefing nhanh</span>`;
+
+      return `
+        <article class="article-card" onclick="openArticle('${jsStr(a.id)}')">
+          <div class="card-meta">
+            <div>
+              <span class="tag tag-cat">${getCatLabel(a.category)}</span>
+              ${getImpactBadge(a.impact)}
+            </div>
+            <span>${formatRelativeDate(a.publishedAt)}</span>
+          </div>
+          <h2>${escapeHtml(a.title)}</h2>
+          <p>${escapeHtml(a.summary)}</p>
+          <div class="card-footer">
+            <span>${escapeHtml(a.source)} · ${estimateReadMinutes(a.paragraphs)} phút đọc</span>
+            ${rightChip}
+          </div>
+        </article>
+      `;
+    }
+
+    function renderFeed() {
+      const recent = getRecentArticles();
+      const hiddenCount = getAllArticlesRaw().length - recent.length;
+      const filtered = recent.filter((a) => {
+        const matchCat = state.activeView === 'all' || a.category === state.activeView;
+        const q = state.searchQuery.trim().toLowerCase();
+        const matchQ = !q || a.title.toLowerCase().includes(q) || (a.summary || '').toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      const statusHtml = `
+        <div class="status-strip">
+          <div>
+            🕒 Cập nhật: <strong>${escapeHtml(state.updatedAt || 'Mới nhất')}</strong> ·
+            Hiển thị <strong>${filtered.length}</strong> tin trong 7 ngày gần nhất
+            ${hiddenCount > 0 ? `(đã ẩn ${hiddenCount} tin cũ)` : ''}
+          </div>
+          <div class="search-box">
+            <input type="search" placeholder="Tìm tiêu đề, từ khóa..." value="${escapeHtml(state.searchQuery)}"
+                   oninput="state.searchQuery=this.value;renderFeedOnly();" />
+          </div>
+        </div>
+      `;
+
+      const cardsHtml = filtered.length
+        ? `<div class="article-grid">${filtered.map(renderArticleCard).join('')}</div>`
+        : `<div class="empty-state"><h3>Chưa có bài báo nào trong mục này</h3><p>Hãy chuyển sang chuyên mục khác hoặc bấm "+ Thêm bài" để AI tóm lược bài mới.</p></div>`;
+
+      document.getElementById('appMain').innerHTML = statusHtml + `<div id="feedCardsWrap">${cardsHtml}</div>`;
+    }
+
+    function renderFeedOnly() {
+      const recent = getRecentArticles();
+      const filtered = recent.filter((a) => {
+        const matchCat = state.activeView === 'all' || a.category === state.activeView;
+        const q = state.searchQuery.trim().toLowerCase();
+        const matchQ = !q || a.title.toLowerCase().includes(q) || (a.summary || '').toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      const wrap = document.getElementById('feedCardsWrap');
+      if (!wrap) return;
+      wrap.innerHTML = filtered.length
+        ? `<div class="article-grid">${filtered.map(renderArticleCard).join('')}</div>`
+        : `<div class="empty-state">Không tìm thấy bài viết phù hợp.</div>`;
+    }
+
+    function renderReader() {
+      const art = getAllArticlesRaw().find((a) => a.id === state.selectedArticleId);
+      if (!art) return setView('all');
+
+      const terms = art.terms || [];
+      const activeTermsInArt = terms.filter((t) => t && t.term && !isTermHidden(t.term.trim().toLowerCase()));
+      const highlightedKeys = new Set();
+
+      const bodyParagraphs = (art.paragraphs || []).map((p) => {
+        if (p.startsWith('## ')) {
+          return `<h3>${escapeHtml(p.slice(3))}</h3>`;
+        }
+        return `<p>${highlightTermsInText(p, terms, highlightedKeys)}</p>`;
+      }).join('');
+
+      const coverHtml = art.image
+        ? `<img class="article-cover" src="${escapeHtml(art.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : '';
+
+      const sourceBannerHtml = art.url
+        ? `<div class="source-banner">
+             <span>Bản tóm lược nhanh (Briefing) từ <strong>${escapeHtml(art.source)}</strong></span>
+             <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener" class="btn btn-sm btn-primary">🔗 Đọc bài gốc</a>
+           </div>`
+        : '';
+
+      const highlightsHtml = (art.highlights && art.highlights.length)
+        ? `<div class="highlights-box">
+             <h4>📌 Điểm nhấn & Số liệu gốc</h4>
+             <ul>${art.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}</ul>
+           </div>`
+        : '';
+
+      const glossaryCards = terms.length
+        ? terms.map((t) => {
+            const key = t.term.trim().toLowerCase();
+            const bankTerm = state.savedTermsBank[key] || t;
+            const isMastered = !!state.masteredTerms[key];
+            const isDismissed = !!state.dismissedTerms[key];
+            const safeId = 'gloss-' + key.replace(/[^a-z0-9]/gi, '_');
+
+            let actionHtml = '';
+            if (isMastered) {
+              actionHtml = `<span class="tag tag-pos">✓ Đã thuộc</span>`;
+            } else if (isDismissed) {
+              actionHtml = `<button class="btn-icon" onclick="restoreTerm('${jsStr(key)}')">↺ Hiện lại</button>`;
+            } else {
+              actionHtml = `
+                <div class="glossary-actions">
+                  <label class="check-label">
+                    <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(key)}', this)" />
+                    Đã hiểu
+                  </label>
+                  <button class="btn-icon danger" title="Bỏ qua từ này (ẩn highlight)" onclick="dismissTerm('${jsStr(key)}')">✕</button>
+                </div>
+              `;
+            }
+
+            return `
+              <div class="glossary-item" id="${safeId}">
+                <div class="glossary-item-head">
+                  <span class="glossary-term-title">*${escapeHtml(bankTerm.term)}</span>
+                  ${actionHtml}
+                </div>
+                <p><strong>Ý nghĩa:</strong> ${escapeHtml(bankTerm.meaning)}</p>
+                ${bankTerm.context ? `<div class="glossary-context"><strong>Trong bài này:</strong> ${escapeHtml(bankTerm.context)}</div>` : ''}
+              </div>
+            `;
+          }).join('')
+        : `<p style="font-size:13px;color:var(--text-muted);">Bài này chưa có thuật ngữ gắn sẵn. Bạn có thể bấm nút <strong>🤖 Hỏi AI</strong> góc dưới để hỏi và lưu bất kỳ từ nào vào Sổ tay.</p>`;
+
+      const isCustom = String(art.id || '').startsWith('custom_');
+
+      document.getElementById('appMain').innerHTML = `
+        <div class="reader-toolbar">
+          <button class="btn" onclick="goBackFromReader()">← Quay lại</button>
+          <div class="reader-toolbar-right">
+            ${isCustom ? `<button class="btn btn-sm" onclick="deleteCustomArticle('${jsStr(art.id)}')">🗑️ Xóa bài</button>` : ''}
+            ${terms.length ? `
+              <button id="glossaryToggleBtn" class="btn btn-primary" onclick="toggleGlossaryPanel()">
+                ${state.glossaryOpen ? 'Thu gọn chú thích →' : `📖 Chú thích (${activeTermsInArt.length}/${terms.length})`}
+              </button>
+            ` : ''}
+          </div>
+        </div>
+
+        <div id="readerLayout" class="reader-layout ${state.glossaryOpen ? '' : 'glossary-collapsed'}">
+          <article class="article-body-card">
+            <div class="card-meta" style="margin-bottom:6px;">
+              <div>
+                <span class="tag tag-cat">${getCatLabel(art.category)}</span>
+                ${getImpactBadge(art.impact)}
+              </div>
+              <span>${escapeHtml(art.source)} · ${formatRelativeDate(art.publishedAt)} · ${estimateReadMinutes(art.paragraphs)} phút đọc</span>
+            </div>
+            <h1>${escapeHtml(art.title)}</h1>
+            ${sourceBannerHtml}
+            ${coverHtml}
+            ${highlightsHtml}
+            <div class="article-content">${bodyParagraphs}</div>
+            ${art.url ? `<div style="margin-top:20px;padding-top:14px;border-top:1px dashed var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+              <span style="font-size:12.5px;color:var(--text-muted);">Xem bảng biểu & chi tiết đầy đủ tại nguồn gốc:</span>
+              <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener" class="btn btn-sm">🔗 Mở bài gốc tại ${escapeHtml(art.source)}</a>
+            </div>` : ''}
+          </article>
+
+          <div class="glossary-backdrop" onclick="toggleGlossaryPanel()"></div>
+          <aside class="glossary-panel">
+            <div class="glossary-panel-header">
+              <strong>📘 Thuật ngữ bài này (${terms.length})</strong>
+              <button class="btn btn-sm" onclick="toggleGlossaryPanel()">Đóng ✕</button>
+            </div>
+            ${glossaryCards}
+          </aside>
+        </div>
+      `;
+    }
+
+    function formatMatchMeaning(meaning, term) {
+      let text = String(meaning || '').trim().replace(/\s+/g, ' ');
+      const cleanTerm = String(term || '').trim();
+      if (cleanTerm.length >= 2) {
+        const escaped = cleanTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp(`(?<![A-Za-zÀ-ỹ0-9_])${escaped}(?![A-Za-zÀ-ỹ0-9_])`, 'gi');
+        text = text.replace(re, '[___]');
+      }
+      const maxLen = 175;
+      if (text.length <= maxLen) return text;
+      const cut = text.slice(0, maxLen);
+      const lastSpace = cut.lastIndexOf(' ');
+      const safeCut = (lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[,;:\-–—(]+$/, '').trim();
+      return safeCut + '…';
+    }
+
+    // --- TERM MATCH MINI-GAME ---
+    function initMatchGame() {
+      const active = getActiveNotebookTerms();
+      let pool = active;
+      let label = 'Đang lấy từ danh sách Đang học';
+
+      if (pool.length < 2) {
+        const all = Object.values(state.savedTermsBank).filter((t) => !state.dismissedTerms[t.key]);
+        pool = all;
+        label = 'Đang ôn tổng hợp cả từ Đã thuộc';
+      }
+
+      const shuffledPool = [...pool].sort(() => Math.random() - 0.5);
+      const selected = shuffledPool.slice(0, Math.min(5, shuffledPool.length));
+
+      const leftItems = selected.map((t) => ({ key: t.key, label: t.term })).sort(() => Math.random() - 0.5);
+      const rightItems = selected.map((t) => ({
+        key: t.key,
+        label: formatMatchMeaning(t.meaning, t.term)
+      })).sort(() => Math.random() - 0.5);
+
+      state.matchGame = {
+        pairs: selected,
+        leftItems,
+        rightItems,
+        selectedLeft: null,
+        selectedRight: null,
+        matchedKeys: [],
+        wrongPair: null,
+        mistakes: 0,
+        sourceLabel: label
+      };
+    }
+
+    function selectMatchTile(side, key) {
+      const g = state.matchGame;
+      if (g.matchedKeys.includes(key) || g.wrongPair) return;
+
+      if (side === 'left') {
+        g.selectedLeft = g.selectedLeft === key ? null : key;
+      } else {
+        g.selectedRight = g.selectedRight === key ? null : key;
+      }
+
+      if (g.selectedLeft && g.selectedRight) {
+        if (g.selectedLeft === g.selectedRight) {
+          g.matchedKeys.push(g.selectedLeft);
+          g.selectedLeft = null;
+          g.selectedRight = null;
+          renderNotebook();
+        } else {
+          g.mistakes += 1;
+          g.wrongPair = { left: g.selectedLeft, right: g.selectedRight };
+          renderNotebook();
+          setTimeout(() => {
+            g.wrongPair = null;
+            g.selectedLeft = null;
+            g.selectedRight = null;
+            if (state.activeView === 'notebook' && state.notebookMode === 'match') {
+              renderNotebook();
+            }
+          }, 480);
+        }
+      } else {
+        renderNotebook();
+      }
+    }
+
+    function renderMatchGameHtml() {
+      const g = state.matchGame;
+      if (!g.pairs || g.pairs.length < 2) {
+        return `<div class="empty-state"><h3>Cần tối thiểu 2 thuật ngữ để chơi Ghép cặp</h3><p>Hãy đọc thêm tin mới hoặc bấm "+ Thêm từ" để bổ sung vào Sổ tay nhé.</p></div>`;
+      }
+
+      const isWon = g.matchedKeys.length === g.pairs.length;
+      return `
+        <div class="match-wrap">
+          <div class="match-status">
+            <div>
+              <strong>🎮 Ghép cặp tốc độ</strong> · ${escapeHtml(g.sourceLabel)}
+            </div>
+            <div>
+              Đúng: <strong>${g.matchedKeys.length}/${g.pairs.length}</strong> · Sai: <strong>${g.mistakes}</strong>
+              <button class="btn btn-sm" style="margin-left:8px;" onclick="initMatchGame();renderNotebook();">🔄 Ván mới</button>
+            </div>
+          </div>
+
+          <div class="match-board">
+            <div class="match-col">
+              ${g.leftItems.map((item) => {
+                const isMatched = g.matchedKeys.includes(item.key);
+                const isSelected = g.selectedLeft === item.key;
+                const isWrong = g.wrongPair && g.wrongPair.left === item.key;
+                return `
+                  <button class="match-tile term-tile ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''} ${isWrong ? 'wrong' : ''}"
+                          ${isMatched ? 'disabled' : ''}
+                          onclick="selectMatchTile('left', '${jsStr(item.key)}')">
+                    ${isMatched ? '✓ ' : ''}${escapeHtml(item.label)}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="match-col">
+              ${g.rightItems.map((item) => {
+                const isMatched = g.matchedKeys.includes(item.key);
+                const isSelected = g.selectedRight === item.key;
+                const isWrong = g.wrongPair && g.wrongPair.right === item.key;
+                return `
+                  <button class="match-tile ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''} ${isWrong ? 'wrong' : ''}"
+                          ${isMatched ? 'disabled' : ''}
+                          onclick="selectMatchTile('right', '${jsStr(item.key)}')">
+                    ${escapeHtml(item.label)}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          ${isWon ? `
+            <div class="match-win-box">
+              <h3 style="margin-bottom:6px;">🎉 Hoàn thành ván ghép cặp!</h3>
+              <p style="font-size:13.5px;margin-bottom:12px;">Bạn đã nối đúng ${g.pairs.length}/${g.pairs.length} thuật ngữ với ${g.mistakes} lần nhầm.</p>
+              <button class="btn btn-primary" onclick="initMatchGame();renderNotebook();">Chơi ván tiếp theo →</button>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function renderNotebook() {
+      const activeTerms = getActiveNotebookTerms();
+      if (!['list', 'flip', 'match'].includes(state.notebookMode)) {
+        state.notebookMode = 'list';
+      }
+
+      let contentHtml = '';
+      if (state.notebookMode === 'list') {
+        contentHtml = activeTerms.length
+          ? `<div class="notebook-grid">${activeTerms.map((t) => `
+              <div class="nb-card">
+                <div class="glossary-item-head">
+                  <span class="glossary-term-title">*${escapeHtml(t.term)}</span>
+                  <div class="glossary-actions">
+                    <label class="check-label">
+                      <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(t.key)}', this)" />
+                      Đã hiểu
+                    </label>
+                    <button class="btn-icon" title="Sửa ghi chú" onclick="openTermModal('${jsStr(t.key)}')">✏️</button>
+                    <button class="btn-icon danger" title="Bỏ qua (ẩn khỏi sổ tay & highlight)" onclick="dismissTerm('${jsStr(t.key)}')">✕</button>
+                  </div>
+                </div>
+                <p style="font-size:13.5px;"><strong>Ý nghĩa:</strong> ${escapeHtml(t.meaning)}</p>
+                ${t.context ? `<div class="glossary-context"><strong>Ghi chú / Ngữ cảnh:</strong> ${escapeHtml(t.context)}</div>` : ''}
+                <div style="font-size:11.5px;color:var(--text-muted);margin-top:4px;">${getCatLabel(t.category)} · ${escapeHtml(t.fromArticle || 'Tự thêm')}</div>
+              </div>
+            `).join('')}</div>`
+          : `<div class="empty-state"><h3>🎉 Sổ tay đang trống gọn!</h3><p>Bạn đã xử lý hết các thuật ngữ hiện tại. Bấm "+ Thêm từ" để AI tự điền thêm bất kỳ lúc nào.</p></div>`;
+      } else if (state.notebookMode === 'flip') {
+        if (!activeTerms.length) {
+          contentHtml = `<div class="empty-state"><h3>Không còn thẻ nào cần ôn tập!</h3></div>`;
+        } else {
+          if (!state.flipOrder.length) state.flipOrder = activeTerms.map((t) => t.key);
+          state.flipOrder = state.flipOrder.filter((k) => !isTermHidden(k) && state.savedTermsBank[k]);
+          if (!state.flipOrder.length) state.flipOrder = activeTerms.map((t) => t.key);
+          if (state.flipIndex >= state.flipOrder.length) state.flipIndex = 0;
+          const curTerm = state.savedTermsBank[state.flipOrder[state.flipIndex]];
+          contentHtml = `
+            <div class="flip-stage">
+              <div style="text-align:center;font-size:13px;color:var(--text-muted);margin-bottom:10px;">
+                Thẻ ${state.flipIndex + 1} / ${state.flipOrder.length} · Bấm vào thẻ để lật
+              </div>
+              <div class="flip-card ${state.flipFlipped ? 'flipped' : ''}" onclick="state.flipFlipped=!state.flipFlipped;renderNotebook();">
+                <div class="flip-face">
+                  <span class="tag tag-cat" style="margin-bottom:14px;">${getCatLabel(curTerm.category)}</span>
+                  <h2 style="font-size:28px;color:var(--accent);">*${escapeHtml(curTerm.term)}</h2>
+                  <p style="font-size:13px;color:var(--text-muted);margin-top:12px;">Nhấn để xem giải thích & ngữ cảnh</p>
+                </div>
+                <div class="flip-face flip-back">
+                  <div>
+                    <h3 style="color:var(--accent);margin-bottom:8px;">*${escapeHtml(curTerm.term)}</h3>
+                    <p style="font-size:14px;margin-bottom:10px;"><strong>Ý nghĩa:</strong> ${escapeHtml(curTerm.meaning)}</p>
+                    ${curTerm.context ? `<div class="glossary-context"><strong>Ngữ cảnh:</strong> ${escapeHtml(curTerm.context)}</div>` : ''}
+                  </div>
+                  <div style="width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:12px;" onclick="event.stopPropagation()">
+                    <button class="btn-icon danger" onclick="dismissTerm('${jsStr(curTerm.key)}')">✕ Bỏ qua</button>
+                    <label class="check-label">
+                      <input type="checkbox" onchange="triggerQuizForTerm('${jsStr(curTerm.key)}', this)" />
+                      Đã hiểu (Làm quiz)
+                    </label>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-controls">
+                <button class="btn" onclick="prevFlip()">← Thẻ trước</button>
+                <button class="btn" onclick="shuffleFlip()">🔀 Trộn thẻ</button>
+                <button class="btn btn-primary" onclick="nextFlip()">Thẻ tiếp →</button>
+              </div>
+            </div>
+          `;
+        }
+      } else if (state.notebookMode === 'match') {
+        if (!state.matchGame.pairs.length) initMatchGame();
+        contentHtml = renderMatchGameHtml();
+      }
+
+      document.getElementById('appMain').innerHTML = `
+        <div class="notebook-header">
+          <div class="notebook-top-row">
+            <div>
+              <h2 style="font-size:19px;">📒 Sổ tay Thuật ngữ Tài chính</h2>
+              <p style="font-size:13px;color:var(--text-muted);">
+                Đang học: <strong>${activeTerms.length}</strong>
+              </p>
+            </div>
+            <div class="notebook-utility">
+              <button class="btn btn-sm btn-primary" onclick="openTermModal('')">+ Thêm từ</button>
+              <button class="btn btn-sm" onclick="exportBackup()" title="Tải file sao lưu Sổ tay về máy">💾 Sao lưu</button>
+              <button class="btn btn-sm" onclick="document.getElementById('restoreFileInput').click()" title="Nhập lại file sao lưu">📂 Khôi phục</button>
+            </div>
+          </div>
+
+          <div class="notebook-tabs">
+            <button class="btn btn-sm ${state.notebookMode === 'list' ? 'btn-primary' : ''}" onclick="state.notebookMode='list';renderNotebook();">📝 Danh sách</button>
+            <button class="btn btn-sm ${state.notebookMode === 'flip' ? 'btn-primary' : ''}" onclick="state.notebookMode='flip';state.flipFlipped=false;renderNotebook();">🃏 Thẻ lật 3D</button>
+            <button class="btn btn-sm ${state.notebookMode === 'match' ? 'btn-primary' : ''}" onclick="state.notebookMode='match';initMatchGame();renderNotebook();">🎮 Ghép cặp</button>
+          </div>
+        </div>
+        ${contentHtml}
+      `;
+    }
+
+    function prevFlip() {
+      state.flipFlipped = false;
+      state.flipIndex = (state.flipIndex - 1 + state.flipOrder.length) % state.flipOrder.length;
+      renderNotebook();
+    }
+    function nextFlip() {
+      state.flipFlipped = false;
+      state.flipIndex = (state.flipIndex + 1) % state.flipOrder.length;
+      renderNotebook();
+    }
+    function shuffleFlip() {
+      state.flipFlipped = false;
+      state.flipOrder.sort(() => Math.random() - 0.5);
+      state.flipIndex = 0;
+      renderNotebook();
+    }
+
+    // --- DISMISS / RESTORE TERMS ---
+    function dismissTerm(termKey) {
+      state.dismissedTerms[termKey] = new Date().toISOString();
+      delete state.masteredTerms[termKey];
+      localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+      localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      render();
+    }
+
+    function restoreTerm(termKey) {
+      delete state.masteredTerms[termKey];
+      delete state.dismissedTerms[termKey];
+      localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+      render();
+    }
+
+    // --- ADD / EDIT TERM MODAL + AI AUTO-FILL ---
+    function openTermModal(existingKey) {
+      const titleEl = document.getElementById('termModalTitle');
+      const keyEl = document.getElementById('editTermKey');
+      const nameEl = document.getElementById('termInputName');
+      const catEl = document.getElementById('termInputCat');
+      const meaningEl = document.getElementById('termInputMeaning');
+      const contextEl = document.getElementById('termInputContext');
+      state.pendingTermQuiz = null;
+      setInlineStatus('termAiStatus', '', '');
+
+      if (existingKey && state.savedTermsBank[existingKey]) {
+        const t = state.savedTermsBank[existingKey];
+        titleEl.textContent = `✏️ Sửa thuật ngữ: ${t.term}`;
+        keyEl.value = existingKey;
+        nameEl.value = t.term;
+        nameEl.disabled = true;
+        catEl.value = t.category || 'finance';
+        meaningEl.value = t.meaning || '';
+        contextEl.value = t.context || '';
+      } else {
+        titleEl.textContent = '+ Thêm thuật ngữ mới';
+        keyEl.value = '';
+        nameEl.value = '';
+        nameEl.disabled = false;
+        catEl.value = 'finance';
+        meaningEl.value = '';
+        contextEl.value = '';
+      }
+      document.getElementById('termModal').classList.add('open');
+      if (!history.state || history.state.overlay !== 'termModal') {
+        pushNavState({ overlay: 'termModal' });
+      }
+    }
+
+    function closeTermModal() {
+      state.pendingTermQuiz = null;
+      if (history.state && history.state.finmacro && history.state.overlay === 'termModal') {
+        history.back();
+        return;
+      }
+      document.getElementById('termModal').classList.remove('open');
+    }
+
+    function aiAutoFillTerm() {
+      const termName = document.getElementById('termInputName').value.trim();
+      if (!termName) {
+        setInlineStatus('termAiStatus', 'error', 'Hãy gõ tên thuật ngữ trước rồi bấm AI tự điền nhé.');
+        return;
+      }
+
+      ensureAiReady(async () => {
+        const btn = document.getElementById('termAiFillBtn');
+        btn.disabled = true;
+        btn.textContent = '⏳ Đang điền...';
+        setInlineStatus('termAiStatus', 'info', 'AI đang tra cứu bản chất, ngữ cảnh và tạo câu Quiz...');
+
+        try {
+          const data = await callAiWorker('/term', {
+            term: termName,
+            category: document.getElementById('termInputCat').value
+          });
+          const t = data.term;
+          if (!document.getElementById('editTermKey').value) {
+            document.getElementById('termInputName').value = t.term;
+          }
+          document.getElementById('termInputCat').value = t.category || 'finance';
+          document.getElementById('termInputMeaning').value = t.meaning || '';
+          document.getElementById('termInputContext').value = t.context || '';
+          state.pendingTermQuiz = t.quiz || null;
+          setInlineStatus('termAiStatus', 'ok', '✓ Đã tự điền đầy đủ (kèm câu Quiz 4 đáp án). Bạn có thể chỉnh lại hoặc bấm Lưu ngay.');
+        } catch (err) {
+          if (err.code === 401) {
+            state.pendingAiAction = () => aiAutoFillTerm();
+            openAiAuthModal(err.message);
+          } else {
+            setInlineStatus('termAiStatus', 'error', err.message || 'AI không thể tự điền lúc này.');
+          }
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '✨ AI tự điền';
+        }
+      });
+    }
+
+    function saveTermModal() {
+      const existingKey = document.getElementById('editTermKey').value.trim();
+      const termName = document.getElementById('termInputName').value.trim();
+      const cat = document.getElementById('termInputCat').value;
+      const meaning = document.getElementById('termInputMeaning').value.trim();
+      const context = document.getElementById('termInputContext').value.trim();
+
+      if (!termName || !meaning) {
+        setInlineStatus('termAiStatus', 'error', 'Vui lòng nhập Tên thuật ngữ và Ý nghĩa cốt lõi (hoặc bấm ✨ AI tự điền).');
+        return;
+      }
+
+      const key = existingKey || termName.toLowerCase();
+      const prev = state.savedTermsBank[key] || {};
+      state.savedTermsBank[key] = {
+        ...prev,
+        key,
+        term: prev.term || termName,
+        category: cat,
+        meaning,
+        context,
+        quiz: state.pendingTermQuiz || prev.quiz,
+        fromArticle: prev.fromArticle || 'Tự thêm bởi bạn'
+      };
+
+      if (!existingKey) {
+        delete state.dismissedTerms[key];
+        delete state.masteredTerms[key];
+        localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+        localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      }
+
+      localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+      closeTermModal();
+      render();
+      showToast(`✅ Đã lưu "*${state.savedTermsBank[key].term}" vào Sổ tay!`);
+    }
+
+    // --- BACKUP & RESTORE JSON ---
+    function exportBackup() {
+      const payload = {
+        app: 'FinMacro Daily',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        data: {
+          masteredTerms: state.masteredTerms,
+          dismissedTerms: state.dismissedTerms,
+          savedTermsBank: state.savedTermsBank,
+          customArticles: state.customArticles
+        }
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const now = new Date();
+      const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      a.href = url;
+      a.download = `finmacro-backup-${stamp}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function handleRestoreFile(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          const d = parsed && parsed.data;
+          if (!d || typeof d !== 'object') throw new Error('File sao lưu không đúng định dạng FinMacro.');
+
+          state.savedTermsBank = { ...state.savedTermsBank, ...(d.savedTermsBank || {}) };
+          state.masteredTerms = { ...state.masteredTerms, ...(d.masteredTerms || {}) };
+          state.dismissedTerms = { ...state.dismissedTerms, ...(d.dismissedTerms || {}) };
+          if (Array.isArray(d.customArticles)) {
+            const existingIds = new Set(state.customArticles.map((x) => x.id));
+            const mergedCustom = [...state.customArticles];
+            d.customArticles.forEach((art) => {
+              if (art && art.id && !existingIds.has(art.id)) mergedCustom.push(art);
+            });
+            state.customArticles = mergedCustom;
+          }
+
+          localStorage.setItem(STORAGE_KEYS.savedTerms, JSON.stringify(state.savedTermsBank));
+          localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+          localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+          localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+          render();
+          showToast('✅ Đã khôi phục Sổ tay và dữ liệu sao lưu!');
+        } catch (err) {
+          alert('Không thể khôi phục: ' + err.message);
+        } finally {
+          event.target.value = '';
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // --- QUICK QUIZ FLOW ---
+    let pendingQuizCheckbox = null;
+    function triggerQuizForTerm(termKey, checkboxEl) {
+      if (!checkboxEl.checked) return;
+      pendingQuizCheckbox = checkboxEl;
+      const termObj = state.savedTermsBank[termKey];
+      if (!termObj) return;
+
+      const quiz = termObj.quiz || {
+        question: `Thuật ngữ "${termObj.term}" có ý nghĩa nào sau đây?`,
+        options: [
+          termObj.meaning,
+          'Một loại phí giao dịch cố định của sàn chứng khoán',
+          'Tên một chỉ số đo lường thời tiết toàn cầu',
+          'Không có ý nghĩa trong phân tích tài chính'
+        ],
+        correctIndex: 0,
+        explanation: termObj.meaning
+      };
+
+      const body = document.getElementById('quizModalBody');
+      body.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span class="tag tag-cat">Kiểm tra nhanh · *${escapeHtml(termObj.term)}</span>
+          <button class="btn btn-sm" onclick="closeQuizModal(false)">Đóng ✕</button>
+        </div>
+        <h3 style="font-size:16.5px;margin-bottom:14px;">${escapeHtml(quiz.question)}</h3>
+        <div id="quizOptionsWrap">
+          ${quiz.options.map((opt, idx) => `
+            <button class="quiz-option" onclick="submitQuizAnswer('${jsStr(termKey)}', ${idx}, ${quiz.correctIndex})">
+              <strong>${String.fromCharCode(65 + idx)}.</strong> ${escapeHtml(opt)}
+            </button>
+          `).join('')}
+        </div>
+        <div id="quizFeedback" style="margin-top:12px;"></div>
+      `;
+      document.getElementById('quizModal').classList.add('open');
+      if (!history.state || history.state.overlay !== 'quizModal') {
+        pushNavState({ overlay: 'quizModal' });
+      }
+    }
+
+    function submitQuizAnswer(termKey, chosenIdx, correctIdx) {
+      const termObj = state.savedTermsBank[termKey];
+      const opts = document.querySelectorAll('#quizOptionsWrap .quiz-option');
+      opts.forEach((btn, idx) => {
+        btn.disabled = true;
+        if (idx === correctIdx) btn.classList.add('correct');
+        else if (idx === chosenIdx) btn.classList.add('wrong');
+      });
+
+      const fb = document.getElementById('quizFeedback');
+      const explanation = (termObj.quiz && termObj.quiz.explanation) || termObj.meaning;
+      if (chosenIdx === correctIdx) {
+        fb.innerHTML = `
+          <div style="background:var(--pos-bg);color:var(--pos-text);padding:12px;border-radius:12px;font-size:13.5px;margin-bottom:12px;">
+            <strong>🎉 Chính xác!</strong> ${escapeHtml(explanation)}
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="confirmMasterTerm('${jsStr(termKey)}')">
+            ✓ Hoàn tất & Tắt highlight từ này
+          </button>
+        `;
+      } else {
+        fb.innerHTML = `
+          <div style="background:var(--neg-bg);color:var(--neg-text);padding:12px;border-radius:12px;font-size:13.5px;margin-bottom:12px;">
+            <strong>Chưa chính xác.</strong> ${escapeHtml(explanation)}
+          </div>
+          <button class="btn" style="width:100%;justify-content:center;" onclick="closeQuizModal(false)">
+            Giữ lại trong Sổ tay để ôn thêm
+          </button>
+        `;
+      }
+    }
+
+    function confirmMasterTerm(termKey) {
+      state.masteredTerms[termKey] = new Date().toISOString();
+      delete state.dismissedTerms[termKey];
+      localStorage.setItem(STORAGE_KEYS.mastered, JSON.stringify(state.masteredTerms));
+      localStorage.setItem(STORAGE_KEYS.dismissed, JSON.stringify(state.dismissedTerms));
+      pendingQuizCheckbox = null;
+      closeQuizModal(true);
+      render();
+    }
+
+    function closeQuizModal(passed) {
+      if (!passed && pendingQuizCheckbox) {
+        pendingQuizCheckbox.checked = false;
+      }
+      pendingQuizCheckbox = null;
+      if (history.state && history.state.finmacro && history.state.overlay === 'quizModal') {
+        history.back();
+        return;
+      }
+      document.getElementById('quizModal').classList.remove('open');
+    }
+
+    // --- ADD CUSTOM ARTICLE (AI FULL PROCESSING + MANUAL FALLBACK) ---
+    function openAddModal() {
+      setInlineStatus('addArticleStatus', '', '');
+      updateAddCharCount();
+      document.getElementById('addModal').classList.add('open');
+      if (!history.state || history.state.overlay !== 'addModal') {
+        pushNavState({ overlay: 'addModal' });
+      }
+    }
+    function closeAddModal(skipHistory) {
+      if (!skipHistory && history.state && history.state.finmacro && history.state.overlay === 'addModal') {
+        history.back();
+        return;
+      }
+      document.getElementById('addModal').classList.remove('open');
+    }
+    function updateAddCharCount() {
+      const len = (document.getElementById('addContent').value || '').length;
+      const el = document.getElementById('addCharCount');
+      if (!el) return;
+      el.textContent = `${len.toLocaleString('vi-VN')} / 15.000 ký tự`;
+      el.style.color = len > 15000 ? 'var(--neg-text)' : 'var(--text-muted)';
+    }
+
+    function getLocalTodayStr() {
+      const nowLocal = new Date();
+      return `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, '0')}-${String(nowLocal.getDate()).padStart(2, '0')}`;
+    }
+
+    function analyzeAndSaveArticle() {
+      const rawContent = document.getElementById('addContent').value.trim();
+      const url = document.getElementById('addUrl').value.trim();
+      if (rawContent.length < 80) {
+        setInlineStatus('addArticleStatus', 'error', 'Hãy dán nội dung bài báo dài hơn (ít nhất 80 ký tự) để AI đủ dữ liệu phân tích.');
+        return;
+      }
+
+      ensureAiReady(async () => {
+        const btn = document.getElementById('aiProcessArticleBtn');
+        btn.disabled = true;
+        btn.textContent = '⏳ AI đang phân tích (5–8 giây)...';
+        setInlineStatus('addArticleStatus', 'info', 'Đang lọc chữ rác, đặt tiêu đề, viết Briefing 3 phần và trích thuật ngữ...');
+
+        try {
+          const data = await callAiWorker('/article', {
+            url,
+            content: rawContent.slice(0, 15000)
+          });
+          const processed = data.article;
+          const newArt = {
+            id: 'custom_' + Date.now(),
+            title: processed.title,
+            source: processed.source,
+            url: processed.url || url,
+            image: '',
+            category: processed.category,
+            impact: processed.impact,
+            publishedAt: getLocalTodayStr(),
+            summary: processed.summary,
+            highlights: processed.highlights || [],
+            paragraphs: processed.paragraphs || [],
+            terms: processed.terms || []
+          };
+
+          state.customArticles.unshift(newArt);
+          localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+          syncTermsToBank();
+          const hadAddOverlay = history.state && history.state.finmacro && history.state.overlay === 'addModal';
+          closeAddModal(true);
+          document.getElementById('addUrl').value = '';
+          document.getElementById('addContent').value = '';
+          document.getElementById('addTitle').value = '';
+          openArticle(newArt.id, { replaceHistory: hadAddOverlay });
+          showToast('✅ AI đã xử lý xong Briefing & lưu bài!');
+        } catch (err) {
+          if (err.code === 401) {
+            state.pendingAiAction = () => analyzeAndSaveArticle();
+            openAiAuthModal(err.message);
+          } else {
+            setInlineStatus('addArticleStatus', 'error', err.message || 'Không thể xử lý bài báo lúc này.');
+          }
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '✨ AI phân tích & Lưu';
+        }
+      });
+    }
+
+    function saveManualArticle() {
+      const title = document.getElementById('addTitle').value.trim();
+      const cat = document.getElementById('addCat').value;
+      const source = document.getElementById('addSource').value.trim() || 'Tự thêm';
+      const url = document.getElementById('addUrl').value.trim();
+      const rawContent = document.getElementById('addContent').value.trim();
+      if (!title || !rawContent) {
+        setInlineStatus('addArticleStatus', 'error', 'Lưu thủ công cần nhập cả Tiêu đề và Nội dung bài báo.');
+        return;
+      }
+
+      const paragraphs = rawContent.split(/\n+/).map((s) => s.trim()).filter(Boolean);
+      const allKnownTerms = [...Object.values(state.savedTermsBank), ...FALLBACK_GLOSSARY];
+      const seenKeys = new Set();
+      const foundTerms = [];
+      allKnownTerms.forEach((g) => {
+        if (!g || !g.term) return;
+        const k = g.term.trim().toLowerCase();
+        if (seenKeys.has(k) || isTermHidden(k)) return;
+        const escaped = g.term.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        if (new RegExp(`(?<![A-Za-zÀ-ỹ0-9_])${escaped}(?![A-Za-zÀ-ỹ0-9_])`, 'i').test(rawContent)) {
+          seenKeys.add(k);
+          foundTerms.push(g);
+        }
+      });
+
+      const newArt = {
+        id: 'custom_' + Date.now(),
+        title,
+        source,
+        url,
+        image: '',
+        category: cat,
+        impact: 'neutral',
+        publishedAt: getLocalTodayStr(),
+        summary: paragraphs[0].slice(0, 180) + (paragraphs[0].length > 180 ? '...' : ''),
+        highlights: [],
+        paragraphs,
+        terms: foundTerms
+      };
+
+      state.customArticles.unshift(newArt);
+      localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(state.customArticles));
+      syncTermsToBank();
+      const hadAddOverlay = history.state && history.state.finmacro && history.state.overlay === 'addModal';
+      closeAddModal(true);
+      document.getElementById('addTitle').value = '';
+      document.getElementById('addUrl').value = '';
+      document.getElementById('addContent').value = '';
+      openArticle(newArt.id, { replaceHistory: hadAddOverlay });
+    }
+
+    function render() {
+      renderMenu();
+      updateAiFabVisibility();
+      if (state.selectedArticleId) {
+        renderReader();
+      } else if (state.activeView === 'notebook') {
+        renderNotebook();
+      } else {
+        renderFeed();
+      }
+    }
+
+    async function manualRefresh() {
+      const btn = document.getElementById('refreshBtn');
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = '⏳';
+      }
+      await Promise.all([loadAiConfig(), loadNewsData()]);
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = '🔄';
+      }
+    }
+
+    async function loadNewsData() {
+      try {
+        const resp = await fetch('./news.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!resp.ok) throw new Error('Không tải được news.json');
+        const data = await resp.json();
+        state.updatedAt = data.updatedAt || '';
+        state.articles = data.articles || [];
+      } catch (err) {
+        console.warn('Đang chạy chế độ offline hoặc chưa có máy chủ web:', err);
+        state.updatedAt = 'Chế độ cục bộ';
+      }
+      syncTermsToBank();
+      render();
+    }
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    initTheme();
+    initHistory();
+    loadAiConfig();
+    loadNewsData();
+  </script>
+</body>
+</html>
