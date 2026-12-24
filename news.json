@@ -1,6 +1,207 @@
 {
-  "updatedAt": "2026-12-24 12:38 ICT",
+  "updatedAt": "2026-12-24 16:38 ICT",
   "articles": [
+    {
+      "id": "art_1db8f3d69b",
+      "title": "Giá xăng dầu đồng loạt điều chỉnh tăng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-xange107-1798096246-7651-1798096269.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Zd0r9N8RMfAylC-vrTIVgw",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-24",
+      "summary": "Từ 15h hôm nay, giá xăng và dầu trên thị trường đồng loạt tăng theo diễn biến năng lượng thế giới.",
+      "highlights": [
+        "Thời điểm áp dụng từ 15h ngày 24/12",
+        "Mức tăng dao động từ 140 đến 590 đồng một lít, kg",
+        "Biến động dựa trên diễn biến thị trường năng lượng thế giới"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Từ 15h hôm nay, giá xăng và dầu trên thị trường đồng loạt điều chỉnh tăng với biên độ từ 140 đến 590 đồng một lít hoặc kg. Đợt điều chỉnh này bám sát các biến động thực tế của thị trường năng lượng thế giới.",
+        "## Tác động thực tế",
+        "Việc chi phí năng lượng đầu vào nhích lên làm gia tăng áp lực trực tiếp lên chi phí vận hành và giá vốn hàng bán của các doanh nghiệp thuộc nhóm ngành logistics, vận tải và sản xuất có tỷ trọng tiêu thụ nhiên liệu lớn. Biên lợi nhuận gộp của các đơn vị này có thể bị thu hẹp nếu không kịp chuyển dịch chi phí sang giá bán cuối cùng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao xu hướng giá dầu Brent và WTI trên thị trường quốc tế trong các kỳ điều hành kế tiếp. Đồng thời, cần quan sát phản ứng giá cước vận tải nội địa để đánh giá mức độ chịu đựng của các nhóm ngành phụ thuộc năng lượng."
+      ],
+      "terms": [
+        {
+          "term": "Biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm doanh thu còn lại sau khi trừ đi giá vốn hàng bán, phản ánh năng lực quản ⱡ lý chi phí sản xuất.",
+          "context": "Chi phí năng lượng tăng làm gia tăng giá vốn, qua đó thu hẹp biên lợi nhuận gộp của các doanh nghiệp vận tải.",
+          "quiz": {
+            "question": "Biên lợi nhuận gộp thể hiện điều gì?",
+            "options": [
+              "Tỷ lệ phần trăm lợi nhuận còn lại sau khi trừ giá vốn hàng bán",
+              "Tổng số tiền lãi vay phải trả trong kỳ",
+              "Tỷ lệ cổ tức chia cho cổ đông hàng năm",
+              "Mức chênh lệch giữa tài sản ngắn hạn và nợ ngắn hạn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp đo lường khả năng sinh lời trực tiếp từ hoạt động sản xuất, kinh doanh cốt lõi trước khi trừ chi phí vận hành và tài chính."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_d846e594b8",
+      "title": "Mỹ và Trung Quốc gia hạn thỏa thuận thương mại song phương",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/ap26134116795986-1798084525-2857-1798084686.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BxCbB0kBKx2AikBQIn7ooA",
+      "category": "macro",
+      "impact": "positive",
+      "publishedAt": "2026-12-24",
+      "summary": "Quan chức Mỹ thông báo gia hạn thêm 6 tháng các cam kết về khoáng sản và giảm thuế với Trung Quốc.",
+      "highlights": [
+        "Thời gian gia hạn thêm 6 tháng",
+        "Lĩnh vực áp dụng gồm đất hiếm và khoáng sản",
+        "Duy trì các thỏa thuận giảm thuế nhập khẩu hai bên đạt được từ năm ngoái"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Các quan chức Mỹ chính thức thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng đối với thỏa thuận đình chiến thương mại. Nội dung gia hạn tập trung vào các cam kết về đất hiếm, khoáng sản và chính sách giảm thuế nhập khẩu mà hai bên đã thiết lập từ năm trước.",
+        "## Tác động thực tế",
+        "Việc duy trì ổn định quan hệ thương mại giữa hai nền kinh tế lớn giúp giảm thiểu rủi ro đứt gãy chuỗi cung ứng toàn cầu, tạo tâm lý tích cực cho các hoạt động thương mại quốc tế và chuỗi cung ứng linh kiện, nguyên vật liệu phục vụ sản xuất.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần tiếp tục theo dõi các động thái ngoại giao tiếp theo khi thời hạn 6 tháng gia hạn kết thúc. Các quyết định chính sách dài hạn hơn đối với chuỗi cung ứng vật liệu chiến lược sẽ là tâm điểm định hướng dòng tiền."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c2fb49f52d",
+      "title": "Shark Thủy bị tuyên án chung thân trong vụ án lừa đảo và đưa hối lộ",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-shuy-bi-tuyen-an-chung-than-188261224155438821.chn",
+      "image": "",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-24",
+      "summary": "Tòa án nhân dân TP. Hà Nội tuyên án chung thân đối với bị cáo Nguyễn Ngọc Thủy cùng các đồng phạm.",
+      "highlights": [
+        "Số tiền bị chiếm đoạt xác định lên tới hơn 8.459 tỷ đồng",
+        "Bị cáo Nguyễn Ngọc Thủy (Shark Thủy) nhận án chung thân về hai tội lừa đảo và đưa hối lộ",
+        "Tổng số lượng bị cáo trong vụ án là 29 người"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Hội đồng xét xử sơ thẩm Tòa án nhân dân TP. Hà Nội đã tuyên án bị cáo Nguyễn Ngọc Thủy (Shark Thủy) và 28 đồng phạm trong vụ án lừa đảo chiếm đoạt tài sản và đưa hối lộ. Tổng số tiền bị chiếm đoạt được cơ quan chức năng xác định lên tới hơn 8.459 tỷ đồng, trong đó bị cáo chủ mưu nhận mức án chung thân.",
+        "## Tác động thực tế",
+        "Thông tin này củng cố nỗ lực thanh lọc thị trường tài chính và xử lý nghiêm minh các sai phạm pháp lý của cơ quan quản lý. Dù mang tính chất đơn lẻ của vụ án hình sự, sự kiện này tác động mạnh đến tâm lý thận trọng của công chúng đối với các kênh huy động vốn phi truyền thống.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các bước tiếp theo trong quá trình thi hành án, các phương án thu hồi tài sản nhằm khắc phục hậu quả cho người bị hại, cũng như các động thái giám sát chặt chẽ hơn từ cơ quan chức năng đối với hoạt động phát hành và huy động vốn."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_c51130173c",
+      "title": "VN-Index bốc hơi 34 điểm, thủng mốc 1.600 điểm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798099862327-17980998630561617846499.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-24",
+      "summary": "Áp lực bán lan rộng trên hầu hết các nhóm ngành khiến VN-Index đánh mất mốc 1.600 điểm, lùi về vùng thấp mới.",
+      "highlights": [
+        "VN-Index giảm mạnh 34 điểm",
+        "Đánh mất mốc 1.600 điểm",
+        "Áp lực bán lan rộng toàn thị trường"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường ghi nhận cú sụt giảm mạnh khi VN-Index bất ngờ 'bốc hơi' 34 điểm, chính thức đánh mất mốc 1.600 điểm và lùi về vùng thấp mới. Áp lực xả hàng diễn ra diện rộng trên hầu hết các nhóm ngành mà không có sự phân hóa đáng kể.",
+        "## Tác động thực tế",
+        "Diễn biến này tạo áp lực tâm lý lớn cho dòng tiền ngắn hạn và có thể kích hoạt hiện tượng giải chấp ở các tài khoản sử dụng đòn bẩy cao. Định giá toàn thị trường bị ép xuống mức hấp dẫn hơn, tuy nhiên rủi ro ngắn hạn tăng cao khi xu hướng hỗ trợ chưa rõ ràng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát lực cầu bắt đáy tại các vùng hỗ trợ mạnh tiếp theo và phản ứng của thanh khoản trong những phiên tới. Đồng thời, cần quản trị chặt tỷ trọng danh mục để tránh rủi ro biến động diện rộng."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Yêu cầu bổ sung tài sản đảm bảo khi tỷ lệ đòn bẩy vượt ngưỡng an toàn",
+          "context": "Nhịp giảm sâu 34 điểm có thể kích hoạt các lệnh gọi ký quỹ tại nhiều tài khoản",
+          "quiz": {
+            "question": "Khi nào nhà đầu tư nhận được thông báo Call Margin?",
+            "options": [
+              "Khi giá trị tài sản ròng giảm xuống dưới tỷ lệ ký quỹ duy trì",
+              "Khi tài khoản đạt lợi nhuận tối đa",
+              "Khi mở tài khoản giao dịch mới",
+              "Khi đặt lệnh mua cổ phiếu giá trần"
+            ],
+            "correctIndex": 0,
+            "explanation": "Call Margin xảy ra khi giá trị tài sản giảm mạnh khiến tỷ lệ vay vượt quá mức cho phép của công ty."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_ece55fd825",
+      "title": "Ngân hàng huy động chứng chỉ tiền gửi lãi suất 8,9%/năm",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/ngan-hang-huy-dong-tien-gui-lai-suat-toi-89-nam-khach-hang-duoc-cam-lai-truoc-188261224154928115.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798102129676-17981021299281451262322.jpeg",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2026-12-24",
+      "summary": "Ngân hàng mở đợt phát hành 5.000 tỷ đồng chứng chỉ tiền gửi lãi suất đến 8,9%/năm, trả lãi ngay từ đầu kỳ, mua tối thiểu 100 triệu đồng.",
+      "highlights": [
+        "Quy mô phát hành 5.000 tỷ đồng chứng chỉ tiền gửi",
+        "Mức lãi suất huy động lên tới 8,9%/năm",
+        "Khách hàng được cầm lãi trước ngay từ đầu kỳ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Một nhà băng vừa triển khai đợt phát hành 5.000 tỷ đồng chứng chỉ tiền gửi với mức lãi suất lên tới 8,9%/năm. Điểm đáng chú ý là khách hàng được nhận khoản lãi ngay từ đầu kỳ, với hạn mức mua tối thiểu là 100 triệu đồng.",
+        "## Tác động thực tế",
+        "Động thái này phản ánh nhu cầu hút dòng tiền trung và dài hạn của nhà băng nhằm đáp ứng các tỷ lệ an toàn thanh khoản hoặc chuẩn bị cho nhu cầu vốn chu kỳ mới. Mức chi phí đầu vào cao này sẽ gây áp lực lên chi phí vốn của tổ chức phát hành trong thời gian tới.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát phản ứng của các nhà băng khác trong việc điều chỉnh biểu lãi suất huy động để giữ chân dòng vốn nhàn rỗi. Tác động từ chi phí đầu vào tăng cao này đến biên độ thu nhập ròng cũng là yếu tố cần đánh giá kỹ."
+      ],
+      "terms": [
+        {
+          "term": "NIM",
+          "meaning": "Chênh lệch giữa thu nhập từ lãi và chi phí đi vay của tổ chức tín dụng",
+          "context": "Việc phát hành chứng chỉ lãi suất cao 8,9%/năm sẽ gây áp lực trực tiếp lên chỉ số này",
+          "quiz": {
+            "question": "Chỉ số NIM thể hiện điều gì của tổ chức tín dụng?",
+            "options": [
+              "Hiệu quả sinh lời từ hoạt động trung gian tài chính",
+              "Tổng quy mô nợ xấu cần xử lý",
+              "Tỷ lệ an toàn vốn tối thiểu",
+              "Khối lượng giao dịch giấy tờ có giá"
+            ],
+            "correctIndex": 0,
+            "explanation": "NIM đo lường biên độ sinh lời từ chênh lệch giữa lãi suất cho vay và chi phí huy động."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_c711f63124",
+      "title": "Cổ phiếu BAB tăng trần 5 phiên trước khi chuyển sang HOSE",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/co-phieu-bab-tangktrantruockhichuyennha-sanghose-830-1526932.htm",
+      "image": "",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-24",
+      "summary": "Cổ phiếu của Ngân hàng TMCP Bắc Á (HNX: BAB) tăng trần 5 phiên liên tiếp từ 17-23/12 trước khi chuyển từ HNX sang HOSE.",
+      "highlights": [
+        "Mã BAB tăng trần 5 phiên liên tiếp (17-23/12)",
+        "Chuẩn bị chuyển sàn giao dịch từ HNX sang HOSE",
+        "Tổ chức phát hành: Ngân hàng TMCP Bắc Á"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Mã BAB của Ngân hàng TMCP Bắc Á ghi nhận chuỗi tăng trần 5 phiên liên tiếp trong khoảng thời gian từ ngày 17 đến 23/12. Đợt tăng kịch trần này diễn ra ngay trước thời điểm cổ phiếu chính thức rời sàn HNX để chuyển sang giao dịch trên sàn HOSE.",
+        "## Tác động thực tế",
+        "Hiệu ứng chuyển sàn thường tạo tâm lý kỳ vọng lớn về việc nâng hạng thanh khoản, thu hút các quỹ đầu tư lớn và cải thiện định giá. Tuy nhiên, đà tăng nóng liên tục cũng đi kèm rủi ro điều chỉnh kỹ thuật khi mã này chính thức đổi sàn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát ngày giao dịch đầu tiên trên HOSE, thanh khoản khớp lệnh thực tế và biến động giá khi nguồn cung chốt lời ngắn hạn xuất hiện. Việc tuân thủ kỷ luật giao dịch quanh vùng giá cao là rất cần thiết."
+      ],
+      "terms": []
+    },
     {
       "id": "art_562bd64f3b",
       "title": "HD Securities chào sàn HOSE với vốn hóa 1,8 tỷ USD",
