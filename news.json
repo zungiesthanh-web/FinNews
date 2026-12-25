@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-12-25 07:27 ICT",
+  "updatedAt": "2026-12-25 12:40 ICT",
   "articles": [
+    {
+      "id": "art_cc3cb0fe8c",
+      "title": "Trung Quốc dọa trả đũa dự luật hạn chế bán chip của Mỹ",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/trung-quoc-doa-tra-dua-khi-ong-trump-noi-se-ky-du-luat-siet-ban-chip-5160012.html",
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/25/Screenshot20261225101653-17981-6154-8387-1798168636.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ln8W7CXGxI3eIA19d8Fjuw",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-25",
+      "summary": "Bắc Kinh tuyên bố đáp trả nếu Tổng thống Mỹ ký dự luật hạn chế bán chip và thiết bị sản xuất chip sang nước này.",
+      "highlights": [
+        "Ông Trump tuyên bố sẽ ký dự luật siết bán chip",
+        "Bắc Kinh tuyên bố đáp trả động thái của Mỹ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nBắc Kinh chính thức tuyên bố sẽ đáp trả nếu Tổng thống Mỹ ký thông qua dự luật mới nhằm hạn chế việc bán chip và thiết bị sản xuất chip sang thị trường này. Động thái này tiếp tục làm gia tăng căng thẳng địa chính trị giữa hai nền kinh tế lớn nhất thế giới trong lĩnh vực công nghệ bán dẫn.",
+        "## Tác động thực tế\nCăng thẳng thương mại công nghệ leo thang tạo áp lực trực tiếp lên chuỗi cung ứng linh kiện điện tử toàn cầu, gây gián đoạn kế hoạch sản xuất của các tập đoàn công nghệ lớn. Rủi ro này có thể làm gia tăng chi phí vận hành và làm suy yếu triển vọng doanh thu của các doanh nghiệp phụ thuộc vào nguồn cung thiết bị bán dẫn quốc tế.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát phản ứng chính thức từ Nhà Trắng về việc ký kết dự luật cũng như các biện pháp trả đũa cụ thể từ phía Bắc Kinh. Những diễn biến tiếp theo sẽ định hình xu hướng của các nhóm ngành công nghệ và chuỗi cung ứng toàn cầu trong thời gian tới."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_81848ee30a",
+      "title": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html",
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-vpb-jpg-1798171594-7187-1798171604.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MmRyNqbW9Cvw6f21hdFeHA",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-25",
+      "summary": "Giá USD bán ra tại Vietcombank giảm hơn 250 đồng trong 5 phiên liên tiếp, về sát 26.000 đồng, tỷ giá trung tâm hạ nhiệt.",
+      "highlights": [
+        "Giá USD bán ra tại Vietcombank giảm hơn 250 đồng trong 5 phiên liên tiếp",
+        "Giá USD về sát mốc 26.000 đồng",
+        "Tỷ giá trung tâm hạ nhiệt"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nGiá USD bán ra tại Vietcombank ghi nhận chuỗi giảm 5 phiên liên tiếp với mức giảm hơn 250 đồng, đưa tỷ giá về sát ngưỡng 26.000 đồng. Đồng thời, tỷ giá trung tâm cũng ghi nhận xu hướng hạ nhiệt đáng kể trên diện rộng.",
+        "## Tác động thực tế\nSự hạ nhiệt của tỷ giá giúp giảm áp lực trả nợ ngoại tệ và chi phí nhập khẩu nguyên nhiên liệu cho các doanh nghiệp trong nước. Điều này cũng tạo thêm dư địa cho chính sách tiền tệ trong việc ổn định vĩ mô và hỗ trợ thanh khoản hệ thống.",
+        "## Điểm cần theo dõi tiếp\nCần quan sát diễn biến chỉ số sức mạnh đồng bạc xanh trên thị trường quốc tế cùng các động thái can thiệp hoặc điều hành tiếp theo từ cơ quan quản lý tiền tệ. Biến số này sẽ quyết định xu hướng tiếp theo của tỷ giá trong nước."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_7022c6195e",
+      "title": "Lãnh đạo Nam Long đăng ký mua lượng lớn cổ phiếu ở đáy 6 năm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798122046990-1798122047209143375016.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-25",
+      "summary": "Chủ tịch Nam Long Nguyễn Xuân Quang cùng 3 lãnh đạo đăng ký mua tổng cộng 1,35 triệu cổ phiếu khi thị giá rơi xuống đáy 6 năm.",
+      "highlights": [
+        "Mã NLG giảm hơn 29% kể từ giữa tháng 11",
+        "Thị giá rơi xuống vùng giá thấp nhất kể từ năm 2020",
+        "Chủ tịch Nguyễn Xuân Quang cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTrong bối cảnh mã NLG giảm hơn 29% kể từ giữa tháng 11 và rơi xuống vùng giá thấp nhất kể từ năm 2020, Chủ tịch HĐQT Nguyễn Xuân Quang cùng 3 lãnh đạo Nam Long đã đăng ký mua tổng cộng 1,35 triệu cổ phiếu để hỗ trợ tâm lý thị trường.",
+        "## Tác động thực tế\nĐộng thái gom hàng từ phía nội bộ phát đi tín hiệu mạnh mẽ về việc ban lãnh đạo đánh giá định giá doanh nghiệp đã rơi về vùng hấp dẫn sau nhịp giảm sâu. Điều này có thể củng cố niềm tin cho cổ đông hiện hữu và thu hút dòng tiền bắt đáy quay trở lại.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi kết quả thực hiện giao dịch của các lãnh đạo trong thời gian đăng ký và thanh khoản toàn thị trường của mã này. Các tín hiệu về khả năng hấp thụ hàng bán ra sẽ xác định thời điểm tạo đáy trung hạn của cổ phiếu."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_fd1f81b582",
+      "title": "Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798122094299-17981220952541303669183.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-25",
+      "summary": "Công ty Cổ phần Đầu tư và Phát triển Bất động sản Phát Đạt đã hoàn tất mua lại trước hạn 2 lô mã PDA12501 và PDA12602 với giá trị phát hành 9.000 tỷ đồng.",
+      "highlights": [
+        "Mua lại trước hạn 2 lô mã PDA12501 và PDA12602",
+        "Tổng giá trị phát hành là 9.000 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Công ty Cổ phần Đầu tư và Phát triển Bất động sản Phát Đạt vừa chính thức hoàn tất việc mua lại trước hạn 2 lô mã PDA12501 và PDA12602, ghi nhận tổng giá trị phát hành lên tới 9.000 tỷ đồng.",
+        "## Tác động thực tế",
+        "Động thái này giúp doanh nghiệp giảm mạnh áp lực nghĩa vụ nợ vay trong bối cảnh thanh khoản chung của hệ thống đang gặp nhiều thử thách, đồng thời củng cố niềm tin về khả năng cân đối dòng tiền.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục theo dõi tiến độ triển khai các dự án gối đầu của doanh nghiệp và báo cáo tài chính quý tiếp theo để đánh giá mức độ ảnh hưởng của dòng tiền ra đối với vốn lưu động."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_731aadcf10",
+      "title": "VN-Index xuyên thủng 1.600 điểm, giảm sâu 34 điểm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798122120900-17981221212071592556197.webp",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-25",
+      "summary": "Thị trường chứng khoán ngày 24/12 giao dịch ảm đạm, VN-Index bốc hơi hơn 34 điểm, xuyên thủng mốc 1.600 điểm và rơi xuống mức thấp nhất 17 tháng.",
+      "highlights": [
+        "VN-Index bốc hơi hơn 34 điểm trong phiên 24/12",
+        "Xuyên thủng mốc 1.600 điểm, rơi xuống đáy 17 tháng",
+        "Hàng trăm mã giảm giá khiến tài khoản hao hụt mạnh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường chứng khoán phiên 24/12 ghi nhận sắc đỏ áp đảo toàn diện khi VN-Index bốc hơi hơn 34 điểm, chính thức xuyên thủng mốc 1.600 điểm và rơi xuống mức thấp nhất trong vòng 17 tháng qua.",
+        "## Tác động thực tế",
+        "Áp lực bán tháo lan rộng trên diện rộng khiến hàng trăm mã giảm giá mạnh, đẩy nhiều tài khoản rơi vào vùng rủi ro Force Sell và kích hoạt làn sóng thận trọng cực độ ở cả bên mua lẫn bên bán.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát phản ứng của lực cầu bắt đáy tại các vùng hỗ trợ kỹ thuật quan trọng và diễn biến giao dịch của khối ngoại trong các phiên kế tiếp để xác định xem đà giảm đã có dấu hiệu dừng lại chưa."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hiện tượng công ty chứng khoán chủ động bán giải chấp tài sản của khách hàng khi tỷ lệ đòn bẩy vượt ngưỡng an toàn.",
+          "context": "Áp lực Force Sell có thể xuất hiện khi VN-Index bốc hơi mạnh và xuyên thủng các mốc hỗ trợ.",
+          "quiz": {
+            "question": "Bản chất của Force Sell là gì?",
+            "options": [
+              "Công ty chứng khoán chủ động bán giải chấp tài sản do vi phạm tỷ lệ đòn bẩy",
+              "Nhà đầu tư tự nguyện bán chốt lời danh mục",
+              "Ngân hàng nhà nước mua lại nợ xấu",
+              "Doanh nghiệp phát hành thêm cổ phiếu"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell xảy ra khi tài khoản giảm sâu khiến tỷ lệ ký quỹ không đạt yêu cầu, buộc công ty chứng khoán phải bán bớt tài sản."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_ccd0f26686",
+      "title": "Vietstock Daily: VN-Index xuyên thủng đáy cũ tháng 11/2025",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/vietstock-daily-25122026-may-den-phu-bong-1636-1527225.htm",
+      "image": "https://image.vietstock.vn/2026/12/24/tut-oxy_164192.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-25",
+      "summary": "VN-Index tiếp tục lao dốc và xuyên thủng đáy cũ tháng 11/2025 vùng 1.578-1.610 điểm, với các chỉ báo kỹ thuật như Bollinger Bands, Stochastic Oscillator và MACD đều suy yếu.",
+      "highlights": [
+        "Xuyên thủng đáy cũ tháng 11/2025 (1.578-1.610 điểm)",
+        "Chỉ số bám sát Lower Band của Bollinger Bands",
+        "Stochastic Oscillator và MACD cắt xuống dưới đường signal"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chỉ số VN-Index tiếp tục đà lao dốc và xuyên thủng vùng đáy cũ tháng 11/2025 tương đương 1.578-1.610 điểm, trong bối cảnh các chỉ báo kỹ thuật như Stochastic Oscillator và MACD đồng loạt suy yếu sau khi cắt xuống dưới đường signal.",
+        "## Tác động thực tế",
+        "Rủi ro ngắn hạn chưa có dấu hiệu hạ nhiệt khi chỉ số đang bám sát Lower Band của Bollinger Bands, phản ánh áp lực đè nặng lên xu hướng giao dịch chung của toàn bộ phân khúc cổ phiếu.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các tín hiệu tạo đáy kỹ thuật tại những vùng hỗ trợ tiếp theo và kiểm soát chặt chẽ tỷ trọng danh mục để phòng ngừa rủi ro biến động mạnh."
+      ],
+      "terms": [
+        {
+          "term": "MACD",
+          "meaning": "Chỉ báo kỹ thuật đo lường động lượng dựa trên sự hội tụ và phân kỳ của đường trung bình động.",
+          "context": "MACD tiếp tục suy yếu sau khi cắt xuống dưới đường signal cho thấy xu hướng giảm giá vẫn đang duy trì ưu thế.",
+          "quiz": {
+            "question": "Chỉ báo MACD dùng để làm gì trong phân tích kỹ thuật?",
+            "options": [
+              "Đo lường động lượng và xu hướng biến động giá",
+              "Xác định tổng số lượng phát hành",
+              "Đo lường tỷ suất sinh lợi nội bộ của doanh nghiệp",
+              "Tính toán giá trị tài sản ròng"
+            ],
+            "correctIndex": 0,
+            "explanation": "MACD là công cụ đo lường động lượng dựa trên mối quan hệ giữa các đường trung bình động."
+          }
+        }
+      ]
+    },
     {
       "id": "art_125c1ecb19",
       "title": "Chứng khoán giảm 34 điểm xuống thấp nhất hơn 16 tháng",
