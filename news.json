@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-12-25 16:34 ICT",
+  "updatedAt": "2026-12-26 07:25 ICT",
   "articles": [
+    {
+      "id": "art_39f69f0c26",
+      "title": "Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/du-luat-siet-ban-chip-my-sang-trung-quoc-quy-dinh-nhung-gi-5160268.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/afp-d7ad3we-v2-highres-nvidiac-6876-6958-1798216128.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HeHmpru-ys6Toq0xgLaZmA",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-26",
+      "summary": "Mỹ siết chặt quy định về theo dấu chip, công nghệ AI và sự đồng thuận từ các đồng minh trong việc kiểm soát nguồn cung sang Trung Quốc.",
+      "highlights": [
+        "Yêu cầu chặt hơn về việc theo dấu chip",
+        "Quy định về 'chưng cất' AI",
+        "Yêu cầu sự hợp tác từ các đồng minh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nDự luật mới của Mỹ yêu cầu kiểm soát chặt chẽ hơn về việc theo dấu chip, quy định về 'chưng cất' AI cùng với việc tăng cường sự hợp tác toàn diện từ các đồng minh quốc tế.",
+        "## Tác động thực tế\nCác chuỗi cung ứng linh kiện điện tử toàn cầu đối mặt với áp lực tuân thủ pháp lý cao hơn, làm gia tăng chi phí vận hành và thay đổi cấu trúc dòng chảy thương mại công nghệ cao giữa các siêu cường.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi phản ứng chính thức từ phía các cơ quan quản lý Trung Quốc và mức độ cam kết thực thi từ các quốc gia đồng minh của Mỹ. Liệu có thêm các điều khoản bổ sung nào được thông qua trong kỳ họp tới hay không?"
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4cc10cb5b7",
+      "title": "Công ty liên quan ông Bùi Thành Nhơn bị bán giải chấp cổ phiếu Novaland",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/z4080882123592cf4dd4abab8e7941-5893-4676-1798202910.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7E_Xw1uBHunDpu9Tv-Qqsw",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-26",
+      "summary": "Diamond Properties bị công ty chứng khoán bán giải chấp 89.455 cổ phiếu Novaland trong phiên ngày 21/12.",
+      "highlights": [
+        "Diamond Properties bị bán giải chấp 89.455 cổ phiếu Novaland",
+        "Thời điểm diễn ra giao dịch là ngày 21/12",
+        "Thị giá mã này lùi về mức đóng cửa thấp nhất gần một tháng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nDiamond Properties bị công ty chứng khoán bán giải chấp 89.455 cổ phiếu Novaland trong ngày 21/12, đẩy mã này lùi về mức đóng cửa thấp nhất gần một tháng.",
+        "## Tác động thực tế\nÁp lực bán giải chấp tạo thêm sức ép tâm lý ngắn hạn lên bên nắm giữ, khiến thanh khoản biến động mạnh và làm suy yếu thêm định giá của nhóm ngành liên quan.",
+        "## Điểm cần theo dõi tiếp\nCần quan sát diễn biến cung cầu tại vùng hỗ trợ kỹ thuật hiện tại của mã này. Thêm vào đó, động thái giao dịch tiếp theo của các bên liên quan và tỷ lệ đòn bẩy tài chính là yếu tố cần kiểm tra sát sao."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Hành động công ty môi giới tự động bán tài sản ký quỹ của khách hàng khi tỷ lệ tài sản giảm xuống dưới ngưỡng an toàn.",
+          "context": "Việc Diamond Properties bị Force Sell 89.455 cổ phiếu Novaland phản ánh áp lực đòn bẩy tài chính trong bối cảnh thị giá suy giảm.",
+          "quiz": {
+            "question": "Hành động Force Sell diễn ra khi nào?",
+            "options": [
+              "Khi tỷ lệ ký quỹ xuống dưới mức an toàn quy định",
+              "Khi doanh nghiệp tăng trưởng vượt kỳ vọng",
+              "Khi nhà đầu tư muốn chốt lời ngắn hạn",
+              "Khi ngân hàng trung ương giảm lãi suất"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell được kích hoạt tự động để bảo vệ khoản cho vay ký quỹ của công ty môi giới khi giá trị tài sản đảm bảo sụt giảm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_9a3acbe749",
+      "title": "Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-dsc2555-1798198327-9473-1798198839.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AFMIwDxkonb0ULv6T4k-YA",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-26",
+      "summary": "Bộ Tài chính cho biết các mặt hàng và dịch vụ đang được áp dụng mức ưu đãi 8% sẽ quay lại mức biểu thuế 10% từ ngày 1/1/2027.",
+      "highlights": [
+        "Hàng hóa, dịch vụ đang được giảm thuế VAT xuống 8%",
+        "Trở lại mức biểu thuế 10%",
+        "Thời điểm áp dụng từ ngày 1/1/2027 theo Bộ Tài chính"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nTheo thông báo từ Bộ Tài chính, các loại hàng hóa và dịch vụ hiện đang được hưởng chính sách giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ chính thức quay trở lại mức 10% kể từ ngày 1/1/2027.",
+        "## Tác động thực tế\nViệc điều chỉnh tăng mức thuế áp dụng trực tiếp làm thay đổi chi phí đầu ra của các đơn vị bán lẻ và dịch vụ, đồng thời tác động đến sức mua chung của người tiêu dùng trong giai đoạn đầu năm.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát phản ứng của người tiêu dùng và biên độ biến động giá bán lẻ của các nhóm ngành hàng tiêu dùng thiết yếu. Các chính sách hỗ trợ tài khóa tiếp theo từ cơ quan quản lý cũng là ẩn số quan trọng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_4cd46de03c",
+      "title": "Dòng tiền tìm đến cổ phiếu thép",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-233a7332-1798187752-7832-1798187826.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tp1UtVDXoVYDx0KGN46tvg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-26",
+      "summary": "Lực mua dồn dập vào nhóm thép trong phiên chiều, đẩy NKG lên giá trần trong bối cảnh VN-Index chỉ nhích nhẹ 2 điểm.",
+      "highlights": [
+        "NKG tăng lên mức giá trần",
+        "HSG và HPG đảo chiều tăng điểm",
+        "VN-Index chỉ nhích nhẹ 2 điểm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch buổi chiều, lực mua bất ngờ dồn mạnh vào nhóm thép, giúp mã NKG bật tăng kịch trần. Đồng thời, hai mã HSG và HPG cũng ghi nhận sự đảo chiều tăng giá ấn tượng trong khi chỉ số chung VN-Index chỉ nhích nhẹ 2 điểm.",
+        "## Tác động thực tế",
+        "Sự tập trung của dòng tiền vào một số mã thép cụ thể cho thấy sự phân hóa mạnh mẽ của thị trường. Thay vì lan tỏa rộng, dòng vốn ngắn hạn đang chọn lọc các nhóm ngành có tính chu kỳ cao để tìm kiếm biên lợi nhuận ngắn hạn khi chỉ số chung chưa có xu hướng bứt phá rõ ràng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát xem lực cầu ở nhóm thép này có duy trì được độ sâu hay chỉ là hiện tượng kéo xả ngắn hạn trong phiên. Khối lượng giao dịch và sự bền bỉ của dòng tiền ngoại ở các phiên tiếp theo sẽ là chìa khóa xác định xu hướng tiếp theo của nhóm ngành này."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_07235c651b",
+      "title": "VN-Index mất 70 điểm trong tuần, khối ngoại bán ròng và phân hóa mạnh",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/vn-index-mat-70-diem-trong-tuan-khoi-ngoai-chi-hon-8000-ty-dong-mua-vao-nhung-van-manh-tay-xa-mot-co-phieu-hang-khong-18826122600025144.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/25/avatar1798218152601-17982181529612069013861.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-26",
+      "summary": "VN-Index mất 70 điểm trong tuần 21-25/12, khối ngoại bán ròng hơn 900 tỷ đồng dù giải ngân mua vào hơn 8.000 tỷ đồng.",
+      "highlights": [
+        "VN-Index mất 70 điểm trong tuần 21-25/12",
+        "Khối ngoại bán ròng hơn 900 tỷ đồng",
+        "Khối ngoại chi hơn 8.000 tỷ đồng mua vào nhưng xả mạnh VJC và nhóm ngân hàng, ưu ái FPT"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong tuần giao dịch 21–25/12, VN-Index sụt giảm mạnh 70 điểm. Dù khối ngoại đã chi hơn 8.000 tỷ đồng để mua vào, tính chung cả tuần họ vẫn bán ròng hơn 900 tỷ đồng. Áp lực xả hàng tập trung lớn vào mã hàng không VJC và một loạt mã thuộc nhóm ngân hàng, trong khi dòng vốn ngoại vẫn tiếp tục ưu ái mã FPT.",
+        "## Tác động thực tế",
+        "Động thái bán ròng tổng thể cùng việc tập trung xả mạnh vào nhóm trụ cột như ngân hàng và hàng không tạo áp lực đè nặng lên tâm lý chung. Tuy nhiên, việc dòng tiền ngoại vẫn chọn lọc mua vào FPT thể hiện chiến lược phân hóa tài sản thay vì rút lui hoàn toàn khỏi toàn bộ danh mục nội địa.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát sao động thái giao dịch khối ngoại trong tuần kế tiếp để xem áp lực rút ròng có suy giảm hay không. Đồng thời, khả năng hấp thụ của dòng tiền nội trước các đợt xả hàng của nhà đầu tư nước ngoài tại các nhóm ngành trọng điểm sẽ quyết định vùng hỗ trợ của chỉ số."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_e743e98dc8",
+      "title": "Chứng khoán Tuần 21-25/12/2026: Giảm sâu, hồi yếu",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/chung-khoan-tuan-21-25122026-giam-sau-hoi-yeu-1636-1527762.htm",
+      "image": "https://image.vietstock.vn/2026/12/25/chay-re-dat_1651648.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-26",
+      "summary": "VN-Index thủng ngưỡng tâm lý 1,600 điểm trong tuần 21-25/12, lực cầu bắt đáy cuối tuần chưa đủ cứu vãn bức tranh chung.",
+      "highlights": [
+        "VN-Index thủng dưới ngưỡng tâm lý 1.600 điểm",
+        "Lực cầu bắt đáy xuất hiện trong phiên cuối tuần giúp lấy lại sắc xanh",
+        "Thị trường đối mặt nhiều thách thức tìm lại cân bằng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tuần giao dịch 21-25/12/2026 chứng kiến áp lực bán gia tăng mạnh mẽ, đẩy VN-Index rơi xuống dưới ngưỡng tâm lý quan trọng 1.600 điểm. Dù lực cầu bắt đáy đã xuất hiện trong phiên cuối tuần giúp chỉ số lấy lại sắc xanh, lượng mua này vẫn quá yếu để cải thiện đáng kể bức tranh giao dịch chung.",
+        "## Tác động thực tế",
+        "Việc chỉ số xuyên thủng các mốc hỗ trợ tâm lý lớn phản ánh tâm lý thận trọng và sự suy yếu rõ rệt của sức cầu toàn thị trường. Nỗ lực hồi phục kỹ thuật cuối tuần mang tính chất giải tỏa ngắn hạn nhiều hơn là đảo chiều xu hướng, khiến rủi ro tiếp tục dò đáy vẫn duy trì ở mức cao.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi kỹ phản ứng của giá tại các vùng hỗ trợ thấp hơn và thanh khoản trong các phiên giao dịch tới. Trạng thái cân bằng chỉ có thể được thiết lập khi lực cầu chủ động quay trở lại áp đảo bên bán."
+      ],
+      "terms": []
+    },
     {
       "id": "art_9d315f6188",
       "title": "NHNN dự kiến bơm gần 24.500 tỷ đồng qua hoán đổi ngoại tệ",
@@ -4217,530 +4375,6 @@
         "Tuyên bố này báo hiệu rủi ro chi phí vay có thể duy trì ở mức cao hơn dự kiến, gây áp lực lên định giá tài sản rủi ro và các thị trường toàn cầu. Kỳ vọng về chính sách tiền tệ thắt chặt hơn sẽ tiếp tục hỗ trợ đồng đô la và ảnh hưởng đến dòng vốn quốc tế.",
         "## Điểm cần theo dõi tiếp",
         "Nhà đầu tư cần theo dõi các số liệu chi phí tiêu dùng tiếp theo tại Mỹ để đánh giá mức độ tác động thực tế từ sự bùng nổ công nghệ này. Các phát biểu tiếp theo từ những quan chức khác của cơ quan quản lý tiền tệ cũng cần được cập nhật sát sao."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_5d6e1d61ee",
-      "title": "Dược Cửu Long bứt phá trần với thanh khoản kỷ lục sau chuỗi giảm sàn",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/wm1-wm1-233a7326-1797581251-2624-1797581306.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=afLtNRlLy_9sHKu79sUAoQ",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Cổ phiếu DCL của Dược Cửu Long bật tăng hết biên độ sau 21 phiên nằm sàn liên tiếp, ghi nhận khối lượng khớp lệnh mua chủ động áp đảo.",
-      "highlights": [
-        "21 phiên nằm sàn liên tiếp trước đó",
-        "Tăng hết biên độ trong phiên",
-        "Gần 83% khớp lệnh mua chủ động"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Sau quãng thời gian dài chịu áp lực bán tháo nặng nề với 21 phiên nằm sàn liên tiếp, cổ phiếu DCL của Dược Cửu Long đã đảo chiều ngoạn mục khi tăng hết biên độ. Thanh khoản phiên này ghi nhận mức kỷ lục, trong đó tỷ lệ khớp lệnh mua chủ động chiếm gần 83% tổng khối lượng giao dịch toàn phiên.",
-        "## Tác động thực tế",
-        "Sự xuất hiện của dòng tiền lớn gom hàng ở vùng giá thấp cho thấy lực cầu bắt đáy đã mạnh dạn nhập cuộc sau khi định giá cổ phiếu về mức hấp dẫn. Tuy nhiên, việc vừa trải qua chuỗi giảm sàn dài hạn phản ánh rủi ro biến động giá rất cao, đòi hỏi sự thận trọng đối với các vị thế mua mới ngắn hạn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao diễn biến thanh khoản trong các phiên tới để xác định liệu đây chỉ là nhịp hồi kỹ thuật ngắn hạn hay dòng tiền tạo lập đã thực sự quay lại. Khả năng duy trì sắc tím hoặc áp lực xả hàng từ lượng cổ phiếu bắt đáy về tài khoản sẽ là thước đo chính cho xu hướng tiếp theo của DCL."
-      ],
-      "terms": [
-        {
-          "term": "khớp lệnh mua chủ động",
-          "meaning": "Lệnh giao dịch mua khớp trực tiếp vào giá bán đang chờ sẵn trên sổ lệnh.",
-          "context": "Tỷ lệ gần 83% khớp lệnh mua chủ động cho thấy lực cầu áp đảo và quyết tâm đẩy giá lên của bên mua.",
-          "quiz": {
-            "question": "Khớp lệnh mua chủ động phản ánh điều gì trên bảng điện tử?",
-            "options": [
-              "Bên mua chấp nhận khớp ngay ở mức giá bán đang treo",
-              "Bên bán hạ giá liên tục để thoát hàng",
-              "Sự cân bằng tuyệt đối giữa cung và cầu",
-              "Khối lượng đặt mua chờ khớp ở giá thấp nhất"
-            ],
-            "correctIndex": 0,
-            "explanation": "Khớp lệnh mua chủ động xảy ra khi nhà đầu tư đặt lệnh mua khớp ngay mức giá chào bán (ask) hiện có, thể hiện lực cầu quyết liệt."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_aa06562e74",
-      "title": "Tasco thâu tóm hoàn toàn Cốc Cốc thông qua công ty thành viên",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nha-phan-phoi-doc-quyen-xe-volvo-mua-lai-coc-coc-5157610.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/ctcp-coc-coc-scaled-1797574437-7625-1797574494.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=tyf4obca9ugZQh-na8bgIw",
-      "category": "finance",
-      "impact": "neutral",
-      "publishedAt": "2026-12-18",
-      "summary": "Tasco thông qua đơn vị thành viên hoàn tất việc mua lại 100% vốn tại Công ty cổ phần Cốc Cốc, mở rộng hệ sinh thái công nghệ và dịch vụ.",
-      "highlights": [
-        "Tasco là nhà phân phối độc quyền xe Volvo tại Việt Nam",
-        "Mua lại 100% vốn Công ty cổ phần Cốc Cốc",
-        "Giao dịch thực hiện thông qua đơn vị thành viên"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Tasco, doanh nghiệp nổi tiếng với vai trò nhà phân phối độc quyền xe Volvo tại Việt Nam, đã chính thức bước chân sâu hơn vào lĩnh vực công nghệ thông qua việc mua lại toàn bộ 100% vốn tại Công ty cổ phần Cốc Cốc. Thương vụ này được triển khai và thông qua trực tiếp bởi đơn vị thành viên của tập đoàn.",
-        "## Tác động thực tế",
-        "Việc sở hữu một nền tảng công nghệ và trình duyệt có lượng người dùng lớn như Cốc Cốc giúp Tasco đa dạng hóa hệ sinh thái ngoài mảng phân phối ô tô và dịch vụ hạ tầng giao thông. Bước đi này có thể tạo ra các synergies (tiện ích cộng hưởng) về dữ liệu khách hàng và chiến lược số hóa dịch vụ của tập đoàn.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát kế hoạch tái cấu trúc và chiến lược tích hợp Cốc Cốc vào mô hình hoạt động tổng thể của Tasco trong thời gian tới. Hiệu quả sử dụng vốn và năng lực khai thác nền tảng công nghệ này sẽ là bài toán kiểm chứng tầm nhìn dài hạn của ban lãnh đạo."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_9d885e5075",
-      "title": "Ngân hàng Nhà nước đề xuất nâng trần cho vay tiêu dùng lên 400 triệu đồng",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/DSC-2506-4824-1797560316.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=05Li__5aJXm1Pf77dylkLw",
-      "category": "banking",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Ngân hàng Nhà nước đề xuất nâng hạn mức vay tiêu dùng tối đa tại các tổ chức tín dụng phi ngân hàng lên 400 triệu đồng cho một khách hàng.",
-      "highlights": [
-        "Hạn mức vay tối đa đề xuất mới là 400 triệu đồng",
-        "Tăng gấp 4 lần so với mức hiện tại",
-        "Áp dụng cho một khách hàng tại tổ chức tín dụng phi ngân hàng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Ngân hàng Nhà nước vừa đưa ra đề xuất chính thức về việc nâng trần cho vay tiêu dùng đối với một khách hàng tại các tổ chức tín dụng phi ngân hàng lên mức 400 triệu đồng. Con số này thể hiện mức tăng gấp 4 lần so với quy định hạn mức đang áp dụng hiện tại.",
-        "## Tác động thực tế",
-        "Chính sách mới này nếu được thông qua sẽ mở rộng đáng kể không gian tăng trưởng cho các công ty tài chính, tạo điều kiện đáp ứng các nhu cầu chi tiêu lớn hơn của người dân như mua sắm trang thiết bị, sửa nhà hoặc tiêu dùng cá nhân. Tuy nhiên, việc nới lỏng hạn mức cũng đặt ra thách thức lớn hơn về quản trị rủi ro nợ xấu và thẩm định năng lực trả nợ của khách hàng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi quá trình lấy ý kiến và thời điểm ban hành chính thức của văn bản quy phạm pháp luật này từ Ngân hàng Nhà nước. Đồng thời, phản ứng của các công ty tài chính trong việc điều chỉnh khẩu vị rủi ro và thiết kế sản phẩm cho vay mới sẽ là yếu tố quyết định hiệu quả thực thi."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_f18039316b",
-      "title": "Khối ngoại mua ròng 143 tỷ đồng phiên cơ cấu ETF, gom mạnh nhóm ngân hàng",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/phien-18-12-khoi-ngoai-dao-chieu-mua-rong-phien-co-cau-etf-gom-loat-co-phieu-bluechips-188261218153339022.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797582813190-17975828143251990409174.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Khối ngoại đảo chiều mua ròng 143 tỷ đồng trong phiên tái cơ cấu danh mục ETF, tập trung gom cổ phiếu ngân hàng dù chịu lực bán lớn tại VIC.",
-      "highlights": [
-        "Khối ngoại mua ròng 143 tỷ đồng trên toàn thị trường trong phiên 18/12.",
-        "Dòng vốn ngoại giải ngân mạnh vào nhóm cổ phiếu ngân hàng nhân kỳ cơ cấu danh mục ETF.",
-        "Cổ phiếu VIC ghi nhận áp lực bán ròng quy mô lớn nhất thị trường."
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong phiên giao dịch ngày 18/12/2026 trùng với kỳ cơ cấu danh mục của các quỹ ETF, nhà đầu tư nước ngoài đã đảo chiều mua ròng 143 tỷ đồng trên toàn thị trường. Dòng tiền tập trung mua gom loạt cổ phiếu nhóm ngân hàng, trong khi ở chiều ngược lại, mã VIC chịu áp lực bán ròng mạnh nhất phiên.",
-        "## Tác động thực tế",
-        "Việc khối ngoại đảo chiều mua ròng trong phiên biến động mạnh giúp nâng đỡ tâm lý thị trường chung. Lực cầu tập trung vào nhóm ngân hàng đóng vai trò giữ nhịp chỉ số chính, tuy nhiên sự phân hóa vẫn rõ rệt khi áp lực bán kỹ thuật của kỳ ETF đè nặng lên các cổ phiếu vốn hóa lớn như VIC.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần quan sát diễn biến giao dịch của khối ngoại ở các phiên tiếp theo để xác định đây là dòng tiền mua ròng chủ động dài hạn hay chỉ mang tính chất tái cân bằng kỹ thuật của ETF. Đồng thời, cần theo dõi lực cầu đối ứng tại VIC sau khi áp lực bán từ quỹ ngoại hạ nhiệt."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_7e22351419",
-      "title": "Dư địa giảm lãi suất huy động năm 2027 đứng trước áp lực thu hẹp",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/du-bao-moi-ve-lai-suat-huy-dong-nam-2027-188261218145342508.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797580406270-1797580406493346983064.jpg",
-      "category": "banking",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "Dư địa giảm lãi suất huy động trong năm 2027 có thể bị thu hẹp do nhu cầu vốn hạ tầng lớn, lạm phát hàng hóa và chính sách thắt chặt từ Fed.",
-      "highlights": [
-        "Dư địa giảm lãi suất huy động năm 2027 đối mặt rủi ro bị thu hẹp.",
-        "Nhu cầu vốn gia tăng từ các dự án hạ tầng trọng điểm tạo áp lực huy động vốn.",
-        "Giá hàng hóa neo cao và lập trường chính sách thắt chặt của Fed là những rủi ro vĩ mô chính."
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Dự báo mới đây chỉ ra dư địa giảm mặt bằng lãi suất huy động trong năm 2027 có thể bị thu hẹp đáng kể. Nguyên nhân chính đến từ nhu cầu vốn lớn phục vụ việc triển khai các dự án hạ tầng trọng điểm quốc gia, rủi ro lạm phát kéo dài do giá hàng hóa duy trì ở mức cao, cùng khả năng Fed tiếp tục duy trì lập trường chính sách tiền tệ thắt chặt.",
-        "## Tác động thực tế",
-        "Việc lãi suất huy động khó duy trì ở vùng thấp kỷ lục sẽ khiến chi phí vốn đầu vào của các tổ chức tín dụng chịu áp lực tăng trở lại, từ đó hạn chế khả năng giảm tiếp lãi suất cho vay. Điều này tác động trực tiếp lên kế hoạch tài chính và biên lợi nhuận của các doanh nghiệp đang sử dụng tỷ lệ đòn bẩy cao.",
-        "## Điểm cần theo dõi tiếp",
-        "Thị trường cần theo dõi sát định hướng điều hành lãi suất của Fed và diễn biến chỉ số giá hàng hóa toàn cầu trong các quý tới. Tại thị trường trong nước, tiến độ giải ngân đầu tư công và áp lực cạnh tranh huy động vốn giữa các nhóm ngân hàng là biến số trọng yếu cần định lượng."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_f29d36e62d",
-      "title": "Đẩy nhanh báo cáo khả thi dự án đường sắt tốc độ cao 67 tỷ USD trước mốc khởi công 2027",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/sieu-du-an-duong-sat-toc-do-cao-350km-h-di-qua-15-tinh-thanh-von-dau-tu-67-ty-usd-du-kien-khoi-cong-vao-cuoi-nam-2027-duoc-yeu-cau-day-nhanh-mot-nhiem-vu-quan-trong-188261218142124469.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797578439970-1797578440380248192653.jpg",
-      "category": "realestate",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Bộ Xây dựng chỉ đạo tăng tốc lập báo cáo nghiên cứu khả thi và chốt hướng tuyến cho dự án đường sắt tốc độ cao 67 tỷ USD, hướng tới khởi công cuối năm 2027.",
-      "highlights": [
-        "Dự án đường sắt tốc độ cao Bắc - Nam có tổng mức đầu tư 67 tỷ USD, tốc độ thiết kế 350km/h.",
-        "Tuyến đường sắt đi qua 15 tỉnh, thành phố và đặt mục tiêu khởi công vào cuối năm 2027.",
-        "Bộ Xây dựng yêu cầu đẩy nhanh lập báo cáo nghiên cứu khả thi, chốt hướng tuyến và khung tiêu chuẩn."
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Bộ trưởng Bộ Xây dựng vừa yêu cầu các đơn vị liên quan khẩn trương đẩy nhanh công tác lập báo cáo nghiên cứu khả thi, sớm chốt hướng tuyến và hoàn thiện khung tiêu chuẩn kỹ thuật cho dự án đường sắt tốc độ cao Bắc - Nam. Dự án có tổng mức đầu tư 67 tỷ USD, thiết kế tốc độ 350km/h, đi qua 15 tỉnh thành và dự kiến khởi công vào cuối năm 2027.",
-        "## Tác động thực tế",
-        "Việc chuẩn bị gấp rút các điều kiện pháp lý và kỹ thuật tạo tiền đề giải ngân vốn đầu tư công quy mô lớn cho giai đoạn sau năm 2027, tác động tích cực đến nhóm ngành xây dựng hạ tầng, vật liệu và phát triển bất động sản đô thị dọc theo 15 địa phương có tuyến đi qua. Tuy nhiên, quy mô vốn 67 tỷ USD cũng đặt ra thách thức lớn về cân đối nguồn lực tài khóa và cơ chế huy động vốn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi thời điểm phê duyệt chính thức báo cáo nghiên cứu khả thi và các quyết định chốt vị trí nhà ga, hướng tuyến cụ thể. Tiến độ chuẩn bị mặt bằng và kế hoạch bố trí vốn ngân sách hoặc trái phiếu công trình cho dự án sẽ là các mốc thông tin mang tính quyết định."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_e48edcbca7",
-      "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/Screenshot20261218103836-17975-8560-2976-1797565181.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=4WSbOAi_PH3JpJVKj9I2_Q",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%, đánh dấu mức cao nhất trong 31 năm qua.",
-      "highlights": [
-        "BOJ nâng lãi suất tham chiếu từ 1,25% lên 1,5%",
-        "Mức lãi suất cao nhất trong 31 năm",
-        "Thời điểm áp dụng ngày 18/12"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Vào ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) chính thức nâng lãi suất tham chiếu từ 1,25% lên 1,5%, đánh dấu mức cao nhất trong 31 năm qua.",
-        "## Tác động thực tế",
-        "Động thái thắt chặt từ BOJ làm gia tăng chi phí đi vay, qua đó tác động mạnh đến định giá tài sản và xu hướng dòng vốn toàn cầu khi chi phí duy trì các chiến lược giao dịch chênh lệch lãi suất (Carry Trade) trở nên đắt đỏ hơn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát các phát biểu tiếp theo từ giới chức BOJ để định hình lộ trình điều chỉnh chi phí vay trong thời gian tới. Đồng thời, phản ứng của đồng Yên và các kênh phân bổ dòng vốn quốc tế cũng là yếu tố quan trọng."
-      ],
-      "terms": [
-        {
-          "term": "Carry Trade",
-          "meaning": "Chiến lược vay đồng tiền có chi phí sử dụng thấp để đầu tư vào tài sản sinh lời cao hơn ở khu vực khác.",
-          "context": "Việc BOJ nâng lãi suất làm suy yếu sức hấp dẫn của chiến lược vay đồng Yên giá rẻ.",
-          "quiz": {
-            "question": "Bản chất của giao dịch Carry Trade là gì?",
-            "options": [
-              "Vay đồng tiền lãi suất thấp để đầu tư tài sản sinh lời cao",
-              "Mua bán ngoại tệ giao ngay trên thị trường liên ngân hàng",
-              "Phát hành giấy tờ có giá ngắn hạn bù đắp thiếu hụt dự trữ",
-              "Hoán đổi dòng tiền giữa hai đồng tiền có cùng mệnh giá"
-            ],
-            "correctIndex": 0,
-            "explanation": "Carry Trade tận dụng chênh lệch chi phí đi vay giữa các khu vực tiền tệ khác nhau."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_cbf4abf348",
-      "title": "Ông Trump có thể hoãn áp thuế 50% với ôtô Canada",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/2019t183105z-rc1ee6ddade0-rtrm-7796-3198-1797561020.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iPfzPFMXjFec7RfcdWw1nA",
-      "category": "macro",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Mỹ có thể lùi thời hạn nâng mức thuế đối với ôtô Canada lên 50%, dự kiến áp dụng vào ngày 1/1, nếu các vòng đàm phán ghi nhận tiến triển.",
-      "highlights": [
-        "Xem xét lùi thời hạn nâng thuế 50% với ôtô Canada",
-        "Mốc thời gian dự kiến ban đầu là ngày 1/1",
-        "Điều kiện hoãn phụ thuộc vào tiến triển đàm phán"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Chính quyền Mỹ cân nhắc lùi thời hạn nâng mức thuế với ôtô Canada lên 50%, mốc ban đầu được dự kiến áp dụng vào ngày 1/1, trong trường hợp các cuộc đàm phán song phương đạt tiến triển.",
-        "## Tác động thực tế",
-        "Thông tin hoãn áp thuế giúp xoa dịu rủi ro đứt gãy chuỗi cung ứng và giảm bớt áp lực chi phí khổng lồ cho các nhà sản xuất xe hơi, từ đó hỗ trợ biên lợi nhuận của các doanh nghiệp trong ngành trước thềm năm mới.",
-        "## Điểm cần theo dõi tiếp",
-        "Diễn biến tiếp theo của các vòng đàm phán giữa hai bên từ nay đến hạn chót là yếu tố quyết định. Bất kỳ thay đổi nào trong cam kết song phương cũng sẽ chi phối trực tiếp chiến lược dự trữ và chi phí của các hãng xe."
-      ],
-      "terms": [
-        {
-          "term": "Biên lợi nhuận gộp",
-          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và doanh thu thuần, đo lường khả năng sinh lời từ hoạt động bán hàng trực tiếp.",
-          "context": "Việc tránh được mức thuế 50% giúp các hãng xe bảo vệ tốt hơn biên lợi nhuận gộp trước các cú sốc chi phí.",
-          "quiz": {
-            "question": "Biên lợi nhuận gộp phản ánh điều gì?",
-            "options": [
-              "Khả năng sinh lời từ giá vốn hàng bán so với doanh thu",
-              "Hiệu quả quản lý toàn bộ chi phí vận hành và tài chính",
-              "Tỷ lệ sử dụng nợ vay để tài trợ tài sản ngắn hạn",
-              "Mức độ thâm hụt ngân sách của một pháp nhân"
-            ],
-            "correctIndex": 0,
-            "explanation": "Biên lợi nhuận gộp cho biết doanh nghiệp giữ lại bao nhiêu phần trăm từ doanh thu sau khi trừ giá vốn."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_59a92165c4",
-      "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/image1775694812623-1797555283-3860-1797555298.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h_JtYuMmZ5Br_wZZLOzS6A",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Giá dầu thô tăng hơn 4% sau vụ tấn công tàu dầu từ Iran, trong khi nhóm cổ phiếu công nghệ đóng vai trò lực đẩy giúp nâng đỡ toàn bộ Phố Wall.",
-      "highlights": [
-        "Dầu thô tăng hơn 4% do Iran tấn công tàu dầu",
-        "Nhóm công nghệ giúp vực dậy Wall Street",
-        "Sự đồng pha tăng mạnh giữa dầu và chứng khoán Mỹ"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Giá mỗi thùng dầu thô ghi nhận mức tăng hơn 4% do thông tin lực lượng Iran tấn công tàu dầu trong khu vực. Cùng lúc đó, các cổ phiếu thuộc nhóm công nghệ đã dẫn dắt đà hồi phục, giúp vực dậy toàn bộ chỉ số tại Phố Wall.",
-        "## Tác động thực tế",
-        "Sự leo thang của giá dầu trực tiếp đẩy chi phí năng lượng tăng cao, gây áp lực lên các ngành vận tải và sản xuất tiêu thụ nhiều nhiên liệu. Trong khi đó, sự bứt phá của nhóm công nghệ thu hút dòng tiền hướng vào các tài sản rủi ro, cải thiện tâm lý chung trên diện rộng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao tình hình an ninh tại khu vực Trung Đông để đánh giá rủi ro nguồn cung năng lượng. Đồng thời, độ bền vững của lực cầu ở nhóm công nghệ tại Phố Wall sẽ là điểm tựa cho xu hướng ngắn hạn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_629f22e811",
-      "title": "Tỷ giá trung tâm tăng 8 đồng, giá USD ngân hàng biến động trái chiều",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/usd-ngan-hang-bien-dong-trai-chieu-ty-gia-trung-tam-tang-8-dong-188261218094936936.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797562127685-17975621282701657461966.jpg",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-18",
-      "summary": "Ngân hàng Nhà nước nâng tỷ giá trung tâm lên 25.725 đồng/USD, trong khi giá bán tại các ngân hàng thương mại diễn biến trái chiều với VietinBank dẫn đầu nhóm khảo sát ở mức 26.312 đồng/USD.",
-      "highlights": [
-        "Tỷ giá trung tâm công bố ở mức 25.725 đồng/USD, tăng 8 đồng",
-        "VietinBank ghi nhận giá bán cao nhất nhóm khảo sát ở mức 26.312 đồng/USD",
-        "Giá USD tại các ngân hàng thương mại biến động trái chiều"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Sáng 18-12, Ngân hàng Nhà nước công bố tỷ giá trung tâm ở mức 25.725 đồng/USD, ghi nhận mức tăng 8 đồng so với phiên liền trước. Tại hệ thống các ngân hàng thương mại, giá mua bán USD diễn biến trái chiều, trong đó VietinBank ghi nhận giá bán cao nhất trong nhóm khảo sát với 26.312 đồng/USD.",
-        "## Tác động thực tế",
-        "Biến động tăng của tỷ giá trung tâm trực tiếp tạo áp lực lên chi phí nhập khẩu nguyên vật liệu và nghĩa vụ trả nợ bằng ngoại tệ của các doanh nghiệp trong nước. Việc giá bán tại các nhà băng phân hóa cho thấy sự lệch pha về trạng thái ngoại tệ ngắn hạn giữa các tổ chức tín dụng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao động thái can thiệp hoặc điều tiết cung cầu ngoại tệ tiếp theo từ Ngân hàng Nhà nước. Biên độ biến động của tỷ giá giao ngay tại các ngân hàng thương mại cũng là yếu tố quan trọng cần quan sát.",
-        "## Thuật ngữ chuyên ngành",
-        "Tỷ giá trung tâm là mức giá do Ngân hàng Nhà nước công bố hàng ngày làm cơ sở để các ngân hàng thương mại ấn định biên độ giao dịch ngoại tệ."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_7e9fa4b260",
-      "title": "Tự doanh gom GEX, xả mạnh MWG và FRT trong phiên 17/12",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm",
-      "image": "https://image.vietstock.vn/2026/12/17/20261214_camap_ava_1718207.png",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "Khối tự doanh mua ròng hơn 305 tỷ đồng mã GEX nhưng vẫn chịu áp lực bán ròng chung, đồng thời khối ngoại rút mạnh gần 760 tỷ đồng trong phiên 17/12.",
-      "highlights": [
-        "Tự doanh mua ròng hơn 305 tỷ đồng GEX",
-        "Tự doanh đẩy mạnh bán ra bộ đôi MWG và FRT",
-        "Khối ngoại rút ròng gần 760 tỷ đồng trong phiên"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong phiên giao dịch 17/12, khối tự doanh đã rót khoản mua ròng hơn 305 tỷ đồng vào mã GEX. Tuy nhiên, lượng mua này không đủ để cân bằng toàn bộ áp lực bán ra đối với các mã khác trong danh mục, đặc biệt là bộ đôi MWG và FRT. Song song đó, khối ngoại cũng ghi nhận động thái rút ròng gần 760 tỷ đồng.",
-        "## Tác động thực tế",
-        "Động thái xả mạnh các tài sản của cả khối tự doanh lẫn dòng vốn ngoại tạo sức ép lớn lên định giá và xu hướng giao dịch ngắn hạn của các mã trọng điểm. Điều này phản ánh chiến lược cơ cấu danh mục thận trọng hoặc chốt lời của các quỹ lớn trước thềm cuối năm.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát liệu lực cầu nội có đủ sức hấp thụ lượng cung lớn do khối ngoại và tự doanh xả ra hay không. Biến động thanh khoản tại các cổ phiếu bị bán mạnh như MWG và FRT sẽ là thước đo rõ nét cho tâm lý dòng tiền lớn.",
-        "## Thuật ngữ chuyên ngành",
-        "Khối tự doanh là bộ phận giao dịch trực tiếp bằng nguồn vốn tự có của các công ty chứng khoán trên thị trường."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_976dc25a8a",
-      "title": "Tăng trưởng xuất khẩu Nhật Bản tháng 11 hụt mạnh so với dự báo",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "image": "",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "Hoạt động xuất khẩu của Nhật Bản trong tháng 11 chỉ tăng 11.5%, ghi nhận tốc độ chậm nhất kể từ tháng 2 và thấp hơn đáng kể kỳ vọng của thị trường.",
-      "highlights": [
-        "Xuất khẩu tháng 11 của Nhật Bản tăng trưởng 11.5%",
-        "Ghi nhận tốc độ chậm nhất kể từ tháng 2 năm nay",
-        "Số liệu thực tế bỏ xa kỳ vọng thấp hơn dự báo của thị trường"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong tháng 11, kim ngạch xuất khẩu của Nhật Bản ghi nhận mức tăng trưởng 11.5%, chính thức đánh dấu tốc độ chậm nhất kể từ tháng 2. Kết quả này đã hụt xa so với các dự báo và kỳ vọng trước đó của thị trường, trong khi chiều ngược lại ghi nhận số liệu nhập khẩu vượt mức dự kiến.",
-        "## Tác động thực tế",
-        "Sự sụt giảm bất ngờ trong đà tăng trưởng xuất khẩu làm dấy lên lo ngại về sức khỏe của nền kinh tế Nhật Bản cũng như nhu cầu toàn cầu suy yếu. Tình trạng này có thể gây áp lực lên biên lợi nhuận của các tập đoàn sản xuất lớn vốn phụ thuộc vào thương mại quốc tế.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi các số liệu chỉ số quản lý thu mua (PMI) và các gói chính sách tiền tệ tiếp theo từ Ngân hàng Trung ương Nhật Bản. Diễn biến thương mại quốc tế trong tháng cuối năm sẽ quyết định xu hướng phục hồi của nền kinh tế lớn thứ tư thế giới.",
-        "## Thuật ngữ chuyên ngành",
-        "PMI là chỉ số đo lường mức độ hoạt động của các Giám đốc Mua hàng trong lĩnh vực sản xuất hoặc dịch vụ."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_f637d8215f",
-      "title": "Giá xăng E10 về sát 18.000 đồng một lít theo thị trường thế giới",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-17-12-5157238.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/wm1-wm1-xange1025-1797492267-9231-1797492290.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YrjIbDCivhIJiwC2HbGi7Q",
-      "category": "finance",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Giá xăng dầu đồng loạt giảm mạnh từ 580 đến 1.620 đồng một lít, kg, đưa giá xăng E10 tiến sát mốc 18.000 đồng một lít.",
-      "highlights": [
-        "Giảm 580-1.620 đồng một lít, kg",
-        "Giá xăng E10 về sát 18.000 đồng một lít",
-        "Áp dụng từ 15h hôm nay"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Từ 15h hôm nay, thị trường ghi nhận đợt điều chỉnh giảm đồng loạt của giá xăng và dầu với mức giảm dao động từ 580 đến 1.620 đồng một lít, kg. Diễn biến này bám sát xu hướng vận động của thị trường năng lượng thế giới, kéo giá xăng E10 lùi về sát mốc 18.000 đồng một lít.",
-        "## Tác động thực tế",
-        "Việc chi phí nhiên liệu hạ nhiệt trực tiếp làm giảm chi phí đầu vào và vận hành cho các lĩnh vực thâm dụng vận tải, logistics và sản xuất. Đồng thời, áp lực lên chi phí tiêu dùng của người dân cũng được xoa dịu đáng kể.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần tiếp tục theo dõi diễn biến giá dầu thô trên thị trường toàn cầu để dự báo xu hướng chi phí năng lượng trong kỳ điều hành kế tiếp. Các quyết định từ những tổ chức năng lượng lớn sẽ tiếp tục định hình biên độ biến động này."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_b1d4c79c13",
-      "title": "Đại gia dầu khí Việt Nam đối mặt backlog 9,7 tỷ USD từ loạt dự án lớn",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797522613961-17975226143431309404788.jpg",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-18",
-      "summary": "Công ty chứng khoán nâng 38% dự báo giá trị lượng công việc chưa thực hiện mảng cơ khí và xây dựng giai đoạn 2026-2030 lên 9,7 tỷ USD.",
-      "highlights": [
-        "Backlog mảng cơ khí và xây dựng đạt 9,7 tỷ USD",
-        "Siêu dự án Lô B – Ô Môn và mỏ dầu tại Qatar",
-        "Doanh thu dự báo vượt 70.000 tỷ đồng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Công ty chứng khoán vừa nâng 38% dự báo giá trị backlog mảng cơ khí và xây dựng giai đoạn 2026-2030 lên mức 9,7 tỷ USD. Doanh nghiệp dầu khí lớn của Việt Nam đang đứng trước khối lượng công việc khổng lồ từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, với kỳ vọng tổng doanh thu vượt 70.000 tỷ đồng.",
-        "## Tác động thực tế",
-        "Khối lượng công việc lớn đảm bảo nguồn công việc gối đầu vững chắc cho mảng xây lắp và cơ khí năng lượng trong trung hạn. Triển vọng tài chính của doanh nghiệp được củng cố mạnh mẽ, tạo động lực tăng trưởng cho giá trị nội tại.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi tiến độ triển khai thực tế của các siêu dự án trọng điểm như Lô B – Ô Môn để đánh giá tốc độ hiện thực hóa khối lượng công việc thành dòng tiền. Biến động giá vật liệu xây dựng và chi phí nhân công cũng là yếu tố cần lưu tâm."
-      ],
-      "terms": [
-        {
-          "term": "Backlog",
-          "meaning": "Tổng giá trị các hợp đồng đã ký kết nhưng chưa được thực hiện hoặc bàn giao xong.",
-          "context": "Backlog mảng cơ khí và xây dựng đạt 9,7 tỷ USD phảnλ ánh khối lượng việc làm lớn cho doanh nghiệp.",
-          "quiz": {
-            "question": "Bản chất của chỉ số backlog là gì?",
-            "options": [
-              "Khối lượng công việc đã ký kết nhưng chưa thực hiện",
-              "Tổng số tiền mặt đang có trong tài khoản",
-              "Lợi nhuận ròng thực tế của một kỳ",
-              "Tổng số nợ phải trả ngắn hạn"
-            ],
-            "correctIndex": 0,
-            "explanation": "Backlog đại diện cho các đơn hàng hoặc hợp đồng đã chốt nhưng chưa hoàn thành."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_d9a0aeea36",
-      "title": "VN-Index lùi dưới 1.650 điểm dưới áp lực bán nhóm ngân hàng",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797509614996-179750961550683310135.webp",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "VN-Index giảm gần 9 điểm trong phiên giao dịch ngày 17/12, xuyên thủng mốc 1.650 điểm do lực bán tập trung mạnh ở các mã tài chính ngân hàng vốn hóa lớn.",
-      "highlights": [
-        "VN-Index giảm gần 9 điểm",
-        "Lùi xuống dưới mốc 1.650 điểm",
-        "Áp lực bán tập trung ở nhóm ngân hàng vốn hóa lớn"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong phiên giao dịch ngày 17/12, chỉ số VN-Index sụt giảm gần 9 điểm, chính thức lùi xuống dưới mốc 1.650 điểm. Lực bán tháo và áp lực chốt lời tập trung chủ yếu vào các mã cổ phiếu ngân hàng có quy mô vốn hóa lớn trên sàn.",
-        "## Tác động thực tế",
-        "Việc nhóm cổ phiếu trụ cột chịu áp lực điều chỉnh diện rộng đã kéo tâm lý chung của toàn thị trường suy yếu. Dòng tiền ngắn hạn có xu hướng rút ròng hoặc đứng ngoài quan sát, khiến thanh khoản và đà tăng trưởng chung bị kìm hãm.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần quan sát khả năng hấp thụ lực bán tại các vùng hỗ trợ kỹ thuật tiếp theo của VN-Index. Phản ứng của dòng tiền tại nhóm ngân hàng sẽ quyết định xu hướng hồi phục ngắn hạn của chỉ số."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_d6269ff45f",
-      "title": "Khối ngoại bán ròng hơn 700 tỷ đồng, tập trung mạnh cổ phiếu ngân hàng",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797496982646-17974969834681425743341.png",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "Khối ngoại bán ròng mạnh hơn 700 tỷ đồng và xả loạt mã nhà băng, trong khi FPT ngược dòng dẫn đầu chiều mua ròng với khoảng 103 tỷ đồng.",
-      "highlights": [
-        "Khối ngoại bán ròng hơn 700 tỷ đồng",
-        "Xả mạnh loạt cổ phiếu ngân hàng",
-        "FPT dẫn đầu chiều mua ròng khoảng 103 tỷ đồng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Khối ngoại vừa thực hiện đợt bán ròng quy mô lớn hơn 700 tỷ đồng, trong đó áp lực xả hàng tập trung mạnh vào nhóm cổ phiếu ngân hàng. Ngược lại với xu hướng rút ròng chung, dòng tiền ngoại vẫn chọn lọc giải ngân vào FPT, giúp mã này dẫn đầu chiều mua ròng với giá trị đạt khoảng 103 tỷ đồng, vượt xa phần còn lại.",
-        "## Tác động thực tế",
-        "Động thái xả mạnh nhóm nhà băng từ khối ngoại tạo áp lực lớn lên tâm lý chung và làm suy yếu động lực tăng giá của các mã tài chính trọng điểm. Dù vậy, việc dòng tiền ngoại vẫn duy trì mua ròng tại các mã công nghệ đầu ngành như FPT cho thấy chiến lược chọn lọc kỹ lưỡng thay vì rút lui toàn diện khỏi các tài sản rủi ro nội địa.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát xu hướng giao dịch của khối ngoại trong các phiên kế tiếp để xác định xem áp lực bán ròng tại nhóm nhà băng chỉ mang tính kỹ thuật hay là sự dịch chuyển dài hạn. Việc dòng tiền có quay lại hỗ trợ các cổ phiếu tài chính hay tiếp tục tập trung cô lập ở một vài mã riêng lẻ sẽ quyết định nhịp hồi phục của toàn bộ danh mục."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_3b2236a96f",
-      "title": "Lạm phát cơ bản Nhật Bản tăng vọt lên mức cao nhất một năm trước thềm BOJ",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "image": "",
-      "category": "macro",
-      "impact": "neutral",
-      "publishedAt": "2026-12-18",
-      "summary": "Chỉ số giá tiêu dùng toàn phần Nhật Bản leo lên 2.5%, trong khi thước đo lõi loại trừ thực phẩm tươi sống và năng lượng giữ vững ở mức 2.2% trước thềm quyết định của BOJ.",
-      "highlights": [
-        "Lạm phát toàn phần tăng lên 2.5% từ 2.3%",
-        "Lạm phát lõi 'core-core' ổn định ở mức 2.2%",
-        "Thị trường đang nín thở chờ quyết định từ BOJ"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Chỉ số giá tiêu dùng toàn phần của Nhật Bản đã leo lên mức 2.5%, tăng từ mức 2.3% của kỳ trước. Song song đó, thước đo giá cả cốt lõi 'core-core' – loại trừ thực phẩm tươi sống và năng lượng – tiếp tục duy trì ổn định ở mức 2.2% khi thị trường đang chuẩn bị bước vào kỳ họp quyết định chính sách của BOJ.",
-        "## Tác động thực tế",
-        "Việc áp lực giá cả duy trì ở mức cao củng cố thêm cơ sở để cơ quan điều hành tiền tệ Nhật Bản cân nhắc các bước đi dịch chuyển chính sách tiếp theo. Bất kỳ thay đổi nào từ BOJ cũng sẽ tạo ra hiệu ứng lan truyền mạnh mẽ tới các dòng vốn toàn cầu và tỷ giá các đồng tiền chủ chốt.",
-        "## Điểm cần theo dõi tiếp",
-        "Thị trường toàn cầu sẽ theo dõi sát sao phán quyết từ BOJ để đánh giá lộ trình bình thường hóa tiền tệ của quốc gia này. Phản ứng của đồng tiền nội tệ sau tuyên bố chính thức sẽ là chỉ báo quan trọng cho bước đi tiếp theo của dòng vốn ngoại tệ."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_fdf358a5c4",
-      "title": "ECB nối gót Fed nâng chi phí đi vay sau khi Anh giữ nguyên chính sách",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "image": "",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-18",
-      "summary": "Ngân hàng Trung ương Châu Âu nâng chi phí đi vay theo chân Fed và dự báo lạm phát neo ở mức trung bình 3.1% trong năm 2026-2027, chưa thể về mục tiêu 2% trước năm 2029.",
-      "highlights": [
-        "ECB nâng chi phí đi vay theo Fed",
-        "Dự báo lạm phát 2026 và 2027 ở mức 3.1%",
-        "Chưa thể đạt mục tiêu 2% cho đến năm 2029"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Ngân hàng Trung ương Châu Âu (ECB) đã quyết định nâng chi phí đi vay theo chân Cục Dự trữ Liên bang Mỹ (Fed), diễn ra ngay sau bất ngờ giữ nguyên chính sách từ phía Anh. Trong các dự báo vĩ mô mới, cơ quan này ước tính lạm phát sẽ đạt trung bình 3.1% trong hai năm 2026 và 2027, đồng thời nhận định mốc mục tiêu 2% sẽ phải lùi tới tận năm 2029 mới có thể thiết lập lại.",
-        "## Tác động thực tế",
-        "Việc ECB duy trì định hướng thắt chặt và trì hoãn thời điểm đưa vật giá về mức mục tiêu cho thấy áp lực chi phí sinh hoạt tại khu vực đồng tiền chung Châu Âu còn dai dẳng. Điều này buộc môi trường chi phí vốn phải duy trì ở vùng cao, gây sức ép lớn lên các hoạt động tài chính toàn cầu và định giá tài sản rủi ro.",
-        "## Điểm cần theo dõi tiếp",
-        "Giới phân tích sẽ theo dõi các số liệu công bố tiếp theo của khu vực Châu Âu để đánh giá liệu các doanh nghiệp và người tiêu dùng có chịu được áp lực chi phí đi vay kéo dài hay không. Các bước đi tiếp theo của Fed và ECB sẽ tiếp tục là la bàn định hướng cho xu hướng dòng tiền quốc tế."
       ],
       "terms": []
     }
