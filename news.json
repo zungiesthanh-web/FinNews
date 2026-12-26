@@ -1,6 +1,223 @@
 {
-  "updatedAt": "2026-12-26 07:25 ICT",
+  "updatedAt": "2026-12-26 12:28 ICT",
   "articles": [
+    {
+      "id": "art_1dc438d535",
+      "title": "Chiến lược đầu tư 2027: ‘Chọn mặt gửi vàng’ vào nhóm cổ phiếu nào?",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/chien-luoc-dau-tu-2027-chon-mat-gui-vang-vao-nhom-co-phieu-nao-188261226085602253.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/avatar1798250127234-17982501279801809884386.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-26",
+      "summary": "Thị trường năm 2027 kỳ vọng hưởng lợi từ nâng hạng và dòng vốn ngoại, đòi hỏi chất lượng chọn lọc cao.",
+      "highlights": [
+        "Hưởng lợi từ câu chuyện nâng hạng",
+        "Kỳ vọng dòng vốn ngoại gia tăng",
+        "Tăng trưởng lợi nhuận doanh nghiệp phân hóa"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường chứng khoán năm 2027 được kỳ vọng hưởng lợi từ câu chuyện nâng hạng, dòng vốn ngoại và tăng trưởng lợi nhuận doanh nghiệp. Tuy nhiên, cơ hội sẽ không chia đều, buộc nhà đầu tư phải lựa chọn cổ phiếu bằng chất lượng.",
+        "## Tác động thực tế",
+        "Sự phân hóa mạnh mẽ đòi hỏi danh mục phải tập trung vào các lớp tài sản có P/E hợp lý và nền tảng cơ bản vững chắc. Các doanh nghiệp có khả năng tối ưu hóa chi phí và duy trì biên lợi nhuận gộp ổn định sẽ thu hút dòng tiền thông minh.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao tiến độ nâng hạng thị trường và động thái mua ròng của khối ngoại. Việc đánh giá kỹ lưỡng sức khỏe tài chính từng doanh nghiệp sẽ quyết định hiệu suất danh mục năm 2027."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số đo lường tỷ lệ giữa giá thị trường hiện tại và mức sinh lời trên mỗi đơn vị phần vốn góp.",
+          "context": "Giúp đánh giá xem một mã có đang bị định giá quá cao hay không trong chiến lược phân bổ danh mục.",
+          "quiz": {
+            "question": "Hệ số P/E phản ánh điều gì về một doanh nghiệp?",
+            "options": [
+              "Mối quan hệ giữa giá hiện tại và khả năng sinh lời",
+              "Tỷ lệ nợ vay so với tổng tài sản",
+              "Biên lợi nhuận gộp từ hoạt động cốt lõi",
+              "Tốc độ tăng trưởng kép hằng năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E (Price-to-Earnings) so sánh giá trị thị trường của một đơn vị phần vốn góp với mức sinh lời thực tế."
+          }
+        },
+        {
+          "term": "biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm giữa phần dư sau khi trừ đi giá vốn hàng bán so với tổng doanh thu thuần.",
+          "context": "Là tiêu chuẩn chất lượng quan trọng để chọn lọc các đơn vị có năng lực cạnh tranh cao.",
+          "quiz": {
+            "question": "Chỉ số biên lợi nhuận gộp cho biết điều gì?",
+            "options": [
+              "Khả năng sinh lời từ hoạt động bán hàng sau khi trừ chi phí sản xuất",
+              "Tỷ lệ đòn bẩy tài chính và tổng nợ",
+              "Mức chi trả cổ tức bằng tiền mặt",
+              "Hiệu quả sử dụng tài sản ngắn hạn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp thể hiện trực tiếp năng lực quản lý chi phí trực tiếp của doanh nghiệp trên mỗi đồng thu về."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_74bbe5e337",
+      "title": "Dragon Capital dự báo bất ngờ về chứng khoán năm 2027",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/25/avatar1798211549219-17982115496962019680038.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-26",
+      "summary": "Dragon Capital dự báo lãi suất huy động dao động quanh mặt bằng hiện tại trong năm 2027 nhưng thị trường vẫn có cơ hội khởi sắc.",
+      "highlights": [
+        "Lãi suất huy động dao động quanh mặt bằng hiện tại",
+        "Thị trường vẫn có cơ hội khởi sắc",
+        "Triển vọng duy trì ngay cả khi tiền gửi chưa giảm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Dragon Capital dự báo lãi suất huy động sẽ dao động quanh mặt bằng hiện tại trong năm 2027. Tuy nhiên, thị trường chứng khoán vẫn có cơ hội khởi sắc ngay cả khi lãi suất tiền gửi chưa giảm.",
+        "## Tác động thực tế",
+        "Dự báo này cho thấy dòng tiền có thể không bị hút mạnh trở lại kênh tiết kiệm truyền thống nhờ sự cải thiện về nội tại doanh nghiệp. Định giá hấp dẫn kết hợp triển vọng tăng trưởng có thể là động lực chính giữ chân dòng vốn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát biến động thực tế của mặt bằng chi phí huy động tại các nhà băng lớn. Các nhịp rung lắc của chỉ số chung sẽ là phép thử cho sức bền của dòng tiền nội địa."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_b6cd2d27ae",
+      "title": "Ông Vũ Văn Tiền và HĐQT phê duyệt triển khai đưa gần 1,8 tỷ cổ phiếu Ngân hàng An Bình lên HOSE",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/ong-vu-van-tien-va-hdqt-phe-duyet-trien-khai-dua-gan-18-ty-co-phieu-ngan-hang-an-binh-len-hose-188261226011605804.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/25/avatar1798222529092-17982225297932033568924.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-26",
+      "summary": "ABBank phê duyệt kế hoạch chuyển sàn từ UPCoM sang niêm yết gần 1,8 tỷ cổ phiếu trên HOSE trong năm 2027.",
+      "highlights": [
+        "Khối lượng gần 1,8 tỷ đơn vị ABB",
+        "Chuyển từ UPCoM sang niêm yết trên HOSE",
+        "Dự kiến triển khai trong năm 2027"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ông Vũ Văn Tiền và HĐQT phê duyệt triển khai đưa gần 1,8 tỷ cổ phiếu Ngân hàng An Bình lên HOSE. ABBank sẽ rời UPCoM để niêm yết gần 1,8 tỷ cổ phiếu ABB trên HOSE, dự kiến trong năm 2027.",
+        "## Tác động thực tế",
+        "Động thái chuyển sàn niêm yết giúp nhà băng này nâng cao tính minh bạch, cải thiện đáng kể thanh khoản giao dịch và thu hút các quỹ đầu tư lớn. Đây là bước đi chiến lược nhằm nâng cao uy tín thương hiệu trên hệ thống.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi tiến độ hoàn thiện hồ sơ niêm yết chính thức và các điều kiện kỹ thuật giao dịch trên sàn HOSE. Phản ứng của giá cổ phiếu ABB trong quá trình chuẩn bị chuyển sàn cũng là điểm đáng chú ý."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_bc45ec1615",
+      "title": "Chuyển gần 300 mã HNX sang HOSE: Khép lại 21 năm phân mảnh",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/ky-vong-gi-tu-cuoc-chuyen-san-gan-300-co-phieu-hnx-sang-hose-830-1527936.htm",
+      "image": "https://image.vietstock.vn/2026/12/26/20261222_ava-chuyen-san-2_105344.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-26",
+      "summary": "Gần 300 mã từ HNX chuyển sang giao dịch tại HOSE từ ngày 28/12, khép lại 21 năm hoạt động niêm yết tại Hà Nội và hợp nhất thị trường.",
+      "highlights": [
+        "Gần 300 cổ phiếu chuyển từ HNX sang HOSE",
+        "Thời điểm bắt đầu giao dịch tại HOSE là ngày 28/12",
+        "Khép lại 21 năm hoạt động giao dịch cổ phiếu niêm yết tại Hà Nội"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Gần 300 cổ phiếu từng niêm yết trên Sở Giao dịch Chứng khoán Hà Nội (HNX) sẽ bắt đầu giao dịch tại Sở Giao dịch Chứng khoán TP.HCM (HOSE) từ ngày 28/12. Sự kiện này khép lại 21 năm hoạt động giao dịch cổ phiếu niêm yết tại Hà Nội, đồng thời đánh dấu bước tiến trong nỗ lực hợp nhất thị trường chứng khoán vốn còn phân mảnh của Việt Nam.",
+        "## Tác động thực tế",
+        "Việc gom về một sàn giao dịch duy nhất giúp tối ưu hóa hệ thống hạ tầng công nghệ, giảm thiểu sự phân tán nguồn lực của dòng tiền và nâng cao tính minh bạch cho các doanh nghiệp. Điều này tạo thuận lợi lớn cho các quỹ đầu tư cơ cấu lại danh mục, gia tăng tính thanh khoản và chuẩn hóa các tiêu chí đánh giá P/E của toàn bộ nhóm doanh nghiệp chuyển sàn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao khả năng đồng bộ hệ thống giao dịch trong ngày đầu tiên 28/12 để tránh nghẽn lệnh. Ngoài ra, việc các quỹ ETF tự động điều chỉnh tỷ trọng theo bộ chỉ số mới cũng là yếu tố tạo biến động ngắn hạn."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số đo lường tỷ lệ giữa giá thị trường so với lợi nhuận thu được trên một đơn vị cổ phần.",
+          "context": "Việc hợp nhất sàn giúp chuẩn hóa các tiêu chí đánh giá định giá P/E của toàn bộ nhóm doanh nghiệp chuyển sàn.",
+          "quiz": {
+            "question": "Hệ số P/E dùng để đánh giá điều gì của một công ty?",
+            "options": [
+              "Mức độ đòn bẩy tài chính",
+              "Khả năng thanh toán ngắn hạn",
+              "Mức định giá so với lợi nhuận",
+              "Tốc độ tăng trưởng doanh thu"
+            ],
+            "correctIndex": 2,
+            "explanation": "P/E so sánh giá thị trường hiện tại với lợi nhuận ròng trên mỗi cổ phần."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_dc4962e667",
+      "title": "Nhật Bản nâng lãi suất lên đỉnh 31 năm do lạm phát lõi tăng mạnh",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-26",
+      "summary": "Lạm phát tiêu dùng Nhật Bản tăng lên 2.5%, thúc đẩy ngân hàng trung ương nâng chi phí đi vay lên mức cao nhất trong 31 năm.",
+      "highlights": [
+        "Lạm phát tiêu dùng (Headline inflation) tăng lên 2.5% từ mức 2.3%",
+        "Chỉ số Core-core giữ ổn định ở mức 2.2%",
+        "Lãi suất được nâng lên mức đỉnh 31 năm mới"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Nhật Bản vừa nâng lãi suất lên mức đỉnh mới trong 31 năm qua trong bối cảnh lạm phát lõi tăng lên mức cao nhất trong một năm. Cụ thể, lạm phát tiêu dùng (Headline inflation) đã leo lên 2.5% từ mức 2.3% trước đó, trong khi chỉ số 'core-core' (loại bỏ thực phẩm tươi sống và năng lượng) duy trì ổn định ở mức 2.2%.",
+        "## Tác động thực tế",
+        "Việc siết chặt chính sách tiền tệ tại Nhật Bản làm thay đổi dòng tiền toàn cầu, đặc biệt làm suy yếu chiến lược vay đồng yên giá rẻ để đầu tư tài sản rủi ro (carry trade). Điều này gây áp lực điều chỉnh lên các danh mục tài sản toàn cầu và tác động trực tiếp đến tỷ giá quy đổi của đồng yên trên thị trường ngoại hối.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới đầu tư cần theo dõi các phát biểu tiếp theo từ Ngân hàng Trung ương Nhật Bản để định hình lộ trình thắt chặt tiếp theo. Phản ứng của tỷ giá USD/JPY cũng là thước đo quan trọng để đánh giá mức độ chịu đựng của nền kinh tế."
+      ],
+      "terms": [
+        {
+          "term": "Core-core inflation",
+          "meaning": "Thước đo lạm phát loại trừ các mặt hàng có biên độ biến động giá lớn như thực phẩm tươi sống và năng lượng.",
+          "context": "Chỉ số core-core của Nhật Bản giữ ổn định ở mức 2.2%, phản ánh áp lực giá cả nội tại.",
+          "quiz": {
+            "question": "Vì sao cần dùng thước đo lạm phát loại trừ thực phẩm tươi sống và năng lượng?",
+            "options": [
+              "Vì các mặt hàng này có giá biến động rất mạnh theo mùa và yếu tố địa chính trị",
+              "Vì đây là các mặt hàng được nhà nước trợ giá hoàn toàn",
+              "Vì chúng không nằm trong rổ tính toán tiêu dùng",
+              "Vì các mặt hàng này không chịu thuế nhập khẩu"
+            ],
+            "correctIndex": 0,
+            "explanation": "Thực phẩm tươi và năng lượng dễ biến động bất thường, nên việc loại trừ giúp nhìn rõ xu hướng lạm phát cốt lõi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_cc523a436f",
+      "title": "ECB nối gót Fed nâng lãi suất, dự báo lạm phát neo cao đến 2029",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-26",
+      "summary": "Ngân hàng Trung ương Châu Âu (ECB) quyết định nâng chi phí đi vay theo Fed, dự báo lạm phát chưa về mục tiêu 2% cho đến năm 2029.",
+      "highlights": [
+        "ECB nâng lãi suất theo sau động thái của Fed",
+        "Dự báo lạm phát trung bình ở mức 3.1% trong các năm 2026 và 2027",
+        "Mục tiêu lạm phát 2% dự kiến đến năm 2029 mới đạt được"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ngân hàng Trung ương Châu Âu (ECB) đã quyết định nâng lãi suất theo chân Cục Dự trữ Liên bang Mỹ (Fed) sau một động thái giữ nguyên lãi suất bất ngờ từ phía Vương quốc Anh. Theo các dự báo kinh tế vĩ mô mới từ đội ngũ nhân sự ECB, lạm phát được dự báo sẽ duy trì mức trung bình 3.1% trong giai đoạn 2026 và 2027, và chỉ có thể quay trở lại mục tiêu 2% vào năm 2029.",
+        "## Tác động thực tế",
+        "Việc ECB duy trì lập trường thắt chặt tiền tệ kéo dài làm chi phí vốn của các ngân hàng thương mại và doanh nghiệp tại Khu vực Đồng tiền chung Châu Âu (Eurozone) neo ở mức cao. Điều này trực tiếp kìm hãm hoạt động cấp tín dụng, làm giảm biên lợi nhuận của các ngành thâm dụng vốn và tạo áp lực giảm giá lên các tài sản tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát các số liệu công bố hàng tháng của Eurozone để kiểm chứng xem tốc độ giảm giá có khớp với kỳ vọng dự báo hay không. Bất kỳ sự chậm trễ nào trong việc hạ nhiệt giá cả cũng sẽ buộc ECB phải kéo dài thời gian duy trì chính sách tiền tệ thắt chặt."
+      ],
+      "terms": []
+    },
     {
       "id": "art_39f69f0c26",
       "title": "Dự luật siết bán chip Mỹ sang Trung Quốc quy định những gì?",
