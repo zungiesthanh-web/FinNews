@@ -1,6 +1,241 @@
 {
-  "updatedAt": "2026-12-28 12:47 ICT",
+  "updatedAt": "2026-12-28 16:53 ICT",
   "articles": [
+    {
+      "id": "art_4fe2be8410",
+      "title": "Hơn 70 cổ phiếu giảm sàn, VN-Index lùi về đáy 17 tháng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/cophieugiam-1798446711-7684-1798446719.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=bs8viAVDNrFnMc10t-KdIw",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "Áp lực bán dồn dập khiến hơn 70 cổ phiếu giảm hết biên độ ngay phiên đầu tuần, đẩy VN-Index lùi xuống mức thấp nhất trong 17 tháng.",
+      "highlights": [
+        "Hơn 70 cổ phiếu chạm sàn (mất hết biên độ) phiên đầu tuần",
+        "VN-Index rớt xuống mức thấp nhất trong vòng 17 tháng",
+        "Áp lực bán tháo diện rộng bao trùm thị trường"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Áp lực bán dồn dập ngay trong phiên đầu tuần đã khiến hơn 70 cổ phiếu mất hết biên độ, rơi vào tình trạng chạm sàn. Diễn biến tiêu cực này kéo chỉ số VN-Index xuống mức thấp nhất trong vòng 17 tháng qua.",
+        "## Tác động thực tế",
+        "Việc hàng loạt mã giảm sâu gây ảnh hưởng nghiêm trọng đến tâm lý chung và dòng tiền trên thị trường. Nguy cơ hiện hữu là hiện tượng Force Sell có thể gia tăng mạnh tại các công ty chứng khoán, đẩy thị trường vào vòng xoáy giải chấp dây chuyền và làm suy giảm mặt bằng định giá.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát khả năng cân bằng của chỉ số tại các vùng hỗ trợ kỹ thuật tiếp theo và lực cầu bắt đáy. Bên cạnh đó, mức độ hạ dư nợ margin tại các công ty chứng khoán trong các phiên tới là biến số then chốt để đánh giá rủi ro."
+      ],
+      "terms": [
+        {
+          "term": "Force Sell",
+          "meaning": "Tình trạng công ty chứng khoán chủ động bán giải chấp cổ phiếu của nhà đầu tư khi tỷ lệ ký quỹ giảm xuống dưới mức an toàn quy định.",
+          "context": "Áp lực giảm sàn hàng loạt khiến nguy cơ Force Sell gia tăng mạnh trên toàn thị trường.",
+          "quiz": {
+            "question": "Lệnh Force Sell được công ty chứng khoán kích hoạt trong trường hợp nào?",
+            "options": [
+              "Khi tài khoản nhà đầu tư vi phạm tỷ lệ an toàn ký quỹ mà không nộp thêm tiền hoặc hạ dư nợ",
+              "Khi doanh nghiệp công bố báo cáo tài chính thua lỗ",
+              "Khi chỉ số VN-Index tăng vượt đỉnh lịch sử",
+              "Khi cổ đông lớn hoàn tất giao dịch đăng ký mua"
+            ],
+            "correctIndex": 0,
+            "explanation": "Force Sell là hành động bán giải chấp bắt buộc do công ty chứng khoán thực hiện để quản trị rủi ro khi tài khoản khách hàng chạm ngưỡng vi phạm tỷ lệ ký quỹ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_8aed895615",
+      "title": "Bầu Đức đăng ký gom 50 triệu cổ phiếu HAGL",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/dong7735-jpg-1798442258-9315-1798442412.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6Sws_sea2TB8kcizzAzNVg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-28",
+      "summary": "Ông Đoàn Nguyên Đức đăng ký mua 50 triệu cổ phiếu HAG, bằng lượng từng mua năm 2020 và gấp hơn 2 lần tổng lượng gom trong 5 đợt năm nay.",
+      "highlights": [
+        "Đăng ký mua 50 triệu cổ phiếu HAG",
+        "Khối lượng bằng với lần giao dịch lớn năm 2020",
+        "Gấp hơn 2 lần tổng lượng cổ phiếu gom trong 5 đợt từ đầu năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Ông Đoàn Nguyên Đức (Bầu Đức) vừa đăng ký mua 50 triệu cổ phiếu HAG của Công ty cổ phần Hoàng Anh Gia Lai. Số lượng này tương đương với lượng cổ phiếu ông từng mua vào năm 2020 và gấp hơn hai lần tổng số lượng đã gom qua 5 đợt giao dịch từ đầu năm đến nay.",
+        "## Tác động thực tế",
+        "Động thái gia tăng sở hữu quy mô lớn từ người đứng đầu doanh nghiệp tạo ra tín hiệu hỗ trợ tâm lý tích cực cho thị trường. Việc giao dịch lượng lớn cổ phiếu giúp củng cố niềm tin của cổ đông vào triển vọng kinh doanh lâu dài của HAGL.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi tỷ lệ thực hiện thực tế của đợt đăng ký giao dịch này trong khoảng thời gian quy định. Đồng thời, nhà đầu tư cần chú ý phương thức giao dịch (khớp lệnh hay thỏa thuận) để đánh giá tác động trực tiếp đến thanh khoản cổ phiếu HAG."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_51e33ebb2e",
+      "title": "Chủ tịch VPBank rời danh sách tỷ phú thế giới do cổ phiếu giảm sâu",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/chu-tich-vpbank-roi-danh-sach-ty-phu-the-gioi-5161020.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/ngo-chi-dung-1798445010-2690-1798445066.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VzSvN60WXVNIspbZTCuchw",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "Chủ tịch VPBank Ngô Chí Dũng không còn xuất hiện trong danh sách tỷ phú thế giới khi cổ phiếu VPB lùi về mức thấp nhất hơn 1,5 năm.",
+      "highlights": [
+        "Chủ tịch VPBank Ngô Chí Dũng rời danh sách tỷ phú thế giới",
+        "Cổ phiếu VPB giảm xuống mức thấp nhất trong hơn một năm rưỡi qua",
+        "Giá trị tài sản ròng quy đổi sụt giảm theo thị giá cổ phiếu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chủ tịch Hội đồng quản trị VPBank, ông Ngô Chí Dũng, không còn xuất hiện trong danh sách các tỷ phú thế giới. Sự thay đổi này diễn ra sau khi cổ phiếu VPB giảm xuống mức giá thấp nhất trong hơn một năm rưỡi qua.",
+        "## Tác động thực tế",
+        "Sự sụt giảm thị giá làm thu hẹp quy mô tài sản ròng của lãnh đạo doanh nghiệp, đồng thời phản ánh áp lực điều chỉnh chung lên định giá P/B của ngành ngân hàng. Diễn biến này làm gia tăng sự thận trọng từ phía các nhà đầu tư đối với nhóm cổ phiếu tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi diễn biến giá cổ phiếu VPB quanh vùng hỗ trợ dài hạn để xác định điểm cân bằng mới. Bên cạnh đó, các kết quả kinh doanh và chỉ số an toàn vốn trong báo cáo tài chính tiếp theo sẽ là cơ sở đánh giá lại định giá ngân hàng."
+      ],
+      "terms": [
+        {
+          "term": "P/B",
+          "meaning": "Tỷ số giữa giá thị trường của cổ phiếu và giá trị sổ sách trên mỗi cổ phần, dùng để đo lường mức giá cổ phiếu so với tài sản ròng của doanh nghiệp.",
+          "context": "Giá cổ phiếu VPB giảm tác động trực tiếp lên mặt bằng định giá P/B của ngân hàng.",
+          "quiz": {
+            "question": "Chỉ số P/B (Price-to-Book) được xác định bằng công thức nào?",
+            "options": [
+              "Giá thị trường cổ phiếu chia cho Giá trị sổ sách trên mỗi cổ phần",
+              "Giá thị trường cổ phiếu chia cho Lợi nhuận trên mỗi cổ phần (EPS)",
+              "Tổng nợ phải trả chia cho Vốn chủ sở hữu",
+              "Giá trị vốn hóa thị trường chia cho Tổng doanh thu"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chỉ số P/B được tính bằng cách lấy giá thị trường của cổ phiếu (Price) chia cho giá trị sổ sách trên mỗi cổ phần (Book Value per Share)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_b11e61276e",
+      "title": "PNJ giảm gần 24% chỉ sau 7 phiên giao dịch",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/pnj-giam-san-188261228153144191.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798446690838-17984466916991873428578.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "Cổ phiếu PNJ trải qua đà sụt giảm mạnh gần 24% trong 7 phiên, xóa sạch toàn bộ thành quả từ chuỗi 4 phiên tăng trần trước đó.",
+      "highlights": [
+        "Giá cổ phiếu PNJ giảm gần 24% chỉ sau 7 phiên giao dịch.",
+        "Thành quả của chuỗi 4 phiên tăng trần liên tiếp trước đó hoàn toàn bị xóa sạch.",
+        "Áp lực bán tháo xuất hiện đột ngột sau giai đoạn tăng nóng."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Chỉ trong 7 phiên giao dịch gần đây, cổ phiếu PNJ đã ghi nhận mức sụt giảm gần 24%. Diễn biến tiêu cực này nhanh chóng xóa sạch toàn bộ thành quả thu được từ chuỗi 4 phiên tăng trần liên tiếp trước đó.",
+        "## Tác động thực tế",
+        "Biến động giảm sàn đột ngột phản ánh áp lực chốt lời khốc liệt từ dòng tiền ngắn hạn. Việc giá cổ phiếu lao dốc mạnh có thể kích hoạt làn sóng Call Margin hoặc Force Sell ở các tài khoản sử dụng đòn bẩy cao, gây ảnh hưởng trực tiếp đến thanh khoản và tâm lý thị trường chung.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi lực cầu bắt đáy tại các vùng hỗ trợ kỹ thuật quan trọng và khối lượng giao dịch trong các phiên tới. Đồng thời, cần giám sát xem có xuất hiện thông tin bất thường về tình hình kinh doanh cốt lõi hay biến động cổ đông lớn hay không."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Thông báo từ công ty chứng khoán yêu cầu nhà đầu tư nộp thêm tiền hoặc tài sản đảm bảo khi tỷ lệ ký quỹ giảm xuống dưới ngưỡng an toàn.",
+          "context": "Việc PNJ giảm mạnh tới 24% tăng rủi ro xảy ra Call Margin tại các tài khoản cá nhân có tỷ lệ đòn bẩy cao.",
+          "quiz": {
+            "question": "Trường hợp nào sau đây thường dẫn đến hiện tượng Call Margin?",
+            "options": [
+              "Giá trị tài sản đảm bảo trong tài khoản margin sụt giảm dưới tỷ lệ duy trì tối thiểu",
+              "Doanh nghiệp công bố chia cổ tức bằng tiền mặt vượt kế hoạch",
+              "Thị trường chung tăng trưởng mạnh vượt đỉnh lịch sử",
+              "Nhà đầu tư thực hiện bán bớt cổ phiếu để hạ tỷ lệ nợ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Call Margin kích hoạt khi thị trường sụt giảm làm giá trị tài sản đảm bảo tụt xuống dưới mức ký quỹ an toàn quy định."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_d522484420",
+      "title": "Woori Bank Việt Nam dừng vĩnh viễn Internet Banking cá nhân sau sự cố 19 tỷ đồng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/woori-bank-viet-nam-dung-vinh-vien-internet-banking-ca-nhan-sau-su-co-giao-dich-chuyen-tien-bat-thuong-19-ty-dong-188261228153036178.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798446590894-1798446591366175716867.png",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "Woori Bank Việt Nam dừng vĩnh viễn dịch vụ Internet Banking cá nhân và tạm thời gián đoạn kênh doanh nghiệp sau sự cố giao dịch 19 tỷ đồng.",
+      "highlights": [
+        "Dừng vĩnh viễn dịch vụ Internet Banking đối với khách hàng cá nhân.",
+        "Xảy ra sự cố giao dịch chuyển tiền bất thường trị giá 19 tỷ đồng.",
+        "Tạm thời gián đoạn dịch vụ Internet Banking dành cho khách hàng doanh nghiệp."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Woori Bank Việt Nam vừa thông báo dừng vĩnh viễn dịch vụ Internet Banking dành cho khách hàng cá nhân. Quyết định được đưa ra ngay sau khi xuất hiện sự cố giao dịch chuyển tiền bất thường trị giá 19 tỷ đồng. Đối với khách hàng doanh nghiệp, dịch vụ Internet Banking cũng đang tạm thời gián đoạn.",
+        "## Tác động thực tế",
+        "Động thái đóng vĩnh viễn kênh giao dịch số cá nhân gián tiếp làm giảm chất lượng trải nghiệm dịch vụ và ảnh hưởng đến uy tín vận hành. Rủi ro hoạt động này có thể khiến ngân hàng đối mặt với nguy cơ sụt giảm tiền gửi không kỳ hạn, ảnh hưởng tiêu cực tới chi phí vốn và chỉ số CASA.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi kết quả điều tra sự cố giao dịch 19 tỷ đồng và phương án chuyển đổi sang các kênh ngân hàng số khác (như Mobile Banking) cho khách hàng. Đồng thời, theo dõi các thông báo kết luận thanh tra an toàn mật mã từ phía Ngân hàng Nhà nước."
+      ],
+      "terms": [
+        {
+          "term": "CASA",
+          "meaning": "Tỷ lệ tiền gửi không kỳ hạn trong tổng tiền gửi của ngân hàng, đóng vai trò là nguồn vốn huy động giá rẻ.",
+          "context": "Sự cố gián đoạn dịch vụ số có thể khiến khách hàng cá nhân chuyển dòng tiền đi nơi khác, làm suy giảm CASA của ngân hàng.",
+          "quiz": {
+            "question": "Vì sao các ngân hàng thương mại luôn nỗ lực gia tăng tỷ lệ CASA?",
+            "options": [
+              "Giúp tối ưu hóa chi phí trả lãi huy động và cải thiện biên lãi ròng",
+              "Giúp tăng ngay lập tức vốn điều lệ của ngân hàng",
+              "Để giảm bớt nghĩa vụ nộp thuế thu nhập doanh nghiệp",
+              "Để đáp ứng yêu cầu gia hạn nợ bắt buộc từ ngân hàng trung ương"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tiền gửi CASA có lãi suất rất thấp (thường 0.1-0.5%/năm), giúp ngân hàng tiết kiệm chi phí trả lãi huy động vốn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_153f2935de",
+      "title": "Hải Phòng điều chỉnh giảm từ 10 - 40% giá các loại đất từ năm 2027",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/hai-phong-giam-gia-dat-tu-10-40-188261228141848142.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798442306965-1798442307185981535038.webp",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-28",
+      "summary": "Hải Phòng hạ bảng giá đất từ 10-40% áp dụng từ 1/1/2027, trong đó đất khu cụm công nghiệp giảm sâu nhất 40%.",
+      "highlights": [
+        "Hải Phòng giảm 10 - 40% giá đất ở, thương mại, dịch vụ, nông nghiệp và công nghiệp từ 1/1/2027.",
+        "Đất ở đô thị giảm 20%.",
+        "Đất khu và cụm công nghiệp có mức giảm sâu nhất lên tới 40%."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thành phố Hải Phòng vừa quyết định điều chỉnh giảm giá đất từ 10 - 40% đối với các loại đất ở, đất thương mại, dịch vụ, nông nghiệp và công nghiệp, áp dụng từ 1/1/2027. Trong đó, giá đất ở đô thị giảm 20%, còn đất khu và cụm công nghiệp giảm sâu nhất tới 40%.",
+        "## Tác động thực tế",
+        "Mức giảm giá đất công nghiệp tới 40% sẽ giúp hạ chi phí đền bù giải phóng mặt bằng cũng như tiền thuê đất hàng năm cho doanh nghiệp. Điều này gia tăng sức hút dòng vốn FDI vào Hải Phòng, đồng thời hỗ trợ cải thiện Biên lợi nhuận gộp cho các chủ đầu tư phát triển hạ tầng khu công nghiệp tại khu vực.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi phản ứng của thị trường bất động sản công nghiệp và kế hoạch triển khai của các doanh nghiệp niêm yết sở hữu quỹ đất lớn tại Hải Phòng. Ngoài ra, cần lưu ý chi tiết các quy định chuyển tiếp về nghĩa vụ tài chính đất đai trước mốc áp dụng 1/1/2027."
+      ],
+      "terms": [
+        {
+          "term": "Biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm lợi nhuận gộp còn lại sau khi trừ giá vốn bán hàng so với doanh thu thuần.",
+          "context": "Chi phí thuê đất và giải phóng mặt bằng giảm sẽ làm giảm giá vốn, giúp nâng cao Biên lợi nhuận gộp cho dự án.",
+          "quiz": {
+            "question": "Công thức tính Biên lợi nhuận gộp của một doanh nghiệp là gì?",
+            "options": [
+              "(Doanh thu thuần - Giá vốn hàng bán) / Doanh thu thuần",
+              "Lợi nhuận ròng / Tổng tài sản",
+              "Lợi nhuận trước thuế / Vốn chủ sở hữu",
+              "Doanh thu thuần / Tổng nợ phải trả"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp đo lường tỷ lệ phần trăm giữa lợi nhuận gộp (Doanh thu thuần trừ Giá vốn) so với Doanh thu thuần."
+          }
+        }
+      ]
+    },
     {
       "id": "art_b28c4d5f2c",
       "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
