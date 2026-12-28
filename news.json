@@ -1,6 +1,224 @@
 {
-  "updatedAt": "2026-12-28 07:25 ICT",
+  "updatedAt": "2026-12-28 12:47 ICT",
   "articles": [
+    {
+      "id": "art_b28c4d5f2c",
+      "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/233a8010-1798397370-2655-1798397378.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FZjlSRFSlEYrEmSLHYdlAA",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-28",
+      "summary": "Các công ty chứng khoán dự báo thị trường có thể tăng điểm trở lại trong tuần giao dịch cuối năm 2026 nhờ lực đỡ từ yếu tố kỹ thuật.",
+      "highlights": [
+        "Tuần giao dịch cuối của năm 2026",
+        "Dự báo tăng điểm nhờ yếu tố kỹ thuật",
+        "Tiếp nối tuần giảm sâu trước đó"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Bước vào tuần giao dịch cuối cùng của năm 2026, các công ty chứng khoán đưa ra dự báo rằng thị trường có khả năng phục hồi và tăng điểm trở lại sau một tuần chịu áp lực giảm sâu.",
+        "## Tác động thực tế",
+        "Sự hồi phục dựa trên yếu tố kỹ thuật này có thể giúp giải tỏa tâm lý bi quan ngắn hạn cho bên mua, tạo đà tâm lý tích cực hơn khi khép lại năm tài chính 2026.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát diễn biến cung cầu thực tế tại các vùng hỗ trợ quan trọng trong những phiên cuối năm. Liệu lực cầu bắt đáy có đủ mạnh để duy trì sắc xanh khi bước sang năm mới hay không là yếu tố cần kiểm chứng."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Yêu cầu bổ sung tài sản ký quỹ khi tài khoản giao dịch ký quỹ chạm ngưỡng cảnh báo do giá tài sản sụt giảm.",
+          "context": "Nhịp giảm sâu trước đó có thể kích hoạt làn sóng call margin diện rộng.",
+          "quiz": {
+            "question": "Call Margin xuất hiện khi nào?",
+            "options": [
+              "Tỷ lệ tài sản ròng trong tài khoản ký quỹ giảm xuống dưới mức an toàn quy định",
+              "Doanh nghiệp chia cổ tức bằng tiền mặt",
+              "Ngân hàng trung ương hạ lãi suất điều hành",
+              "Thị trường tăng trần liên tiếp 5 phiên"
+            ],
+            "correctIndex": 0,
+            "explanation": "Call Margin là yêu cầu nộp thêm tiền hoặc tài sản khi tỷ lệ ký quỹ thực tế thấp hơn tỷ lệ ký quỹ duy trì."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_36a28a90f1",
+      "title": "299 mã cổ phiếu sàn HNX chính thức chuyển sang HoSE",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/299-ma-co-phieu-san-hnx-chinh-thuc-chuyen-sang-hose-188261228112910066.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798432105333-17984321067491829498954.webp",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-28",
+      "summary": "HoSE tiếp nhận 299 mã từ HNX, nâng tổng số mã niêm yết lên 711 mã và hoàn tất lộ trình sắp xếp thị trường giao dịch.",
+      "highlights": [
+        "299 mã chuyển từ HNX sang HoSE",
+        "Tổng số mã niêm yết tại HoSE tăng lên 711 mã",
+        "Hoàn thành lộ trình sắp xếp lại thị trường giao dịch"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sở Giao dịch Chứng khoán TP.HCM (HoSE) đã chính thức tiếp nhận 299 mã cổ phiếu niêm yết từ Sở Giao dịch Chứng khoán Hà Nội (HNX). Sự kiện này nâng tổng số mã niêm yết tại HoSE lên 711 mã.",
+        "## Tác động thực tế",
+        "Việc gom về một mối giúp hoàn thành lộ trình sắp xếp lại thị trường giao dịch cổ phiếu niêm yết tại Việt Nam, tạo sự đồng bộ về hạ tầng giao dịch, quản lý và tiêu chuẩn minh bạch cho các doanh nghiệp quy mô lớn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi khả năng vận hành trơn tru của hệ thống công nghệ HoSE khi phải gánh lượng lớn dữ liệu từ 711 mã niêm yết cùng lúc. Phản ứng của các quỹ ETF cấu trúc lại danh mục theo bộ tiêu chuẩn mới cũng là điểm đáng lưu ý."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_fad2b152e7",
+      "title": "Cổ phiếu Novaland rơi xuống dưới mệnh giá, đợt chào bán 8.000 tỷ đồng thêm khó",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/co-phieu-novaland-roi-xuong-duoi-menh-gia-dot-chao-ban-8000-ty-dong-them-kho-188261228093825385.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798425494369-17984254946951723136474.jpeg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "Cổ phiếu NVL rớt dưới 10.000 đồng, gây áp lực lớn cho kế hoạch huy động 8.000 tỷ đồng cơ cấu nợ trong bối cảnh áp lực trái phiếu đè nặng.",
+      "highlights": [
+        "Cổ phiếu Novaland (NVL) rơi xuống dưới mệnh giá 10.000 đồng",
+        "Thấp hơn giá chào bán cho cổ đông hiện hữu",
+        "Kế hoạch huy động hơn 8.000 tỷ đồng cơ cấu nợ thêm thách thức"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Cổ phiếu Novaland (mã NVL) đã rớt xuống dưới mệnh giá 10.000 đồng, ghi nhận mức thấp hơn cả giá chào bán mà doanh nghiệp đang áp dụng cho cổ đông hiện hữu. Diễn biến này đặt kế hoạch huy động hơn 8.000 tỷ đồng nhằm cơ cấu lại các khoản nợ vào tình thế thử thách.",
+        "## Tác động thực tế",
+        "Khi thị giá nằm dưới mức giá chào bán, động lực tham gia của cổ đông hiện hữu gần như triệt tiêu vì mua trực tiếp trên sàn có lợi thế hơn. Điều này trực tiếp làm suy giảm khả năng thu tiền mặt để giải quyết áp lực trái phiếu và dòng tiền đang đè nặng lên doanh nghiệp.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi tỷ lệ đăng ký mua thực tế trong đợt phát hành và các phương án thay thế của ban lãnh đạo Novaland. Khả năng đàm phán giãn nợ trái phiếu hoặc tiến độ bán tài sản để trả nợ sẽ quyết định trực tiếp đến thanh khoản sắp tới."
+      ],
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Lợi nhuận trước lãi vay, thuế và khấu hao, phản ánh khả năng sinh lời từ hoạt động cốt lõi.",
+          "context": "Áp lực dòng tiền và nghĩa vụ trả nợ đè nặng khiến khả năng tạo ra EBITDA của doanh nghiệp được giám sát chặt chẽ.",
+          "quiz": {
+            "question": "EBITDA loại bỏ yếu tố nào khi tính toán?",
+            "options": [
+              "Chi phí lãi vay, thuế thu nhập và chi phí khấu hao",
+              "Giá vốn hàng bán và chi phí bán hàng",
+              "Doanh thu tài chính và thu nhập bất thường",
+              "Khoản phải thu ngắn hạn và hàng tồn kho"
+            ],
+            "correctIndex": 0,
+            "explanation": "EBITDA viết tắt của Earnings Before Interest, Taxes, Depreciation, and Amortization."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_360a888e4b",
+      "title": "Bộ Xây dựng: Giá chung cư, nhà riêng và đất nền giảm đến 20%",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/bo-xay-dung-gia-chung-cu-nha-rieng-va-dat-nen-giam-den-20-188261228093225073.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798425140525-17984251408202094640788.webp",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2026-12-28",
+      "summary": "Nguồn cung cải thiện với hơn 464.000 giao dịch thành công trong năm 2026, trong khi mặt bằng giá chung cư, nhà riêng và đất nền bước đầu điều chỉnh giảm đến 20% theo Bộ Xây dựng.",
+      "highlights": [
+        "Hơn 464.000 giao dịch thành công trong năm 2026",
+        "Giá chung cư, nhà riêng và đất nền giảm đến 20%",
+        "Nguồn cung có những chuyển biến tích cực"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Bộ Xây dựng ghi nhận thị trường năm 2026 đạt hơn 464.000 giao dịch thành công nhờ nguồn cung có nhiều chuyển biến tích cực. Đáng chú ý, bước đầu ghi nhận giá bán điều chỉnh giảm tới 20% trên diện rộng ở cả phân khúc chung cư, nhà ở riêng lẻ lẫn đất nền.",
+        "## Tác động thực tế",
+        "Sự điều chỉnh giảm giá sâu đến 20% giúp cải thiện tỷ lệ hấp thụ của người mua thực sau giai đoạn neo cao, đồng thời làm giảm áp lực chi phí cho các doanh nghiệp phát triển dự án đang cần cơ cấu lại dòng tiền thanh khoản để trả các nghĩa vụ nợ đến hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao tiến độ giải ngân tín dụng và các chính sách tháo gỡ pháp lý tiếp theo từ cơ quan quản lý. Biến động nguồn cung mới trong giai đoạn tới sẽ quyết định đà giảm giá có tiếp tục lan rộng hay không."
+      ],
+      "terms": [
+        {
+          "term": "tỷ lệ hấp thụ",
+          "meaning": "Tốc độ sản phẩm đưa ra được thị trường tiêu thụ thành công trong một khoảng thời gian nhất định.",
+          "context": "Giúp đánh giá khả năng thanh khoản thực tế của các phân khúc chung cư và đất nền khi giá điều chỉnh giảm.",
+          "quiz": {
+            "question": "Tỷ lệ hấp thụ thấp phản ánh điều gì về hàng hóa trên thị trường?",
+            "options": [
+              "Sản phẩm bán rất chạy",
+              "Thanh khoản chậm, khó tiêu thụ",
+              "Giá chắc chắn tăng mạnh",
+              "Nguồn cung hoàn toàn cạn kiệt"
+            ],
+            "correctIndex": 1,
+            "explanation": "Tỷ lệ hấp thụ thấp nghĩa là hàng hóa tồn kho nhiều, lượng mua thực tế ít và thanh khoản chậm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_adb066bb4a",
+      "title": "Vietstock Weekly: VN-Index đối mặt rủi ro tăng cao cuối năm 2026",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/vietstock-weekly-28-31122026-rui-ro-tang-cao-1636-1527919.htm",
+      "image": "https://image.vietstock.vn/2026/12/26/phia-truoc-la-vuc-tham_821626.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "VN-Index suy yếu mạnh, hình thành mẫu hình nến Big Black Candle và rơi xuống dưới đường SMA 100 tuần, kèm theo các tín hiệu kỹ thuật tiêu cực từ Bollinger Bands, Stochastic Oscillator và MACD.",
+      "highlights": [
+        "VN-Index giảm mạnh với mẫu hình nến Big Black Candle",
+        "Chỉ số cắt xuống dưới đường SMA 100 tuần",
+        "Stochastic Oscillator và MACD tiếp tục suy yếu dưới đường signal"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tuần 28-31/12/2026 ghi nhận áp lực bán tháo gia tăng mạnh khi VN-Index xuất hiện mẫu hình nến Big Black Candle và xuyên thủng đường SMA 100 tuần. Chỉ số hiện đang bám sát vào dải Lower Band của Bollinger Bands, trong khi các bộ lọc kỹ thuật gồm Stochastic Oscillator và MACD đều duy trì đà suy yếu dưới đường signal.",
+        "## Tác động thực tế",
+        "Việc gãy các hỗ trợ kỹ thuật trọng yếu làm gia tăng rủi ro kích hoạt các lệnh Call Margin tại nhiều tài khoản sử dụng đòn bẩy cao. Dòng tiền lớn có xu hướng đứng ngoài quan sát, khiến thanh khoản chung dễ rơi vào trạng thái suy kiệt ngắn hạn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát phản ứng của VN-Index tại các vùng hỗ trợ sâu hơn và mức độ biến động của thanh khoản phiên. Các chỉ báo xung lượng cần thời gian tạo đáy trước khi kỳ vọng nhịp hồi kỹ thuật xuất hiện."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Thông báo yêu cầu tài khoản bổ sung tài sản đảm bảo hoặc tiền mặt khi tỷ lệ đòn bẩy vượt ngưỡng an toàn.",
+          "context": "Áp lực kỹ thuật tiêu cực có thể châm ngòi cho các đợt Call Margin diện rộng đối với danh mục sử dụng đòn bẩy.",
+          "quiz": {
+            "question": "Hành động nào thường xảy ra nếu nhà đầu tư không nộp thêm tiền khi nhận Call Margin?",
+            "options": [
+              "Được cấp thêm hạn mức vay",
+              "Bị công ty chứng khoán bán giải chấp (Force Sell)",
+              "Được miễn lãi suất vay",
+              "Được chuyển đổi thành trái phiếu"
+            ],
+            "correctIndex": 1,
+            "explanation": "Khi không đáp ứng Call Margin, hệ thống sẽ tự động bán giải chấp (Force Sell) tài sản để thu hồi nợ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_e4bac6b6ce",
+      "title": "Trump gọi Cục Dự trữ Liên bang Mỹ là kẻ thù nguy hiểm nhất, đòi hạ lãi suất",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-28",
+      "summary": "Ông Trump chỉ trích gay gắt Cục Dự trữ Liên bang Mỹ, gọi đây là kẻ thù nguy hiểm nhất của quốc gia và tiếp tục gây sức ép đòi hạ chi phí vay.",
+      "highlights": [
+        "Gắn mác Cục Dự trữ Liên bang Mỹ là kẻ thù lớn nhất và nguy hiểm nhất",
+        "Liên tục kêu gọi hạ mức chi phí vay",
+        "Căng thẳng chính sách điều hành tiền tệ gia tăng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong tuyên bố mới nhất ngày 28/12/2026, ông Trump thẳng thừng cáo buộc Cục Dự trữ Liên bang Mỹ là đối thủ nguy hiểm hàng đầu của đất nước thay vì các quốc gia khác như Trung Quốc hay Nga. Điểm cốt lõi trong phát ngôn này là sức ép đòi hạ thấp chi phí vay vốn nhằm kích thích hoạt động sản xuất.",
+        "## Tác động thực tế",
+        "Sự can thiệp chính trị thô ráp vào cơ quan hoạch định tiền tệ tạo ra tâm lý bất định lớn đối với tỷ giá USD và các loại tài sản trú ẩn toàn cầu. Giới quản lý quỹ toàn cầu phải liên tục tính toán lại kịch bản dòng vốn dịch chuyển trước rủi ro can thiệp sâu vào tính độc lập của nhà điều hành.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các phát ngôn tiếp theo từ các quan chức ngân hàng trung ương Mỹ để đánh giá mức độ chịu áp lực chính trị. Phản ứng của thị trường ngoại hối và lợi suất trái phiếu chính phủ sẽ là thước đo độ nhạy của dòng tiền."
+      ],
+      "terms": []
+    },
     {
       "id": "art_4e33367863",
       "title": "PV GAS khởi công kho cảng LNG Vũng Áng tại Hà Tĩnh",
