@@ -1,6 +1,224 @@
 {
-  "updatedAt": "2026-12-29 13:14 ICT",
+  "updatedAt": "2026-12-29 16:48 ICT",
   "articles": [
+    {
+      "id": "art_d06eac2849",
+      "title": "Mỹ thâm hụt thương mại hàng hóa kỷ lục",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/my-tham-hut-thuong-mai-hang-hoa-ky-luc-5161321.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/2026t153546z-rc2jqhalrp16-rtrm-1972-9438-1798515273.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kPgbgNS_poj-yTyFcjSxFg",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-29",
+      "summary": "Nhu cầu vật liệu và thiết bị cho hạ tầng AI đẩy thâm hụt thương mại hàng hóa Mỹ lên mức cao kỷ lục.",
+      "highlights": [
+        "Thâm hụt thương mại hàng hóa đạt mức kỷ lục",
+        "Làn sóng xây dựng hạ tầng AI là nguyên nhân chính",
+        "Gia tăng nhập khẩu vật liệu và thiết bị công nghệ cao"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Mỹ vừa ghi nhận mức thâm hụt thương mại hàng hóa đạt đỉnh kỷ lục mới. Nguyên nhân cốt lõi đến từ nhu cầu khổng lồ về vật liệu xây dựng và thiết bị công nghệ cao phục vụ cho làn sóng phát triển hạ tầng AI trên toàn quốc.",
+        "## Tác động thực tế",
+        "Việc gia tăng nhập khẩu ồ ạt làm suy yếu cán cân vãng lai, gây áp lực lên đồng nội tệ. Nếu tình trạng này kéo dài, nó có thể làm trầm trọng thêm áp lực lên tài khoản vốn và ảnh hưởng đến các chỉ số vĩ mô quan trọng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi dữ liệu về cán cân vãng lai trong các kỳ báo cáo tới. Liệu sự gia tăng này có tạo ra hiệu ứng lan tỏa tích cực đến năng suất lao động hay chỉ đơn thuần là gánh nặng chi phí?"
+      ],
+      "terms": [
+        {
+          "term": "Cán cân vãng lai",
+          "meaning": "Bảng tổng kết các giao dịch hàng hóa, dịch vụ và thu nhập giữa một quốc gia với phần còn lại của thế giới.",
+          "context": "Sự gia tăng nhập khẩu thiết bị AI đang làm suy yếu chỉ số này của Mỹ.",
+          "quiz": {
+            "question": "Khi một quốc gia thâm hụt thương mại hàng hóa kỷ lục, cán cân vãng lai thường có xu hướng?",
+            "options": [
+              "Cải thiện",
+              "Suy yếu",
+              "Không đổi",
+              "Tăng thặng dư"
+            ],
+            "correctIndex": 1,
+            "explanation": "Thâm hụt thương mại hàng hóa lớn làm giảm giá trị ròng của cán cân vãng lai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_381fd24e13",
+      "title": "Khối ngoại mua ròng, tâm điểm cổ phiếu ngân hàng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-hoi-phuc-tam-diem-bo-doi-co-phieu-ngan-hang-188261229153828308.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798533496272-17985334966861786350767.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-29",
+      "summary": "Khối ngoại giải ngân mạnh vào nhóm ngân hàng trong phiên VN-Index hồi phục, trong khi VIC chịu áp lực bán ròng lớn.",
+      "highlights": [
+        "Khối ngoại mua mạnh trong ngày VN-Index hồi phục",
+        "Tâm điểm là bộ đôi cổ phiếu ngân hàng",
+        "VIC bị bán ròng gần 324 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên VN-Index hồi phục, dòng tiền khối ngoại ghi nhận sự chuyển dịch rõ rệt khi tập trung giải ngân vào bộ đôi ngân hàng. Ngược lại, mã VIC chịu áp lực bán ròng mạnh với giá trị gần 324 tỷ đồng.",
+        "## Tác động thực tế",
+        "Động thái mua ròng của khối ngoại tại nhóm ngân hàng giúp củng cố tâm lý tích cực cho chỉ số chung. Tuy nhiên, áp lực bán ròng lớn tại VIC cho thấy sự phân hóa mạnh mẽ trong danh mục của các quỹ đầu tư ngoại.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát liệu xu hướng mua ròng tại nhóm ngân hàng có duy trì trong các phiên tới hay chỉ là hoạt động cơ cấu danh mục ngắn hạn. Mức độ hấp thụ của thị trường trước áp lực bán tại các mã vốn hóa lớn như VIC sẽ là chỉ báo quan trọng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_19e3f3b68b",
+      "title": "Giá vàng và dầu mỏ phục hồi",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/gia-vang-dau-mo-dong-loat-tang-188261229154349843.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798533823936-1798533824355542008459.webp",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-29",
+      "summary": "Giá vàng và dầu mỏ phục hồi sau biến động địa chính trị, nhà đầu tư chờ đợi tín hiệu lãi suất mới.",
+      "highlights": [
+        "Giá vàng và dầu mỏ đồng loạt tăng",
+        "Biến động liên quan đến sự kiện Mỹ tấn công Cuba",
+        "Nhà đầu tư chờ đợi tín hiệu chính sách lãi suất"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Thị trường tài chính quốc tế ngày 29/12 ghi nhận sự phục hồi của giá vàng và dầu mỏ sau phiên biến động mạnh do sự kiện Mỹ tấn công Cuba. Chứng khoán châu Á cũng cho thấy dấu hiệu ổn định trở lại.",
+        "## Tác động thực tế",
+        "Sự phục hồi của các tài sản trú ẩn và năng lượng phản ánh tâm lý lo ngại rủi ro địa chính trị. Dòng tiền hiện đang thận trọng, chờ đợi các thông điệp tiếp theo về lộ trình điều hành chính sách tiền tệ.",
+        "## Điểm cần theo dõi tiếp",
+        "Các phát biểu từ quan chức điều hành chính sách sẽ là biến số then chốt định hình xu hướng giá vàng và dầu trong ngắn hạn. Sự kiện địa chính trị tại Cuba cần được theo dõi sát sao để đánh giá rủi ro lan tỏa."
+      ],
+      "terms": [
+        {
+          "term": "Tài sản trú ẩn",
+          "meaning": "Các loại tài sản được kỳ vọng giữ nguyên hoặc tăng giá trị trong thời kỳ bất ổn kinh tế hoặc địa chính trị.",
+          "context": "Vàng đang đóng vai trò này khi nhà đầu tư phản ứng với sự kiện tại Cuba.",
+          "quiz": {
+            "question": "Khi rủi ro địa chính trị gia tăng, dòng tiền thường có xu hướng dịch chuyển vào đâu?",
+            "options": [
+              "Tài sản trú ẩn",
+              "Cổ phiếu đầu cơ",
+              "Tiền ảo",
+              "Bất động sản nghỉ dưỡng"
+            ],
+            "correctIndex": 0,
+            "explanation": "Nhà đầu tư tìm đến các tài sản an toàn để bảo toàn vốn khi bất ổn xảy ra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a3aacf37b7",
+      "title": "SCEX: Sàn giao dịch tài sản mã hóa đầu tiên được cấp phép tại Việt Nam",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/photo1798513197728-17985132009782145627696-1798521436267199559760.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-29",
+      "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức nhận giấy phép hoạt động theo Nghị quyết 05/2025/NQ-CP.",
+      "highlights": [
+        "Giấy phép số 01/GP-BTC ngày 24/12/2026",
+        "Cơ sở pháp lý: Nghị quyết 05/2025/NQ-CP",
+        "Tổ chức: Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX)"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Vào ngày 24/12/2026, SCEX đã chính thức được Bộ Tài chính cấp Giấy phép số 01/GP-BTC, trở thành đơn vị đầu tiên được phép tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam dựa trên khung khổ pháp lý của Nghị quyết 05/2025/NQ-CP.",
+        "## Tác động thực tế",
+        "Việc hợp pháp hóa sàn giao dịch giúp giảm thiểu rủi ro pháp lý cho các tổ chức tài chính khi tham gia vào phân khúc tài sản số, đồng thời tạo tiền đề cho việc thiết lập các tiêu chuẩn về Custody đối với tài sản kỹ thuật số trong nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi các quy định chi tiết về cơ chế niêm yết và tiêu chuẩn an toàn bảo mật mà SCEX phải tuân thủ. Các thông báo tiếp theo về danh mục tài sản được phép giao dịch sẽ là chỉ dấu quan trọng cho sự phát triển của phân khúc này."
+      ],
+      "terms": [
+        {
+          "term": "Custody",
+          "meaning": "Dịch vụ lưu ký và bảo quản tài sản kỹ thuật số, đảm bảo an toàn cho tài sản của khách hàng trước các rủi ro mất mát hoặc tấn công mạng.",
+          "context": "Việc cấp phép cho SCEX đặt ra yêu cầu cao về năng lực Custody để bảo vệ tài sản người dùng theo chuẩn mực mới.",
+          "quiz": {
+            "question": "Trong bối cảnh sàn giao dịch tài sản mã hóa, Custody đóng vai trò gì?",
+            "options": [
+              "Tăng đòn bẩy tài chính",
+              "Lưu trữ và bảo vệ tài sản an toàn",
+              "Quyết định giá niêm yết",
+              "Điều tiết cung cầu"
+            ],
+            "correctIndex": 1,
+            "explanation": "Custody là dịch vụ lưu ký, tập trung vào việc bảo quản an toàn tài sản cho người dùng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2dada1e856",
+      "title": "Agribank ghi nhận tỷ lệ nợ xấu thấp kỷ lục",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/agribank-cong-bo-ty-le-no-xau-thap-nhat-trong-lich-su-188261229152410495.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798532629179-1798532629409872947181.jpg",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-29",
+      "summary": "Agribank dự kiến tổng tài sản đạt gần 3 triệu tỷ đồng cuối năm 2026 với tỷ lệ nợ xấu ở mức thấp nhất lịch sử.",
+      "highlights": [
+        "Tổng tài sản dự kiến gần 3 triệu tỷ đồng",
+        "Tỷ lệ nợ xấu đạt mức thấp nhất trong lịch sử",
+        "Kết quả kinh doanh cuối năm 2026"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Agribank khép lại năm 2026 với quy mô tổng tài sản tiệm cận mốc 3 triệu tỷ đồng. Đáng chú ý, ngân hàng đã kiểm soát thành công chất lượng tài sản, đưa tỷ lệ nợ xấu về mức thấp nhất từ trước đến nay.",
+        "## Tác động thực tế",
+        "Việc duy trì tỷ lệ nợ xấu thấp giúp ngân hàng tối ưu hóa chi phí dự phòng rủi ro, từ đó cải thiện biên lợi nhuận thuần (NIM) và tạo dư địa để mở rộng quy mô cho vay trong năm tới.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi báo cáo tài chính kiểm toán để xác định rõ tỷ lệ bao phủ nợ xấu cụ thể. Sự ổn định của chất lượng tài sản sẽ là yếu tố then chốt để đánh giá khả năng duy trì đà tăng trưởng trong năm 2027."
+      ],
+      "terms": [
+        {
+          "term": "NIM",
+          "meaning": "Biên lợi nhuận thuần từ hoạt động cho vay, tính bằng chênh lệch giữa thu nhập từ lãi và chi phí trả lãi trên tài sản sinh lãi.",
+          "context": "Tỷ lệ nợ xấu thấp giúp Agribank giảm áp lực trích lập dự phòng, từ đó hỗ trợ cải thiện NIM.",
+          "quiz": {
+            "question": "Khi tỷ lệ nợ xấu giảm, NIM thường có xu hướng biến động như thế nào?",
+            "options": [
+              "Giảm mạnh",
+              "Tăng lên",
+              "Không thay đổi",
+              "Biến động ngẫu nhiên"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nợ xấu giảm giúp giảm chi phí dự phòng, trực tiếp cải thiện biên lợi nhuận thuần (NIM)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_6299db6e74",
+      "title": "Nhìn lại năm 2026 đầy biến động qua 6 biểu đồ tài chính",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "image": "",
+      "category": "macro",
+      "impact": "neutral",
+      "publishedAt": "2026-12-29",
+      "summary": "Năm 2026 được định hình bởi đà tăng mạnh mẽ, sự biến động của AI, cú sốc dầu mỏ và sự đảo chiều trong chính sách tiền tệ.",
+      "highlights": [
+        "Đà tăng kỷ lục của chỉ số chứng khoán",
+        "Sự biến động trong lĩnh vực AI",
+        "Tác động từ gián đoạn nguồn cung dầu mỏ"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Năm 2026 ghi nhận một chu kỳ đầy thử thách với sự kết hợp giữa đà tăng giá mạnh mẽ của các chỉ số chính, sự biến động khó lường của các cổ phiếu công nghệ AI, cùng với các cú sốc nguồn cung dầu mỏ và sự thay đổi trong định hướng chính sách tiền tệ.",
+        "## Tác động thực tế",
+        "Sự đảo chiều trong chính sách tiền tệ đã làm thay đổi khẩu vị rủi ro của nhà đầu tư, buộc các danh mục phải tái cơ cấu để thích ứng với môi trường biến động cao và áp lực từ chi phí năng lượng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần chú ý đến các chỉ số vĩ mô đầu năm 2027 để xác định liệu xu hướng đảo chiều chính sách có tiếp tục hay không. Các biến số về địa chính trị ảnh hưởng đến giá dầu vẫn là rủi ro tiềm ẩn cần giám sát chặt chẽ."
+      ],
+      "terms": []
+    },
     {
       "id": "art_9a78cf0a49",
       "title": "Wall Street mất điểm vì Mỹ tập kích Cuba",
