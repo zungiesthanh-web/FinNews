@@ -1,6 +1,207 @@
 {
-  "updatedAt": "2026-12-29 07:44 ICT",
+  "updatedAt": "2026-12-29 13:14 ICT",
   "articles": [
+    {
+      "id": "art_9a78cf0a49",
+      "title": "Wall Street mất điểm vì Mỹ tập kích Cuba",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/Screenshot20261229074543-17985-3400-6367-1798505308.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ia3s389A2MMbTI05Wnf1_A",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-29",
+      "summary": "Cả ba chỉ số chính của chứng khoán Mỹ cùng đi xuống trong phiên đầu tuần do rủi ro địa chính trị gia tăng.",
+      "highlights": [
+        "Cả ba chỉ số chính của chứng khoán Mỹ cùng đi xuống",
+        "Phiên đầu tuần ghi nhận áp lực bán",
+        "Rủi ro địa chính trị gây sức ép lên giá cổ phiếu"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch đầu tuần, cả ba chỉ số chính của chứng khoán Mỹ đồng loạt ghi nhận đà giảm điểm. Nguyên nhân trực tiếp được chỉ ra là do rủi ro địa chính trị leo thang từ sự kiện Mỹ tập kích Cuba, gây sức ép nặng nề lên giá cổ phiếu trên toàn thị trường.",
+        "## Tác động thực tế",
+        "Sự kiện địa chính trị bất ngờ này lập tức kích hoạt tâm lý e ngại rủi ro của dòng tiền toàn cầu. Các tài sản có tính rủi ro cao chịu áp lực điều chỉnh diện rộng, trong khi nhà đầu tư có xu hướng tìm đến các kênh trú ẩn an toàn truyền thống.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục theo dõi sát các diễn biến tiếp theo xung quanh tình hình chính trị tại khu vực. Phản ứng của các quỹ lớn và diễn biến thanh khoản trong các phiên tới sẽ là chỉ báo quan trọng cho xu hướng ngắn hạn của thị trường."
+      ],
+      "terms": [
+        {
+          "term": "Rủi ro địa chính trị",
+          "meaning": "Khả năng các biến động về chính trị, chiến tranh hoặc xung đột quốc gia tác động tiêu cực đến hoạt động tài chính và tài sản.",
+          "context": "Sự kiện Mỹ tập kích Cuba trực tiếp làm gia tăng loại rủi ro này, khiến thị trường Mỹ mất điểm ngay phiên đầu tuần.",
+          "quiz": {
+            "question": "Rủi ro địa chính trị thường gây ra hiện tượng gì trên thị trường tài chính?",
+            "options": [
+              "Kích hoạt tâm lý e ngại rủi ro và ép giá tài sản",
+              "Làm tăng vọt thanh khoản hệ thống ngay lập tức",
+              "Giúp toàn bộ chỉ số tài chính tăng trưởng mạnh",
+              "Loại bỏ hoàn toàn biến động giá ngắn hạn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biến động chính trị thường khiến dòng tiền rút khỏi tài sản rủi ro, gây áp lực giảm giá."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_eb4275a4e7",
+      "title": "Giá đồng leo thang, nhập khẩu lần đầu vượt 6,8 tỷ USD",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-dong-leo-thang-nhap-khau-lan-dau-vuot-6-8-ty-usd-5161016.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/screen-shot-at-pm-1798445500-4500-1798445760.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=CWcmTux1lkvaa-_Tom7sQQ",
+      "category": "finance",
+      "impact": "neutral",
+      "publishedAt": "2026-12-29",
+      "summary": "Giá đồng tăng gần 40% kết hợp với lượng nhập khẩu tăng 46% đẩy kim ngạch nhập khẩu kim loại này lên 6,85 tỷ USD sau 11 tháng.",
+      "highlights": [
+        "Giá đồng tăng gần 40%",
+        "Lượng nhập khẩu đi lên 46%",
+        "Kim ngạch nhập khẩu kim loại này đạt 6,85 tỷ USD sau 11 tháng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong 11 tháng qua, thị trường ghi nhận sự biến động mạnh của kim loại công nghiệp khi giá đồng tăng gần 40%. Song song đó, lượng nhập khẩu đi lên 46%, đẩy tổng kim ngạch nhập khẩu kim loại này của Việt Nam lần đầu tiên vượt mốc 6,8 tỷ USD, cụ thể đạt 6,85 tỷ USD.",
+        "## Tác động thực tế",
+        "Việc chi phí nguyên liệu đầu vào tăng mạnh đặt áp lực lớn lên biên lợi nhuận của các doanh nghiệp sản xuất và chế biến liên quan đến kim loại này. Dù nhu cầu sử dụng vẫn duy trì mức cao thể hiện qua lượng nhập khẩu tăng, áp lực chi phí có thể làm suy giảm hiệu quả hoạt động nếu doanh nghiệp không thể chuyển dịch gánh nặng giá cả sang người mua.",
+        "## Điểm cần theo dõi tiếp",
+        "Các nhà quan sát cần theo dõi diễn biến giá nguyên liệu thô trên thị trường quốc tế trong giai đoạn tới. Khả năng điều chỉnh giá bán sản phẩm đầu ra của các đơn vị tiêu thụ nội địa sẽ quyết định mức độ tổn thương của biên lợi nhuận."
+      ],
+      "terms": [
+        {
+          "term": "Kim ngạch",
+          "meaning": "Tổng giá trị tính bằng tiền của hàng hóa hoặc dịch vụ mua bán trong hoạt động giao thương quốc tế.",
+          "context": "Kim ngạch nhập khẩu kim loại này đã đạt mốc 6,85 tỷ USD sau 11 tháng do tác động kép từ giá và khối lượng.",
+          "quiz": {
+            "question": "Yếu tố nào cấu thành nên sự tăng trưởng của tổng kim ngạch trong bài viết?",
+            "options": [
+              "Cả giá đơn vị lẫn khối lượng nhập khẩu cùng tăng",
+              "Chỉ nhờ vào sự sụt giảm của thuế quan quốc tế",
+              "Do sự can thiệp trực tiếp từ các định chế tài chính lớn",
+              "Chỉ do biến động tỷ giá hối đoái nội tệ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bài viết nêu rõ giá đồng tăng gần 40% và lượng nhập khẩu đi lên 46% cùng đẩy kim ngạch lên cao."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_ca3d90068f",
+      "title": "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798514836734-17985148380911944813139.jpeg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-29",
+      "summary": "Công ty mẹ Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV nhằm gia tăng tỷ lệ sở hữu.",
+      "highlights": [
+        "Tập đoàn Đèo Cả đăng ký mua thêm 25 triệu cổ phiếu HHV",
+        "Động thái gia tăng tỷ lệ sở hữu của công ty mẹ",
+        "Kết quả kinh doanh tiếp tục tăng trưởng tích cực, nguồn việc xây lắp mở rộng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tập đoàn Đèo Cả vừa chính thức đăng ký mua thêm 25 triệu cổ phiếu HHV. Động thái này nhằm gia tăng tỷ lệ sở hữu của công ty mẹ tại đơn vị thành viên trong bối cảnh hoạt động kinh doanh đang có những bước tiến triển thuận lợi.",
+        "## Tác động thực tế",
+        "Việc công ty mẹ mạnh tay gom thêm lượng lớn hàng hóa thể hiện niềm tin vững chắc vào triển vọng dài hạn của HHV. Điều này được củng cố bởi kết quả kinh doanh duy trì đà tăng trưởng tích cực cùng quy mô nguồn việc xây lắp ngày càng mở rộng, tạo động lực hỗ trợ cho sức khỏe tài chính và giá trị nội tại của doanh nghiệp.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi kết quả thực hiện giao dịch của Tập đoàn Đèo Cả theo thời hạn đăng ký. Tiến độ giải ngân nguồn việc xây lắp và báo cáo tài chính kỳ tới sẽ là căn cứ để đánh giá hiệu quả của đợt gia tăng tỷ lệ sở hữu này."
+      ],
+      "terms": [
+        {
+          "term": "Công ty mẹ",
+          "meaning": "Tổ chức nắm giữ quyền kiểm soát phần lớn quyền biểu quyết hoặc sở hữu đa số vốn tại các công ty con.",
+          "context": "Tập đoàn Đèo Cả với tư cách là công ty mẹ đã đăng ký mua thêm 25 triệu cổ phiếu HHV để nâng cao tỷ lệ sở hữu.",
+          "quiz": {
+            "question": "Hành động mua thêm khối lượng lớn từ công ty mẹ thường phát đi thông điệp gì?",
+            "options": [
+              "Thể hiện niềm tin vào triển vọng dài hạn của đơn vị thành viên",
+              "Cho thấy áp lực phải bán bớt tài sản để trả nợ ngắn hạn",
+              "Báo hiệu việc chuẩn bị thoái vốn hoàn toàn khỏi ngành",
+              "Nhằm pha loãng tỷ lệ sở hữu của các cổ đông lớn khác"
+            ],
+            "correctIndex": 0,
+            "explanation": "Động thái gia tăng tỷ lệ sở hữu của công ty mẹ phản ánh kỳ vọng tích cực vào triển vọng dài hạn của doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_1318136f16",
+      "title": "Khởi công tuyến metro 148.000 tỷ đồng đi qua 16 phường",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/ngay-tuan-ser-khoi-cong-tuyen-metro-148000-ty-dong-di-qua-16-phuong-tai-thanh-pho-giau-nhat-viet-nam-188261229110831307.chn",
+      "image": "",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-29",
+      "summary": "Tuyến metro Thủ Dầu Một - TP.HCM tổng vốn 148.000 tỷ đồng chuẩn bị khởi công ngày 4/1/2027.",
+      "highlights": [
+        "Vốn đầu tư: 148.000 tỷ đồng",
+        "Thời điểm khởi công: 4/1/2027",
+        "Mục tiêu hoàn thành: cuối năm 2030"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Tuyến metro Thủ Dầu Một - TP.HCM đang được đẩy nhanh các thủ tục liên quan để bảo đảm tiến độ khởi công vào ngày 4/1/2027 với tổng vốn 148.000 tỷ đồng, đi qua 16 phường và hướng tới hoàn thành vào cuối năm 2030.",
+        "## Tác động thực tế",
+        "Dự án hạ tầng quy mô lớn này tạo hiệu ứng lan tỏa mạnh mẽ trực tiếp đến nhóm ngành xây dựng, vật liệu và mặt bằng giá tài sản dọc theo toàn bộ tuyến đi qua, đồng thời cải thiện đáng kể năng lực kết nối vùng.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát sao tiến độ giải ngân thực tế và các mốc triển khai thi công từ nay đến ngày khởi công chính thức 4/1/2027."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_3fe3e082a3",
+      "title": "Thông xe 17km tuyến chính Vành đai 3 TPHCM",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/thong-xe-17km-tuyen-chinh-duong-vanh-dai-3-tphcm-giam-un-tac-cho-khu-vuc-noi-do-188261229094026175.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798511917854-1798511919406209482785.webp",
+      "category": "realestate",
+      "impact": "positive",
+      "publishedAt": "2026-12-29",
+      "summary": "Đoạn 17km tuyến chính Vành đai 3 TPHCM chính thức thông xe vào sáng 28-12.",
+      "highlights": [
+        "Chiều dài thông xe: 17km tuyến chính",
+        "Đoạn tuyến: từ nút giao cao tốc TPHCM - Long Thành - Dầu Giây đến nút giao Tân Vạn",
+        "Thời điểm: sáng 28-12"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sáng 28-12, 17km tuyến chính thuộc Dự án đường Vành đai 3 TPHCM (đoạn từ nút giao với cao tốc TPHCM - Long Thành - Dầu Giây đến nút giao Tân Vạn) đã chính thức thông xe nhằm giảm ùn tắc cho khu vực nội đô.",
+        "## Tác động thực tế",
+        "Việc đưa vào khai thác đoạn tuyến này giúp thắt chặt liên kết vùng, giảm tải đáng kể áp lực giao thông cho các tuyến đường huyết mạch hiện hữu và tạo động lực phát triển đô thị vệ tinh xung quanh nút giao.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát lưu lượng phương tiện thực tế qua đoạn tuyến mới thông xe này và tiến độ thi công các phân đoạn còn lại của toàn dự án."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_2b4c707068",
+      "title": "Khối ngoại và tự doanh mua ròng ngày VN-Index mất 16 điểm",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2812-khoi-ngoai-va-tu-doanh-cung-mua-rong-ngay-vn-index-mat-16-diem-830-1528632.htm",
+      "image": "https://image.vietstock.vn/2026/12/28/20261228_camap_ava_184275.png",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-29",
+      "summary": "Khối ngoại và tự doanh đồng loạt mua ròng trong phiên VN-Index giảm 16 điểm ngày 28/12.",
+      "highlights": [
+        "Biến động chỉ số: VN-Index mất 16 điểm ngày 28/12",
+        "Tự doanh CTCK: gần 3/4 giá trị mua ròng tập trung tại GEX",
+        "Khối ngoại: mua nhiều nhất tại VIC"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên VN-Index mất 16 điểm ngày 28/12, khối ngoại và tự doanh công ty chứng khoán đồng loạt mua ròng, trong đó gần 3/4 giá trị mua ròng của tự doanh nằm ở GEX và khối ngoại mua nhiều nhất tại VIC. Riêng tại chứng chỉ quỹ E1VFVN30 và mã VPB, hai nhóm giao dịch ngược chiều nhau.",
+        "## Tác động thực tế",
+        "Động thái giải ngân ngược chiều của các tổ chức lớn trong phiên giảm điểm mạnh cho thấy dòng tiền lớn đang tận dụng nhịp rung lắc để tích lũy các tài sản trọng tâm, làm giảm bớt áp lực tâm lý bán tháo cho cộng đồng giao dịch.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi hành vi tiếp theo của hai nhóm lực lượng này tại các vùng hỗ trợ quan trọng và mức độ lan tỏa của dòng tiền trong các phiên kế tiếp."
+      ],
+      "terms": []
+    },
     {
       "id": "art_aff8f3cf21",
       "title": "Nhà đầu tư còn 6 tháng để dừng giao dịch trên sàn crypto không phép",
