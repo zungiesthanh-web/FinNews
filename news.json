@@ -1,6 +1,258 @@
 {
-  "updatedAt": "2026-12-30 12:41 ICT",
+  "updatedAt": "2026-12-30 16:45 ICT",
   "articles": [
+    {
+      "id": "art_5c7cb32984",
+      "title": "Khối ngoại mua ròng 233 tỷ đồng phiên 30/12, tập trung gom một cổ phiếu ngân hàng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/khoi-ngoai-tung-hon-tram-ty-gom-mot-co-phieu-ngan-hang-phien-30-12-188261230150606952.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798617941807-1798617944639379271901.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-30",
+      "summary": "Dòng vốn ngoại tạo điểm sáng trong phiên giao dịch 30/12/2026 khi mua ròng khoảng 233 tỷ đồng toàn thị trường, tâm điểm dồn vào nhóm ngân hàng với lượng gom hơn trăm tỷ đồng.",
+      "highlights": [
+        "Khối ngoại mua ròng khoảng 233 tỷ đồng trên toàn thị trường trong phiên 30/12.",
+        "Tập trung gom mạnh hơn 100 tỷ đồng vào một mã cổ phiếu ngân hàng.",
+        "Giao dịch khối ngoại đóng vai trò điểm sáng nâng đỡ tâm lý phiên cận cuối năm."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch ngày 30/12/2026, giao dịch của nhà đầu tư nước ngoài trở thành điểm tựa tâm lý tích cực khi ghi nhận giá trị mua ròng khoảng 233 tỷ đồng trên toàn thị trường. Đáng chú ý, dòng tiền ngoại tập trung giải ngân đột biến với quy mô hơn 100 tỷ đồng vào một cổ phiếu thuộc nhóm ngành ngân hàng.",
+        "## Tác động thực tế",
+        "Động thái giải ngân tập trung vào cổ phiếu ngân hàng giúp cải thiện đáng kể lực cầu nhóm vốn hóa lớn, đồng thời tạo hiệu ứng lan tỏa tích cực đến chỉ số chung trong giai đoạn chốt NAV cuối năm 2026. Lực mua này cũng phát tín hiệu định giá P/B của cổ phiếu ngân hàng mục tiêu đã về vùng hấp dẫn đối với các tổ chức ngoại.",
+        "## Điểm cần theo dõi tiếp",
+        "Theo dõi tính bền vững của dòng tiền ngoại sau kỳ nghỉ Tết Dương lịch 2027 để xác định đây là động thái tái cơ cấu danh mục ngắn hạn hay khởi đầu chu kỳ gom ròng mới. Giám sát room ngoại còn lại của các mã ngân hàng đầu ngành để đánh giá dư địa giải ngân tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "P/B",
+          "meaning": "Tỷ số so sánh giữa giá trị thị trường của một cổ phiếu với giá trị sổ sách trên mỗi cổ phần của tổ chức phát hành.",
+          "context": "Chỉ số này phản ánh mức độ đắt hay rẻ của cổ phiếu ngân hàng khi khối ngoại đẩy mạnh gom ròng.",
+          "quiz": {
+            "question": "Hệ số P/B của một ngân hàng nhỏ hơn 1 thường hàm ý điều gì?",
+            "options": [
+              "Giá thị trường của cổ phiếu đang thấp hơn giá trị sổ sách của tài sản ròng",
+              "Ngân hàng đang có tỷ suất sinh lời trên vốn chủ sở hữu âm",
+              "Khối ngoại đã mua hết hạn mức sở hữu tối đa",
+              "Ngân hàng bắt buộc phải thực hiện trích lập dự phòng rủi ro 100%"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/B dưới 1 thể hiện mức định giá thị trường thấp hơn giá trị tài sản ròng trên sổ sách kế toán của doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_5985934b63",
+      "title": "Bộ Tài chính, Bộ Công an và NHNN phối hợp quản lý thí điểm thị trường tài sản mã hóa",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/bo-tai-chinh-bo-cong-an-ngan-hang-nha-nuoc-viet-nam-phoi-hop-quan-ly-nha-nuoc-doi-voi-viec-trien-khai-thi-diem-thi-truong-tai-san-ma-hoa-188261230141738917.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798615020447-1798615020965663044572.jpg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-30",
+      "summary": "Ba cơ quan quản lý ban hành Quy chế phối hợp quản lý nhà nước nhằm triển khai thí điểm thị trường tài sản mã hóa minh bạch, an toàn và bảo vệ nhà đầu tư.",
+      "highlights": [
+        "Bộ Tài chính, Bộ Công an và Ngân hàng Nhà nước ký kết Quy chế phối hợp quản lý nhà nước.",
+        "Mục tiêu triển khai thí điểm thị trường tài sản mã hóa an toàn, minh bạch.",
+        "Tập trung bảo vệ quyền và lợi ích hợp pháp của các bên tham gia giao dịch."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Bộ Tài chính, Bộ Công an và Ngân hàng Nhà nước Việt Nam đã chính thức ban hành Quy chế phối hợp quản lý nhà nước đối với việc triển khai thí điểm thị trường tài sản mã hóa. Động thái phối hợp liên bộ nhằm thiết lập cơ chế giám sát đồng bộ, phục vụ lộ trình đưa loại hình tài sản mới này vào khuôn khổ pháp lý thử nghiệm có kiểm soát.",
+        "## Tác động thực tế",
+        "Cơ chế phối hợp liên ngành giúp giảm thiểu đáng kể rủi ro lừa đảo, thao túng giá và thất thoát dòng ngoại tệ ngầm. Khung thử nghiệm pháp lý sandbox sẽ tạo tiền đề thu hút dòng vốn đầu tư công nghệ tài chính chính thống, đồng thời mở đường cho việc thu thuế và phân loại rủi ro tín dụng đối với dòng vốn tham gia thị trường số.",
+        "## Điểm cần theo dõi tiếp",
+        "Chờ đợi các văn bản hướng dẫn chi tiết về tiêu chuẩn cấp phép sàn giao dịch tài sản mã hóa nội địa và quy chuẩn xác thực định danh (KYC). Giám sát thời điểm công bố danh mục các loại tài sản được phép đưa vào thử nghiệm thí điểm."
+      ],
+      "terms": [
+        {
+          "term": "sandbox",
+          "meaning": "Cơ chế thử nghiệm chính sách có kiểm soát, cho phép doanh nghiệp vận hành thử các mô hình tài chính mới trong phạm vi và thời gian giới hạn.",
+          "context": "Khung thử nghiệm này hỗ trợ các cơ quan liên bộ giám sát tài sản mã hóa trước khi ban hành khung pháp lý hoàn chỉnh.",
+          "quiz": {
+            "question": "Mục đích cốt lõi của cơ chế sandbox trong lĩnh vực công nghệ tài chính là gì?",
+            "options": [
+              "Cho phép thử nghiệm sản phẩm, dịch vụ mới trong phạm vi kiểm soát rủi ro trước khi nhân rộng",
+              "Miễn trừ hoàn toàn nghĩa vụ nộp thuế doanh nghiệp trong thời hạn 10 năm",
+              "Đảm bảo nhà nước sẽ bồi thường 100% thua lỗ cho các bên tham gia thị trường",
+              "Áp dụng ngay lập tức toàn bộ các quy định pháp luật hiện hành mà không cần điều chỉnh"
+            ],
+            "correctIndex": 0,
+            "explanation": "Sandbox giúp nhà điều hành quan sát, đánh giá rủi ro và điều chỉnh cơ chế quản lý đối với các sản phẩm đổi mới sáng tạo trước khi áp dụng đại trà."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_2e84b976cf",
+      "title": "Giao dịch trái phiếu doanh nghiệp riêng lẻ đạt hơn 7.700 tỷ đồng/ngày, giảm 30%",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-rieng-le-tu-21-12-25-12-2026-ghi-nhan-hon-7700-ty-dong-giao-dich-moi-ngay-188261230100504854.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798599883890-1798599884264526860649.jpg",
+      "category": "finance",
+      "impact": "neutral",
+      "publishedAt": "2026-12-30",
+      "summary": "Báo cáo VBMA cho thấy thanh khoản thị trường trái phiếu doanh nghiệp riêng lẻ tuần 21/12-25/12/2026 đạt bình quân 7.710 tỷ đồng/ngày, giảm 30% so với tuần trước.",
+      "highlights": [
+        "Giá trị giao dịch bình quân đạt 7.710 tỷ đồng/ngày trong tuần từ 21/12 đến 25/12/2026.",
+        "Quy mô thanh khoản giảm 30% so với tuần giao dịch liền trước theo báo cáo VBMA.",
+        "Giao dịch chững lại do tâm lý thận trọng và nhu cầu cân đối sổ sách cuối năm."
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo báo cáo mới nhất từ Hiệp hội Thị trường Trái phiếu Việt Nam (VBMA), giá trị giao dịch trái phiếu doanh nghiệp riêng lẻ bình quân trong tuần từ ngày 21/12 đến 25/12/2026 đạt 7.710 tỷ đồng/ngày. Con số này ghi nhận mức sụt giảm 30% so với quy mô giao dịch bình quân của tuần trước đó.",
+        "## Tác động thực tế",
+        "Mức sụt giảm thanh khoản 30% chủ yếu phản ánh hiệu ứng mùa vụ khi các định chế tài chính và doanh nghiệp bước vào giai đoạn chốt sổ sách kế toán cuối năm 2026. Lực cầu thứ cấp chậm lại làm giãn nhẹ biên độ Bid-Ask Spread trên bảng chào giá, nhưng quy mô hơn 7.700 tỷ đồng/ngày vẫn cho thấy tính ổn định của hệ sinh thái giao dịch tập trung.",
+        "## Điểm cần theo dõi tiếp",
+        "Theo dõi lịch đáo hạn trái phiếu doanh nghiệp trong quý 1/2027 để đánh giá áp lực tái cấp vốn của các tổ chức phát hành. Quan sát đường cong thanh khoản của thị trường thứ cấp ngay sau khi bước sang tuần đầu năm tài chính mới."
+      ],
+      "terms": [
+        {
+          "term": "Bid-Ask Spread",
+          "meaning": "Khoảng cách chênh lệch giữa mức giá tốt nhất mà người mua sẵn sàng trả và mức giá thấp nhất mà người bán sẵn sàng chấp nhận.",
+          "context": "Khoảng chênh lệch giá có xu hướng nới rộng khi khối lượng giao dịch thứ cấp sụt giảm 30% trong tuần.",
+          "quiz": {
+            "question": "Khi Bid-Ask Spread của một lô công cụ nợ bị nới rộng, điều này phản ánh điều gì?",
+            "options": [
+              "Khả năng chuyển đổi thành tiền mặt của tài sản giảm và chi phí giao dịch gia tăng",
+              "Mức độ quan tâm và khối lượng mua bán khớp lệnh đang bùng nổ mạnh mẽ",
+              "Tổ chức phát hành đã hoàn tất việc thanh toán toàn bộ nghĩa vụ nợ gốc",
+              "Lãi suất coupon của công cụ nợ tự động được điều chỉnh tăng thêm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Chênh lệch giữa giá mua và giá bán càng lớn chứng tỏ tính thanh khoản của tài sản sụt giảm, khiến bên giao dịch chịu chi phí thực thi cao hơn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_af1fa9b82e",
+      "title": "Các quỹ đầu tư bán ròng hơn 1.400 tỷ đồng cổ phiếu ngân hàng trong tháng 11",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/cac-quy-dau-tu-quay-sang-ban-rong-hon-1400-ty-dong-co-phieu-ngan-hang-trong-1-thang-188261230114719313.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798606025609-1798606026676409100578.jpg",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-30",
+      "summary": "Báo cáo FiinGroup cho thấy các quỹ đầu tư đảo chiều bán ròng hơn 1.400 tỷ đồng nhóm ngân hàng trong tháng 11, tạo áp lực chốt lời lên nhóm ngành trụ cột.",
+      "highlights": [
+        "Các quỹ đầu tư bán ròng hơn 1.400 tỷ đồng cổ phiếu ngân hàng trong tháng 11",
+        "Dữ liệu công bố theo báo cáo chính thức của FiinGroup",
+        "Động thái rút ròng diễn ra tại nhóm ngành vốn hóa lớn nhất thị trường"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo báo cáo từ FiinGroup, các quỹ đầu tư đã chuyển trạng thái sang bán ròng hơn 1.400 tỷ đồng cổ phiếu ngân hàng chỉ trong tháng 11. Động thái này chấm dứt chuỗi nâng đỡ trước đó và đánh dấu nhịp thoái vốn đáng kể của dòng vốn tổ chức tại nhóm ngành chiếm tỷ trọng lớn nhất toàn sàn.",
+        "## Tác động thực tế",
+        "Quy mô bán ròng hơn nghìn tỷ đồng trực tiếp gây sức ép lên chỉ số chung và thanh khoản toàn ngành. Động thái này phản ánh tâm lý thận trọng của các nhà quản lý quỹ đối với triển vọng tăng trưởng tín dụng và mức định giá P/B của nhóm nhà băng khi bước vào giai đoạn quyết toán danh mục cuối năm.",
+        "## Điểm cần theo dõi tiếp",
+        "Thị trường cần theo dõi diễn biến dòng tiền khối ngoại và tổ chức nội trong các tuần đầu năm mới xem đây là hoạt động chốt lời ngắn hạn hay tái cơ cấu dài hạn. Báo cáo tài chính quý 4 của các ngân hàng với số liệu nợ xấu và chi phí trích lập dự phòng sẽ là thước đo then chốt tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "P/B",
+          "meaning": "Chỉ số định giá so sánh giá trị thị trường của cổ phiếu với giá trị ghi sổ trên bảng cân đối kế toán của doanh nghiệp.",
+          "context": "Được dùng làm căn cứ đánh giá độ đắt rẻ của cổ phiếu ngân hàng khi các quỹ đầu tư cân nhắc hạ tỷ trọng danh mục.",
+          "quiz": {
+            "question": "Chỉ số P/B của một ngân hàng nhỏ hơn 1 thường hàm ý điều gì cơ bản nhất?",
+            "options": [
+              "Cổ phiếu đang giao dịch thấp hơn giá trị tài sản ròng trên sổ sách",
+              "Ngân hàng đang chịu lỗ ròng liên tiếp trong 4 quý",
+              "Chi phí vốn bình quân của ngân hàng đang ở mức cao kỷ lục",
+              "Toàn bộ tài sản của ngân hàng đã bị suy giảm hoàn toàn giá trị"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/B (Price-to-Book) < 1 biểu thị thị giá cổ phiếu đang thấp hơn giá trị sổ sách của mỗi cổ phần theo kế toán."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_f82c424fea",
+      "title": "VN-Index tăng gần 15 điểm nhờ lực kéo bất ngờ trong phiên ATC ngày 29/12",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-bat-ngo-xuat-hien-trong-phien-atc-vn-index-dong-cua-tang-gan-15-diem-1636-1528757.htm",
+      "image": "https://image.vietstock.vn/2026/12/29/bo-gau-bo-bi-xich_958806.jpg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-30",
+      "summary": "Sau diễn biến giằng co biên độ hẹp cả phiên, VN-Index bứt phá mạnh vào đợt khớp lệnh cuối ngày 29/12 để đóng cửa tăng gần 15 điểm.",
+      "highlights": [
+        "VN-Index đóng cửa tăng gần 15 điểm trong phiên 29/12",
+        "Lực bứt phá mạnh xuất hiện bất ngờ trong phiên ATC",
+        "Thị trường đảo chiều tích cực sau nhịp giao dịch giằng co biên độ hẹp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau nhịp hồi cuối phiên sáng ngày 29/12, VN-Index bước vào phiên chiều với trạng thái rung lắc và liên tục dao động trong biên độ hẹp. Biến động quyết định chỉ xuất hiện trong phiên ATC khi lực mua dồn dập kéo chỉ số đóng cửa tăng gần 15 điểm đầy tích cực.",
+        "## Tác động thực tế",
+        "Lực kéo nhanh vào đợt khớp lệnh đóng cửa giúp giải tỏa tâm lý thận trọng của bên cầm tiền và kích thích dòng tiền giải ngân. Tuy nhiên, việc tăng điểm tập trung cục bộ vào cuối phiên thường mang dấu ấn của hoạt động điều tiết chỉ số hoặc chốt giá trị tài sản ròng từ các quỹ tổ chức trước thềm chuyển giao năm tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát phiên kế tiếp xem lực cầu có duy trì được độ rộng trên toàn thị trường hay lập tức xuất hiện áp lực trả điểm. Độ bền của dòng tiền khớp lệnh liên tục trong phiên sáng sẽ xác nhận tính bền vững của phiên phục hồi này."
+      ],
+      "terms": [
+        {
+          "term": "phiên ATC",
+          "meaning": "Đợt khớp lệnh định kỳ xác định giá đóng cửa của chứng khoán vào cuối ngày, ưu tiên khớp lệnh theo nguyên tắc khối lượng thực hiện lớn nhất.",
+          "context": "Thời điểm dòng tiền lớn bất ngờ kích hoạt lệnh mua giúp VN-Index tăng vọt gần 15 điểm.",
+          "quiz": {
+            "question": "Đặc điểm cốt lõi của lệnh giao dịch trong phiên ATC là gì?",
+            "options": [
+              "Được ưu tiên khớp trước lệnh giới hạn (LO) và không có mức giá cụ thể trên phiếu lệnh",
+              "Chỉ được phép đặt mua bán cổ phiếu thuộc rổ chỉ số VN30",
+              "Tự động hủy bỏ ngay lập tức nếu không khớp được toàn bộ khối lượng",
+              "Cho phép nhà đầu tư sửa và hủy lệnh tự do trong suốt 15 phút khớp lệnh"
+            ],
+            "correctIndex": 0,
+            "explanation": "Lệnh ATC (At the Close) không ghi mức giá cụ thể, chấp nhận khớp tại giá đóng cửa và được ưu tiên thực hiện trước lệnh giới hạn (LO) khi phân bổ khối lượng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_0b98c2065e",
+      "title": "Lợi suất công cụ nợ chính phủ Trung Quốc rơi xuống đáy kỷ lục, dấy lên lo ngại trì trệ kiểu Nhật Bản",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-30",
+      "summary": "Nhu cầu vay suy yếu và xu hướng thắt chặt chi tiêu khiến dòng vốn dư thừa tại Trung Quốc đổ xô vào nợ công, kéo lợi suất xuống mức thấp kỷ lục.",
+      "highlights": [
+        "Lợi suất công cụ nợ chính phủ Trung Quốc chạm mức thấp kỷ lục",
+        "Hộ gia đình ưu tiên tích lũy tiết kiệm thay vì chi tiêu tiêu dùng",
+        "Doanh nghiệp e ngại vay nợ khiến dòng tiền thặng dư dồn vào tài sản an toàn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Lợi suất nợ chính phủ của Trung Quốc vừa chạm các mức thấp kỷ lục khi các hộ gia đình ưu tiên gửi tiết kiệm thay vì tiêu dùng, trong khi giới doanh nghiệp ngần ngại vay vốn mở rộng kinh doanh. Thực trạng này khiến dòng thanh khoản thặng dư dồn ứ và chảy mạnh vào công cụ nợ công, làm dấy lên quan ngại sâu sắc về kịch bản trì trệ kinh tế kéo dài tương tự thập kỷ mất mát của Nhật Bản.",
+        "## Tác động thực tế",
+        "Hiện tượng người dân lẫn doanh nghiệp từ chối hấp thụ tín dụng dù chi phí vốn xuống rất thấp là biểu hiện điển hình của bẫy thanh khoản, làm suy giảm hiệu quả của các công cụ nới lỏng tiền tệ truyền thống. Lợi suất nợ công duy trì ở vùng đáy cực đoan cũng bóp nghẹt biên lãi thuần của hệ thống ngân hàng thương mại Trung Quốc và phản ánh kỳ vọng ảm đạm về tăng trưởng cũng như lạm phát.",
+        "## Điểm cần theo dõi tiếp",
+        "Trọng tâm cần theo dõi là khả năng Bắc Kinh triển khai các gói kích thích tài khóa quy mô lớn đánh trực tiếp vào phía tiêu dùng thay vì chỉ dựa vào nới lỏng tiền tệ. Bên cạnh đó, các động thái can thiệp kiểm soát thị trường nợ công của Ngân hàng Nhân dân Trung Quốc sẽ là chỉ báo then chốt cho hướng đi của dòng vốn khu vực."
+      ],
+      "terms": [
+        {
+          "term": "bẫy thanh khoản",
+          "meaning": "Tình trạng kinh tế mà lãi suất dù giảm xuống rất thấp vẫn không thể kích thích vay nợ, đầu tư và chi tiêu do tâm lý găm giữ tài sản an toàn.",
+          "context": "Mô tả trạng thái tại Trung Quốc khi dòng tiền dư thừa chỉ đổ vào nợ chính phủ thay vì thúc đẩy hoạt động sản xuất kinh doanh thực tế.",
+          "quiz": {
+            "question": "Khi một nền kinh tế rơi vào bẫy thanh khoản, chính sách nào sau đây thường tỏ ra hiệu quả hơn để kích thích tổng cầu?",
+            "options": [
+              "Chính sách tài khóa mở rộng thông qua chi tiêu công trực tiếp",
+              "Tiếp tục cắt giảm lãi suất điều hành thêm nhiều điểm cơ bản",
+              "Tăng tỷ lệ dự trữ bắt buộc tại các ngân hàng thương mại",
+              "Nâng mục tiêu lạm phát mà không can thiệp dòng tiền"
+            ],
+            "correctIndex": 0,
+            "explanation": "Trong bẫy thanh khoản, chính sách tiền tệ mất tác dụng kích thích tư nhân vay nợ, do đó chính phủ phải dùng chính sách tài khóa mở rộng (tăng đầu tư công, trợ cấp) để bơm sức cầu trực tiếp vào nền kinh tế."
+          }
+        }
+      ]
+    },
     {
       "id": "art_0057bb24eb",
       "title": "'USD số' lấn lướt Bitcoin và tạo lực cản thị trường tiền số",
