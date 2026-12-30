@@ -1,6 +1,214 @@
 {
-  "updatedAt": "2026-12-30 07:25 ICT",
+  "updatedAt": "2026-12-30 12:41 ICT",
   "articles": [
+    {
+      "id": "art_0057bb24eb",
+      "title": "'USD số' lấn lướt Bitcoin và tạo lực cản thị trường tiền số",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/usd-so-dang-lan-luot-bitcoin-5161685.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/dlnirejkzrjnxlsrzkbifb4wmi-179-5424-6190-1798596472.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tQdFeCnHvOLFePF-vTVOnA",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-30",
+      "summary": "USDT duy trì tỷ trọng vốn hóa kỷ lục trên 9% trong 27 ngày liên tiếp, đóng vai trò lực cản đà tăng trưởng của Bitcoin.",
+      "highlights": [
+        "USDT duy trì tỷ trọng trên 9% tổng vốn hóa thị trường tiền số",
+        "Mức duy trì kỷ lục kéo dài trong 27 ngày liên tiếp",
+        "Trở thành lực cản trực tiếp đối với Bitcoin"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nĐồng tiền ổn định USDT tiếp tục củng cố vị thế khi duy trì tỷ trọng trên 9% tổng vốn hóa toàn thị trường tiền số trong suốt 27 ngày liên tiếp. Đây là mức chưa từng có trong lịch sử giao dịch, phản ánh xu hướng dòng tiền dịch chuyển mạnh sang các tài sản neo giá.",
+        "## Tác động thực tế\nViệc dòng tiền trú ẩn lớn tại USDT thay vì phân bổ vào các tài sản rủi ro cao cho thấy sự thận trọng cực độ của dòng tiền. Điều này trực tiếp gây áp lực kìm hãm đà tăng của Bitcoin, khiến áp lực bán hoặc trạng thái đứng ngoài quan sát chiếm ưu thế trên các sàn giao dịch.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi sát sao mốc tỷ trọng 9% của USDT xem có tiếp tục kéo dài hay suy giảm để nhận biết thời điểm dòng tiền quay lại các tài sản rủi ro. Biến động khối lượng giao dịch quy đổi sang các đồng tiền ổn định này sẽ là chỉ báo sớm cho xu hướng đảo chiều."
+      ],
+      "terms": [
+        {
+          "term": "vốn hóa thị trường",
+          "meaning": "Tổng giá trị quy đổi của toàn bộ số lượng một loại tài sản đang lưu hành trên thị trường tính theo giá hiện hành.",
+          "context": "Việc USDT chiếm tỷ trọng lớn trong tổng vốn hóa thị trường cho thấy dòng tiền đang rút khỏi các tài sản biến động mạnh để trú ẩn.",
+          "quiz": {
+            "question": "Chỉ số vốn hóa thị trường được tính bằng cách nào?",
+            "options": [
+              "Giá nhân với tổng lượng lưu hành",
+              "Lợi nhuận gộp chia doanh thu",
+              "Tổng giá trị tài sản trừ nợ phải trả",
+              "Khối lượng giao dịch trong 24 giờ"
+            ],
+            "correctIndex": 0,
+            "explanation": "Vốn hóa thị trường được xác định bằng cách lấy giá hiện hành của một đơn vị tài sản nhân với tổng số lượng đang lưu hành."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_344ca83894",
+      "title": "Giá vàng thế giới rơi xuống đáy hơn một tháng",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-xuong-thap-nhat-hon-1-thang-5161636.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/screenshot20260528223038-17985-9890-9910-1798591341.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PIVBWqtSAedxYUq2d6WS5w",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-30",
+      "summary": "Giá vàng thế giới rớt xuống dưới mốc 3.600 USD một ounce, ghi nhận mức giảm gần 40% so với đỉnh thiết lập hồi tháng 1.",
+      "highlights": [
+        "Mỗi ounce vàng giao dịch dưới mốc 3.600 USD",
+        "Ghi nhận mức giảm gần 40% so với đỉnh thiết lập trong tháng 1"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nThị trường kim loại quý ghi nhận nhịp điều chỉnh sâu khi giá vàng thế giới tụt về dưới mốc 3.600 USD một ounce. Tính từ đỉnh điểm đạt được vào tháng 1, mặt hàng này đã bốc hơi gần 40% giá trị, đánh dấu mức thấp nhất trong hơn một tháng qua.",
+        "## Tác động thực tế\nĐà sụt giảm mạnh từ đỉnh tháng 1 làm thay đổi đáng kể khẩu vị rủi ro của dòng tiền trú ẩn, buộc các quỹ hoán đổi danh mục và người nắm giữ vật chất phải tái cơ cấu tài sản. Định giá kim loại quý chịu áp lực lớn khi các kênh tài sản thay thế hấp dẫn hơn.",
+        "## Điểm cần theo dõi tiếp\nCác mốc hỗ trợ kỹ thuật quanh ngưỡng 3.600 USD một ounce sẽ là thử thách quan trọng để xác định liệu lực bắt đáy có xuất hiện hay không. Xu hướng đồng USD và các dữ liệu vĩ mô tiếp theo tiếp tục chi phối nhịp hồi phục của kim loại quý."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_15b436a829",
+      "title": "Kim ngạch xuất khẩu rau quả Việt Nam lần đầu vượt mốc 10 tỷ USD",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/img-1798532114-4788-1798532568.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ei_jnPb04ratZqwC78oHRQ",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-30",
+      "summary": "Xuất khẩu rau quả Việt Nam thiết lập kỷ lục mới khi vượt 10 tỷ USD nhờ sự gia tăng sức mua mạnh mẽ từ cả 10 thị trường lớn nhất.",
+      "highlights": [
+        "Kim ngạch xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
+        "Tất cả 10 thị trường lớn nhất đều tăng mua mạnh",
+        "Các thị trường nổi bật gồm Trung Quốc, Mỹ, Hà Lan, Đức"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nNgành hàng rau quả Việt Nam lần đầu tiên trong lịch sử ghi nhận mốc kim ngạch vượt 10 tỷ USD. Động lực chính đến từ việc cả 10 thị trường trọng điểm đều đẩy mạnh thu mua, trong đó các quốc gia nổi bật dẫn đầu gồm Trung Quốc, Mỹ, Hà Lan và Đức.",
+        "## Tác động thực tế\nThành tích vượt 10 tỷ USD tạo dòng tiền ngoại tệ dồi dào, cải thiện mạnh mẽ kết quả tài chính cho các doanh nghiệp nông nghiệp và các vùng nguyên liệu liên quan. Biên độ lợi nhuận của các đơn vị chế biến và phân phối hàng nông sản được kỳ vọng bứt phá nhờ quy mô đơn hàng mở rộng.",
+        "## Điểm cần theo dõi tiếp\nKhả năng duy trì đà tăng trưởng tại các thị trường khắt khe như Mỹ và châu Âu cùng tiêu chuẩn kiểm dịch thực vật sẽ là yếu tố quyết định. Cần theo dõi tiến độ ký kết các nghị định thư mới để giữ vững đà bứt phá cho năm tiếp theo."
+      ],
+      "terms": [
+        {
+          "term": "kim ngạch",
+          "meaning": "Tổng giá trị bằng tiền của hàng hóa hoặc dịch vụ được giao dịch trong hoạt động ngoại thương.",
+          "context": "Việc kim ngạch xuất khẩu rau quả vượt mốc 10 tỷ USD đánh dấu mốc lịch sử về tổng giá trị thương mại quốc tế của ngành hàng này.",
+          "quiz": {
+            "question": "Kim ngạch ngoại thương phản ánh điều gì?",
+            "options": [
+              "Tổng giá trị hàng hóa giao dịch",
+              "Tỷ lệ lợi nhuận sau thuế",
+              "Biên độ dao động giá vốn",
+              "Mức thuế suất xuất khẩu"
+            ],
+            "correctIndex": 0,
+            "explanation": "Kim ngạch là tổng giá trị tiền tệ của hàng hóa xuất hoặc nhập khẩu qua biên giới trong một khoảng thời gian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_9f4d42e5ba",
+      "title": "Giá vàng thiết lập đáy mới năm 2026",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798604247408-17986042477021876862281.jpeg",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2026-12-30",
+      "summary": "Giá vàng giao dịch trong nước ghi nhận mức thấp nhất kể từ đầu năm trong phiên sáng.",
+      "highlights": [
+        "Giá mua vào đạt 128,4 triệu đồng/lượng",
+        "Giá bán ra đạt 132,4 triệu đồng/lượng",
+        "Thiết lập đáy mới trong năm 2026"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch sáng nay, giá vàng trong nước ghi nhận mức mua vào 128,4 triệu đồng/lượng và bán ra 132,4 triệu đồng/lượng. Mức giá này chính thức đánh dấu mốc thấp nhất kể từ đầu năm 2026 đến nay.",
+        "## Tác động thực tế",
+        "Sự sụt giảm mạnh của kim loại quý này phản ánh xu hướng dịch chuyển dòng tiền sang các kênh sinh lời khác khi áp lực trú ẩn an toàn suy yếu. Chênh lệch mua - bán hiện tại có thể tạo thêm rủi ro ngắn hạn cho người nắm giữ.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát diễn biến cung - cầu nội địa và các yếu tố vĩ mô toàn cầu chi phối xu hướng kim loại quý này. Liệu đây là nhịp điều chỉnh kỹ thuật hay xu hướng giảm dài hạn vẫn cần thêm dữ liệu xác nhận."
+      ],
+      "terms": [
+        {
+          "term": "Bid-Ask Spread",
+          "meaning": "Khoảng cách giữa mức giá cao nhất mà người mua sẵn sàng trả và giá thấp nhất mà người bán chấp nhận.",
+          "context": "Biên độ giữa giá mua vào và bán ra của vàng phản ánh chi phí giao dịch và mức độ rủi ro thanh khoản.",
+          "quiz": {
+            "question": "Bid-Ask Spread phản ánh yếu tố nào sau đây?",
+            "options": [
+              "Chi phí giao dịch và thanh khoản",
+              "Mức cổ tức của doanh nghiệp",
+              "Tỷ lệ đòn bẩy tài chính",
+              "Biên lợi nhuận gộp"
+            ],
+            "correctIndex": 0,
+            "explanation": "Khoảng chênh lệch này thể hiện chi phí nhà đầu tư phải gánh chịu khi mua và bán ngay lập tức."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_4de32f2824",
+      "title": "10 sự kiện chứng khoán nổi bật năm 2026",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798599680734-1798599681264617838813.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-30",
+      "summary": "Thị trường ghi nhận nhiều dấu mốc lịch sử từ nâng hạng, đỉnh VN-Index đến áp lực bán ròng.",
+      "highlights": [
+        "FTSE Russell nâng hạng lên Thị trường mới nổi thứ cấp",
+        "VN-Index thiết lập đỉnh lịch sử",
+        "Đối mặt áp lực bán ròng mạnh"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Năm 2026 khép lại với nhiều dấu mốc quan trọng, nổi bật là việc FTSE Russell chính thức nâng hạng thị trường lên nhóm 'Thị trường mới nổi thứ cấp'. Bên cạnh đó, VN-Index đã thiết lập đỉnh lịch sử cùng các hoạt động IPO khởi sắc và cải cách hành lang pháp lý.",
+        "## Tác động thực tế",
+        "Việc nâng hạng mở ra cơ hội lớn thu hút dòng vốn ngoại quy mô lớn và đa dạng hóa sản phẩm tài chính. Tuy nhiên, thị trường vẫn chịu thử thách lớn từ áp lực bán ròng mạnh của khối ngoại trong suốt các giai đoạn biến động.",
+        "## Điểm cần theo dõi tiếp",
+        "Quá trình tái cấu trúc sàn giao dịch và thực thi các bước chuyển đổi sau nâng hạng sẽ quyết định khả năng giữ chân dòng vốn quốc tế. Nhà đầu tư cần quan sát năng lực hấp thụ nguồn vốn mới của các doanh nghiệp niêm yết."
+      ],
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "Quá trình chào bán cổ phần lần đầu ra công chúng của một công ty tư nhân.",
+          "context": "Hoạt động IPO khởi sắc trong năm 2026 giúp bổ sung hàng hóa mới và gia tăng quy mô cho toàn sàn giao dịch.",
+          "quiz": {
+            "question": "Bản chất của hoạt động IPO là gì?",
+            "options": [
+              "Đưa cổ phần lần đầu ra công chúng",
+              "Phát hành trái phiếu chuyển đổi",
+              "Mua lại cổ phiếu quỹ",
+              "Tái cấu trúc nợ vay"
+            ],
+            "correctIndex": 0,
+            "explanation": "IPO là bước đệm để doanh nghiệp huy động vốn đại chúng và niêm yết."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_26d558d513",
+      "title": "Quỹ đầu tư bán ròng cổ phiếu ngân hàng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/cac-quy-dau-tou-quay-sang-ban-rong-hon-1400-ty-dong-co-phieu-ngan-hang-trong-1-thang-188261230114719313.chn",
+      "image": "",
+      "category": "banking",
+      "impact": "negative",
+      "publishedAt": "2026-12-30",
+      "summary": "Nhóm quỹ đầu tư đảo chiều xả ròng mạnh cổ phiếu nhà băng trong thời gian một tháng.",
+      "highlights": [
+        "Bán ròng hơn 1.400 tỷ đồng",
+        "Thời gian thống kê trong vòng 1 tháng",
+        "Dữ liệu được công bố bởi FiinGroup"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo báo cáo của FiinGroup, các quỹ đầu tư đã quay sang bán ròng hơn 1.400 tỷ đồng cổ phiếu ngành tài chính - ngân hàng chỉ trong thời gian một tháng. Động thái này cho thấy sự thay đổi rõ rệt trong chiến lược phân bổ danh mục.",
+        "## Tác động thực tế",
+        "Áp lực rút vốn này tạo sức ép ngắn hạn lên định giá và xu hướng giao dịch của các mã vốn hóa lớn trong ngành. Điều này phản ánh sự thận trọng của dòng tiền lớn đối với triển vọng ngắn hạn của nhóm ngành huyết mạch.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát các báo cáo chiến lược tiếp theo từ FiinGroup để xác định đây là động thái chốt lời ngắn hạn hay xu hướng thoái vốn dài hạn. Sức mua đối ứng từ nhà đầu tư cá nhân sẽ là yếu tố quyết định nhịp cân bằng của nhóm ngành này."
+      ],
+      "terms": []
+    },
     {
       "id": "art_477713c149",
       "title": "Bà Mai Kiều Liên rời ghế CEO Vinamilk",
