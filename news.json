@@ -1,6 +1,222 @@
 {
-  "updatedAt": "2026-12-31 07:26 ICT",
+  "updatedAt": "2026-12-31 12:40 ICT",
   "articles": [
+    {
+      "id": "art_944b345960",
+      "title": "Giá vàng miếng xuống thấp nhất hơn một năm",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-31-12-5162132.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/233A0916-6295-1798683898.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0yniU1tgQ8Cp0YSgIMYSyw",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2026-12-31",
+      "summary": "Phiên giao dịch cuối năm ghi nhận giá vàng miếng giảm mạnh về mức thấp nhất tính từ giữa tháng 9/2025.",
+      "highlights": [
+        "Giá bán vàng miếng về còn 132 triệu đồng một lượng",
+        "Mức thấp nhất tính từ giữa tháng 9/2025",
+        "Ghi nhận trong phiên giao dịch cuối năm"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch cuối năm, các thương hiệu đồng loạt giảm giá bán vàng miếng xuống còn 132 triệu đồng một lượng. Đây là mức thấp nhất ghi nhận tính từ giữa tháng 9/2025 đến nay.",
+        "## Tác động thực tế",
+        "Việc giá vàng miếng rơi xuống đáy hơn một năm phản ánh áp lực điều chỉnh của mặt hàng này, làm thay đổi khẩu vị phân bổ dòng tiền của người dân giữa các kênh tài sản trú ẩn an toàn và các kênh sinh lời khác vào thời điểm khép lại năm tài chính.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần tiếp tục quan sát biến động của giá kim loại quý này ngay trong những phiên đầu năm mới để xác định xu hướng dòng tiền trú ẩn. Đồng thời, các yếu tố về cung cầu và biến động thị trường toàn cầu sẽ là những biến số quyết định hướng đi tiếp theo."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_46efff479b",
+      "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/hinh-1798680933-8054-1798680946.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Kza_msWQCoe4FKZNR4Kw2w",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2026-12-31",
+      "summary": "HD Securities chốt danh sách cổ đông nhận tỷ lệ trả thưởng và chia lợi nhuận tổng cộng 50% ngay trước ngày lên sàn.",
+      "highlights": [
+        "Chia cổ tức bằng tiền mặt tỷ lệ 20%",
+        "Phát hành cổ phiếu thưởng tỷ lệ 30%",
+        "Thời điểm chốt danh sách ngày 31/12 ngay trước khi lên sàn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Đúng ngày 31/12, ngay trước thời điểm lên sàn, HD Securities đã chốt danh sách cổ đông để lấy ý kiến về phương án chia cổ tức bằng tiền mặt với tỷ lệ 20% và phát hành cổ phiếu thưởng tỷ lệ 30%, tổng tỷ lệ thực hiện là 50%.",
+        "## Tác động thực tế",
+        "Động thái chốt quyền với tổng tỷ lệ 50% ngay trước thềm niêm yết tạo sức hút lớn đối với dòng tiền của các cổ đông hiện hữu và nhà đầu tư chuẩn bị tham gia giao dịch. Phương án này trực tiếp gia tăng quy mô vốn điều lệ và tối ưu hóa quyền lợi cho người nắm giữ giấy tờ có giá của doanh nghiệp.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát mốc thời gian chính thức đưa mã lên giao dịch trên sàn chứng khoán. Phản ứng của giá trị giao dịch trong những phiên đầu tiên sẽ cho thấy mức độ hấp thụ của dòng tiền đối với quy mô vốn mới."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_05d0dc54af",
+      "title": "Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/mot-ca-nhan-dung-11-tai-khoan-de-thao-tung-co-phieu-tni-bi-phat-15-ty-dong-188261231103650126.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798688199849-17986882002371360186115.jpeg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2026-12-31",
+      "summary": "Cơ quan chức năng xử phạt nặng một cá nhân dùng 11 tài khoản để chi phối mã TNI, đồng thời đình chỉ 10 cá nhân cho mượn danh tính.",
+      "highlights": [
+        "Mức phạt tiền 1,5 tỷ đồng đối với chủ mưu",
+        "Sử dụng 11 tài khoản để thao túng mã TNI của CTCP Tập đoàn Thành Nam",
+        "10 cá nhân cho mượn tài khoản bị đình chỉ giao dịch 9 tháng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Một cá nhân đã sử dụng tổng cộng 11 tài khoản nhằm thao túng mã TNI thuộc CTCP Tập đoàn Thành Nam và đã bị xử phạt vi phạm hành chính số tiền 1,5 tỷ đồng. Bên cạnh đó, 10 cá nhân khác có hành vi cho mượn tài khoản cũng nhận hình thức kỷ luật đình chỉ giao dịch trong thời hạn 9 tháng.",
+        "## Tác động thực tế",
+        "Động thái xử phạt kiên quyết này có tác dụng răn đe mạnh mẽ đối với các hành vi tạo cung cầu giả mạo, làm sạch môi trường giao dịch và bảo vệ quyền lợi của các thành viên tham gia hệ thống. Qua đó, dòng tiền có xu hướng thận trọng hơn với các mã có lịch sử biến động bất thường.",
+        "## Điểm cần theo dõi tiếp",
+        "Các cơ quan quản lý dự kiến sẽ tiếp tục siết chặt giám sát các giao dịch bất thường thông qua dữ liệu lớn để phát hiện kịp thời các hành vi che giấu danh tính. Nhà đầu tư cần quan sát thêm các thông báo xử lý vi phạm tiếp theo để đánh giá mức độ kỷ luật chung của toàn hệ thống."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_228bca85ce",
+      "title": "HD Securities chào sàn HOSE phiên cuối năm",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798692091535-1798692091981453031870-0-78-630-1086-crop-179869211573824765712.jpeg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2026-12-31",
+      "summary": "Hơn 1,2 tỷ cổ phiếu HD Securities chính thức giao dịch trên HOSE trong phiên cuối cùng của năm 2026.",
+      "highlights": [
+        "Hơn 1,2 tỷ cổ phiếu chào sàn HOSE",
+        "Diễn ra trong phiên giao dịch cuối cùng của năm 2026",
+        "Đánh dấu bước tiến trong hành trình nâng hạng và hội nhập quốc tế"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong phiên giao dịch cuối cùng của năm 2026, hơn 1,2 tỷ cổ phiếu của HD Securities đã chính thức chào sàn HOSE, đánh dấu một cột mốc lịch sử mới tiếp nối quá trình nâng hạng và hội nhập quốc tế của thị trường chứng khoán Việt Nam.",
+        "## Tác động thực tế",
+        "Sự kiện này mang lại cơ hội gia tăng quy mô vốn hóa và thanh khoản cho doanh nghiệp, đồng thời kết nối dòng vốn toàn cầu với tổ chức thông qua việc niêm yết chính thức trên sàn giao dịch lớn nhất cả nước.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát biến động giá và khối lượng giao dịch trong những phiên đầu tiên để đánh giá mức độ hấp thụ của dòng tiền. Các chỉ số định giá P/E và P/B của doanh nghiệp cũng sẽ được thị trường định hình rõ hơn sau giai đoạn chào sàn."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số so sánh giá giao dịch hiện tại với mức sinh lời của mỗi cổ phần.",
+          "context": "Chỉ số này giúp đánh giá mức độ đắt rẻ của HD Securities sau khi chính thức lên sàn.",
+          "quiz": {
+            "question": "Chỉ số P/E dùng để đo lường điều gì?",
+            "options": [
+              "Mối quan hệ giữa giá hiện tại và lợi nhuận ròng trên một cổ phần",
+              "Tỷ lệ nợ vay trên tổng tài sản",
+              "Khả năng thanh khoản ngắn hạn",
+              "Tốc độ tăng trưởng doanh thu"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E (Price-to-Earnings Ratio) phản ánh số tiền nhà đầu tư bỏ ra để đổi lấy một đồng lợi nhuận."
+          }
+        },
+        {
+          "term": "P/B",
+          "meaning": "Hệ số so sánh giá thị trường với giá trị sổ sách của một cổ phần.",
+          "context": "Được dùng để định giá tài sản ròng của công ty chứng khoán này khi giao dịch trên HOSE.",
+          "quiz": {
+            "question": "Hệ số P/B so sánh giá thị trường với chỉ tiêu nào?",
+            "options": [
+              "Giá trị sổ sách",
+              "Lợi nhuận gộp",
+              "Tổng nợ phải trả",
+              "Dòng tiền thuần"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/B (Price-to-Book Ratio) so sánh thị giá với giá trị tài sản ròng thực tế trên sổ sách của doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_05587579db",
+      "title": "Làn sóng lập ngân hàng con tại Trung tâm Tài chính Quốc tế",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/vi-sao-techcombank-hdbank-vpbank-mb-vietcombank-o-at-thanh-lap-ngan-hang-con-188261231105341488.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/bank-wwqoq9lprk-17986891566471269706720-0-0-420-672-crop-1798689159870240511143.png",
+      "category": "banking",
+      "impact": "positive",
+      "publishedAt": "2026-12-31",
+      "summary": "Nhiều nhà băng lớn lên kế hoạch rót hàng nghìn tỷ đồng lập ngân hàng con tại Trung tâm Tài chính Quốc tế Việt Nam.",
+      "highlights": [
+        "Các nhà băng tham gia gồm Techcombank, HDBank, VPBank, MB, Vietcombank...",
+        "Quy mô đầu tư dự kiến lên tới hàng nghìn tỷ đồng",
+        "Mục tiêu tiếp cận dòng vốn toàn cầu và mở rộng không gian tăng trưởng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Hàng loạt nhà băng lớn như Techcombank, HDBank, VPBank, MB và Vietcombank đang lên kế hoạch dành ra hàng nghìn tỷ đồng để thành lập các ngân hàng con đặt tại Trung tâm Tài chính Quốc tế Việt Nam.",
+        "## Tác động thực tế",
+        "Chiến lược này thể hiện tham vọng tiếp cận trực tiếp các nguồn lực tài chính toàn cầu, khai phá những lĩnh vực hoạt động mới nhằm mở rộng không gian tăng trưởng dài hạn ngoài mảng kinh doanh truyền thống.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần quan sát tiến độ cấp phép, kế hoạch giải ngân vốn điều lệ thực tế của từng nhà băng và các khung pháp lý đi kèm đối với mô hình trung tâm tài chính quốc tế. Biến động của tỷ lệ bao phủ nợ xấu và NIM tại ngân hàng mẹ cũng cần được cân nhắc."
+      ],
+      "terms": [
+        {
+          "term": "NIM",
+          "meaning": "Thước đo chênh lệch giữa lãi suất thu về từ tài sản sinh lời và chi phí trả cho nguồn vốn huy động.",
+          "context": "Việc mở rộng ngân hàng con có thể tác động đến cơ cấu nguồn vốn và biên lãi rải thuần của các nhà băng mẹ.",
+          "quiz": {
+            "question": "NIM phản ánh khía cạnh nào của tổ chức tín dụng?",
+            "options": [
+              "Hiệu quả sinh lời từ hoạt động trung gian",
+              "Tỷ lệ an toàn vốn tối thiểu",
+              "Mức độ bao phủ nợ xấu",
+              "Quy mô tổng tài sản"
+            ],
+            "correctIndex": 0,
+            "explanation": "NIM (Net Interest Margin) là biên lãi rễ thuần, cho biết khả năng sinh lời từ hoạt động cho vay và huy động."
+          }
+        },
+        {
+          "term": "tỷ lệ bao phủ nợ xấu",
+          "meaning": "Mức độ dự phòng rủi ro đã trích lập so với tổng số dư nợ bị quá hạn.",
+          "context": "Chỉ số an toàn quan trọng cần theo dõi song song khi các nhà băng phân bổ nguồn vốn lớn cho chiến lược mới.",
+          "quiz": {
+            "question": "Chỉ số này cho biết điều gì về bộ đệm dự phòng?",
+            "options": [
+              "Khả năng sẵn sàng nguồn lực để xử lý các khoản nợ có vấn đề",
+              "Tốc độ tăng trưởng tín dụng hàng năm",
+              "Tỷ lệ tiền gửi không kỳ hạn trong tổng huy động",
+              "Chi phí hoạt động của hệ thống"
+            ],
+            "correctIndex": 0,
+            "explanation": "Tỷ lệ bao phủ nợ xấu cao thể hiện bộ đệm dự phòng vững chắc trước các rủi ro tín dụng tiềm ẩn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_50cf80244f",
+      "title": "Hoạt động nhà máy Trung Quốc giảm tốc tháng thứ ba",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2026-12-31",
+      "summary": "Chỉ số nhà quản trị mua hàng phi sản xuất ghi nhận ở mức 50, đảo chiều tăng so với 49,7 của tháng 11.",
+      "highlights": [
+        "Hoạt động sản xuất của nhà máy suy giảm tháng thứ ba liên tiếp",
+        "Chỉ số phi sản xuất đạt mức 50",
+        "Cải thiện nhẹ so với mức 49,7 trong tháng 11"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Hoạt động nhà máy tại Trung Quốc tiếp tục suy giảm trong tháng thứ ba liên tiếp, trong khi chỉ số nhà quản trị mua hàng phi sản xuất ghi nhận ở mức 50, phục hồi nhẹ từ mức 49,7 của tháng 11 và chấm dứt chuỗi hai tháng thu hẹp liên tiếp.",
+        "## Tác động thực tế",
+        "Sự suy yếu kéo dài của khu vực sản xuất tại nền kinh tế lớn thứ hai thế giới có thể tạo sức ép lên nhu cầu hàng hóa nguyên vật liệu toàn cầu, ảnh hưởng đến các chuỗi cung ứng và triển vọng xuất nhập khẩu của các quốc gia có độ mở lớn.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi các gói kích thích kinh tế tiếp theo từ Bắc Kinh nhằm vực dậy khối sản xuất công nghiệp. Các số liệu về đơn hàng xuất khẩu mới và dữ liệu thương mại sắp tới sẽ là chỉ báo quan trọng cho xu hướng này."
+      ],
+      "terms": []
+    },
     {
       "id": "art_574122a681",
       "title": "Kỷ lục buồn lần đầu xuất hiện trên thị trường chứng khoán Việt Nam",
