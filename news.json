@@ -1,6 +1,258 @@
 {
-  "updatedAt": "2026-12-31 16:41 ICT",
+  "updatedAt": "2027-01-01 07:26 ICT",
   "articles": [
+    {
+      "id": "art_66031784ae",
+      "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/wm1-wm1-vnindexnam2026thumbnail-17-4685-6365-1798706601.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=zc8tqLWfjd542n9emLz0Ug",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2027-01-01",
+      "summary": "VN-Index đóng cửa năm 2026 sát 1.580 điểm, giảm gần 11,5% tương đương gần 205 điểm.",
+      "highlights": [
+        "VN-Index chốt năm 2026 sát 1.580 điểm",
+        "Mức giảm gần 11,5% trong năm",
+        "Đây là năm giảm mạnh nhất kể từ 2022"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "VN-Index ghi nhận phiên cuối năm tăng nhẹ nhưng khép lại toàn bộ năm 2026 ở mức sát 1.580 điểm, tương ứng mức giảm gần 11,5% hay gần 205 điểm. Đây là chu kỳ đi xuống mạnh nhất của chỉ số này tính từ năm 2022.",
+        "## Tác động thực tế",
+        "Mức sụt giảm hai chữ số trong năm làm suy yếu đáng kể hiệu suất nắm giữ tài sản của cộng đồng tham gia giao dịch. Áp lực tâm lý diện rộng và khả năng xảy ra Call Margin từng giai đoạn đã bào mòn sức mua ròng trên toàn hệ thống.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần quan sát phản ứng của chỉ số tại các ngưỡng hỗ trợ kỹ thuật quan trọng trong những phiên đầu năm 2027. Đồng thời, xu hướng dòng tiền lớn và trạng thái giao dịch của khối ngoại sẽ là từ khóa định hình xu hướng ngắn hạn."
+      ],
+      "terms": [
+        {
+          "term": "Call Margin",
+          "meaning": "Yêu cầu bổ sung tài sản đảm bảo khi tỷ lệ đòn bẩy vượt ngưỡng an toàn do giá tài sản sụt giảm.",
+          "context": "Áp lực Call Margin từng giai đoạn trong năm 2026 đã góp phần làm gia tăng đà bán tháo trên toàn hệ thống.",
+          "quiz": {
+            "question": "Call Margin xảy ra khi nào?",
+            "options": [
+              "Khi giá trị tài sản giảm khiến tỷ lệ đòn bẩy vượt ngưỡng an toàn",
+              "Khi tài khoản có số dư tiền mặt lớn",
+              "Khi chỉ số chung tăng điểm mạnh",
+              "Khi doanh nghiệp chia cổ tức bằng tiền"
+            ],
+            "correctIndex": 0,
+            "explanation": "Call Margin kích hoạt khi tài khoản xuống dưới tỷ lệ ký quỹ an toàn, buộc phải nộp thêm tiền hoặc bán bớt tài sản."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_4ce25ccfd5",
+      "title": "Giá xăng tăng thêm hơn 2.000 đồng một lít sau hai nấc điều chỉnh",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-31-12-5162120.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/wm1-wm1-c91r3389jpg-1798683113-1416-1798683190.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o2IhpUWnwA7RdF9z7jgGKg",
+      "category": "finance",
+      "impact": "negative",
+      "publishedAt": "2027-01-01",
+      "summary": "Giá xăng dầu tăng 60-270 đồng từ chiều 31/12 và tiếp tục đắt thêm 10% vào 0h ngày 1/1/2027 do áp lại thuế VAT.",
+      "highlights": [
+        "Giá tăng 60-270 đồng từ 15h ngày 31/12",
+        "Đồng loạt đắt thêm 10% vào 0h ngày 1/1/2027",
+        "Nguyên nhân do áp lại thuế VAT"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Mặt hàng xăng dầu ghi nhận biến động tăng từ 60 đến 270 đồng mỗi lít vào lúc 15h ngày 31/12 (ngoại trừ diesel). Ngay sau đó, bước sang thời điểm 0h ngày 1/1/2027, toàn bộ các mặt hàng này đồng loạt tăng thêm 10% do chính sách áp lại thuế VAT.",
+        "## Tác động thực tế",
+        "Việc chi phí nguyên liệu đầu vào tăng sốc tác động trực tiếp đến giá thành vận tải và chi phí logistic của các đơn vị sản xuất, phân phối. Áp lực chi phí này có nguy cơ lan truyền sang mặt bằng giá cả hàng hóa tiêu dùng chung trong giai đoạn tới.",
+        "## Điểm cần theo dõi tiếp",
+        "Cần theo dõi sát sao biến động của giá dầu thế giới và các chỉ số đo lường lạm phát trong nước quý đầu năm 2027. Phản ứng của biên lợi nhuận gộp tại các doanh nghiệp vận tải là yếu tố cần đánh giá kỹ."
+      ],
+      "terms": [
+        {
+          "term": "biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và tổng doanh thu, phản ánh khả năng quản lý chi phí sản xuất.",
+          "context": "Việc giá xăng tăng thêm 10% tạo áp lực trực tiếp làm suy giảm biên lợi nhuận gộp của các doanh nghiệp vận tải.",
+          "quiz": {
+            "question": "Biên lợi nhuận gộp thể hiện điều gì?",
+            "options": [
+              "Tỷ suất sinh lợi sau khi trừ đi giá vốn hàng bán",
+              "Tổng số tiền lãi vay ngân hàng phải trả",
+              "Tỷ lệ cổ tức chi trả cho cổ đông",
+              "Tốc độ tăng trưởng doanh thu ròng hàng năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp đo lường phần trăm doanh thu còn lại sau khi trừ đi giá vốn hàng bán trực tiếp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_de8b3c4245",
+      "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát hụt hơn 2.600 tỷ đồng",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.html",
+      "image": "",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2027-01-01",
+      "summary": "Kịch bản bất lợi cho thấy lợi nhuận của Hòa Phát năm 2027 có thể giảm tới 71%, xuống khoảng 9.000 tỷ đồng.",
+      "highlights": [
+        "Biến số tăng thêm 10 USD làm hụt hơn 2.600 tỷ đồng",
+        "Kịch bản bất lợi khiến lợi nhuận giảm tới 71%",
+        "Lợi nhuận dự phóng xuống khoảng 9.000 tỷ đồng trong năm 2027"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Báo cáo từ công ty chứng khoán đưa ra kịch bản bất lợi cho thấy chỉ cần một biến số tăng thêm 10 USD, kết quả kinh doanh của Công ty Cổ phần Tập đoàn Hòa Phát do tỷ phú Trần Đình Long lãnh đạo có nguy cơ bị hụt hơn 2.600 tỷ đồng. Mức sụt giảm này có thể đẩy toàn bộ số liệu năm 2027 giảm tới 71%, chỉ còn lại khoảng 9.000 tỷ đồng.",
+        "## Tác động thực tế",
+        "Thông tin này tạo tâm lý thận trọng đối với nhóm mã ngành vật liệu xây dựng và thép. Biên độ dao động lớn của các yếu tố đầu vào cấu thành sản phẩm có thể làm thay đổi đáng kể định giá P/E dự phóng của doanh nghiệp.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các biến động giá nguyên vật liệu đầu vào quốc tế cũng như các bản tin cập nhật kết quả kinh doanh hàng quý của Hòa Phát. Động thái điều chỉnh sản lượng hoặc giá bán sản phẩm thép trên thị trường là điểm tựa quan trọng."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số so sánh giữa thị giá của một đơn vị sở hữu với thu nhập trên mỗi đơn vị đó.",
+          "context": "Sự sụt giảm của kết quả kinh doanh theo kịch bản bất lợi sẽ làm thay đổi hệ số P/E của Hòa Phát.",
+          "quiz": {
+            "question": "Hệ số P/E đo lường điều gì?",
+            "options": [
+              "Mức giá phải trả cho mỗi đồng thu nhập tạo ra",
+              "Tỷ lệ đòn bẩy tài chính của doanh nghiệp",
+              "Khả năng thanh toán ngắn hạn trong 12 tháng",
+              "Tỷ suất cổ tức trả bằng tiền mặt hàng năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E (Price-to-Earnings) cho biết số tiền nhà đầu tư sẵn sàng trả cho mỗi đồng lợi nhuận của doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_4d968bb38e",
+      "title": "Điện Máy Xanh ước lãi 10.500 tỷ đồng năm 2026, đặt mục tiêu lớn cho năm 2027",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/dien-may-xanh-uoc-lai-10500-ty-dong-nam-2026-tang-hon-70-so-voi-nam-truoc-188261231231126527.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798733458374-1798733458789659029081.png",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2027-01-01",
+      "summary": "Điện Máy Xanh ghi nhận mức lợi nhuận sau thuế năm 2026 tăng trưởng mạnh trên 70%, đồng thời đề ra kế hoạch kinh doanh tham vọng cho năm 2027.",
+      "highlights": [
+        "Lợi nhuận sau thuế năm 2026 ước đạt 10.500 tỷ đồng, tăng hơn 70% so với năm trước",
+        "Kế hoạch năm 2027 đặt mục tiêu doanh thu 155.000 tỷ đồng",
+        "Mục tiêu lợi nhuận sau thuế năm 2027 đạt 12.600 tỷ đồng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Điện Máy Xanh khép lại năm 2026 với kết quả tích cực khi lợi nhuận sau thuế ước đạt 10.500 tỷ đồng, ghi nhận mức tăng trưởng hơn 70% so với năm trước. Bước sang năm 2027, đơn vị này tiếp tục đặt ra mục tiêu tài chính cao hơn với doanh thu kỳ vọng đạt 155.000 tỷ đồng và lợi nhuận sau thuế hướng tới mức 12.600 tỷ đồng.",
+        "## Tác động thực tế",
+        "Sự bứt phá mạnh về số liệu tài chính phản ánh năng lực tối ưu hóa chi phí và cải thiện biên lợi nhuận gộp của chuỗi bán lẻ này trong bối cảnh sức mua hồi phục. Điều này củng cố niềm tin của dòng tiền vào triển vọng tăng trưởng định giá của các doanh nghiệp bán lẻ quy mô lớn trong chu kỳ mới.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát tiến độ thực hiện các chỉ tiêu doanh thu và lợi nhuận theo từng quý trong năm 2027. Sức mua thực tế của người tiêu dùng đối với các mặt hàng điện máy cũng là biến số quyết định khả năng hoàn thành kế hoạch."
+      ],
+      "terms": [
+        {
+          "term": "biên lợi nhuận gộp",
+          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và tổng doanh thu, cho biết khả năng sinh lời từ hoạt động bán hàng trước khi trừ chi phí vận hành.",
+          "context": "Mức tăng trưởng lợi nhuận vượt trội cho thấy doanh nghiệp đã tối ưu hóa tốt biên lợi nhuận gộp trong năm 2026.",
+          "quiz": {
+            "question": "Chỉ số biên lợi nhuận gộp đo lường điều gì của một công ty?",
+            "options": [
+              "Khả năng sinh lời từ giá bán sau khi trừ giá vốn hàng bán",
+              "Tổng số tiền lãi thu được trong một năm tài chính",
+              "Tỷ lệ nợ vay so với tổng tài sản hiện có",
+              "Khả năng thanh toán các khoản nợ ngắn hạn"
+            ],
+            "correctIndex": 0,
+            "explanation": "Biên lợi nhuận gộp thể hiện phần trăm doanh thu còn lại sau khi đã trừ đi giá vốn hàng bán."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_e00a842d64",
+      "title": "CTCK dự báo BSR bước vào giai đoạn lợi nhuận hạ nhiệt sau năm bứt tốc",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-bsr-sau-nam-but-toc-188261231225659195.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798732604332-17987326047871164165584.jpg",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2027-01-01",
+      "summary": "BSR được các công ty chứng khoán dự báo sẽ đối mặt với xu hướng hạ nhiệt về mặt tài chính sau khi đã trải qua một năm bứt phá mạnh mẽ.",
+      "highlights": [
+        "Năm trước ghi nhận lợi nhuận bứt phá mạnh nhờ chênh lệch giá xăng dầu và dầu thô tăng cao",
+        "Các CTCK đưa ra dự báo bất ngờ về xu hướng giảm nhiệt của BSR trong giai đoạn tới",
+        "Chu kỳ hoạt động kinh doanh đối diện áp lực khi các yếu tố thuận lợi từ giá dầu thu hẹp"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau một năm ghi nhận mức lợi nhuận bứt phá nhờ hưởng lợi từ độ chênh lệch lớn giữa giá xăng dầu và dầu thô, BSR vừa nhận được những dự báo từ các công ty chứng khoán về việc chuẩn bị bước vào giai đoạn hạ nhiệt.",
+        "## Tác động thực tế",
+        "Biến động này trực tiếp làm thay đổi kỳ vọng của dòng tiền đối với nhóm mã năng lượng và lọc hóa dầu. Khi các yếu tố hỗ trợ từ chu kỳ giá nguyên liệu không còn duy trì mức đỉnh, định giá P/E của doanh nghiệp có xu hướng điều chỉnh lại để phản ánh đúng thực trạng vận hành.",
+        "## Điểm cần theo dõi tiếp",
+        "Các nhà phân tích cần quan sát diễn biến cung cầu dầu mỏ toàn cầu cùng biên độ crack spread (chênh lệch giá sản phẩm lọc dầu và dầu thô). Đây là hai biến số cốt lõi quyết định tốc độ suy giảm hoặc khả năng đi ngang của kết quả kinh doanh sắp tới."
+      ],
+      "terms": [
+        {
+          "term": "P/E",
+          "meaning": "Hệ số so sánh giữa giá hiện tại của một phần vốn sở hữu và mức sinh lời trên mỗi đơn vị phần vốn đó.",
+          "context": "Khi lợi nhuận hạ nhiệt, hệ số P/E của doanh nghiệp có thể biến động và đòi hỏi sự điều chỉnh về mức định giá hợp lý.",
+          "quiz": {
+            "question": "Hệ số P/E dùng để làm gì trong phân tích tài chính?",
+            "options": [
+              "Đánh giá mức giá hiện tại đang đắt hay rẻ so với khả năng sinh lời",
+              "Đo lường tổng quy mô nợ vay ngắn hạn của công ty",
+              "Xác định tỷ lệ chi trả cổ tức bằng tiền mặt hàng năm",
+              "Tính toán tốc độ tăng trưởng doanh thu kép trong 5 năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "P/E (Price-to-Earnings) phản ánh mối quan hệ giữa giá thị trường và lợi nhuận ròng của một đơn vị."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_4608434c7d",
+      "title": "Becamex lên kế hoạch đầu tư 353.000 tỷ đồng và tính huy động vốn qua IPO, M&A",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/becamex-he-lo-ke-hoach-dau-tu-353000-ty-dong-tu-khu-cong-nghiep-metro-den-nha-o-xa-hoi-tinh-huy-dong-von-qua-ipo-ma-188261231175641872.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798714561977-17987145622581762063554.jpeg",
+      "category": "stocks",
+      "impact": "neutral",
+      "publishedAt": "2027-01-01",
+      "summary": "Becamex công bố kế hoạch rót 353.000 tỷ đồng vào hàng loạt lĩnh vực trọng điểm và chuẩn bị các phương án huy động nguồn lực quy mô lớn.",
+      "highlights": [
+        "Tổng kế hoạch đầu tư lên tới 353.000 tỷ đồng",
+        "Danh mục dự án gồm khu công nghiệp, metro và nhà ở xã hội",
+        "Triển khai tái cơ cấu các đơn vị thành viên kết hợp huy động vốn qua IPO và M&A"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Becamex vừa công bố chiến lược phát triển với quy mô đầu tư tổng cộng 353.000 tỷ đồng, trải dài qua các lĩnh vực từ hạ tầng khu công nghiệp, hệ thống metro đến phân khúc nhà ở xã hội. Để hiện thực hóa mục tiêu này, doanh nghiệp dự tính tiến hành tái cơ cấu các đơn vị thành viên, đồng thời huy động nguồn lực tài chính từ thị trường chứng khoán thông qua các thương vụ IPO và M&A.",
+        "## Tác động thực tế",
+        "Kế hoạch huy động vốn quy mô lớn mở ra cơ hội cung cấp hàng hóa chất lượng cao cho thị trường tài chính, đồng thời tạo sức hút đối với dòng tiền tổ chức. Tuy nhiên, việc triển khai khối lượng dự án khổng lồ cũng đòi hỏi cấu trúc đòn bẩy tài chính và dòng tiền vận hành phải được quản trị chặt chẽ để tránh áp lực chi phí lãi vay.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới đầu tư cần theo dõi tiến độ pháp lý của các dự án trọng điểm như metro và khu công nghiệp mới. Các mốc thời gian cụ thể về kế hoạch IPO đơn vị thành viên hoặc các thương vụ M&A tiếp theo sẽ là tâm điểm dòng tiền."
+      ],
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "Sự kiện một công ty lần đầu tiên chào bán các phần vốn sở hữu của mình ra công chúng rộng rãi.",
+          "context": "Becamex dự tính huy động nguồn lực thông qua hoạt động IPO các đơn vị thành viên để phục vụ kế hoạch vốn lớn.",
+          "quiz": {
+            "question": "Bản chất của hoạt động IPO là gì?",
+            "options": [
+              "Đưa phần vốn sở hữu lần đầu tiên ra công chúng và giao dịch rộng rãi",
+              "Mua lại toàn bộ một đối thủ cạnh tranh trên cùng lĩnh vực",
+              "Phát hành thêm giấy nợ dài hạn để trả các khoản vay cũ",
+              "Tạm ngừng giao dịch để tái cấu trúc bộ máy quản trị"
+            ],
+            "correctIndex": 0,
+            "explanation": "IPO (Initial Public Offering) là bước chuyển đổi từ công ty nội bộ thành công ty đại chúng."
+          }
+        }
+      ]
+    },
     {
       "id": "art_be95567bc3",
       "title": "Vinamilk chốt ngày miễn nhiệm Tổng Giám đốc Mai Kiều Liên sau 34 năm",
@@ -4157,739 +4409,6 @@
         "Nhà đầu tư cần theo dõi động thái khắc phục hậu quả và các biện pháp điều chỉnh hoạt động nghiệp vụ của CASC theo yêu cầu từ UBCKNN. Ngoài ra, mức độ tuân thủ quy định cho vay tại các công ty cùng quy mô cũng cần được kiểm tra kỹ lưỡng trong thời gian tới."
       ],
       "terms": []
-    },
-    {
-      "id": "art_0e0e8f58d8",
-      "title": "Shark Thủy nhận án chung thân trong vụ án lừa đảo hơn 8.400 tỷ đồng",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798102450645-17981024516771926860730.jpg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "Tòa án nhân dân TP. Hà Nội tuyên án chung thân đối với Nguyễn Ngọc Thủy (Shark Thủy) cùng 28 đồng phạm trong vụ án lừa đảo chiếm đoạt tài sản và đưa hối lộ với số tiền lên tới hơn 8.459 tỷ đồng.",
-      "highlights": [
-        "Hơn 8.459 tỷ đồng tổng số tiền bị chiếm đoạt",
-        "29 bị cáo bị đưa ra xét xử trong vụ án sơ thẩm",
-        "Mức án chung thân tuyên cho bị cáo chính Nguyễn Ngọc Thủy"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nNgày 24/12, Hội đồng xét xử sơ thẩm Tòa án nhân dân (TAND) TP. Hà Nội đã tuyên án bị cáo Nguyễn Ngọc Thủy (Shark Thủy) cùng 28 đồng phạm. Bị cáo Nguyễn Ngọc Thủy nhận án chung thân về hai tội \"Lừa đảo chiếm đoạt tài sản\" và \"Đưa hối lộ\", với tổng số tiền bị chiếm đoạt được xác định lên tới hơn 8.459 tỷ đồng.",
-        "## Tác động thực tế\nThông tin tiêu cực này gióng lên hồi chuông cảnh tỉnh về rủi ro pháp lý và minh bạch tài chính tại các doanh nghiệp ngoài sàn cũng như các kênh huy động vốn phi truyền thống. Sức ép tâm lý có thể lan rộng đối với các nhà đầu tư cá nhân khi cơ quan chức năng siết chặt quản lý các hình thức huy động vốn có dấu hiệu bất minh.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi các phán quyết tiếp theo về việc thu hồi tài sản và phương án bồi thường cho các nạn nhân bị chiếm đoạt tiền. Việc thực thi pháp luật quyết liệt trong các vụ án hình sự kinh tế lớn tiếp tục là tâm điểm giám sát của toàn hệ thống."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_bbd3a31cc7",
-      "title": "Toàn bộ cổ phiếu HNX chuyển giao sang HoSE, thị trường bước vào giai đoạn vận hành chung",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-rao-sao-188261224151651892.chn",
-      "image": "",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Toàn bộ 299 cổ phiếu niêm yết từ HNX được chuyển giao sang HoSE trong một đợt duy nhất, đánh dấu bước ngoặt tập trung hóa thị trường trước khi chính thức giao dịch dưới một mái nhà chung từ ngày 28/12.",
-      "highlights": [
-        "299 cổ phiếu chuyển giao toàn bộ từ HNX sang HoSE",
-        "2 phiên tạm ngừng giao dịch vào ngày 24 và 25/12",
-        "Ngày 28/12 là mốc chính thức vận hành tập trung"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nSự kiện chuyển giao toàn bộ 299 cổ phiếu niêm yết từ Sở Giao dịch Chứng khoán Hà Nội (HNX) sang Sở Giao dịch Chứng khoán TP. Hồ Chí Minh (HoSE) diễn ra trong một đợt duy nhất. Sau hai phiên tạm ngừng giao dịch vào ngày 24 và 25/12 để hoàn tất thủ tục chuyển đổi kỹ thuật, thị trường sẽ chính thức vận hành tập trung dưới một mái nhà duy nhất từ ngày 28/12.",
-        "## Tác động thực tế\nViệc hợp nhất hai sàn giao dịch giúp tối ưu hóa hạ tầng kỹ thuật, giảm thiểu sự phân mảnh và tạo điều kiện thuận lợi để đón dòng vốn ngoại cũng như các quỹ đầu tư lớn quy tụ về một trung tâm giao dịch duy nhất. Các mã chuyển sàn có cơ hội tái định vị mức P/E và gia tăng độ nhận diện với các tổ chức lớn.",
-        "## Điểm cần theo dõi tiếp\nThị trường cần theo dõi sát diễn biến thanh khoản và sự ổn định của hệ thống kỹ thuật trong các phiên giao dịch đầu tiên sau khi vận hành chung vào ngày 28/12. Khả năng thích ứng của các hệ thống giao dịch công ty chứng khoán cũng là yếu tố quan trọng."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_1900dc8689",
-      "title": "Ngành ngân hàng ghi nhận kết quả cơ bản và toàn diện trong năm 2026",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/thong-doc-pham-duc-an-ket-qua-nganh-ngan-hang-2026-dat-co-ban-toan-dien-188261224161604318.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798103683729-17981036847621134455723.jpg",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-24",
-      "summary": "Chiều 24/12/2026, Ngân hàng Nhà nước tổ chức hội nghị tổng kết năm 2026, ghi nhận kết quả hoạt động toàn ngành đạt mức cơ bản và toàn diện trước khi bước vào triển khai nhiệm vụ năm 2027.",
-      "highlights": [
-        "Hơn 3.000 đại biểu tham dự hội nghị trực tuyến",
-        "Ngày 24/12/2026 diễn ra sự kiện tổng kết ngành",
-        "Nhiệm vụ năm 2027 được triển khai ngay tại hội nghị"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính\nChiều ngày 24/12/2026, Ngân hàng Nhà nước Việt Nam (NHNN) tổ chức Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 ngành Ngân hàng. Sự kiện được kết nối trực tuyến tới các điểm cầu khu vực với sự tham gia của hơn 3.000 đại biểu, đánh giá kết quả hoạt động toàn ngành đạt được mức độ cơ bản và toàn diện.",
-        "## Tác động thực tế\nBáo cáo tổng kết khẳng định sự ổn định của hệ thống các tổ chức tín dụng trong việc duy trì huyết mạch cung ứng vốn cho nền kinh tế xuyên suốt năm qua. Định hướng chính sách từ cơ quan quản lý tại hội nghị sẽ làm kim chỉ nam cho chiến lược phân bổ nguồn vốn và kiểm soát rủi ro của toàn hệ thống trong năm tiếp theo.",
-        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần chờ đợi các văn bản hướng dẫn chi tiết và chỉ tiêu điều hành cụ thể cho năm 2027 từ cơ quan quản lý tiền tệ. Các chỉ số về chất lượng tài sản và tăng trưởng quy mô toàn hệ thống trong báo cáo kiểm toán năm sẽ là tâm điểm tiếp theo."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_cbb47517e4",
-      "title": "LPBank bất ngờ thay đổi nhân sự cấp cao tại vị trí Chủ tịch HĐQT",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/lpbank-bat-ngo-thay-chu-tich-hdqt-nguoi-giu-ghe-nong-la-nu-lanh-dao-sinh-nam-1981-188261224134844607.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798094861348-1798094861608716677705-0-88-630-1096-crop-17980949074682140897783.png",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-24",
-      "summary": "LPBank bổ nhiệm bà Dương Hoài Liên làm Chủ tịch HĐQT thay ông Hồ Nam Tiến chuyển sang làm Phó Chủ tịch Thường trực.",
-      "highlights": [
-        "Bà Dương Hoài Liên sinh năm 1981 giữ chức Chủ tịch HĐQT LPBank",
-        "Ông Hồ Nam Tiến chuyển sang giữ chức Phó Chủ tịch Thường trực"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "LPBank vừa công bố quyết định thay đổi nhân sự cấp cao khi bầu bà Dương Hoài Liên (sinh năm 1981) đảm nhận vị trí Chủ tịch HĐQT. Trong khi đó, nhân sự tiền nhiệm là ông Hồ Nam Tiến chuyển sang nhận trọng trách làm Phó Chủ tịch Thường trực.",
-        "## Tác động thực tế",
-        "Việc kiện toàn bộ máy lãnh đạo cấp cao này phản ánh bước chuyển dịch chiến lược nhân sự tại nhà băng trong giai đoạn hiện tại. Dù vậy, tác động trực tiếp đến các chỉ số tài chính cốt lõi như NIM hay tỷ lệ bao phủ nợ xấu cần thời gian kiểm chứng qua các nghị quyết tiếp theo.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư nên quan sát định hướng chiến lược kinh doanh dưới thời lãnh đạo mới cũng như phản ứng của cổ đông lớn. Các tài liệu họp Đại hội đồng cổ đông tới sẽ là cơ sở quan trọng để đánh giá lộ trình phát triển."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_af2e382510",
-      "title": "Cổ phiếu BAB tăng trần 5 phiên liên tiếp trước khi chuyển sàn giao dịch",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/co-phieu-bab-tang-tran-5-phien-truoc-khi-chuyen-nha-sang-hose-830-1526932.htm",
-      "image": "https://image.vietstock.vn/2026/12/24/bab-2_84585.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Mã giao dịch BAB của Ngân hàng TMCP Bắc Á ghi nhận 5 phiên tăng trần liên tiếp từ 17-23/12 trước sự kiện chuyển sang HOSE.",
-      "highlights": [
-        "Mã BAB tăng trần 5 phiên liên tiếp từ 17-23/12",
-        "Chuyển từ sàn HNX sang giao dịch trên sàn HOSE"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trước thời điểm rời sàn HNX để chuyển sang giao dịch trên sàn HOSE, cổ phiếu BAB của Ngân hàng TMCP Bắc Á đã có chuỗi bứt phá mạnh mẽ với 5 phiên tăng trần liên tiếp trong khoảng thời gian từ ngày 17 đến 23/12.",
-        "## Tác động thực tế",
-        "Đợt tăng giá mạnh phản ánh kỳ vọng của dòng tiền vào sự kiện nâng hạng hoặc đổi sàn, nơi có bộ tiêu chuẩn niêm yết và quy mô thanh khoản tiềm năng khác biệt. Điều này có thể cải thiện định giá P/B ngắn hạn của nhà băng nhưng cũng đi kèm rủi ro điều chỉnh kỹ thuật sau nhịp tăng nóng.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi sát diễn biến thanh khoản thực tế và biên độ giao dịch của mã này trong những phiên đầu tiên chính thức lên sàn HOSE. Áp lực chốt lời từ nhóm cổ đông mua ở vùng giá thấp là biến số cần đề phòng."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_3a6c18c9a4",
-      "title": "Tự doanh công ty chứng khoán mua ròng phiên thứ tư liên tiếp dồn lực vào GMD",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
-      "image": "https://image.vietstock.vn/2026/12/23/ca-map-chung-khoan-1-2_1730228.jpg",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Khối tự doanh tiếp tục mua ròng phiên thứ tư liên tiếp tập trung vào GMD trong bối cảnh thanh khoản thị trường co hẹp cuối năm.",
-      "highlights": [
-        "Tự doanh mua ròng phiên thứ tư liên tiếp",
-        "Dồn lực mua vào mã GMD",
-        "Khối ngoại quay lại bán ròng nhưng cường độ nhẹ hơn trước"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong bối cảnh toàn thị trường chịu áp lực giảm điểm và thanh khoản co hẹp dần về cuối năm, khối tự doanh công ty chứng khoán vẫn duy trì chuỗi mua ròng phiên thứ tư liên tiếp, trong đó dòng tiền tập trung dồn lực mạnh vào mã GMD. Ở chiều ngược lại, khối ngoại tiếp tục bán ròng nhưng cường độ đã giảm nhẹ đáng kể so với các giai đoạn trước.",
-        "## Tác động thực tế",
-        "Động thái miệt mài gom hàng của tự doanh giữa lúc thanh khoản ảm đạm cho thấy tín hiệu tích cực về việc đỡ giá và chọn lọc các tài sản có nền tảng cơ bản vững chắc. Điều này giúp củng cố niềm tin ngắn hạn cho nhóm cổ đông nắm giữ các mã trọng điểm được gom.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần tiếp tục theo dõi thống kê giao dịch của khối tự doanh và khối ngoại trong các phiên tới để xác định đây là chiến lược lướt sóng ngắn hạn hay xu hướng tích lũy dài hạn. Sự hồi phục của tổng giá trị khớp lệnh toàn sàn cũng là yếu tố quyết định đà hồi phục."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_1db8f3d69b",
-      "title": "Giá xăng dầu đồng loạt điều chỉnh tăng",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-xange107-1798096246-7651-1798096269.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Zd0r9N8RMfAylC-vrTIVgw",
-      "category": "finance",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "Từ 15h hôm nay, giá xăng và dầu trên thị trường đồng loạt tăng theo diễn biến năng lượng thế giới.",
-      "highlights": [
-        "Thời điểm áp dụng từ 15h ngày 24/12",
-        "Mức tăng dao động từ 140 đến 590 đồng một lít, kg",
-        "Biến động dựa trên diễn biến thị trường năng lượng thế giới"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Từ 15h hôm nay, giá xăng và dầu trên thị trường đồng loạt điều chỉnh tăng với biên độ từ 140 đến 590 đồng một lít hoặc kg. Đợt điều chỉnh này bám sát các biến động thực tế của thị trường năng lượng thế giới.",
-        "## Tác động thực tế",
-        "Việc chi phí năng lượng đầu vào nhích lên làm gia tăng áp lực trực tiếp lên chi phí vận hành và giá vốn hàng bán của các doanh nghiệp thuộc nhóm ngành logistics, vận tải và sản xuất có tỷ trọng tiêu thụ nhiên liệu lớn. Biên lợi nhuận gộp của các đơn vị này có thể bị thu hẹp nếu không kịp chuyển dịch chi phí sang giá bán cuối cùng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao xu hướng giá dầu Brent và WTI trên thị trường quốc tế trong các kỳ điều hành kế tiếp. Đồng thời, cần quan sát phản ứng giá cước vận tải nội địa để đánh giá mức độ chịu đựng của các nhóm ngành phụ thuộc năng lượng."
-      ],
-      "terms": [
-        {
-          "term": "Biên lợi nhuận gộp",
-          "meaning": "Tỷ lệ phần trăm doanh thu còn lại sau khi trừ đi giá vốn hàng bán, phản ánh năng lực quản ⱡ lý chi phí sản xuất.",
-          "context": "Chi phí năng lượng tăng làm gia tăng giá vốn, qua đó thu hẹp biên lợi nhuận gộp của các doanh nghiệp vận tải.",
-          "quiz": {
-            "question": "Biên lợi nhuận gộp thể hiện điều gì?",
-            "options": [
-              "Tỷ lệ phần trăm lợi nhuận còn lại sau khi trừ giá vốn hàng bán",
-              "Tổng số tiền lãi vay phải trả trong kỳ",
-              "Tỷ lệ cổ tức chia cho cổ đông hàng năm",
-              "Mức chênh lệch giữa tài sản ngắn hạn và nợ ngắn hạn"
-            ],
-            "correctIndex": 0,
-            "explanation": "Biên lợi nhuận gộp đo lường khả năng sinh lời trực tiếp từ hoạt động sản xuất, kinh doanh cốt lõi trước khi trừ chi phí vận hành và tài chính."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_d846e594b8",
-      "title": "Mỹ và Trung Quốc gia hạn thỏa thuận thương mại song phương",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/ap26134116795986-1798084525-2857-1798084686.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BxCbB0kBKx2AikBQIn7ooA",
-      "category": "macro",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Quan chức Mỹ thông báo gia hạn thêm 6 tháng các cam kết về khoáng sản và giảm thuế với Trung Quốc.",
-      "highlights": [
-        "Thời gian gia hạn thêm 6 tháng",
-        "Lĩnh vực áp dụng gồm đất hiếm và khoáng sản",
-        "Duy trì các thỏa thuận giảm thuế nhập khẩu hai bên đạt được từ năm ngoái"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Các quan chức Mỹ chính thức thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng đối với thỏa thuận đình chiến thương mại. Nội dung gia hạn tập trung vào các cam kết về đất hiếm, khoáng sản và chính sách giảm thuế nhập khẩu mà hai bên đã thiết lập từ năm trước.",
-        "## Tác động thực tế",
-        "Việc duy trì ổn định quan hệ thương mại giữa hai nền kinh tế lớn giúp giảm thiểu rủi ro đứt gãy chuỗi cung ứng toàn cầu, tạo tâm lý tích cực cho các hoạt động thương mại quốc tế và chuỗi cung ứng linh kiện, nguyên vật liệu phục vụ sản xuất.",
-        "## Điểm cần theo dõi tiếp",
-        "Thị trường cần tiếp tục theo dõi các động thái ngoại giao tiếp theo khi thời hạn 6 tháng gia hạn kết thúc. Các quyết định chính sách dài hạn hơn đối với chuỗi cung ứng vật liệu chiến lược sẽ là tâm điểm định hướng dòng tiền."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_c2fb49f52d",
-      "title": "Shark Thủy bị tuyên án chung thân trong vụ án lừa đảo và đưa hối lộ",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-shuy-bi-tuyen-an-chung-than-188261224155438821.chn",
-      "image": "",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "Tòa án nhân dân TP. Hà Nội tuyên án chung thân đối với bị cáo Nguyễn Ngọc Thủy cùng các đồng phạm.",
-      "highlights": [
-        "Số tiền bị chiếm đoạt xác định lên tới hơn 8.459 tỷ đồng",
-        "Bị cáo Nguyễn Ngọc Thủy (Shark Thủy) nhận án chung thân về hai tội lừa đảo và đưa hối lộ",
-        "Tổng số lượng bị cáo trong vụ án là 29 người"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Hội đồng xét xử sơ thẩm Tòa án nhân dân TP. Hà Nội đã tuyên án bị cáo Nguyễn Ngọc Thủy (Shark Thủy) và 28 đồng phạm trong vụ án lừa đảo chiếm đoạt tài sản và đưa hối lộ. Tổng số tiền bị chiếm đoạt được cơ quan chức năng xác định lên tới hơn 8.459 tỷ đồng, trong đó bị cáo chủ mưu nhận mức án chung thân.",
-        "## Tác động thực tế",
-        "Thông tin này củng cố nỗ lực thanh lọc thị trường tài chính và xử lý nghiêm minh các sai phạm pháp lý của cơ quan quản lý. Dù mang tính chất đơn lẻ của vụ án hình sự, sự kiện này tác động mạnh đến tâm lý thận trọng của công chúng đối với các kênh huy động vốn phi truyền thống.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi các bước tiếp theo trong quá trình thi hành án, các phương án thu hồi tài sản nhằm khắc phục hậu quả cho người bị hại, cũng như các động thái giám sát chặt chẽ hơn từ cơ quan chức năng đối với hoạt động phát hành và huy động vốn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_c51130173c",
-      "title": "VN-Index bốc hơi 34 điểm, thủng mốc 1.600 điểm",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798099862327-17980998630561617846499.jpg",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "Áp lực bán lan rộng trên hầu hết các nhóm ngành khiến VN-Index đánh mất mốc 1.600 điểm, lùi về vùng thấp mới.",
-      "highlights": [
-        "VN-Index giảm mạnh 34 điểm",
-        "Đánh mất mốc 1.600 điểm",
-        "Áp lực bán lan rộng toàn thị trường"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thị trường ghi nhận cú sụt giảm mạnh khi VN-Index bất ngờ 'bốc hơi' 34 điểm, chính thức đánh mất mốc 1.600 điểm và lùi về vùng thấp mới. Áp lực xả hàng diễn ra diện rộng trên hầu hết các nhóm ngành mà không có sự phân hóa đáng kể.",
-        "## Tác động thực tế",
-        "Diễn biến này tạo áp lực tâm lý lớn cho dòng tiền ngắn hạn và có thể kích hoạt hiện tượng giải chấp ở các tài khoản sử dụng đòn bẩy cao. Định giá toàn thị trường bị ép xuống mức hấp dẫn hơn, tuy nhiên rủi ro ngắn hạn tăng cao khi xu hướng hỗ trợ chưa rõ ràng.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần quan sát lực cầu bắt đáy tại các vùng hỗ trợ mạnh tiếp theo và phản ứng của thanh khoản trong những phiên tới. Đồng thời, cần quản trị chặt tỷ trọng danh mục để tránh rủi ro biến động diện rộng."
-      ],
-      "terms": [
-        {
-          "term": "Call Margin",
-          "meaning": "Yêu cầu bổ sung tài sản đảm bảo khi tỷ lệ đòn bẩy vượt ngưỡng an toàn",
-          "context": "Nhịp giảm sâu 34 điểm có thể kích hoạt các lệnh gọi ký quỹ tại nhiều tài khoản",
-          "quiz": {
-            "question": "Khi nào nhà đầu tư nhận được thông báo Call Margin?",
-            "options": [
-              "Khi giá trị tài sản ròng giảm xuống dưới tỷ lệ ký quỹ duy trì",
-              "Khi tài khoản đạt lợi nhuận tối đa",
-              "Khi mở tài khoản giao dịch mới",
-              "Khi đặt lệnh mua cổ phiếu giá trần"
-            ],
-            "correctIndex": 0,
-            "explanation": "Call Margin xảy ra khi giá trị tài sản giảm mạnh khiến tỷ lệ vay vượt quá mức cho phép của công ty."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_ece55fd825",
-      "title": "Ngân hàng huy động chứng chỉ tiền gửi lãi suất 8,9%/năm",
-      "source": "CafeF Tài chính - Ngân hàng",
-      "url": "https://cafef.vn/ngan-hang-huy-dong-tien-gui-lai-suat-toi-89-nam-khach-hang-duoc-cam-lai-truoc-188261224154928115.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798102129676-17981021299281451262322.jpeg",
-      "category": "banking",
-      "impact": "neutral",
-      "publishedAt": "2026-12-24",
-      "summary": "Ngân hàng mở đợt phát hành 5.000 tỷ đồng chứng chỉ tiền gửi lãi suất đến 8,9%/năm, trả lãi ngay từ đầu kỳ, mua tối thiểu 100 triệu đồng.",
-      "highlights": [
-        "Quy mô phát hành 5.000 tỷ đồng chứng chỉ tiền gửi",
-        "Mức lãi suất huy động lên tới 8,9%/năm",
-        "Khách hàng được cầm lãi trước ngay từ đầu kỳ"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Một nhà băng vừa triển khai đợt phát hành 5.000 tỷ đồng chứng chỉ tiền gửi với mức lãi suất lên tới 8,9%/năm. Điểm đáng chú ý là khách hàng được nhận khoản lãi ngay từ đầu kỳ, với hạn mức mua tối thiểu là 100 triệu đồng.",
-        "## Tác động thực tế",
-        "Động thái này phản ánh nhu cầu hút dòng tiền trung và dài hạn của nhà băng nhằm đáp ứng các tỷ lệ an toàn thanh khoản hoặc chuẩn bị cho nhu cầu vốn chu kỳ mới. Mức chi phí đầu vào cao này sẽ gây áp lực lên chi phí vốn của tổ chức phát hành trong thời gian tới.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi sát phản ứng của các nhà băng khác trong việc điều chỉnh biểu lãi suất huy động để giữ chân dòng vốn nhàn rỗi. Tác động từ chi phí đầu vào tăng cao này đến biên độ thu nhập ròng cũng là yếu tố cần đánh giá kỹ."
-      ],
-      "terms": [
-        {
-          "term": "NIM",
-          "meaning": "Chênh lệch giữa thu nhập từ lãi và chi phí đi vay của tổ chức tín dụng",
-          "context": "Việc phát hành chứng chỉ lãi suất cao 8,9%/năm sẽ gây áp lực trực tiếp lên chỉ số này",
-          "quiz": {
-            "question": "Chỉ số NIM thể hiện điều gì của tổ chức tín dụng?",
-            "options": [
-              "Hiệu quả sinh lời từ hoạt động trung gian tài chính",
-              "Tổng quy mô nợ xấu cần xử lý",
-              "Tỷ lệ an toàn vốn tối thiểu",
-              "Khối lượng giao dịch giấy tờ có giá"
-            ],
-            "correctIndex": 0,
-            "explanation": "NIM đo lường biên độ sinh lời từ chênh lệch giữa lãi suất cho vay và chi phí huy động."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_c711f63124",
-      "title": "Cổ phiếu BAB tăng trần 5 phiên trước khi chuyển sang HOSE",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/co-phieu-bab-tangktrantruockhichuyennha-sanghose-830-1526932.htm",
-      "image": "",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Cổ phiếu của Ngân hàng TMCP Bắc Á (HNX: BAB) tăng trần 5 phiên liên tiếp từ 17-23/12 trước khi chuyển từ HNX sang HOSE.",
-      "highlights": [
-        "Mã BAB tăng trần 5 phiên liên tiếp (17-23/12)",
-        "Chuẩn bị chuyển sàn giao dịch từ HNX sang HOSE",
-        "Tổ chức phát hành: Ngân hàng TMCP Bắc Á"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Mã BAB của Ngân hàng TMCP Bắc Á ghi nhận chuỗi tăng trần 5 phiên liên tiếp trong khoảng thời gian từ ngày 17 đến 23/12. Đợt tăng kịch trần này diễn ra ngay trước thời điểm cổ phiếu chính thức rời sàn HNX để chuyển sang giao dịch trên sàn HOSE.",
-        "## Tác động thực tế",
-        "Hiệu ứng chuyển sàn thường tạo tâm lý kỳ vọng lớn về việc nâng hạng thanh khoản, thu hút các quỹ đầu tư lớn và cải thiện định giá. Tuy nhiên, đà tăng nóng liên tục cũng đi kèm rủi ro điều chỉnh kỹ thuật khi mã này chính thức đổi sàn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát ngày giao dịch đầu tiên trên HOSE, thanh khoản khớp lệnh thực tế và biến động giá khi nguồn cung chốt lời ngắn hạn xuất hiện. Việc tuân thủ kỷ luật giao dịch quanh vùng giá cao là rất cần thiết."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_562bd64f3b",
-      "title": "HD Securities chào sàn HOSE với vốn hóa 1,8 tỷ USD",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/hd-securities-chao-san-hose-ngay-31-12-von-hoa-18-ty-usd-sau-thuong-vu-ipo-ky-luc-18826122412153254.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798089200683-17980892013161103056790-0-53-630-1061-crop-17980892197022009373297.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "HD Securities được HOSE chấp thuận niêm yết hơn 1,2 tỷ cổ phiếu HDX với giá tham chiếu 38.900 đồng/cổ phiếu, chính thức chào sàn ngày 31/12/2026.",
-      "highlights": [
-        "Hơn 1,2 tỷ cổ phiếu HDX niêm yết trên HOSE",
-        "Giá tham chiếu chào sàn 38.900 đồng/cổ phiếu",
-        "Vốn hóa đạt gần 47.400 tỷ đồng (1,8 tỷ USD)"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Ngay sau thương vụ IPO lập kỷ lục trong 5 năm, HD Securities chính thức được HOSE chấp thuận niêm yết hơn 1,2 tỷ cổ phiếu HDX. Giá tham chiếu trong phiên giao dịch đầu tiên ngày 31/12/2026 là 38.900 đồng/cổ phiếu, tương ứng quy mô vốn hóa đạt gần 47.400 tỷ đồng (1,8 tỷ USD).",
-        "## Tác động thực tế",
-        "Sự kiện quy mô lớn này giúp củng cố niềm tin vào năng lực hấp thụ của sàn HOSE trong giai đoạn cuối năm, đồng thời nâng cao tính thanh khoản và chuẩn hóa định giá P/E cho các định chế tài chính - đầu tư hàng đầu Việt Nam khi tiếp cận dòng vốn toàn cầu.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát diễn biến cung cầu và biến động biên độ trong phiên giao dịch chào sàn ngày 31/12/2026. Cần quan sát thêm lực mua ròng từ khối ngoại sau khi mã HDX chính thức gia nhập rổ hàng hóa trên HOSE."
-      ],
-      "terms": [
-        {
-          "term": "P/E",
-          "meaning": "Hệ số đo lường tỷ lệ giữa giá hiện tại so với mức sinh lời của một đơn vị thu nhập ròng.",
-          "context": "Mức định giá P/E của HD Securities sẽ được thị trường thiết lập lại sau khi chào sàn với vốn hóa 1,8 tỷ USD.",
-          "quiz": {
-            "question": "Hệ số P/E cao thường phản ánh điều gì về kỳ vọng của thị trường?",
-            "options": [
-              "Kỳ vọng tăng trưởng cao hoặc định giá đang đắt",
-              "Doanh nghiệp sắp phá sản",
-              "Tỷ suất cổ tức luôn ở mức thấp tuyệt đối",
-              "Quy mô tài sản ngắn hạn vượt trội nợ phải trả"
-            ],
-            "correctIndex": 0,
-            "explanation": "P/E cao cho thấy thị trường kỳ vọng lớn vào triển vọng phát triển hoặc sẵn sàng trả giá cao hơn cho mỗi đồng sinh lời."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_00928f1088",
-      "title": "Vinhomes phát hành 3.000 tỷ đồng trái phiếu riêng lẻ",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/vinhomes-chuan-bi-phat-hanh-them-3000-ty-dong-trai-phieu-18826122411183634.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798085886653-17980858871711569230939.jpg",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-24",
-      "summary": "Vinhomes thông qua kế hoạch chào bán 3.000 tỷ đồng giấy tờ có giá dạng riêng lẻ trong năm 2026 với kỳ hạn 36 tháng.",
-      "highlights": [
-        "Quy mô đợt phát hành đạt 3.000 tỷ đồng",
-        "Kỳ hạn cố định 36 tháng",
-        "Có áp dụng tài sản bảo đảm kèm theo"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Vinhomes vừa thông qua kế hoạch chào bán và phát hành 3.000 tỷ đồng trái phiếu riêng lẻ trong năm 2026. Lô giấy tờ có giá này mang kỳ hạn 36 tháng và đi kèm điều kiện có tài sản bảo đảm.",
-        "## Tác động thực tế",
-        "Động thái huy động thêm 3.000 tỷ đồng qua kênh nợ trung hạn giúp doanh nghiệp chủ động bổ sung nguồn lực tài chính thực hiện các dự án quy mô lớn. Việc sử dụng tài sản bảo đảm cũng giúp nâng cao độ an toàn nhằm thu hút các tổ chức tài chính tham gia.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao mức lãi suất phát hành cụ thể và danh tính các tổ chức mua trọn lô giấy tờ có giá này. Cần quan sát khả năng hấp thụ của dòng tiền qua kênh phát hành riêng lẻ vào giai đoạn cuối năm 2026."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_f4ad263178",
-      "title": "Giá vàng thế giới vượt mốc 3.600 USD/ounce",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/gia-vang-the-gioi-bat-tang-sjc-van-dung-im-188261224110117989.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798084828647-1798084830688694529581-46-0-590-870-crop-17980848677931827609689.webp",
-      "category": "stocks",
-      "impact": "neutral",
-      "publishedAt": "2026-12-24",
-      "summary": "Giá vàng thế giới sáng 24/12 bật tăng hơn 30 USD/ounce vượt mốc 3.600 USD/ounce, trong khi giá vàng miếng SJC giữ nguyên ở mức 134,5 triệu đồng/lượng.",
-      "highlights": [
-        "Vàng thế giới bật tăng hơn 30 USD/ounce",
-        "Vượt mốc 3.600 USD/ounce vào sáng 24/12",
-        "Vàng miếng SJC đi ngang ở mức bán ra 134,5 triệu đồng/lượng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Giá vàng thế giới sáng 24/12 ghi nhận nhịp bật tăng hơn 30 USD/ounce, chính thức vượt mốc 3.600 USD/ounce. Tuy nhiên, diễn biến trong nước lại đi ngược khi giá vàng miếng SJC tiếp tục đứng im, duy trì mức bán ra cố định 134,5 triệu đồng/lượng.",
-        "## Tác động thực tế",
-        "Sự cách biệt lớn giữa nhịp tăng của thế giới và sự đi ngang của thị trường nội địa khiến biên độ chênh lệch giá bị thu hẹp đáng kể. Điều này phản ánh rõ nét sự can thiệp và kiểm soát cung cầu từ các biện pháp quản lý hành chính trong nước.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần tiếp tục theo dõi sát đà biến động của kim loại quý thế giới quanh ngưỡng 3.600 USD/ounce trong các phiên tới. Theo dõi thêm phản ứng điều chỉnh giá bán trong nước của các nhà vàng khi áp lực quốc tế gia tăng."
-      ],
-      "terms": [
-        {
-          "term": "Bid-Ask Spread",
-          "meaning": "Khoảng cách chênh lệch giữa mức giá người mua sẵn sàng trả và mức giá người bán đưa ra trên thị trường.",
-          "context": "Chênh lệch giữa giá thế giới và giá bán SJC biến động mạnh tạo ra bài toán quản trị trạng thái cho người mua.",
-          "quiz": {
-            "question": "Khoảng cách giữa giá mua và giá bán rộng thường mang lại hệ quả gì cho người giao dịch ngắn hạn?",
-            "options": [
-              "Rủi ro lỗ ngay lập tức khi vừa khớp lệnh mua xong",
-              "Tăng mạnh tính thanh khoản cho toàn bộ hệ thống",
-              "Loại bỏ hoàn toàn biến động giá quốc tế",
-              "Đảm bảo biên lợi nhuận cố định cho người mua"
-            ],
-            "correctIndex": 0,
-            "explanation": "Khi khoảng cách mua - bán rộng, người mua phải chờ giá tăng vượt qua biên độ này mới có thể hòa vốn hoặc có lãi."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_f311411d2c",
-      "title": "Doanh nghiệp của tỷ phú Trần Bá Dương khởi công tuyến metro Thủ Thiêm – Long Thành",
-      "source": "CafeF Bất động sản",
-      "url": "https://cafef.vn/doanh-nghiep-cua-ty-phu-tran-ba-duong-du-kien-khoi-cong-tuyen-duong-sat-5-ty-usd-noi-thanh-pho-giau-nhat-viet-nam-voi-sieu-san-bay-16-ty-usd-ngay-trong-quy-i-2027-188261224111605013.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798085653321-1798085653622309103513.jpg",
-      "category": "realestate",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Doanh nghiệp của tỷ phú Trần Bá Dương dự kiến khởi công tuyến đường sắt 5 tỷ USD nối Thủ Thiêm với sân bay Long Thành trong quý I/2027.",
-      "highlights": [
-        "Vốn đầu tư tuyến đường sắt: 5 tỷ USD",
-        "Vốn đầu tư siêu sân bay: 16 tỷ USD",
-        "Thời gian khởi công dự kiến: Quý I/2027 và hoàn thành năm 2030"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Doanh nghiệp của tỷ phú Trần Bá Dương chuẩn bị khởi công tuyến metro Thủ Thiêm – Long Thành với tổng mức đầu tư 5 tỷ USD ngay trong quý I/2027, nhằm kết nối trực tiếp đô thị lớn với siêu sân bay Long Thành trị giá 16 tỷ USD và dự kiến hoàn thành vào năm 2030.",
-        "## Tác động thực tế",
-        "Dự án hạ tầng quy mô lớn này tạo hiệu ứng lan tỏa mạnh mẽ cho giá trị quỹ đất khu vực lân cận, đồng thời mở ra cơ hội việc làm và thúc đẩy biên lợi nhuận gộp của các nhà thầu xây dựng, vật liệu xây dựng cũng như các dự án đô thị dọc tuyến.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát tiến độ giải phóng mặt bằng, phương án thu xếp nguồn vốn 5 tỷ USD của doanh nghiệp và các thủ tục pháp lý trước thời điểm quý I/2027. Liệu các mốc thời gian hoàn thành vào năm 2030 có được bảo đảm theo đúng kế hoạch đề ra hay không?"
-      ],
-      "terms": [
-        {
-          "term": "biên lợi nhuận gộp",
-          "meaning": "Tỷ lệ phần trăm giữa lợi nhuận gộp và doanh thu thuần, đo lường khả năng sinh lời từ hoạt động bán hàng trước khi trừ chi phí vận hành.",
-          "context": "Giúp đánh giá khả năng tối ưu hóa chi phí thi công và vật liệu của các nhà thầu khi tham gia dự án đường sắt tỷ đô này.",
-          "quiz": {
-            "question": "Chỉ số biên lợi nhuận gộp phản ánh điều gì về một doanh nghiệp?",
-            "options": [
-              "Khả năng sinh lời từ hoạt động cốt lõi trước chi phí quản lý",
-              "Tổng số tiền nợ vay phải trả trong kỳ",
-              "Biến động tỷ giá hối đoái ngoại tệ",
-              "Tốc độ tăng trưởng tài sản ròng"
-            ],
-            "correctIndex": 0,
-            "explanation": "Biên lợi nhuận gộp cho biết phần trăm doanh thu còn lại sau khi trừ giá vốn hàng bán, thể hiện hiệu quả kiểm soát chi phí sản xuất."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_2d4597567e",
-      "title": "VN-Index giảm 14 điểm, lùi sát mốc 1,600 điểm trong phiên 23/12",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-ve-sat-moc-1600-diem-1636-1526558.htm",
-      "image": "https://image.vietstock.vn/2026/12/23/ndtt-23-12-2026-1_943783.png",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "Thị trường ghi nhận sắc đỏ áp đảo, đẩy VN-Index giảm 14 điểm xuống 1,605.59 điểm trong phiên giao dịch ngày 23/12.",
-      "highlights": [
-        "VN-Index giảm 14 điểm (-0.86%), đóng cửa tại 1,605.59 điểm",
-        "Độ rộng toàn thị trường: 421 mã giảm, 243 mã tăng",
-        "Rổ VN30 ghi nhận 20 mã giảm, 9 mã tăng và 1 mã tham chiếu"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Kết thúc phiên giao dịch 23/12, VN-Index giảm 14 điểm tương đương 0.86%, lùi về mức 1,605.59 điểm. Trong khi đó, HNX-Index ngược dòng tăng 1.48 điểm lên 245.72 điểm. Sắc đỏ bao trùm toàn thị trường với 421 mã giảm áp đảo 243 mã tăng, và rổ VN30 ghi nhận tới 20 mã giảm giá.",
-        "## Tác động thực tế",
-        "Áp lực bán lan rộng trên các nhóm vốn hóa lớn làm gia tăng tâm lý thận trọng, đẩy định giá P/E của toàn sàn về vùng hấp dẫn hơn nhưng cũng kích hoạt rủi ro chạm ngưỡng Call Margin tại các tài khoản sử dụng tỷ lệ đòn bẩy tài chính cao.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát liệu mốc hỗ trợ tâm lý 1,600 điểm có được lực cầu mua giá rẻ bảo vệ hay không. Thanh khoản khớp lệnh và động thái giao dịch khối ngoại trong các phiên tới sẽ là chỉ báo then chốt cho xu hướng ngắn hạn."
-      ],
-      "terms": [
-        {
-          "term": "Call Margin",
-          "meaning": "Yêu cầu ký quỹ bổ sung từ công ty chứng khoán khi tỷ lệ tài sản sụt giảm dưới ngưỡng an toàn do giá tài sản lao dốc.",
-          "context": "Xuất hiện rủi ro kích hoạt khi VN-Index sụt giảm mạnh về sát mốc 1,600 điểm khiến tài khoản vay đòn bẩy suy yếu.",
-          "quiz": {
-            "question": "Hiện tượng Call Margin xảy ra khi nào?",
-            "options": [
-              "Tỷ lệ tài sản ròng trong tài khoản giảm xuống dưới mức ký quỹ tối thiểu",
-              "Khi thị trường tăng trần liên tiếp nhiều phiên",
-              "Doanh nghiệp phát hành thêm cổ phiếu ưu đãi",
-              "Lãi suất liên ngân hàng tăng đột biến"
-            ],
-            "correctIndex": 0,
-            "explanation": "Call Margin là thông báo yêu cầu nộp thêm tiền hoặc tài sản khi giá trị tài sản trong tài khoản vay ký quỹ vi phạm tỷ lệ an toàn."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_7484ea87db",
-      "title": "Ngân hàng lớn Nhật Bản rót hàng tỷ USD vào thị trường tín dụng Ấn Độ",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "image": "",
-      "category": "macro",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Các tập đoàn ngân hàng lớn của Nhật Bản đang rót khoản vốn quy mô tỷ USD vào làn sóng tăng trưởng tín dụng tại Ấn Độ.",
-      "highlights": [
-        "Quy mô đầu tư: Hàng tỷ USD",
-        "Lĩnh vực khai thác: Tín dụng",
-        "Bối cảnh: Các tổ chức cho vay phương Tây thận trọng mở rộng"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Các ngân hàng khổng lồ của Nhật Bản đang thực hiện các khoản đặt cược quy mô hàng tỷ USD vào đà bùng nổ tín dụng tại Ấn Độ. Động thái này diễn ra trong bối cảnh các tổ chức cho vay từ phương Tây tỏ ra thận trọng hơn khi cân nhắc mở rộng hoạt động tại thị trường này.",
-        "## Tác động thực tế",
-        "Dòng vốn ngoại cỡ từ Nhật Bản giúp gia tăng mạnh mẽ thanh khoản và nguồn cung tài chính cho các hoạt động vay vốn tại Ấn Độ. Điều này thúc đẩy chi phí huy động vốn cạnh tranh hơn và tạo đà bẩy cho các doanh nghiệp bản địa mở rộng quy mô hoạt động.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần theo dõi sát sao chiến lược giải ngân cụ thể của các nhà băng Nhật Bản và tác động từ các biến động tỷ giá đồng Yen đối với hiệu quả danh mục đầu tư dài hạn này. Liệu các rủi ro nợ xấu có gia tăng khi tốc độ tăng trưởng tín dụng duy trì ở mức cao hay không?"
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_6ef23b886f",
-      "title": "Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI",
-      "source": "VnExpress Kinh doanh",
-      "url": "https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/23/afp-d37v4qr-v1-highres-uspolit-1473-8378-1798024114.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TMBMAf8PzF_HZLb_eIWSDQ",
-      "category": "macro",
-      "impact": "neutral",
-      "publishedAt": "2026-12-24",
-      "summary": "Tổng thống Donald Trump cân nhắc ký dự luật siết xuất khẩu chip AI nhưng định hướng chỉ cấm các dòng tiên tiến nhất đối với thị trường Trung Quốc.",
-      "highlights": [
-        "Tổng thống Donald Trump cân nhắc ký dự luật siết xuất khẩu chip AI",
-        "Chỉ cấm bán các dòng tiên tiến nhất cho Trung Quốc"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, với quan điểm rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.",
-        "## Tác động thực tế",
-        "Động thái này có thể định hình lại chuỗi cung ứng công nghệ toàn cầu, tác động trực tiếp đến biên lợi nhuận gộp của các hãng sản xuất bán dẫn lớn và chiến lược tiếp cận thị trường của các công ty công nghệ đa quốc gia.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi văn bản pháp lý chính thức của dự luật khi được thông qua. Phản ứng trả đũa từ phía cơ quan quản lý Trung Quốc cũng là biến số quan trọng đối với các nhà cung cấp linh kiện lớn."
-      ],
-      "terms": [
-        {
-          "term": "biên lợi nhuận gộp",
-          "meaning": "Tỷ lệ phần trăm doanh thu còn lại sau khi trừ đi giá vốn hàng bán, phản ánh năng lực quản lý chi phí sản xuất trực tiếp.",
-          "context": "Chính sách hạn chế bán hàng công nghệ cao có thể làm thay đổi cấu trúc chi phí và ảnh hưởng trực tiếp đến chỉ số này của các hãng chip.",
-          "quiz": {
-            "question": "Chỉ số biên lợi nhuận gộp đo lường yếu tố nào?",
-            "options": [
-              "Hiệu quả sinh lời sau khi trừ giá vốn hàng bán",
-              "Tổng số tiền nợ vay trên tổng tài sản",
-              "Tốc độ tăng trưởng doanh thu hàng năm",
-              "Mức độ biến động của giá trị giao dịch"
-            ],
-            "correctIndex": 0,
-            "explanation": "Biên lợi nhuận gộp thể hiện phần trăm doanh thu giữ lại sau khi đã trừ đi chi phí sản xuất trực tiếp (giá vốn hàng bán)."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_abf4961663",
-      "title": "Cổ phiếu ghi nhận thanh khoản đột biến gấp 400 lần phiên giao dịch",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798040936037-1798040936555269390452.png",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Một mã chứng khoán bất ngờ bứt phá khối lượng giao dịch lên hơn 400.000 đơn vị, đi kèm đà tăng mạnh về thị giá.",
-      "highlights": [
-        "Thanh khoản tăng gấp 400 lần chỉ sau một ngày",
-        "Khối lượng sang tay đạt hơn 400.000 đơn vị",
-        "Thị giá đồng thời tăng mạnh"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Từ mức giao dịch chỉ vài trăm đơn vị mỗi phiên, mã chứng khoán này bất ngờ ghi nhận hơn 400.000 cổ phiếu được sang tay, đi kèm nhịp tăng mạnh của thị giá.",
-        "## Tác động thực tế",
-        "Sự bùng nổ khối lượng đột biến này cho thấy dòng tiền đầu cơ lớn đã nhập cuộc, phá vỡ trạng thái cô đặc thanh khoản trước đó và đẩy biên độ giá biến động mạnh theo chiều hướng tích cực.",
-        "## Điểm cần theo dõi tiếp",
-        "Cần quan sát khả năng hấp thụ lượng hàng T+ về tài khoản trong các phiên tới. Biên độ biến động giá và tổng giá trị giao dịch tiếp theo sẽ xác định đây là dòng tiền ngắn hạn hay xu hướng tích lũy mới."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_064c728b6c",
-      "title": "Tự doanh gom mạnh gần 600 tỷ đồng tại ba mã GMD, TCB và MWG",
-      "source": "CafeF Chứng khoán",
-      "url": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798024242509-1798024242820136578666.jpg",
-      "category": "stocks",
-      "impact": "positive",
-      "publishedAt": "2026-12-24",
-      "summary": "Khối tự doanh công ty chứng khoán mua ròng gần 600 tỷ đồng trong phiên 23/12, tập trung vào ba mã GMD, TCB và MWG.",
-      "highlights": [
-        "Tổng giá trị mua ròng đạt gần 600 tỷ đồng",
-        "Phiên giao dịch ngày 23/12",
-        "Tâm điểm gom hàng gồm 3 mã GMD, TCB và MWG"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Trong phiên giao dịch ngày 23/12, khối tự doanh công ty chứng khoán bất ngờ gom gần 600 tỷ đồng, với bộ ba GMD, TCB và MWG đồng loạt trở thành tâm điểm mua ròng.",
-        "## Tác động thực tế",
-        "Động thái giải ngân quy mô lớn này từ khối tự doanh tạo tâm lý hỗ trợ tích cực cho nhóm vốn hóa lớn, đồng thời định hình dòng tiền tập trung vào các doanh nghiệp đầu ngành có nền tảng cơ bản ổn định.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần tiếp tục theo dõi chuỗi giao dịch của khối tự doanh trong các phiên tiếp theo để xác định xem hoạt động mua ròng này mang tính chất chiến lược dài hạn hay chỉ là nghiệp vụ cơ cấu danh mục ngắn hạn."
-      ],
-      "terms": []
-    },
-    {
-      "id": "art_69f4122391",
-      "title": "VN-Index lùi về sát 1,600 điểm do áp lực bán áp đảo",
-      "source": "Vietstock Cổ phiếu",
-      "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-sac-do-tiep-tuc-ap-dao-vn-index-vui-ve-sat-moc-1600-diem-1636-1526558.htm",
-      "image": "",
-      "category": "stocks",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "VN-Index giảm 14 điểm xuống mức 1,605.59 điểm trong phiên 23/12 khi sắc đỏ chiếm ưu thế toàn diện.",
-      "highlights": [
-        "VN-Index giảm 14 điểm (-0.86%), đóng cửa tại 1,605.59 điểm",
-        "Toàn thị trường ghi nhận 421 mã giảm và 243 mã tăng",
-        "Rổ VN30 có 20 mã giảm, 9 mã tăng và 1 mã tham chiếu"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Kết thúc phiên giao dịch ngày 23/12, VN-Index giảm 14 điểm, tương đương -0.86%, lùi xuống mức 1,605.59 điểm trong bối cảnh sắc đỏ phủ rộng toàn thị trường với 421 mã giảm áp đảo 243 mã tăng. Trong khi đó, HNX-Index đi ngược dòng khi tăng 1.48 điểm (+0.61%) lên mức 245.72 điểm. Rổ VN30 cũng ghi nhận áp lực bán mạnh mẽ với 20 mã giảm, 9 mã tăng và 1 mã giữ nguyên giá tham chiếu.",
-        "## Tác động thực tế",
-        "Việc VN-Index trượt sát mốc 1,600 điểm cùng tỷ lệ mã giảm áp đảo cho thấy tâm lý thận trọng và áp lực chốt lời đang chi phối mạnh mẽ các tài sản rủi ro. Sự suy yếu đồng loạt của nhóm vốn hóa lớn trong rổ VN30 phản ánh dòng tiền lớn đang rút ròng hoặc tạm đứng ngoài quan sát, làm suy giảm thanh khoản và thu hẹp biên độ sinh lời ngắn hạn.",
-        "## Điểm cần theo dõi tiếp",
-        "Nhà đầu tư cần theo dõi sát sao phản ứng của dòng tiền tại mốc hỗ trợ tâm lý 1,600 điểm trong các phiên tới. Đồng thời, việc quan sát biên độ biến động của các mã trong rổ VN30 sẽ giúp đánh giá khả năng tạo đáy ngắn hạn của toàn sàn."
-      ],
-      "terms": [
-        {
-          "term": "VN30",
-          "meaning": "Bộ chỉ số đại diện cho 30 doanh nghiệp có quy mô vốn hóa lớn nhất và thanh khoản cao nhất trên sàn niêm yết",
-          "context": "Nhóm VN30 chịu áp lực lớn với 20 mã giảm, đóng vai trò tác nhân chính kéo chỉ số chung lùi sâu",
-          "quiz": {
-            "question": "Chỉ số VN30 phản ánh biến động của đối tượng nào?",
-            "options": [
-              "30 doanh nghiệp có vốn hóa và thanh khoản hàng đầu",
-              "30 ngân hàng thương mại lớn nhất",
-              "30 tài sản có tỷ suất cổ tức cao nhất",
-              "30 đơn vị niêm yết trên sàn Hà Nội"
-            ],
-            "correctIndex": 0,
-            "explanation": "VN30 đại diện cho 30 cổ phiếu blue-chip có quy mô vốn hóa và thanh khoản cao nhất trên sàn HoSE."
-          }
-        }
-      ]
-    },
-    {
-      "id": "art_5176f6ba4e",
-      "title": "Lạm phát lõi PCE tăng tốc lên mức cao nhất trong ba năm",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "image": "",
-      "category": "macro",
-      "impact": "negative",
-      "publishedAt": "2026-12-24",
-      "summary": "Chỉ số lạm phát lõi ưa chuộng của Fed ghi nhận mức tăng tốc mạnh lên đỉnh ba năm trong tháng 11.",
-      "highlights": [
-        "Core inflation tăng tốc lên mức cao nhất trong ba năm",
-        "Số liệu được công bố theo thước đo ưa thích của ngân hàng trung ương",
-        "Giới chuyên gia Dow Jones từng dự báo mức đi ngang theo tháng và tăng 3.7% theo năm"
-      ],
-      "paragraphs": [
-        "## Diễn biến & Số liệu chính",
-        "Thước đo lạm phát lõi ưa thích của ngân hàng trung ương Mỹ cho thấy chỉ số này đã tăng tốc lên mức cao nhất trong vòng ba năm qua vào tháng 11. Trước thời điểm công bố, các chuyên gia kinh tế tham gia khảo sát bởi Dow Jones dự báo chỉ số này sẽ đi ngang theo tháng và tăng trưởng 3.7% so với cùng kỳ năm trước.",
-        "## Tác động thực tế",
-        "Việc chỉ số giá tiêu dùng cá nhân lõi gia tăng mạnh mẽ tạo sức ép trực tiếp lên hoạch định chính sách tiền tệ, buộc cơ quan quản lý phải cân nhắc duy trì mức chi phí đi vay ở vùng cao lâu hơn dự kiến. Điều này làm suy giảm kỳ vọng nới lỏng chính sách, từ đó gây áp lực điều chỉnh lên các loại tài sản định giá theo dòng tiền tương lai.",
-        "## Điểm cần theo dõi tiếp",
-        "Giới phân tích cần theo dõi sát các phát biểu tiếp theo từ các nhà hoạch định chính sách để đánh giá lộ trình điều chỉnh lãi suất cơ bản trong năm tới. Biến động của đồng USD và lợi suất trái phiếu chính phủ sẽ là những biến số phản ứng nhanh nhất với dữ liệu này."
-      ],
-      "terms": [
-        {
-          "term": "Core PCE",
-          "meaning": "Thước đo chi tiêu tiêu dùng cá nhân loại trừ các mặt hàng thực phẩm và năng lượng có tính biến động mạnh",
-          "context": "Core PCE tăng tốc lên mức cao nhất ba năm, trở thành tâm điểm chú ý của thị trường toàn cầu",
-          "quiz": {
-            "question": "Vì sao cơ quan quản lý thường ưu tiên sử dụng chỉ số Core PCE hơn chỉ số toàn phần (Headline PCE)?",
-            "options": [
-              "Vì Core PCE loại trừ thực phẩm và năng lượng giúp phản ánh xu hướng giá cả cốt lõi chuẩn xác hơn",
-              "Vì Core PCE chỉ tính riêng giá trị hàng hóa nhập khẩu",
-              "Vì Core PCE phản ánh chính xác nhất tốc độ tăng trưởng GDP thực tế",
-              "Vì Core PCE không phụ thuộc vào chính sách tiền tệ"
-            ],
-            "correctIndex": 0,
-            "explanation": "Core PCE loại bỏ biến động ngắn hạn từ giá thực phẩm và năng lượng, giúp nhà điều hành nhìn rõ xu hướng giá cả dài hạn."
-          }
-        }
-      ]
     }
   ]
 }
