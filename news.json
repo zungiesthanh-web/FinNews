@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2027-01-02 10:53 ICT",
+  "updatedAt": "2027-01-02 18:49 ICT",
   "articles": [
+    {
+      "id": "art_5679f9b46e",
+      "title": "MobiFone báo lãi trước thuế kỷ lục sau một năm về Bộ Công an",
+      "source": "VnExpress Kinh doanh",
+      "url": "https://vnexpress.net/mobifone-lai-ky-luc-sau-khi-ve-voi-bo-cong-an-5162788.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/02/mobi-1798862668-3000-1798862775.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5JgJDMuaacv21pU0SKMQQg",
+      "category": "finance",
+      "impact": "positive",
+      "publishedAt": "2027-01-02",
+      "summary": "Công ty mẹ MobiFone ghi nhận kết quả kinh doanh cao nhất từ khi thành lập với lợi nhuận trước thuế hơn 7.500 tỷ đồng trong năm 2026.",
+      "highlights": [
+        "Lợi nhuận trước thuế công ty mẹ đạt hơn 7.500 tỷ đồng năm 2026",
+        "Mức cao nhất kể từ khi thành lập doanh nghiệp",
+        "Đánh dấu tròn một năm chuyển giao về Bộ Công an"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Trong năm 2026, công ty mẹ MobiFone công bố mức lãi trước thuế hơn 7.500 tỷ đồng, thiết lập kỷ lục cao nhất kể từ khi thành lập. Thành tựu này diễn ra đúng vào thời điểm tròn một năm sau khi doanh nghiệp chính thức chuyển giao về Bộ Công an quản lý.",
+        "## Tác động thực tế",
+        "Sự cải thiện vượt bậc về số liệu tài chính phản ánh năng lực quản trị và hiệu quả khai thác tối ưu các nguồn lực nội tại dưới bộ máy lãnh đạo mới. Đây là tiền đề quan trọng củng cố sức khỏe tài chính của một trong những nhà mạng viễn thông chủ chốt tại quốc gia.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới phân tích sẽ tiếp tục quan sát lộ trình tái cấu trúc toàn diện và chiến lược phân bổ nguồn vốn của doanh nghiệp trong giai đoạn tiếp theo. Cần theo dõi thêm các báo cáo đánh giá hiệu quả hoạt động dài hạn để xác định đà tăng trưởng này có bền vững hay không."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_7a70531fbd",
+      "title": "Gần 2 tỷ USD vốn ngoại chờ giải ngân vào chứng khoán Việt Nam",
+      "source": "CafeF Chứng khoán",
+      "url": "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2027/1/1/avatar1798818271209-17988182718081048397307.jpeg",
+      "category": "stocks",
+      "impact": "positive",
+      "publishedAt": "2027-01-02",
+      "summary": "Khoảng 90% dòng tiền thụ động liên quan đến việc nâng hạng từ FTSE Russell dự kiến được rót vào thị trường trong năm 2027 theo ước tính của VNDIRECT.",
+      "highlights": [
+        "Gần 2 tỷ USD vốn ngoại đang chờ giải ngân",
+        "Khoảng 90% dòng vốn thụ động gắn với việc FTSE Russell nâng hạng",
+        "Thời hạn giải ngân dự kiến diễn ra xuyên suốt trong năm 2027"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Theo ước tính từ VNDIRECT, gần 2 tỷ USD vốn ngoại đang sẵn sàng chờ giải ngân vào sàn giao dịch Việt Nam. Trong đó, khoảng 90% dòng tiền thụ động gắn liền với sự kiện FTSE Russell nâng hạng sẽ được bơm vào hệ thống trong suốt năm 2027.",
+        "## Tác động thực tế",
+        "Quy mô dòng tiền lớn đổ vào sẽ cải thiện đáng kể sức mua, tạo đà bứt phá thanh khoản và hỗ trợ định giá chung toàn nhóm ngành. Các lớp tài sản có vốn hóa lớn và đáp ứng tiêu chuẩn quốc tế sẽ là những đối tượng đầu tiên hút lượng tiền ngoại này.",
+        "## Điểm cần theo dõi tiếp",
+        "Nhà đầu tư cần theo dõi sát các thông báo chính thức về thời điểm cơ cấu danh mục từ các quỹ ETF toàn cầu. Tiến độ hoàn thiện các tiêu chí kỹ thuật theo yêu cầu của tổ chức xếp hạng quốc tế cũng là yếu tố quyết định."
+      ],
+      "terms": [
+        {
+          "term": "ETF",
+          "meaning": "Quỹ hoán đổi danh mục hoạt động mô phỏng tỷ trọng của một chỉ số tham chiếu cụ thể.",
+          "context": "Các quỹ thụ động liên quan đến tiêu chí nâng hạng sẽ giải ngân dòng vốn ngoại này.",
+          "quiz": {
+            "question": "Bản chất cốt lõi của một quỹ ETF là gì?",
+            "options": [
+              "Mô phỏng chính xác hiệu suất của một chỉ số cơ sở",
+              "Cho vay ký quỹ với tỷ lệ đòn bẩy tối đa",
+              "Phát hành giấy tờ có giá ngắn hạn",
+              "Cam kết mức sinh lời cố định hàng năm"
+            ],
+            "correctIndex": 0,
+            "explanation": "ETF (Exchange-Traded Fund) thiết kế danh mục để bám sát và mô phỏng hiệu suất của một chỉ số tham chiếu nhất định."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_a20850c9e3",
+      "title": "Kịch bản nào cho giá vàng năm 2027 giữa tâm điểm lãi suất Fed?",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "url": "https://cafef.vn/gia-vang-se-dao-chieu-tang-hay-tiep-tuc-giam-sau-trong-nam-2027-188270102123912216.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2027/1/2/avatar1798868324195-1798868324948233317920.png",
+      "category": "banking",
+      "impact": "neutral",
+      "publishedAt": "2027-01-02",
+      "summary": "Giá vàng bước vào năm 2027 quanh mức 3.580 USD/ounce sau khi từng chạm đỉnh kỷ lục gần 5.600 USD/ounce, với triển vọng phục hồi phụ thuộc lớn vào quyết định lãi suất của Fed.",
+      "highlights": [
+        "Đỉnh kỷ lục từng đạt gần 5.600 USD/ounce trong quá khứ",
+        "Giao dịch quanh mức 3.580 USD/ounce khi bước sang năm 2027",
+        "Phần lớn ngân hàng đầu tư kỳ vọng vàng sẽ phục hồi"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính",
+        "Sau chuỗi ngày biến động mạnh đưa biểu đồ đi từ đỉnh kỷ lục gần 5.600 USD/ounce xuống vùng 3.580 USD/ounce, kim loại quý bước vào năm 2027 với kỳ vọng đảo chiều phục hồi từ phần lớn các tổ chức tài chính lớn. Tuy nhiên, các mức dự báo vẫn phân hóa rộng do phụ thuộc vào một biến số duy nhất.",
+        "## Tác động thực tế",
+        "Biến động của kim loại quý này tác động trực tiếp đến tâm lý trú ẩn của dòng tiền toàn cầu và tỷ giá ngoại tệ. Mọi quyết định điều hành chính sách tiền tệ từ Cục Dự trữ Liên bang Mỹ sẽ định hình xu hướng chi phí cơ hội của việc nắm giữ tài sản không sinh lời này.",
+        "## Điểm cần theo dõi tiếp",
+        "Giới chuyên môn đang chờ đợi các số liệu việc làm và chỉ số chi phí sinh hoạt mới nhất từ Mỹ để dự báo bước đi tiếp theo của nhà điều hành. Biên bản họp và các bài phát biểu của quan chức ngân hàng trung ương thế giới sẽ cung cấp tín hiệu sớm cho hướng đi của giá vàng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_5cc249592a",
+      "title": "VinFast chi 1,2 tỷ USD thâu tóm doanh nghiệp bất động sản cùng loạt thương vụ lớn năm 2026",
+      "source": "CafeF Bất động sản",
+      "url": "https://cafef.vn/vinfast-chi-12-ty-usd-thau-tom-doanh-nghiep-bat-dong-san-sun-group-hoa-phat-va-phat-dat-cung-gay-chu-y-loat-thuong-vu-lon-trong-nam-2026-188270102113749494.chn",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2027/1/2/avatar1798864671696-17988646719401564820723.jpg",
+      "category": "realestate",
+      "impact": "neutral",
+      "publishedAt": "2027-01-02",
+      "summary": "Làn sóng mua bán và sáp nhập trong lĩnh vực nhà đất năm 2026 ghi nhận tổng giá trị 10 thương vụ lớn nhất đạt khoảng 2,5 tỷ USD, với điểm nhấn là giao dịch trị giá 1,2 tỷ USD của VinFast.",
+      "highlights": [
+        "VinFast chi 1,2 tỷ USD thâu tóm doanh nghiệp bất động sản",
+        "Tổng giá trị 10 thương vụ lớn nhất đạt khoảng 2,5 tỷ USD",
+        "Sun Group, Hòa Phát, Phát Đạt và TTC Land cùng tham gia loạt giao dịch lớn"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nNăm 2026 chứng kiến làn sóng mua bán, sáp nhập tài sản nhà đất sôi động với tổng giá trị 10 thương vụ lớn nhất đạt khoảng 2,5 tỷ USD. Trong đó, thương vụ đáng chú ý nhất là việc VinFast chi 1,2 tỷ USD để thâu tóm một doanh nghiệp cùng ngành. Bên cạnh đó, các tên tuổi lớn như Sun Group, Hòa Phát, Phát Đạt và TTC Land cũng ghi dấu ấn qua nhiều giao dịch quy mô lớn.",
+        "## Tác động thực tế\nHoạt động M&A quy mô lớn phản ánh sự dịch chuyển dòng tiền chiến lược của các tập đoàn đa ngành trong bối cảnh nhà đầu tư ngày càng khắt khe với chất lượng tài sản. Việc các doanh nghiệp như Hòa Phát hay VinFast rót lượng vốn khổng lồ cho thấy quá trình tái cấu trúc danh mục và củng cố quỹ đất dài hạn vẫn diễn ra mạnh mẽ dù thị trường đối mặt nhiều thử thách.",
+        "## Điểm cần theo dõi tiếp\nNhà đầu tư cần theo dõi năng lực hấp thụ nguồn vốn và hiệu quả khai thác tài sản sau thâu tóm của các tập đoàn này. Tiến độ triển khai các dự án thuộc nhóm doanh nghiệp M&A sẽ là thước đo quan trọng cho sự hồi phục của phân khúc này."
+      ],
+      "terms": [
+        {
+          "term": "M&A",
+          "meaning": "Hoạt động kết hợp hoặc thâu tóm giữa các công ty nhằm mở rộng quy mô, thị phần hoặc tối ưu hóa nguồn lực tài chính.",
+          "context": "Thương vụ trị giá 1,2 tỷ USD của VinFast và các giao dịch của Sun Group, Hòa Phát là những điển hình cho chiến lược mở rộng quy mô thông qua M&A.",
+          "quiz": {
+            "question": "Bản chất của hoạt động M&A là gì?",
+            "options": [
+              "Mua bán và sáp nhập doanh nghiệp",
+              "Phát hành thêm cổ phiếu ra công chúng",
+              "Cơ cấu lại nợ vay ngắn hạn",
+              "Tăng tỷ lệ cổ tức bằng tiền mặt"
+            ],
+            "correctIndex": 0,
+            "explanation": "M&A viết tắt của Mergers and Acquisitions, tức mua bán và sáp nhập doanh nghiệp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "art_1a4fba6c48",
+      "title": "Chứng khoán toàn cầu năm 2026: Indonesia sụt giảm mạnh nhất, Việt Nam trong top 3",
+      "source": "Vietstock Cổ phiếu",
+      "url": "http://vietstock.vn/2027/01/chung-khoan-toan-cau-nam-2026-indonesia-giam-hon-40-viet-nam-nam-trong-top-3-giam-manh-nhat-773-1530063.htm",
+      "image": "https://image.vietstock.vn/2026/12/31/20261231_ava-ck-toan-cau_1634338.png",
+      "category": "stocks",
+      "impact": "negative",
+      "publishedAt": "2027-01-02",
+      "summary": "Thị trường tài chính quốc tế năm 2026 chịu áp lực lớn từ chiến tranh, cú sốc năng lượng và lãi suất cao, khiến Indonesia mất hơn 40% giá trị và Việt Nam lọt top 3 thị trường giảm mạnh nhất.",
+      "highlights": [
+        "Indonesia giảm hơn 40% giá trị trong năm 2026",
+        "Việt Nam nằm trong top 3 thị trường giảm mạnh nhất toàn cầu",
+        "Đài Loan, Hàn Quốc và Nhật Bản ngược dòng nằm trong nhóm dẫn đầu về mức tăng"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nNăm 2026 khép lại với nhiều biến động khốc liệt cho các sàn giao dịch quốc tế trước áp lực từ chiến tranh, cú sốc năng lượng và lãi suất cao. Trong khi Đài Loan, Hàn Quốc và Nhật Bản ghi nhận mức tăng đáng kể để dẫn đầu xu hướng, chiều ngược lại chứng kiến sự sụt giảm sâu sắc. Indonesia trở thành nơi mất giá nặng nề nhất với mức giảm hơn 40%, trong khi Việt Nam ghi tên mình trong top 3 thị trường giảm mạnh nhất.",
+        "## Tác động thực tế\nMức sụt giảm sâu phản ánh tâm lý thận trọng của dòng vốn ngoại và áp lực định giá toàn cầu trước các rủi ro vĩ mô lớn. Nhóm các quốc gia có mức sụt giảm mạnh như Việt Nam và Indonesia chịu ảnh hưởng trực tiếp từ việc chi phí tài chính leo thang và biến động dòng tiền rút rỗi từ các quỹ quốc tế.",
+        "## Điểm cần theo dõi tiếp\nGiới quan sát cần theo dõi sự thay đổi chính sách tiền tệ từ các ngân hàng trung ương lớn và khả năng đảo chiều của dòng tiền ngoại trong chu kỳ tới. Biên độ dao động của các chỉ số chính sẽ phụ thuộc lớn vào việc hạ nhiệt của các cú sốc năng lượng."
+      ],
+      "terms": []
+    },
+    {
+      "id": "art_e9eb7a8a34",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "image": "",
+      "category": "macro",
+      "impact": "negative",
+      "publishedAt": "2027-01-02",
+      "summary": "Kim ngạch xuất khẩu phi dầu mỏ của Singapore trong tháng 11 sụt giảm mạnh, hụt xa so với kỳ vọng trung vị 51,1% của giới chuyên gia.",
+      "highlights": [
+        "Tăng trưởng xuất khẩu phi dầu mỏ tháng 11 hụt xa kỳ vọng 51,1%",
+        "Mức tăng giảm sâu so với kỷ lục nhiều thập kỷ đạt 79.8% trong tháng 10",
+        "Khảo sát dựa trên dự báo từ các chuyên gia Reuters"
+      ],
+      "paragraphs": [
+        "## Diễn biến & Số liệu chính\nChỉ số xuất khẩu phi dầu mỏ tại Singapore trong tháng 11 chứng kiến sự sụt giảm mạnh mẽ, hụt một khoảng cách lớn so với mức kỳ vọng trung vị 51.1% từ các chuyên gia do Reuters khảo sát. Kết quả này đánh dấu sự hạ nhiệt đột ngột khi sụt giảm từ mức kỷ lục nhiều thập kỷ đạt 79.8% ghi nhận vào tháng 10 trước đó.",
+        "## Tác động thực tế\nSự sụt giảm bất ngờ của khối lượng hàng hóa xuất đi cho thấy sự suy yếu đột ngột của nhu cầu bên ngoài đối với các sản phẩm phi dầu mỏ của đảo quốc này. Biến động này có thể tạo áp lực lên triển vọng hoạt động sản xuất công nghiệp và làm giảm tốc độ lưu thông dòng tiền quốc tế vào nền kinh tế phụ thuộc ngoại thương này.",
+        "## Điểm cần theo dõi tiếp\nCác nhà phân tích sẽ chờ đợi các dữ liệu thương mại tháng tiếp theo để xác định đây là xu hướng suy yếu dài hạn hay chỉ là sự điều chỉnh kỹ thuật sau mức đỉnh tháng 10. Phản ứng của đồng tiền tệ sở tại trước các dữ liệu này cũng là yếu tố quan trọng."
+      ],
+      "terms": [
+        {
+          "term": "NODX",
+          "meaning": "Chỉ số đo lường giá trị hàng hóa xuất đi không tính các sản phẩm dầu mỏ, phản ánh sức khỏe sản xuất và nhu cầu toàn cầu của Singapore.",
+          "context": "Sự sụt giảm của NODX trong tháng 11 cho thấy đà chuyển dịch thương mại đang chững lại đáng kể so với tháng trước.",
+          "quiz": {
+            "question": "Thuật ngữ NODX viết tắt từ cụm từ nào và phản ánh lĩnh vực gì?",
+            "options": [
+              "Non-Oil Domestic Exports - Xuất khẩu nội địa phi dầu mỏ",
+              "Net Operating Debt X - Tổng nợ vận hành ròng",
+              "National Output Dividend Index - Chỉ số cổ tức quốc gia",
+              "New Overseas Derivative Exchange - Sàn phái sinh quốc tế mới"
+            ],
+            "correctIndex": 0,
+            "explanation": "NODX là Non-Oil Domestic Exports, chỉ số quan trọng đo lường kim ngạch xuất khẩu phi dầu mỏ của Singapore."
+          }
+        }
+      ]
+    },
     {
       "id": "art_cbb7427427",
       "title": "Chứng khoán Việt Nam ưu tiên cải cách để hút vốn ngoại dài hạn",
